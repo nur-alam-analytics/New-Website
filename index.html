@@ -697,60 +697,114 @@ body.home-page .portfolio-heading .eyebrow{color:#7963c7}
 </div>
 </section>
 
-<section class="section wrap home-portfolio" id="evidence">
-<div class="portfolio-heading">
-<div><p class="eyebrow">CASE STUDIES</p><h2>Four commercial questions. Tested with data.</h2></div>
-<div><p>These portfolio studies examine customer value, retention, inventory and sales forecasting using public datasets and a fictionalised scenario.</p><span class="portfolio-label">PORTFOLIO ANALYSES · NOT CLIENT ENGAGEMENTS</span></div>
-</div>
-<div class="portfolio-grid">
-<article class="portfolio-card" id="case-stocksense">
-<div class="portfolio-card-top"><span>01 / DEMAND PLANNING</span><span>STOCKSENSE · UCI DATA</span></div>
-<div class="portfolio-image"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/forecast_vs_actual.png" alt="StockSense forecast compared with actual demand across tested products" loading="lazy" decoding="async"></div>
-<h3>Can better forecasts reduce stockouts without inflating inventory?</h3>
-<p class="portfolio-summary">A SKU-level forecast and reorder simulation tested against a simple historical baseline.</p>
-<div class="portfolio-result"><strong>−38.5%</strong><span>Estimated stockout lost-sales value versus baseline</span></div>
-<div class="portfolio-support"><div><b>−9.9%</b><span>Mean SKU-level WAPE</span></div><div><b>+18.6%</b><span>Excess-stock value proxy</span></div></div>
-<p class="portfolio-caveat">Selling-price proxies, not realised savings or profit. One low-volume SKU performed worse.</p>
-<a href="case-studies/stocksense/">Read the StockSense study <span aria-hidden="true">↗</span></a>
-</article>
-<article class="portfolio-card" id="case-cdnow">
-<div class="portfolio-card-top"><span>02 / CUSTOMER VALUE</span><span>CDNOW · HISTORICAL DATA</span></div>
-<div class="portfolio-visual" role="img" aria-label="The top-ranked 20 percent of customers accounted for 69.3 percent of observed holdout revenue, compared with a 20 percent random-selection reference">
-<div class="portfolio-visual-head"><span>HOLDOUT REVENUE CONCENTRATION</span><span>39-WEEK HOLDOUT</span></div>
-<div class="portfolio-bars"><div><span>Ranked top 20%</span><i><b style="width:69.3%"></b></i><strong>69.3%</strong></div><div><span>Random reference</span><i><b class="neutral" style="width:20%"></b></i><strong>20.0%</strong></div></div>
-</div>
-<h3>Which customers are most likely to drive future revenue?</h3>
-<p class="portfolio-summary">Compared RFM, probabilistic and machine-learning approaches across 23,570 customers.</p>
-<div class="portfolio-result"><strong>69.3%</strong><span>Observed holdout revenue from the top-ranked 20% of customers</span></div>
-<div class="portfolio-support"><div><b>23,570</b><span>Customers assessed</span></div><div><b>3.5×</b><span>Versus random share</span></div></div>
-<p class="portfolio-caveat">Revenue concentration is not incremental campaign revenue or marketing ROI. Model differences were modest.</p>
-<a href="case-studies/cdnow/">Read the CDNOW study <span aria-hidden="true">↗</span></a>
-</article>
-<article class="portfolio-card" id="case-zephyr">
-<div class="portfolio-card-top"><span>03 / CUSTOMER RETENTION</span><span>ZEPHYR RETAIL · SCENARIO</span></div>
-<div class="portfolio-visual" role="img" aria-label="45.5 percent of holdout churn labels appeared in the top 10 percent of customer risk scores">
-<div class="portfolio-visual-head"><span>CHURN LABELS IN TOP SCORE DECILE</span><span>HOLDOUT</span></div>
-<div class="portfolio-bars"><div><span>Top 10% of scores</span><i><b style="width:45.5%"></b></i><strong>45.5%</strong></div><div><span>All other scores</span><i><b class="neutral" style="width:54.5%"></b></i><strong>54.5%</strong></div></div>
-</div>
-<h3>Can risk scores help teams prioritise retention reviews?</h3>
-<p class="portfolio-summary">Tested whether churn scores concentrated holdout churn labels near the top of a review queue.</p>
-<div class="portfolio-result"><strong>45.5%</strong><span>Holdout churn labels found in the top 10% of risk scores</span></div>
-<div class="portfolio-support"><div><b>0.784</b><span>Holdout ROC-AUC</span></div><div><b>4.55×</b><span>Lift over prevalence</span></div></div>
-<p class="portfolio-caveat">Fictionalised scenario; dataset provenance and event horizon are undocumented. Not evidence of churn prevention.</p>
-<a href="case-studies/zephyr/">Read the Zephyr study <span aria-hidden="true">↗</span></a>
-</article>
-<article class="portfolio-card" id="case-rossmann">
-<div class="portfolio-card-top"><span>04 / SALES FORECASTING</span><span>ROSSMANN · PUBLIC DATA</span></div>
-<div class="portfolio-image"><img src="https://raw.githubusercontent.com/nur-alam-analytics/sales-forecasting-rossmann/main/outputs/model_comparison.png" alt="Rossmann sales forecasting model comparison" loading="lazy" decoding="async"></div>
-<h3>How accurately can daily store sales be forecast?</h3>
-<p class="portfolio-summary">Compared three models using a rolling daily evaluation across a 100-store sample.</p>
-<div class="portfolio-result"><strong>13.2%</strong><span>XGBoost RMSPE on the evaluation sample</span></div>
-<div class="portfolio-support"><div><b>~40%</b><span>Lower RMSPE than linear baseline</span></div><div><b>42 days</b><span>Rolling evaluation window</span></div></div>
-<p class="portfolio-caveat">Later predictions use newly observed sales. This is not one fixed 42-day-ahead forecast.</p>
-<a href="case-studies/rossmann/">Read the Rossmann study <span aria-hidden="true">↗</span></a>
-</article>
-</div>
-<div class="portfolio-footer"><span>Every result includes its assumptions, evaluation context and limitations.</span><a href="case-studies/">Explore all four case studies <span aria-hidden="true">↗</span></a></div>
+<section class="section wrap home-portfolio" id="evidence" aria-labelledby="portfolio-title">
+  <div class="portfolio-heading">
+    <div>
+      <p class="eyebrow">SELECTED ANALYTICAL WORK</p>
+      <h2 id="portfolio-title">The question comes first. The evidence comes next.</h2>
+    </div>
+    <div>
+      <p>Explore four studies across customer value, retention, demand and forecasting. Each one shows the business question, the analytical approach, what the evaluation found and where the evidence stops.</p>
+      <span class="portfolio-label">INDEPENDENT PORTFOLIO ANALYSES · NOT CLIENT ENGAGEMENTS</span>
+    </div>
+  </div>
+
+  <div class="portfolio-reading-guide" aria-label="How to read these studies">
+    <div><span>01 / THE QUESTION</span><b>What decision needs better evidence?</b></div>
+    <div><span>02 / THE TEST</span><b>What data and method were used?</b></div>
+    <div><span>03 / THE LIMIT</span><b>What can—and cannot—be concluded?</b></div>
+  </div>
+
+  <div class="study-list">
+    <article class="study-card" id="case-stocksense">
+      <div class="study-copy">
+        <div class="study-meta"><span>01 · DEMAND PLANNING</span><span>UCI DATASET</span></div>
+        <p class="study-kicker">THE BUSINESS QUESTION</p>
+        <h3>Can better forecasts reduce stockout exposure without simply pushing inventory higher?</h3>
+        <p class="study-description">A SKU-level forecasting and reorder simulation compared with a simple historical baseline. The analysis considers lost-sales exposure and excess-stock trade-offs together.</p>
+        <div class="study-method"><span>WHAT WAS TESTED</span><p>Forecast accuracy, reorder decisions and estimated stockout lost-sales value across the tested products.</p></div>
+        <a class="study-link" href="case-studies/stocksense/">Explore the StockSense analysis <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="study-evidence">
+        <div class="study-result-label">ESTIMATED STOCKOUT LOST-SALES VALUE VS BASELINE</div>
+        <strong class="study-primary">−38.5%</strong>
+        <div class="study-secondary">
+          <div><b>−9.9%</b><span>Mean SKU-level WAPE</span></div>
+          <div><b>+18.6%</b><span>Excess-stock value proxy</span></div>
+        </div>
+        <figure class="study-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/stocksense/main/assets/forecast_vs_actual.png" alt="StockSense forecast compared with actual demand across tested products" loading="lazy" decoding="async"><figcaption>Forecast versus actual demand · portfolio evaluation</figcaption></figure><p class="study-caveat">Selling-price proxies, not realised savings or profit. One low-volume SKU performed worse.</p>
+      </div>
+    </article>
+
+    <article class="study-card study-card-reverse" id="case-cdnow">
+      <div class="study-copy">
+        <div class="study-meta"><span>02 · CUSTOMER VALUE</span><span>CDNOW HISTORICAL DATA</span></div>
+        <p class="study-kicker">THE BUSINESS QUESTION</p>
+        <h3>How concentrated is future revenue among customers ranked by their purchase history?</h3>
+        <p class="study-description">Compared RFM, probabilistic and machine-learning approaches across 23,570 customers, then evaluated rankings against a time-based holdout period.</p>
+        <div class="study-method"><span>WHAT WAS TESTED</span><p>Whether customer-level signals could rank future observed revenue more effectively than a random-selection reference.</p></div>
+        <a class="study-link" href="case-studies/cdnow/">Explore the CDNOW analysis <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="study-evidence">
+        <div class="study-result-label">OBSERVED HOLDOUT REVENUE FROM THE TOP-RANKED 20%</div>
+        <strong class="study-primary">69.3%</strong>
+        <div class="study-comparison" role="img" aria-label="Top-ranked 20 percent accounted for 69.3 percent of observed holdout revenue; random-selection reference is 20 percent">
+          <div><span>Top-ranked 20%</span><i><b style="width:69.3%"></b></i><strong>69.3%</strong></div>
+          <div><span>Random reference</span><i><b class="study-neutral" style="width:20%"></b></i><strong>20.0%</strong></div>
+        </div>
+        <div class="study-secondary">
+          <div><b>23,570</b><span>Customers assessed</span></div>
+          <div><b>3.5×</b><span>Versus random share</span></div>
+        </div>
+        <p class="study-caveat">Revenue concentration is not incremental campaign revenue or marketing ROI. Model differences were modest.</p>
+      </div>
+    </article>
+
+    <article class="study-card" id="case-zephyr">
+      <div class="study-copy">
+        <div class="study-meta"><span>03 · CUSTOMER RETENTION</span><span>FICTIONALISED SCENARIO</span></div>
+        <p class="study-kicker">THE BUSINESS QUESTION</p>
+        <h3>Can risk scores help a team decide which customers deserve a closer retention review?</h3>
+        <p class="study-description">A churn-scoring exercise tested whether holdout churn labels were concentrated near the top of a prioritised customer-review queue.</p>
+        <div class="study-method"><span>WHAT WAS TESTED</span><p>Holdout ranking performance, discrimination and lift over the observed churn prevalence.</p></div>
+        <a class="study-link" href="case-studies/zephyr/">Explore the Zephyr analysis <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="study-evidence">
+        <div class="study-result-label">HOLDOUT CHURN LABELS IN THE TOP-RISK 10%</div>
+        <strong class="study-primary">45.5%</strong>
+        <div class="study-secondary">
+          <div><b>0.784</b><span>Holdout ROC-AUC</span></div>
+          <div><b>4.55×</b><span>Lift over prevalence</span></div>
+        </div>
+        <p class="study-caveat">Fictionalised scenario; dataset provenance and event horizon are undocumented. Ranking performance does not prove churn prevention.</p>
+      </div>
+    </article>
+
+    <article class="study-card study-card-reverse" id="case-rossmann">
+      <div class="study-copy">
+        <div class="study-meta"><span>04 · SALES FORECASTING</span><span>ROSSMANN PUBLIC DATA</span></div>
+        <p class="study-kicker">THE BUSINESS QUESTION</p>
+        <h3>How accurately can daily store sales be forecast when recent trading patterns keep changing?</h3>
+        <p class="study-description">Compared three forecasting approaches using a rolling daily evaluation across a 100-store sample, with store, promotion and recent-sales features.</p>
+        <div class="study-method"><span>WHAT WAS TESTED</span><p>Out-of-sample RMSPE across a rolling evaluation window, compared with a linear baseline.</p></div>
+        <a class="study-link" href="case-studies/rossmann/">Explore the Rossmann analysis <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="study-evidence">
+        <div class="study-result-label">XGBOOST RMSPE · EVALUATION SAMPLE</div>
+        <strong class="study-primary">13.2%</strong>
+        <div class="study-secondary">
+          <div><b>~40%</b><span>Lower RMSPE than linear baseline</span></div>
+          <div><b>42 days</b><span>Rolling evaluation window</span></div>
+        </div>
+        <figure class="study-visual"><img src="https://raw.githubusercontent.com/nur-alam-analytics/sales-forecasting-rossmann/main/outputs/model_comparison.png" alt="Rossmann sales forecasting model comparison" loading="lazy" decoding="async"><figcaption>Model comparison · rolling evaluation sample</figcaption></figure><p class="study-caveat">Later predictions use newly observed sales. This is not one fixed 42-day-ahead forecast.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="portfolio-close">
+    <p>Every study includes its evaluation context, assumptions and limitations. The purpose is to show how I approach a commercial question—not to imply these were paid client engagements.</p>
+    <a href="case-studies/">Read all four case studies <span aria-hidden="true">↗</span></a>
+  </div>
 </section>
 
 <section class="diagnostic-story" aria-labelledby="diagnostic-story-title">
