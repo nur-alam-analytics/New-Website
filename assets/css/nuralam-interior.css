@@ -90,3 +90,43 @@ header nav.primary-nav>a.nav-cta,header nav.navlinks>a.nav-cta,header .nav nav.n
  main .lead,main .hero .lead,main .hero-copy>p:not(.eyebrow){font-size:17px!important}
  header nav.primary-nav>a,header nav.navlinks>a,header .nav nav.navlinks>a,header nav.primary-nav>a.nav-cta,header nav.navlinks>a.nav-cta,header .nav nav.navlinks>a.nav-cta{font-size:15px!important;font-weight:600!important}
 }
+
+
+/* Final navigation type lock: equalise every menu link, including the booking link. */
+body:not(.home-page) header .navlinks>a,
+body.home-page header .primary-nav>a{
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  font-style:normal!important;
+  font-weight:600!important;
+  font-stretch:normal!important;
+  letter-spacing:0!important;
+  line-height:1.35!important;
+  text-transform:none!important;
+  font-variant:normal!important;
+  text-decoration:none!important;
+}
+body:not(.home-page) header .navlinks>a.nav-cta,
+body.home-page header .primary-nav>a.nav-cta{
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  font-style:normal!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+  line-height:1.35!important;
+  text-transform:none!important;
+}
+@media(max-width:760px){
+  body:not(.home-page) header .navlinks>a,
+  body.home-page header .primary-nav>a,
+  body:not(.home-page) header .navlinks>a.nav-cta,
+  body.home-page header .primary-nav>a.nav-cta{
+    font-family:"DM Sans",Arial,sans-serif!important;
+    font-size:15px!important;
+    font-style:normal!important;
+    font-weight:600!important;
+    letter-spacing:0!important;
+    line-height:1.4!important;
+    text-transform:none!important;
+  }
+}
