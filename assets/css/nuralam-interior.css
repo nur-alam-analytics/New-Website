@@ -1,11 +1,4 @@
-/* Nuralam Analytics — shared editorial foundation for interior pages.
-   Page-specific layouts and interactive components remain in their own files. */
-:root{
- --na-ink:#211b2b;--na-ink-strong:#17121f;--na-muted:#625d6b;--na-soft:#777181;
- --na-paper:#fff;--na-surface:#f8f7fb;--na-lavender:#f4f0fb;--na-line:#e7e2ed;
- --na-violet:#6246b5;--na-deep:#210235;--na-electric:#c231ff;--na-sapphire:#1f22b2;--na-sky:#5aafff;
- --na-content:1160px;
-}
+/* Tokens are defined once in nuralam-tokens.css. */
 body:not(.home-page){background:var(--na-paper);color:var(--na-ink);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-size:16px;line-height:1.7}
 body:not(.home-page) a{color:var(--na-violet);text-underline-offset:4px}
 body:not(.home-page) a:hover{color:var(--na-deep)}

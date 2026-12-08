@@ -1,0 +1,27 @@
+/* Nuralam Analytics — single source of truth for the visual system. */
+:root{
+ --na-ink:#211b2b;
+ --na-ink-strong:#17121f;
+ --na-muted:#625d6b;
+ --na-muted-soft:#777181;
+ --na-soft:#777181;
+ --na-paper:#fff;
+ --na-surface:#f8f7fb;
+ --na-surface-violet:#f4f0fb;
+ --na-lavender:#f4f0fb;
+ --na-line:#e7e2ed;
+ --na-line-strong:#d8d0e3;
+ --na-violet:#6246b5;
+ --na-violet-dark:#32164f;
+ --na-violet-deep:#210235;
+ --na-deep:#210235;
+ --na-electric:#c231ff;
+ --na-sapphire:#1f22b2;
+ --na-sky:#5aafff;
+ --na-radius:14px;
+ --na-content:1160px;
+ --na-body:17px;
+ --na-small:14px;
+ --na-label:12px;
+ --na-shadow:0 12px 34px rgba(37,21,61,.06);
+}
