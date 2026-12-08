@@ -362,3 +362,7 @@ body.home-page .portfolio-close a:hover{color:#3f2e8e}
  body.home-page .study-comparison>div{grid-template-columns:95px minmax(0,1fr) 44px;gap:7px}
  body.home-page .portfolio-close{align-items:flex-start;flex-direction:column;gap:11px}
 }
+
+body.home-page .study-visual{margin:19px 0 0;background:#fff;border:1px solid #e9e5ef}
+body.home-page .study-visual img{display:block;width:100%;height:auto;max-height:190px;object-fit:contain;padding:9px}
+body.home-page .study-visual figcaption{padding:8px 10px;border-top:1px solid #eeeaf3;color:#777184;font:9px "DM Mono",monospace;letter-spacing:.04em}
