@@ -1,0 +1,159 @@
+/* Nuralam Analytics — violet editorial homepage system
+   Typography and visual rhythm aligned with the Sample Commercial Analysis page.
+   CommerceIQ is a palette reference; this is an original solo-consultancy treatment. */
+:root{
+  --paper:#f7f8fc;
+  --white:#fff;
+  --ink:#17213b;
+  --muted:#64708a;
+  --line:#e2e6ef;
+  --green:#eeeaff;
+  --deep:#210235;
+  --blue:#6258e8;
+  --mono:"DM Mono",monospace;
+  --sans:"DM Sans",sans-serif;
+  --serif:"DM Sans",sans-serif;
+  --brand-violet:#6258e8;
+  --brand-violet-bright:#8c67ef;
+  --brand-cosmos:#210235;
+  --brand-lavender:#f0edff;
+}
+body.home-page{font-family:var(--sans);font-size:16px;line-height:1.65;color:var(--ink);background:#fff}
+body.home-page .topline{background:linear-gradient(90deg,#5146cf,#8c67ef)}
+body.home-page header{background:rgba(255,255,255,.95);border-bottom-color:var(--line)}
+body.home-page .brand span{color:var(--brand-violet)}
+body.home-page .navlinks a{color:#46516a}
+body.home-page .navlinks a:hover{color:var(--brand-violet)}
+body.home-page .nav-cta,
+body.home-page .button{
+  background:linear-gradient(110deg,#5146cf,#7959e8);
+  color:#fff;border:0;border-radius:7px;
+  box-shadow:0 7px 18px rgba(81,70,207,.13);
+  transition:background .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+body.home-page .nav-cta:hover,
+body.home-page .button:hover{
+  background:linear-gradient(110deg,#4338b8,#6848d8);
+  box-shadow:0 10px 24px rgba(81,70,207,.2);
+}
+body.home-page .eyebrow,
+body.home-page .num,
+body.home-page .case-label{color:var(--brand-violet)}
+body.home-page .hero h1,
+body.home-page .section-head h2,
+body.home-page .portfolio-heading h2,
+body.home-page .diagnostic-heading h2,
+body.home-page .cta-inner h2{
+  font-family:var(--sans);
+  color:var(--ink);
+  letter-spacing:-.05em;
+  text-wrap:balance;
+}
+body.home-page .hero h1{
+  font-size:clamp(40px,5vw,62px);
+  line-height:1.04;
+  font-weight:700;
+}
+body.home-page .hero h1 em{
+  color:var(--brand-violet);
+  font-style:normal;
+  font-weight:700;
+}
+body.home-page .hero-copy>p:not(.eyebrow){
+  color:#56617a;font-size:16px;line-height:1.8;
+}
+body.home-page .quiet-link{border-color:var(--brand-violet);color:var(--brand-violet)}
+body.home-page .quiet-link:hover{color:#4338b8;border-color:#4338b8}
+body.home-page .microproof{border-top-color:var(--line)}
+body.home-page .microproof span{color:#68738a}
+body.home-page .home-hero .portrait-panel{background:transparent}
+body.home-page .decision-proof-card{
+  background:var(--brand-cosmos);
+  border:1px solid rgba(255,255,255,.13);
+  box-shadow:0 20px 46px rgba(33,2,53,.2);
+}
+body.home-page .decision-proof-top{color:#d8d0ee}
+body.home-page .proof-status{color:#d5c7ff;border-color:rgba(213,199,255,.35)}
+body.home-page .decision-proof-number span{color:#c4adff}
+body.home-page .decision-proof-row{color:#e5def4}
+body.home-page .decision-proof-track i{background:#a78bfa}
+body.home-page .decision-proof-track i.random{background:#8e8aa3}
+body.home-page .decision-proof-card>a{border-color:rgba(255,255,255,.5)}
+body.home-page .tool-band{background:#fff;border-color:#ece9f5}
+body.home-page .tool-band .eyebrow{color:#777287}
+body.home-page .tool-name{color:#555266}
+body.home-page .home-portfolio .portfolio-card-top{color:#6258e8}
+body.home-page .home-portfolio .portfolio-result strong{color:#6258e8}
+body.home-page .home-portfolio .portfolio-bars i b{background:linear-gradient(90deg,#6258e8,#9b83ef)}
+body.home-page .home-portfolio .portfolio-card>a,
+body.home-page .home-portfolio .portfolio-footer a{color:#6258e8}
+body.home-page .home-portfolio .portfolio-card>a:hover,
+body.home-page .home-portfolio .portfolio-footer a:hover{color:#4338b8}
+body.home-page .portfolio-visual,
+body.home-page .portfolio-image{background:#f7f6fc}
+body.home-page .diagnostic-story{background:#fff;border-color:#ece9f5}
+body.home-page .diagnostic-console-top{color:#777287}
+body.home-page .diagnostic-step>span,
+body.home-page .diagnostic-detail .eyebrow,
+body.home-page .diagnostic-evidence-label,
+body.home-page .diagnostic-question>span,
+body.home-page .diagnostic-output>span{color:#6258e8}
+body.home-page .diagnostic-step[aria-pressed="true"]{box-shadow:inset 0 -2px 0 #7963c7}
+body.home-page .diagnostic-output{background:#f5f2ff;border-left-color:#7963c7}
+body.home-page .diagnostic-console-foot strong{color:#4b4566}
+body.home-page .section-head h2,
+body.home-page .portfolio-heading h2,
+body.home-page .diagnostic-heading h2{font-size:clamp(27px,3.5vw,38px);line-height:1.12}
+body.home-page .section-head p,
+body.home-page .portfolio-heading>div:last-child p{
+  color:var(--muted);font-size:13px;line-height:1.75;
+}
+body.home-page .offer-list,
+body.home-page .offer{border-color:var(--line)}
+body.home-page .offer h3{font-family:var(--sans);font-weight:700;color:var(--ink)}
+body.home-page .offer h4{color:#39445d}
+body.home-page .offer p,
+body.home-page .problem p{color:var(--muted);line-height:1.75}
+body.home-page #services .offer-tag{
+  color:#6258e8;background:#f3f0ff;border:1px solid #e8e1ff;
+  border-radius:6px;padding:6px 9px;
+}
+body.home-page #why-work-with-me .problem,
+body.home-page #free-tools .problem{
+  border-color:var(--line);
+}
+body.home-page #why-work-with-me .problem .num,
+body.home-page #free-tools .problem .num{color:#6258e8}
+body.home-page #why-work-with-me .problem h3,
+body.home-page #free-tools .problem h3{color:var(--ink)}
+body.home-page .final-cta{
+  background:linear-gradient(110deg,#f3f0ff 0%,#f8f7fd 58%,#f4f6ff 100%);
+  border-top:1px solid #ece8fa;
+}
+body.home-page .cta-inner h2{font-size:clamp(32px,4vw,46px);line-height:1.08}
+body.home-page .cta-inner p{color:#56617a;line-height:1.8}
+body.home-page footer{
+  background:linear-gradient(120deg,#210235 0%,#17132f 100%);
+  border-top:3px solid #7963c7;color:#e9e4f3;
+}
+body.home-page footer .foot-brand span{color:#b9a5ff!important}
+body.home-page footer .foot-heading{color:#c2adff}
+body.home-page footer small{color:#c1b8d2}
+body.home-page footer nav a,
+body.home-page footer .foot-links a{color:#ded7eb}
+body.home-page footer nav a:hover,
+body.home-page footer .foot-links a:hover{color:#fff}
+body.home-page a:focus-visible,
+body.home-page button:focus-visible{outline:3px solid rgba(98,88,232,.42);outline-offset:3px}
+@media(max-width:760px){
+  body.home-page .hero h1{font-size:clamp(40px,10vw,54px)}
+  body.home-page .section-head h2,
+  body.home-page .portfolio-heading h2,
+  body.home-page .diagnostic-heading h2{font-size:clamp(27px,7vw,36px)}
+  body.home-page .hero-copy>p:not(.eyebrow){font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page *,body.home-page *:before,body.home-page *:after{
+    animation:none!important;transition:none!important;scroll-behavior:auto!important
+  }
+}
