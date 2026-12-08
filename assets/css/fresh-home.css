@@ -189,3 +189,31 @@ body.home-page{font-family:"DM Sans",Arial,sans-serif;font-size:17px;line-height
  .section-copy,.service-card p,.work-card-copy p,.approach-steps p,.about-copy,.closing-inner>p:not(.eyebrow),.hero-specialties{font-size:16px!important}
  .service-card li{font-size:15px!important}
 }
+
+
+/* Final navigation type lock: match the interior-page menu exactly. */
+body.home-page header .primary-nav>a{
+  font-family:"DM Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  font-style:normal!important;
+  font-weight:600!important;
+  font-stretch:normal!important;
+  letter-spacing:0!important;
+  line-height:1.35!important;
+  text-transform:none!important;
+  font-variant:normal!important;
+  text-decoration:none!important;
+}
+body.home-page header .primary-nav>a.nav-cta{font-size:14px!important;font-weight:600!important}
+@media(max-width:760px){
+  body.home-page header .primary-nav>a,
+  body.home-page header .primary-nav>a.nav-cta{
+    font-family:"DM Sans",Arial,sans-serif!important;
+    font-size:15px!important;
+    font-style:normal!important;
+    font-weight:600!important;
+    letter-spacing:0!important;
+    line-height:1.4!important;
+    text-transform:none!important;
+  }
+}
