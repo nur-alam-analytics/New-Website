@@ -1,0 +1,124 @@
+/* Shared accessible navigation and restrained page behaviour. */
+document.addEventListener('DOMContentLoaded',()=>{
+ const header=document.querySelector('header');
+ const nav=header?.querySelector('nav');
+ const button=header?.querySelector('button.menu');
+ if(header&&nav&&button){
+  if(!nav.id)nav.id='site-navigation';
+  button.setAttribute('aria-controls',nav.id);
+  const close=({restoreFocus=false}={})=>{
+   nav.classList.remove('open');
+   button.setAttribute('aria-expanded','false');
+   button.setAttribute('aria-label','Open navigation');
+   button.textContent='☰';
+   if(restoreFocus)button.focus();
+  };
+  const open=()=>{
+   nav.classList.add('open');
+   button.setAttribute('aria-expanded','true');
+   button.setAttribute('aria-label','Close navigation');
+   button.textContent='×';
+  };
+  if(button.dataset.sharedNav!=='true'){
+   button.dataset.sharedNav='true';
+   button.addEventListener('click',()=>nav.classList.contains('open')?close():open());
+   nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>close()));
+   document.addEventListener('keydown',event=>{
+    if(event.key==='Escape'&&nav.classList.contains('open'))close({restoreFocus:true});
+   });
+   document.addEventListener('pointerdown',event=>{
+    if(nav.classList.contains('open')&&!header.contains(event.target))close();
+   });
+   window.addEventListener('resize',()=>{
+    if(window.matchMedia('(min-width: 761px)').matches)close();
+   });
+  }
+  const cleanPath=value=>{const path=value.endsWith('index.html')?value.slice(0,-10):value;return path.endsWith('/')?path.slice(0,-1):path;};
+  const path=cleanPath(location.pathname);
+  nav.querySelectorAll('a').forEach(link=>{
+   try{
+    const target=cleanPath(new URL(link.href,location.href).pathname);
+    const current=target===path||(path.includes('/case-studies/')&&target.endsWith('/case-studies'));
+    if(current)link.setAttribute('aria-current','page');
+    else if(link.getAttribute('aria-current')==='page')link.removeAttribute('aria-current');
+   }catch(_){}
+  });
+ }
+});
+
+/* Preserve the existing homepage hero entrance treatment; all later sections stay still. */
+(()=>{
+ const init=()=>{
+  const hero=document.querySelector('body.home-page .home-hero');
+  if(!hero)return;
+  const targets=[hero.querySelector('.hero-copy'),hero.querySelector('.portrait-panel'),hero.querySelector('.hero-visual')].filter(Boolean);
+  if(!targets.length||!('IntersectionObserver' in window))return;
+  targets.forEach(el=>el.setAttribute('data-reveal',''));
+  document.body.classList.add('motion-ready');
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+   });
+  },{threshold:.12,rootMargin:'0px 0px -45px 0px'});
+  targets.forEach(el=>observer.observe(el));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Customer-value model comparison: interaction changes the evidence, not the layout. */
+(()=>{
+ const init=()=>{
+  const root=document.querySelector('.model-explorer');if(!root)return;
+  const data={
+   xgboost:{name:'XGBoost',value:'69.3',delta:'+49.3 pp',copy:'The top-ranked 20% of customers accounted for 69.3% of observed revenue in the holdout period.'},
+   rf:{name:'Random Forest',value:'69.1',delta:'+49.1 pp',copy:'A near-identical result to XGBoost: the top-ranked fifth accounted for 69.1% of holdout revenue.'},
+   bgnbd:{name:'BG/NBD + Gamma-Gamma',value:'68.4',delta:'+48.4 pp',copy:'The probabilistic customer-value approach captured 68.4% of holdout revenue in its top-ranked fifth.'},
+   rfm:{name:'Naive RFM',value:'67.9',delta:'+47.9 pp',copy:'A simpler recency, frequency and monetary-value heuristic captured 67.9% of holdout revenue.'},
+   linear:{name:'Linear Regression',value:'65.4',delta:'+45.4 pp',copy:'The linear baseline still concentrated 65.4% of holdout revenue in the top-ranked fifth.'}
+  };
+  const buttons=root.querySelectorAll('.model-row');
+  const value=root.querySelector('#model-value'),name=root.querySelector('#model-name'),copy=root.querySelector('#model-copy'),delta=root.querySelector('#model-delta');
+  buttons.forEach(button=>button.addEventListener('click',()=>{
+   const item=data[button.dataset.model];if(!item)return;
+   buttons.forEach(row=>{const active=row===button;row.classList.toggle('is-selected',active);row.setAttribute('aria-pressed',String(active));});
+   if(value)value.innerHTML=item.value+'<span>%</span>';
+   if(name)name.textContent=item.name;
+   if(copy)copy.textContent=item.copy;
+   if(delta)delta.textContent=item.delta;
+  }));
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Homepage portfolio selector. */
+(()=>{
+ const init=()=>{
+  const root=document.querySelector('#portfolio-selector');if(!root)return;
+  const studies={
+   value:{name:'CDNOW · CUSTOMER VALUE',metric:'69.3%',detail:'Observed holdout revenue captured by the top-ranked 20% of customers.',href:'case-studies/cdnow/'},
+   retention:{name:'ZEPHYR RETAIL · CUSTOMER RETENTION',metric:'45.5%',detail:'Churn labels found within the top 10% of risk scores in a fictionalised portfolio scenario.',href:'case-studies/zephyr/'},
+   demand:{name:'STOCKSENSE · DEMAND PLANNING',metric:'−38.5%',detail:'Estimated stockout lost-sales value versus baseline in a public-data simulation.',href:'case-studies/stocksense/'},
+   forecast:{name:'ROSSMANN · SALES FORECASTING',metric:'13.2%',detail:'XGBoost forecast error (RMSPE) on public Rossmann data.',href:'case-studies/rossmann/'}
+  };
+  const buttons=[...root.querySelectorAll('[data-portfolio]')];
+  const count=root.querySelector('#portfolio-count'),name=root.querySelector('#portfolio-study-name');
+  const metric=root.querySelector('#portfolio-study-result'),detail=root.querySelector('#portfolio-study-detail');
+  const link=root.querySelector('#portfolio-study-link');
+  const select=key=>{
+   const item=studies[key];if(!item)return;
+   buttons.forEach((button,index)=>{
+    const active=button.dataset.portfolio===key;
+    button.classList.toggle('is-active',active);
+    button.setAttribute('aria-pressed',String(active));
+    if(active&&count)count.innerHTML=String(index+1).padStart(2,'0')+'<span> / 04</span>';
+   });
+   if(name)name.textContent=item.name;
+   if(metric)metric.textContent=item.metric;
+   if(detail)detail.textContent=item.detail;
+   if(link)link.href=item.href;
+  };
+  buttons.forEach(button=>button.addEventListener('click',()=>select(button.dataset.portfolio)));
+  select('value');
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
