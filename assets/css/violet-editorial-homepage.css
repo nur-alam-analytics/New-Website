@@ -180,3 +180,120 @@ body.home-page .portfolio-heading>div:last-child p{font-size:13px;line-height:1.
 body.home-page .offer p,
 body.home-page .problem p{font-size:13px;line-height:1.75}
 body.home-page .portfolio-summary{font-size:12px;line-height:1.7}
+
+
+/* Confident, high-contrast type scale — inspired by CommerceIQ's hierarchy,
+   using the site's existing DM Sans / DM Mono webfonts. */
+body.home-page{
+  font-family:"DM Sans",sans-serif;
+  font-size:17px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.home-page .home-hero h1,
+body.home-page .hero h1{
+  font-family:"DM Sans",sans-serif;
+  font-size:clamp(52px,6.1vw,76px);
+  font-weight:700;
+  line-height:1.015;
+  letter-spacing:-.065em;
+  max-width:760px;
+  margin-top:22px;
+  margin-bottom:26px;
+}
+body.home-page .home-hero h1 em,
+body.home-page .hero h1 em{
+  font-family:"DM Sans",sans-serif;
+  font-style:normal;
+  font-weight:700;
+  letter-spacing:-.065em;
+}
+body.home-page .hero-copy>p:not(.eyebrow){
+  max-width:600px;
+  font-size:18px;
+  line-height:1.72;
+  letter-spacing:-.012em;
+}
+body.home-page .section-head h2,
+body.home-page .portfolio-heading h2,
+body.home-page .diagnostic-heading h2,
+body.home-page .cta-inner h2{
+  font-family:"DM Sans",sans-serif;
+  font-size:clamp(34px,4.1vw,52px);
+  font-weight:700;
+  line-height:1.08;
+  letter-spacing:-.055em;
+}
+body.home-page .section-head p,
+body.home-page .portfolio-heading>div:last-child p,
+body.home-page .cta-inner p{
+  font-size:16px;
+  line-height:1.75;
+  letter-spacing:-.008em;
+}
+body.home-page .offer h3,
+body.home-page .problem h3,
+body.home-page .portfolio-card h3,
+body.home-page .diagnostic-story h3{
+  font-family:"DM Sans",sans-serif;
+  font-size:clamp(21px,2vw,26px);
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:-.04em;
+}
+body.home-page .offer h4{font-size:16px;line-height:1.4;font-weight:600}
+body.home-page .offer p,
+body.home-page .problem p,
+body.home-page .portfolio-summary{
+  font-size:15px;
+  line-height:1.75;
+  letter-spacing:-.006em;
+}
+body.home-page .eyebrow,
+body.home-page .num,
+body.home-page .case-label,
+body.home-page .portfolio-label,
+body.home-page .portfolio-card-top,
+body.home-page .decision-proof-top,
+body.home-page .portfolio-selector-hint,
+body.home-page .diagnostic-console-top,
+body.home-page .diagnostic-question>span,
+body.home-page .diagnostic-evidence-label,
+body.home-page .diagnostic-output>span{
+  font-family:"DM Mono",monospace;
+  font-size:11px;
+  line-height:1.5;
+  letter-spacing:.1em;
+}
+body.home-page .navlinks a{font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600}
+body.home-page .nav-cta,
+body.home-page .button{font-family:"DM Sans",sans-serif;font-size:14px;font-weight:700}
+body.home-page .quiet-link{font-family:"DM Sans",sans-serif;font-size:14px;font-weight:700}
+body.home-page .microproof span{font-size:10px}
+body.home-page .cta-inner h2{font-size:clamp(36px,4.3vw,56px)}
+@media(max-width:900px){
+  body.home-page .home-hero h1,
+  body.home-page .hero h1{font-size:clamp(48px,8vw,66px)}
+}
+@media(max-width:650px){
+  body.home-page .home-hero h1,
+  body.home-page .hero h1{
+    font-size:clamp(42px,11.5vw,54px);
+    line-height:1.04;
+    letter-spacing:-.055em;
+  }
+  body.home-page .hero-copy>p:not(.eyebrow){font-size:16px;line-height:1.7}
+  body.home-page .section-head h2,
+  body.home-page .portfolio-heading h2,
+  body.home-page .diagnostic-heading h2{font-size:clamp(31px,8vw,40px)}
+  body.home-page .section-head p,
+  body.home-page .portfolio-heading>div:last-child p,
+  body.home-page .cta-inner p{font-size:15px}
+  body.home-page .offer p,
+  body.home-page .problem p,
+  body.home-page .portfolio-summary{font-size:14px}
+  body.home-page .navlinks a{font-size:14px}
+  body.home-page .nav-cta,
+  body.home-page .button{font-size:13px}
+}
