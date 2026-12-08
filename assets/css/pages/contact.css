@@ -37,3 +37,6 @@
  .contact-section{padding:48px 0}
 }
 @media(max-width:480px){.contact-fields{grid-template-columns:1fr}.contact-form-card,.contact-aside{padding:19px}}
+
+/* Optional form-field label */
+.contact-field label .optional-label{font-weight:400;color:#718096}
