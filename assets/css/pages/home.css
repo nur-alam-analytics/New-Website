@@ -616,3 +616,6 @@ body.home-page .portfolio-heading .eyebrow{color:#7963c7}
   body.home-page #why-work-with-me .problem,
   body.home-page #free-tools .problem{padding:18px 0 20px}
 }
+
+/* Founder profile link spacing */
+.founder-link-note{margin-top:24px}
