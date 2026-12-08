@@ -175,3 +175,17 @@ button{font:inherit}
 @media(max-width:760px){
   .primary-nav a.nav-cta{justify-self:start;margin-top:12px;padding:11px 12px;border:0}
 }
+
+
+/* Homepage readability: bring supporting copy and navigation up to site standards. */
+body.home-page{font-family:"DM Sans",Arial,sans-serif;font-size:17px;line-height:1.7}
+.primary-nav>a,.primary-nav>a.nav-cta{font-family:"DM Sans",Arial,sans-serif!important;font-size:14px!important;font-style:normal!important;font-weight:600!important;letter-spacing:0!important;line-height:1.35!important}
+.section-copy,.service-card p,.work-card-copy p,.approach-steps p,.about-copy,.closing-inner>p:not(.eyebrow),.hero-specialties{font-size:15px!important;line-height:1.75!important}
+.service-card li{font-size:14px!important;line-height:1.65!important}
+.section-link-row,.work-footer,.footer-main>p{font-size:13px!important;line-height:1.65!important}
+@media(max-width:760px){
+ body.home-page{font-size:16px}
+ .primary-nav>a,.primary-nav>a.nav-cta{font-size:15px!important}
+ .section-copy,.service-card p,.work-card-copy p,.approach-steps p,.about-copy,.closing-inner>p:not(.eyebrow),.hero-specialties{font-size:16px!important}
+ .service-card li{font-size:15px!important}
+}
