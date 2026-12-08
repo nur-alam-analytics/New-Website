@@ -157,3 +157,26 @@ body.home-page button:focus-visible{outline:3px solid rgba(98,88,232,.42);outlin
     animation:none!important;transition:none!important;scroll-behavior:auto!important
   }
 }
+/* Match the sample report's restrained typography hierarchy. */
+body.home-page .eyebrow,
+body.home-page .num,
+body.home-page .case-label,
+body.home-page .portfolio-label,
+body.home-page .portfolio-card-top,
+body.home-page .decision-proof-top,
+body.home-page .portfolio-selector-hint,
+body.home-page .diagnostic-console-top,
+body.home-page .diagnostic-question>span,
+body.home-page .diagnostic-evidence-label,
+body.home-page .diagnostic-output>span{
+  font-family:var(--mono);
+  font-weight:500;
+  text-transform:uppercase;
+  letter-spacing:.11em;
+}
+body.home-page p{line-height:1.72}
+body.home-page .section-head p,
+body.home-page .portfolio-heading>div:last-child p{font-size:13px;line-height:1.75}
+body.home-page .offer p,
+body.home-page .problem p{font-size:13px;line-height:1.75}
+body.home-page .portfolio-summary{font-size:12px;line-height:1.7}
