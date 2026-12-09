@@ -247,3 +247,34 @@ body:not(.home-page) main .guardrail-grid h3 {
     font-size:16px!important;
   }
 }
+
+
+/* Shared Nuralam Analytics identity: use the same mark and wordmark on every page. */
+body:not(.home-page) header .brand,
+body:not(.home-page) footer .brand,
+body.home-page header .brand,
+body.home-page footer .brand{
+  display:inline-flex;align-items:center;gap:11px;flex-shrink:0;
+  color:var(--site-ink);text-decoration:none;
+}
+body:not(.home-page) .brand-mark,
+body.home-page .brand-mark{
+  width:35px;height:35px;flex:0 0 35px;border-radius:10px;
+  display:grid;place-items:center;background:#210235;color:#fff;
+  font-family:var(--site-font);font-size:20px;font-weight:750;letter-spacing:-.08em;
+}
+body:not(.home-page) .brand-mark span,
+body.home-page .brand-mark span{color:#d78bff}
+body:not(.home-page) .brand-name,
+body.home-page .brand-name{
+  color:var(--site-ink);font-family:var(--site-font);
+  font-size:12px;font-weight:650;letter-spacing:.13em;line-height:1.3;
+}
+body:not(.home-page) .brand-name b,
+body.home-page .brand-name b{color:#766b7c;font-weight:450}
+body:not(.home-page) footer .footer-brand .brand-mark,
+body.home-page footer .footer-brand .brand-mark{background:#fff;color:#210235}
+body:not(.home-page) footer .footer-brand .brand-name,
+body.home-page footer .footer-brand .brand-name{color:#fff}
+body:not(.home-page) footer .footer-brand .brand-name b,
+body.home-page footer .footer-brand .brand-name b{color:#a99aae}
