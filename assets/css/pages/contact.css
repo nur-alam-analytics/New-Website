@@ -1,4 +1,4 @@
-:root{--contact-ink:#101d36;--contact-muted:#586579;--contact-line:#dce2ea;--contact-blue:#1769e0;--contact-soft:#f5f7fa}
+:root{--contact-ink:#101d36;--contact-muted:#586579;--contact-line:#dce2ea;--contact-blue:#6246b5;--contact-soft:#f5f7fa}
 .contact-hero{padding:clamp(54px,7vw,82px) 0;background:linear-gradient(115deg,#f6f8fb 0%,#fff 72%);border-bottom:1px solid var(--contact-line)}
 .contact-hero h1{max-width:800px;font-size:clamp(42px,5.2vw,66px);line-height:1.045;letter-spacing:-.055em;margin:14px 0 18px}
 .contact-hero h1 em{font-style:normal;color:var(--contact-blue)}
@@ -18,7 +18,7 @@
 .contact-consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.55;color:var(--contact-muted)}
 .contact-consent input{margin:3px 0 0;accent-color:var(--contact-blue)}
 .contact-submit{min-height:47px;padding:0 19px;border:0;border-radius:7px;background:var(--contact-blue);color:#fff;font:700 13px "DM Sans",sans-serif;cursor:pointer}
-.contact-submit:hover{background:#1057c4}
+.contact-submit:hover{background:#4e3498}
 .contact-note{margin:0;color:var(--contact-muted);font-size:11px;line-height:1.6}
 .contact-aside{position:sticky;top:96px;background:#f8faff}
 .contact-aside h2{font-size:25px;line-height:1.2;letter-spacing:-.035em;margin:12px 0}
