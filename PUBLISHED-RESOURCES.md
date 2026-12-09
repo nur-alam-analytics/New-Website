@@ -211,3 +211,10 @@ Not every small value should be enlarged. Chart axes, metric labels, timestamps,
 5. Test every page after CSS changes; do not delete or consolidate legacy stylesheets as part of this typography fix.
 
 No visual CSS was changed in this audit commit. This entry records the specific override patterns to guide the controlled implementation.
+
+
+## Sixth audit — homepage typography correction (2026-12-09)
+
+Implemented a targeted homepage-only reading-text adjustment in `assets/css/fresh-home.css`. Supporting section copy, service descriptions, work-card descriptions, approach steps, about copy, closing copy and specialties now use 16px with improved line-height; service list text is 15px. The homepage body uses 17px desktop / 16px mobile. Small metadata and decorative labels remain separate. Supporting links and footer navigation were raised where appropriate. The homepage stylesheet cache version was updated in `index.html`.
+
+Interior pages already load the shared final readability rules in `site-polish.css`; this change brings the separately styled homepage closer to that reading scale without changing page content, navigation destinations, images, or layout structure. This is a source-level correction; responsive browser rendering still needs a final visual check.
