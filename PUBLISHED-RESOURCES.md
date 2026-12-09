@@ -218,3 +218,12 @@ No visual CSS was changed in this audit commit. This entry records the specific 
 Implemented a targeted homepage-only reading-text adjustment in `assets/css/fresh-home.css`. Supporting section copy, service descriptions, work-card descriptions, approach steps, about copy, closing copy and specialties now use 16px with improved line-height; service list text is 15px. The homepage body uses 17px desktop / 16px mobile. Small metadata and decorative labels remain separate. Supporting links and footer navigation were raised where appropriate. The homepage stylesheet cache version was updated in `index.html`.
 
 Interior pages already load the shared final readability rules in `site-polish.css`; this change brings the separately styled homepage closer to that reading scale without changing page content, navigation destinations, images, or layout structure. This is a source-level correction; responsive browser rendering still needs a final visual check.
+
+
+## Seventh audit — Work With Me and Free Tools readability fixes (2026-12-09)
+
+- Work With Me: raised engagement-card list items to 15px, supporting detail paragraphs to 14px, and engagement links to 14px. These were explicit page-level overrides that bypassed the shared 17px body scale.
+- Free Tools: raised calculator descriptions to 16px, field labels to 13px, result helper text and notes to 12px, and the privacy explanation to 13px. These are actionable instructions and controls, so they should not be rendered at 9–11px.
+- Kept compact decorative tags and calculator result values distinct; no page copy, calculator logic, navigation, imagery or URLs were changed.
+
+The homepage, Work With Me and Free Tools have now received targeted source-level typography corrections. Remaining compact chart labels, metric captions and source annotations on case-study/report pages are retained as data-visualization metadata rather than body prose. A responsive browser visual pass is still required before describing the typography work as fully verified.
