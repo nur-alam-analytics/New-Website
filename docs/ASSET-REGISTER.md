@@ -74,3 +74,13 @@ Preserve both. They may be useful historical references, but should not be treat
 The homepage portrait is stored at `assets/images/home/hero-portrait.png`. The homepage HTML references this local path. The previous root-level portrait path was removed from the current tree after the page reference was updated.
 
 The homepage's old `assets/js/fresh-home.js` remains review-only because the current page loads the shared `assets/js/site-polish.js` instead. Preserve the old script until its history and any external consumers have been checked.
+
+
+## Work With Me ownership
+
+- Page CSS: `assets/css/pages/work-with-me.css` and `assets/css/pages/work-with-me-refinements.css`.
+- Shared CSS dependencies: `assets/css/nuralam-tokens.css`, `assets/css/site-polish.css`, `assets/css/nuralam-interior.css`, and `assets/css/site-consistency.css`.
+- Shared JS: `assets/js/site-polish.js`.
+- Page-owned images: none found in the current HTML reference scan (the shared favicon is not page-owned).
+
+See `docs/pages/WORK-WITH-ME.md` for the exact stylesheet order and maintenance boundaries.

@@ -259,3 +259,8 @@ Review-only files remain preserved: `assets/css/nuralam-homepage.css`, `assets/c
 Completed the first page in the page-by-page sequence. The homepage remains at `index.html`. Its active stylesheet stack is `assets/css/fresh-home.css` then `assets/css/site-consistency.css`; its active navigation script is `assets/js/site-polish.js`. The old `assets/js/fresh-home.js` is not referenced by the current homepage and remains preserved as review-only.
 
 Moved the homepage portrait from the root of `assets/` to `assets/images/home/hero-portrait.png` and updated the homepage image reference. The homepage now has a clear page-owned image location. No public URL, navigation destination, booking link, page content, or section anchor was intentionally changed.
+
+
+## Eleventh audit — Work With Me page ownership (2026-12-09)
+
+Completed the second page in the page-by-page sequence. Added `docs/pages/WORK-WITH-ME.md` to record its ten-section structure, exact stylesheet order, shared JavaScript dependency, lack of page-owned images, and safe maintenance boundaries. No page content, public route, stylesheet ordering, or visual styles were changed during this documentation pass.

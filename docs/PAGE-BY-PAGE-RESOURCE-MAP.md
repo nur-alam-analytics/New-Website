@@ -102,3 +102,8 @@ For each page: verify HTML content and links → inspect its exact CSS stack →
 - The homepage portrait has been moved into the explicit page-owned image folder `assets/images/home/`. The HTML now references the local file in this repository.
 - The homepage currently uses Google Fonts externally (DM Sans and DM Mono) and an external Google Calendar booking link. These are intentional external dependencies; do not copy them as local assets without a deliberate font/licensing or booking migration.
 - The existing public page path, page content, nav labels, booking URL, and section anchors were not changed by this organization pass.
+
+
+## Work With Me page audit — completed second
+
+The dedicated maintenance notes are in `docs/pages/WORK-WITH-ME.md`. The page has ten main content sections, two page-specific CSS files, four shared CSS files, and one shared navigation script. It has no page-owned content image. The exact six-file stylesheet order is recorded in that document because cascade order matters: the refinements stylesheet currently loads after the large shared `site-polish.css` layer. Do not merge or reorder these files without a deliberate cascade-preserving regression check.
