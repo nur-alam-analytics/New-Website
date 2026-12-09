@@ -39,3 +39,12 @@
 @media(max-width:950px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))!important}.tool:last-child{grid-column:1/-1}.tool:last-child .fields{grid-template-columns:1fr 1fr!important}}
 @media(max-width:650px){.tools{grid-template-columns:1fr!important}.tool:last-child{grid-column:auto}.tool:last-child .fields{grid-template-columns:1fr!important}.tool>p:not(.note){min-height:0}.hero{padding:48px 0!important}.hero h1{font-size:clamp(39px,9vw,52px)!important}.section{padding:54px 0!important}}
 @media(prefers-reduced-motion:reduce){.tool,.field input{transition:none!important}.tool:hover{transform:none}}
+
+
+/* Improve calculator instructions and form-label legibility. */
+.tool>p:not(.note){font-size:16px!important;line-height:1.7!important}
+.field label{font-size:13px!important;line-height:1.5!important}
+.result small{font-size:12px!important;line-height:1.55!important}
+.note{font-size:12px!important;line-height:1.65!important}
+.tool-privacy{font-size:13px!important;line-height:1.65!important}
+@media(max-width:650px){.tool>p:not(.note){font-size:16px!important}.field label{font-size:13px!important}}
