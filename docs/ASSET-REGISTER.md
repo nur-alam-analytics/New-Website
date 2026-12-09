@@ -84,3 +84,14 @@ The homepage's old `assets/js/fresh-home.js` remains review-only because the cur
 - Page-owned images: none found in the current HTML reference scan (the shared favicon is not page-owned).
 
 See `docs/pages/WORK-WITH-ME.md` for the exact stylesheet order and maintenance boundaries.
+
+
+## Case Studies overview ownership
+
+- HTML: `case-studies/index.html`.
+- Page CSS: `assets/css/pages/case-studies.css`.
+- Shared CSS: `assets/css/nuralam-tokens.css`, `assets/css/site-polish.css`, `assets/css/nuralam-interior.css`, `assets/css/site-consistency.css`.
+- Shared JS: `assets/js/site-polish.js`.
+- Page-owned images: none found in the overview HTML; detail pages own their chart and case-study imagery.
+
+See `docs/pages/CASE-STUDIES.md` for the dependency order and route ownership.

@@ -107,3 +107,8 @@ For each page: verify HTML content and links → inspect its exact CSS stack →
 ## Work With Me page audit — completed second
 
 The dedicated maintenance notes are in `docs/pages/WORK-WITH-ME.md`. The page has ten main content sections, two page-specific CSS files, four shared CSS files, and one shared navigation script. It has no page-owned content image. The exact six-file stylesheet order is recorded in that document because cascade order matters: the refinements stylesheet currently loads after the large shared `site-polish.css` layer. Do not merge or reorder these files without a deliberate cascade-preserving regression check.
+
+
+## Case Studies overview audit — completed third
+
+Added `docs/pages/CASE-STUDIES.md`. The overview page has one page-specific stylesheet, four shared stylesheets, and the shared navigation script. It links to the four individual case-study pages and does not load page-owned imagery. The detail pages retain separate HTML and CSS ownership.

@@ -264,3 +264,8 @@ Moved the homepage portrait from the root of `assets/` to `assets/images/home/he
 ## Eleventh audit — Work With Me page ownership (2026-12-09)
 
 Completed the second page in the page-by-page sequence. Added `docs/pages/WORK-WITH-ME.md` to record its ten-section structure, exact stylesheet order, shared JavaScript dependency, lack of page-owned images, and safe maintenance boundaries. No page content, public route, stylesheet ordering, or visual styles were changed during this documentation pass.
+
+
+## Twelfth audit — Case Studies overview ownership (2026-12-09)
+
+Added `docs/pages/CASE-STUDIES.md` to record the overview page's stylesheet stack, shared navigation script, three-section structure, and links to the four detail pages. No published page route, page content, or visual styles were changed in this documentation pass.
