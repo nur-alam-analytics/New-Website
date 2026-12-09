@@ -114,7 +114,7 @@ These are **review-only / possible legacy stylesheets**, not approved for deleti
 - `assets/nur-a-alam-portrait.jpg` was not identified in the HTML `href/src` scan or CSS asset URL scan. Keep it; it may still be used in metadata or historical content.
 - `assets/css/nuralam-homepage.css` and `assets/css/pages/home.css` remain present but are not directly linked by the current HTML pages. Keep them classified as possible legacy until history and other dependencies are checked.
 - Google Fonts, the external booking calendar, LinkedIn, GitHub and the contact email are external dependencies/links; they are not missing local files.
-- The repository contains a root `index.html` and a root `CNAME`, which are consistent with a branch-root GitHub Pages setup. The actual Pages publishing setting and latest deployment status have **not** been independently verified because the repository Pages settings endpoint was not available through the current connection.
+- The repository contains a root `index.html` and a root `CNAME`. GitHub Actions history confirms a `pages build and deployment` workflow is active: the previous inventory commit's Pages run completed successfully, while the run for this second-audit commit was still queued when checked. No custom workflow file appears in the repository tree. The exact Pages source setting (branch/folder) remains unverified because the repository Pages settings endpoint was not available through the current connection.
 
 ### Decision
 
