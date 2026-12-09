@@ -40,3 +40,8 @@
 
 /* Optional form-field label */
 .contact-field label .optional-label{font-weight:400;color:#718096}
+
+
+/* Make the consent instruction comfortable to read on desktop and mobile. */
+.contact-consent{font-size:14px!important;line-height:1.6!important}
+@media(max-width:480px){.contact-consent{font-size:14px!important}}
