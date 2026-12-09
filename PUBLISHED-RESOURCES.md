@@ -147,3 +147,34 @@ No file moves, deletions, URL changes or live-domain changes are justified by th
 ### Next safe action
 
 Audit navigation markup and stylesheet order across all 12 pages, then build a page-by-page typography comparison. Do not consolidate CSS or alter menu/font styling until that comparison is complete.
+
+
+## Fourth audit — navigation markup across all 12 pages (2026-12-09)
+
+### Consistent routes and labels
+
+All 12 page headers contain the same six primary destinations and the same external booking CTA:
+Home, Work With Me, Case Studies, Insights, Free Tools, Contact, and Book a fit review. Relative links are adjusted for each folder depth and point to the expected site routes.
+
+### Header variants
+
+- The homepage uses `.site-header`, `.nav-shell`, `.primary-nav`, and `.menu-toggle`.
+- Ten interior pages use the shared `.wrap.nav`, `.navlinks`, and `.menu` structure with the same link order and booking CTA.
+- `sample-analysis/index.html` is the exception: it has no menu-toggle button. Its own mobile CSS keeps the links in a horizontally scrollable row and hides the booking CTA. This is a distinct mobile-navigation treatment, not a missing page link.
+- The homepage and interior pages use different class names and different CSS/JavaScript navigation implementations. The visible labels and destinations match, but the underlying markup is not yet one shared component.
+
+### Typography consistency finding
+
+- The homepage's final desktop navigation rule sets menu links to 14px; the interior stylesheet's later final navigation lock sets its menu links to 15px. Mobile rules also differ by stylesheet history.
+- This confirms a real source of the perceived menu typography inconsistency. The next visual pass should standardize the final computed desktop/mobile sizes and weights across both header variants, without changing the six routes or CTA.
+- Do not change the sample-analysis horizontal-scroll pattern in this resource-inventory stage. Decide whether to align it with the other interior pages during the visual/accessibility pass.
+
+### Navigation behavior
+
+- Homepage menu JavaScript toggles `.primary-nav.is-open`, matching its homepage CSS.
+- Interior shared JavaScript toggles `.navlinks.open`; the shared interior polish stylesheet includes the corresponding open-state rule.
+- The sample-analysis page intentionally has no menu button and does not depend on the shared toggle interaction.
+
+### Decision
+
+The navigation destinations are consistent, but header markup, mobile treatment, and final typography are not fully standardized. Preserve the current links and page paths. The next safe change should be a controlled navigation/typography standardization after the full page-by-page visual comparison.
