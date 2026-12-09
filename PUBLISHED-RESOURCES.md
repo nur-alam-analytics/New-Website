@@ -227,3 +227,17 @@ Interior pages already load the shared final readability rules in `site-polish.c
 - Kept compact decorative tags and calculator result values distinct; no page copy, calculator logic, navigation, imagery or URLs were changed.
 
 The homepage, Work With Me and Free Tools have now received targeted source-level typography corrections. Remaining compact chart labels, metric captions and source annotations on case-study/report pages are retained as data-visualization metadata rather than body prose. A responsive browser visual pass is still required before describing the typography work as fully verified.
+
+
+## Eighth audit — remaining page-level readability exceptions (2026-12-09)
+
+Reviewed the remaining case-study, Insights, Sample Analysis, Contact and Privacy templates against the shared interior reading rules.
+
+Targeted corrections:
+- Case Studies overview: enlarged the explanatory hero aside and portfolio-process step copy to 15px, improved its process footer, and raised card action links to 13px. Compact metric captions and chart labels remain intentionally secondary.
+- Insights: enlarged editorial card decision prompts to 15px and text links/buttons to 14px.
+- Contact: enlarged the consent instruction to 14px with improved line-height.
+
+The shared interior stylesheet already raises ordinary paragraph/list prose, including case-study methodology and limitations, Sample Analysis readouts and Privacy content. Small chart axes, metric labels, timestamps and compact data annotations remain separate from prose.
+
+No HTML content, navigation destinations, calculator logic, imagery, or published URLs were changed. These are source-level CSS corrections; live responsive browser verification remains outstanding.
