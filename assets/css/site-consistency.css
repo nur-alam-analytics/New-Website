@@ -1,61 +1,88 @@
-/* Nuralam Analytics — shared site-wide consistency layer.
-   Loaded last on every published page so legacy page styles cannot undo the shared type and navigation system. */
+/* Nuralam Analytics — canonical typography and shared component standard.
+   This stylesheet is intentionally loaded last on every published page.
+   Page-specific layouts and colour systems remain intact; typography is governed here. */
 :root{
   --site-font:"DM Sans",Arial,sans-serif;
+  --site-mono:"DM Mono",ui-monospace,monospace;
+  --site-ink:#20152a;
+  --site-muted:#625d6b;
   --site-body:17px;
   --site-body-mobile:16px;
   --site-leading:1.72;
-  --site-ink:#20152a;
-  --site-muted:#625d6b;
-  --site-accent:#6246b5;
 }
 html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{font-family:var(--site-font)!important;color:var(--site-ink)}
+body,button,input,select,textarea{font-family:var(--site-font)!important}
+body{font-size:17px!important;line-height:1.7!important;color:var(--site-ink)}
 main{font-family:var(--site-font)!important}
-main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.hero-note *),
-main li:not(.eyebrow):not(.kicker),
+main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+main li:not(.eyebrow):not(.kicker):not(.tag),
 main dd,main blockquote{
   font-size:var(--site-body)!important;
   line-height:var(--site-leading)!important;
 }
-main .lead,main p.lead,main .hero-lede,main .section-intro{
+main .lead,main p.lead,main .hero-lede,main .section-intro,
+main .hero-copy>p:not(.eyebrow){
   font-size:18px!important;line-height:1.72!important;
 }
-main h1{font-size:clamp(40px,5.2vw,68px)!important;line-height:1.06!important;letter-spacing:-.055em!important}
-main h2{font-size:clamp(30px,3.6vw,46px)!important;line-height:1.13!important;letter-spacing:-.04em!important}
-main h3{font-size:clamp(21px,2.1vw,26px)!important;line-height:1.25!important;letter-spacing:-.025em!important}
-main h4{font-size:19px!important;line-height:1.35!important}
+main h1{font-size:clamp(40px,5.2vw,68px)!important;line-height:1.06!important;letter-spacing:-.055em!important;font-weight:700!important}
+main h2{font-size:clamp(30px,3.6vw,46px)!important;line-height:1.13!important;letter-spacing:-.04em!important;font-weight:700!important}
+main h3{font-size:clamp(21px,2.1vw,26px)!important;line-height:1.25!important;letter-spacing:-.025em!important;font-weight:650!important}
+main h4{font-size:19px!important;line-height:1.35!important;font-weight:650!important}
+main .service-card p,main .work-card-copy p,main .approach-steps p,
+main .step p,main .mini p,main .limit p,main .hero-card p,
+main .cta p,main .panel p,main .section-copy,main .about-copy{
+  font-size:15px!important;line-height:1.7!important;
+}
 main .eyebrow,main .kicker,main .case-label,main .num,main .number,
 main .panel-label,main .foot-heading,main .tag,main .metric-label,
-main .chart-label,main .axis-label,main .legend-label{
-  font-size:11px!important;line-height:1.5!important;letter-spacing:.09em;
+main .chart-label,main .axis-label,main .legend-label,
+main .visual-kicker,main .visual-key,main .chart-title span{
+  font-family:var(--site-mono)!important;
+  font-size:11px!important;line-height:1.5!important;letter-spacing:.08em!important;
 }
 main small,main figcaption,main .caption,main .fine-print,main .note,
 main .form-note,main .field-hint,main .tool-meta,main .hero-note,
-footer small,footer .foot-note,footer .foot-bottom{
+main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
   font-size:13px!important;line-height:1.6!important;
 }
-main label{font-size:14px!important;line-height:1.5!important}
-main input,main select,main textarea{font:15px var(--site-font)!important}
-header nav a,header .primary-nav a,header .navlinks a{
+main label{font-size:14px!important;line-height:1.5!important;font-weight:600!important}
+main input,main select,main textarea{font-size:15px!important;line-height:1.5!important}
+main button,main .button,main a.button,main .btn,main .contact-btn{
   font-family:var(--site-font)!important;font-size:14px!important;
-  font-weight:600!important;line-height:1.35!important;
-  letter-spacing:0!important;text-transform:none!important;
+  font-weight:650!important;line-height:1.35!important;
+}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
+  font-family:var(--site-font)!important;font-size:14px!important;
+  font-style:normal!important;font-weight:600!important;
+  line-height:1.35!important;letter-spacing:0!important;
+  text-transform:none!important;text-decoration:none;
 }
 header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
   font-size:14px!important;font-weight:650!important;
 }
 footer{font-family:var(--site-font)!important}
+footer nav a,footer .foot-links a,footer .footer-links a{
+  font-family:var(--site-font)!important;font-size:13px!important;
+  font-weight:500!important;line-height:1.5!important;
+}
 @media(max-width:760px){
-  body{font-size:var(--site-body-mobile)!important}
-  main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note),
-  main li:not(.eyebrow):not(.kicker),main dd,main blockquote{
-    font-size:var(--site-body-mobile)!important;line-height:1.72!important;
+  body{font-size:16px!important}
+  main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+  main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
+    font-size:16px!important;line-height:1.72!important;
   }
-  main .lead,main p.lead,main .hero-lede,main .section-intro{font-size:16px!important}
+  main .lead,main p.lead,main .hero-lede,main .section-intro,
+  main .hero-copy>p:not(.eyebrow){font-size:16px!important}
   main h1{font-size:clamp(37px,9vw,52px)!important}
   main h2{font-size:clamp(29px,7vw,38px)!important}
   main h3{font-size:22px!important}
-  header nav a,header .primary-nav a,header .navlinks a{font-size:15px!important}
+  main .service-card p,main .work-card-copy p,main .approach-steps p,
+  main .step p,main .mini p,main .limit p,main .hero-card p,
+  main .cta p,main .panel p,main .section-copy,main .about-copy{
+    font-size:15px!important;line-height:1.68!important;
+  }
+  header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
+    font-size:15px!important;font-weight:600!important;
+  }
   header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{font-size:15px!important}
 }
