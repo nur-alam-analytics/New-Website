@@ -252,3 +252,10 @@ The current scan confirms that all 12 HTML pages include a menu toggle and load 
 The StockSense page previously depended on two image URLs hosted in the separate `nur-alam-analytics/stocksense` repository. Both images have been copied into `assets/images/case-studies/stocksense/` in this repository, and the StockSense HTML now references the local copies. New-Website is therefore the source for those published chart assets.
 
 Review-only files remain preserved: `assets/css/nuralam-homepage.css`, `assets/css/pages/home.css`, `assets/js/fresh-home.js`, and `assets/nur-a-alam-portrait.jpg`. No unverified deletion or page-path move was made.
+
+
+## Tenth audit — Home page resource organisation (2026-12-09)
+
+Completed the first page in the page-by-page sequence. The homepage remains at `index.html`. Its active stylesheet stack is `assets/css/fresh-home.css` then `assets/css/site-consistency.css`; its active navigation script is `assets/js/site-polish.js`. The old `assets/js/fresh-home.js` is not referenced by the current homepage and remains preserved as review-only.
+
+Moved the homepage portrait from the root of `assets/` to `assets/images/home/hero-portrait.png` and updated the homepage image reference. The homepage now has a clear page-owned image location. No public URL, navigation destination, booking link, page content, or section anchor was intentionally changed.

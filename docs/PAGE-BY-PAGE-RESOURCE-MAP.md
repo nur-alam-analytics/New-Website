@@ -18,7 +18,7 @@
 
 | Page | Published HTML (keep path) | Page-owned CSS | Shared CSS loaded by page | JavaScript | Page-owned images |
 |---|---|---|---|---|---|
-| Home | `index.html` | `assets/css/fresh-home.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | `assets/professional-man-navy-suit-glasses.png` |
+| Home | `index.html` | `assets/css/fresh-home.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | `assets/images/home/hero-portrait.png` |
 | Work With Me | `work-with-me/index.html` | `assets/css/pages/work-with-me.css`; `assets/css/pages/work-with-me-refinements.css` | `assets/css/nuralam-tokens.css`; `assets/css/site-polish.css`; `assets/css/nuralam-interior.css`; `assets/css/site-consistency.css` | `assets/js/site-polish.js` | Favicon only |
 | Case Studies overview | `case-studies/index.html` | `assets/css/pages/case-studies.css` | tokens, site-polish, nuralam-interior, site-consistency | `assets/js/site-polish.js` | Favicon only |
 | CDNOW | `case-studies/cdnow/index.html` | `assets/css/pages/case-study-cdnow.css` | tokens, site-polish, nuralam-interior, site-consistency | `assets/js/site-polish.js` | Favicon only |
@@ -37,7 +37,7 @@
 
 The order matters because later rules can override earlier rules.
 
-- **Home:** `fresh-home.css` → `site-consistency.css`.
+- **Home:** `assets/css/fresh-home.css` → `assets/css/site-consistency.css`. The shared `assets/js/site-polish.js` controls the header menu; the old `assets/js/fresh-home.js` is not loaded by the current homepage and remains review-only.
 - **Work With Me:** `pages/work-with-me.css` → `nuralam-tokens.css` → `site-polish.css` → `pages/work-with-me-refinements.css` → `nuralam-interior.css` → `site-consistency.css`.
 - **Case Studies overview:** `pages/case-studies.css` → `nuralam-tokens.css` → `site-polish.css` → `nuralam-interior.css` → `site-consistency.css`.
 - **CDNOW:** `pages/case-study-cdnow.css` → `nuralam-tokens.css` → `site-polish.css` → `nuralam-interior.css` → `site-consistency.css`.
@@ -91,3 +91,14 @@ For each page: verify HTML content and links → inspect its exact CSS stack →
 - `favicon.svg` is shared by all pages.
 - The 12 HTML entry paths remain unchanged so existing public URLs remain stable.
 - See [Asset register](ASSET-REGISTER.md) for active shared files, page CSS, image ownership, and review-only candidates.
+
+
+## Home page audit — completed first
+
+- Published entry point remains `index.html`; its public URL and all navigation destinations are unchanged.
+- The homepage has eight primary content sections: hero, intro band, services, selected work, approach, about, insights, and closing CTA.
+- Its active stylesheets are exactly `assets/css/fresh-home.css` followed by `assets/css/site-consistency.css`. The homepage uses a distinct visual/layout stylesheet from interior pages by design; shared typography is layered on last.
+- Its active JavaScript is `assets/js/site-polish.js`. `assets/js/fresh-home.js` is not referenced by the current homepage and remains preserved as review-only; do not load both scripts because they implement different menu class conventions.
+- The homepage portrait has been moved into the explicit page-owned image folder `assets/images/home/`. The HTML now references the local file in this repository.
+- The homepage currently uses Google Fonts externally (DM Sans and DM Mono) and an external Google Calendar booking link. These are intentional external dependencies; do not copy them as local assets without a deliberate font/licensing or booking migration.
+- The existing public page path, page content, nav labels, booking URL, and section anchors were not changed by this organization pass.

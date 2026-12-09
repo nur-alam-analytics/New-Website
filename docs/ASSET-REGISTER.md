@@ -37,7 +37,7 @@ This register classifies assets in `nur-alam-analytics/New-Website`. It is delib
 
 | Path | Owner | Status |
 |---|---|---|
-| `assets/professional-man-navy-suit-glasses.png` | Home | Active homepage portrait |
+| `assets/images/home/hero-portrait.png` | Home | Active homepage portrait; stored under page-owned image folder |
 | `assets/images/case-studies/stocksense/forecast_vs_actual.png` | StockSense | Active local chart image |
 | `assets/images/case-studies/stocksense/business_impact.png` | StockSense | Active local chart image |
 | `assets/nur-a-alam-portrait.jpg` | Unassigned | Review-only; preserve until metadata, CSS and history are checked |
@@ -67,3 +67,10 @@ Preserve both. They may be useful historical references, but should not be treat
 - Do not duplicate shared files into each page folder.
 - Do not use raw GitHub URLs from another repository for production images or scripts; copy required assets into this repository and use local paths.
 - Before removing an asset, search every HTML, CSS, JS, metadata and sitemap reference and check Git history.
+
+
+## Home page asset ownership
+
+The homepage portrait is stored at `assets/images/home/hero-portrait.png`. The homepage HTML references this local path. The previous root-level portrait path was removed from the current tree after the page reference was updated.
+
+The homepage's old `assets/js/fresh-home.js` remains review-only because the current page loads the shared `assets/js/site-polish.js` instead. Preserve the old script until its history and any external consumers have been checked.
