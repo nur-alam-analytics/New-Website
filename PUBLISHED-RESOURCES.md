@@ -178,3 +178,36 @@ Home, Work With Me, Case Studies, Insights, Free Tools, Contact, and Book a fit 
 ### Decision
 
 The navigation destinations are consistent, but header markup, mobile treatment, and final typography are not fully standardized. Preserve the current links and page paths. The next safe change should be a controlled navigation/typography standardization after the full page-by-page visual comparison.
+
+
+## Fifth audit — page typography overrides (2026-12-09)
+
+### Findings
+
+The shared interior stylesheet includes a readable base for paragraphs and lists, but page-specific selectors often have greater CSS specificity and retain smaller values. The final appearance therefore varies by page.
+
+Examples found in page CSS:
+
+- Case Studies index: supporting section copy is 14px; metric labels and notes are 10–12px.
+- Individual CDNOW, Rossmann and Zephyr studies: explanatory copy includes 12–13px declarations; chart labels, metric labels and source notes use 10–12px.
+- StockSense study: supporting copy includes 12–13px declarations; some navigation and chart labels use 10–11px.
+- Blog: card paragraphs and principle copy use 14px; metadata uses 12px.
+- Free Tools: tool descriptions use 13px; field labels and result notes use 10–11px.
+- Sample Analysis: section and decision copy uses 12–13px; chart labels and explanatory notes use 10–11px.
+- Work With Me: several lists and FAQ/supporting text use 12–14px, with some engagement details at 11px.
+- Privacy: body paragraphs and lists use 14px.
+- Contact: field labels and explanatory notes use 11–12px.
+
+### Distinguish reading text from compact interface text
+
+Not every small value should be enlarged. Chart axes, metric labels, timestamps, legal notes, field hints and footer metadata can remain compact when legible and clearly secondary. The priority is prose, card descriptions, list items, FAQ answers, form instructions and other text users need to read to understand or act.
+
+### Safe implementation plan
+
+1. Standardize the shared reading-text scale across all page templates.
+2. Raise page-specific prose overrides where they conflict with that scale.
+3. Keep chart/visualization labels, metric captions, metadata and legal disclaimers as a separate secondary scale with adequate contrast and line-height.
+4. Check desktop and mobile separately, including long navigation labels and narrow cards.
+5. Test every page after CSS changes; do not delete or consolidate legacy stylesheets as part of this typography fix.
+
+No visual CSS was changed in this audit commit. This entry records the specific override patterns to guide the controlled implementation.
