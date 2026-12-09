@@ -1,0 +1,61 @@
+/* Nuralam Analytics — shared site-wide consistency layer.
+   Loaded last on every published page so legacy page styles cannot undo the shared type and navigation system. */
+:root{
+  --site-font:"DM Sans",Arial,sans-serif;
+  --site-body:17px;
+  --site-body-mobile:16px;
+  --site-leading:1.72;
+  --site-ink:#20152a;
+  --site-muted:#625d6b;
+  --site-accent:#6246b5;
+}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:var(--site-font)!important;color:var(--site-ink)}
+main{font-family:var(--site-font)!important}
+main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.hero-note *),
+main li:not(.eyebrow):not(.kicker),
+main dd,main blockquote{
+  font-size:var(--site-body)!important;
+  line-height:var(--site-leading)!important;
+}
+main .lead,main p.lead,main .hero-lede,main .section-intro{
+  font-size:18px!important;line-height:1.72!important;
+}
+main h1{font-size:clamp(40px,5.2vw,68px)!important;line-height:1.06!important;letter-spacing:-.055em!important}
+main h2{font-size:clamp(30px,3.6vw,46px)!important;line-height:1.13!important;letter-spacing:-.04em!important}
+main h3{font-size:clamp(21px,2.1vw,26px)!important;line-height:1.25!important;letter-spacing:-.025em!important}
+main h4{font-size:19px!important;line-height:1.35!important}
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,
+main .panel-label,main .foot-heading,main .tag,main .metric-label,
+main .chart-label,main .axis-label,main .legend-label{
+  font-size:11px!important;line-height:1.5!important;letter-spacing:.09em;
+}
+main small,main figcaption,main .caption,main .fine-print,main .note,
+main .form-note,main .field-hint,main .tool-meta,main .hero-note,
+footer small,footer .foot-note,footer .foot-bottom{
+  font-size:13px!important;line-height:1.6!important;
+}
+main label{font-size:14px!important;line-height:1.5!important}
+main input,main select,main textarea{font:15px var(--site-font)!important}
+header nav a,header .primary-nav a,header .navlinks a{
+  font-family:var(--site-font)!important;font-size:14px!important;
+  font-weight:600!important;line-height:1.35!important;
+  letter-spacing:0!important;text-transform:none!important;
+}
+header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
+  font-size:14px!important;font-weight:650!important;
+}
+footer{font-family:var(--site-font)!important}
+@media(max-width:760px){
+  body{font-size:var(--site-body-mobile)!important}
+  main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note),
+  main li:not(.eyebrow):not(.kicker),main dd,main blockquote{
+    font-size:var(--site-body-mobile)!important;line-height:1.72!important;
+  }
+  main .lead,main p.lead,main .hero-lede,main .section-intro{font-size:16px!important}
+  main h1{font-size:clamp(37px,9vw,52px)!important}
+  main h2{font-size:clamp(29px,7vw,38px)!important}
+  main h3{font-size:22px!important}
+  header nav a,header .primary-nav a,header .navlinks a{font-size:15px!important}
+  header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{font-size:15px!important}
+}
