@@ -119,3 +119,31 @@ These are **review-only / possible legacy stylesheets**, not approved for deleti
 ### Decision
 
 No file moves, deletions, URL changes or live-domain changes are justified by this audit. Preserve the current structure while the remaining dependency and publishing checks are completed.
+
+
+## Third audit — stylesheet architecture and historical classification (2026-12-09)
+
+### Current stylesheet loading pattern
+
+- Homepage `index.html` loads `assets/css/fresh-home.css` as its site stylesheet. It does not load the interior-page `site-polish.css` or `nuralam-interior.css` layers.
+- Interior pages load their own page stylesheet, then shared tokens, then `site-polish.css`, then `nuralam-interior.css` (some pages also load a page refinement stylesheet). The shared interior layer is therefore deliberately separate from the homepage layer.
+- The homepage script is `assets/js/fresh-home.js`; interior pages use `assets/js/site-polish.js`.
+
+### Typography and cascade findings
+
+- `fresh-home.css`: approximately 21 KB, with 62 font-size declarations found in the scan.
+- `nuralam-interior.css`: approximately 11 KB, with 36 font-size declarations.
+- `site-polish.css`: approximately 183 KB, with 301 font-size declarations. It contains repeated and breakpoint-specific overrides, so it is the main file to inspect carefully before any typography cleanup.
+- The interior base rules set body text around 16–17px and primary navigation around 14–15px, but later declarations can override those values. Small labels and metadata are intentionally smaller; they should not be globally enlarged without checking their role.
+- The homepage has a separate stylesheet and does not inherit the interior typography cascade. This explains why a single global CSS adjustment would not reliably standardize the entire site.
+
+### Legacy candidates — evidence from Git history
+
+- `assets/css/nuralam-homepage.css` is not loaded by the current homepage. Its latest relevant history is from the earlier homepage design/token-centralization work on 2026-12-08.
+- `assets/css/pages/home.css` is also not loaded by the current homepage. Git history shows it was created during the earlier CSS extraction work on 2026-12-08; the current homepage now loads `fresh-home.css`.
+- Both are now classified as **historical/legacy candidates**, but remain in the repository as preservation copies. Do not delete until the final visual and dependency comparison is complete.
+- The current homepage HTML references `assets/professional-man-navy-suit-glasses.png`. The separate `assets/nur-a-alam-portrait.jpg` is not referenced by the current HTML or the CSS asset URL scan; keep it as an archived/reference asset pending final confirmation.
+
+### Next safe action
+
+Audit navigation markup and stylesheet order across all 12 pages, then build a page-by-page typography comparison. Do not consolidate CSS or alter menu/font styling until that comparison is complete.
