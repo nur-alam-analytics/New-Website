@@ -264,3 +264,9 @@ body.home-page{font-size:17px!important;line-height:1.7!important}
   .primary-nav.open>a{padding:13px 0;border-bottom:1px solid #f1edf3}
   .primary-nav.open>a.nav-cta{justify-self:start;margin-top:12px;padding:11px 12px;border:0}
 }
+
+/* Use the same mobile menu layout as every interior page. */
+@media(max-width:760px){
+  .primary-nav.open{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .primary-nav.open>a.nav-cta{justify-content:center;margin-top:9px;min-height:46px;padding:12px 16px}
+}
