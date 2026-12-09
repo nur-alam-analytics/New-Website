@@ -1,0 +1,69 @@
+# Website asset register
+
+This register classifies assets in `nur-alam-analytics/New-Website`. It is deliberately separate from the live page paths so the repository can be organised without breaking published URLs.
+
+## Shared, active resources
+
+| Path | Responsibility | Used by |
+|---|---|---|
+| `assets/css/site-consistency.css` | Final shared typography and component consistency layer | All 12 pages |
+| `assets/css/site-polish.css` | Shared interior visual refinements | Interior pages |
+| `assets/css/nuralam-interior.css` | Interior-page layout, navigation and base visual system | Interior pages |
+| `assets/css/nuralam-tokens.css` | Shared interior design tokens | Interior pages |
+| `assets/js/site-polish.js` | Shared navigation and interactive behaviours | All 12 pages |
+| `favicon.svg` | Shared browser/site icon | All 12 pages |
+| `CNAME` | Custom domain declaration | GitHub Pages |
+| `robots.txt` | Crawler instructions and sitemap pointer | Site-wide |
+| `sitemap.xml` | Published URL inventory | Site-wide |
+
+## Page-owned stylesheets
+
+| Page | Stylesheet |
+|---|---|
+| Home | `assets/css/fresh-home.css` |
+| Work With Me | `assets/css/pages/work-with-me.css`; `assets/css/pages/work-with-me-refinements.css` |
+| Case Studies overview | `assets/css/pages/case-studies.css` |
+| CDNOW | `assets/css/pages/case-study-cdnow.css` |
+| Rossmann | `assets/css/pages/case-study-rossmann.css` |
+| StockSense | `assets/css/pages/case-study-stocksense.css` |
+| Zephyr | `assets/css/pages/case-study-zephyr.css` |
+| Insights / Blog | `assets/css/pages/blog.css` |
+| Free Tools | `assets/css/pages/free-ecom-tools.css` |
+| Sample Analysis | `assets/css/pages/sample-analysis.css` |
+| Contact | `assets/css/pages/contact.css` |
+| Privacy | `assets/css/pages/privacy.css` |
+
+## Image ownership
+
+| Path | Owner | Status |
+|---|---|---|
+| `assets/professional-man-navy-suit-glasses.png` | Home | Active homepage portrait |
+| `assets/images/case-studies/stocksense/forecast_vs_actual.png` | StockSense | Active local chart image |
+| `assets/images/case-studies/stocksense/business_impact.png` | StockSense | Active local chart image |
+| `assets/nur-a-alam-portrait.jpg` | Unassigned | Review-only; preserve until metadata, CSS and history are checked |
+| `favicon.svg` | Site-wide | Active |
+
+## JavaScript
+
+| Path | Status | Notes |
+|---|---|---|
+| `assets/js/site-polish.js` | Active | Referenced by all 12 current pages |
+| `assets/js/fresh-home.js` | Review-only | Not referenced by the 12 current HTML entry pages in the current source scan; do not delete until history and inline dependencies are reviewed |
+
+## Review-only / historical CSS
+
+These files are present but are not directly linked by the 12 current HTML pages:
+
+- `assets/css/nuralam-homepage.css`
+- `assets/css/pages/home.css`
+
+Preserve both. They may be useful historical references, but should not be treated as active page styles unless a current dependency is found.
+
+## Rules for future additions
+
+- Put a page-specific stylesheet in `assets/css/pages/` and name it for the page.
+- Put a page-specific image in `assets/images/<page-or-section>/`.
+- Keep genuinely shared assets directly under `assets/css/` or `assets/js/`.
+- Do not duplicate shared files into each page folder.
+- Do not use raw GitHub URLs from another repository for production images or scripts; copy required assets into this repository and use local paths.
+- Before removing an asset, search every HTML, CSS, JS, metadata and sitemap reference and check Git history.

@@ -2,25 +2,49 @@
 
 Public website for Nuralam Analytics, published with GitHub Pages at https://nuralamanalytics.com.
 
-## Structure
+## Source of truth
 
-- `index.html` — homepage
-- `work-with-me/` — services and engagement options
-- `case-studies/` — portfolio overview and four individual studies
-- `sample-analysis/` — illustrative analysis walkthrough
-- `free-ecom-tools/` — interactive ecommerce calculators
-- `blog/` — insights and notes
-- `contact/` — enquiry page
-- `privacy/` — privacy information
-- `assets/css/site-polish.css` — shared visual system and responsive refinements
-- `assets/js/site-polish.js` — shared navigation and page interactions
-- `CNAME` — custom domain configuration
-- `robots.txt` and `sitemap.xml` — search-engine discovery
+This repository (`nur-alam-analytics/New-Website`, branch `main`) is the only working and publishing source for the website. Make all website edits here. If a resource is needed from another repository, copy it into this repository first and update the page to use the local copy.
 
-## Publishing
+## Published pages
 
-GitHub Pages publishes the `main` branch from the repository root. The custom domain is configured in `CNAME`.
+The published HTML paths are intentionally kept stable:
+
+- `index.html` — Home
+- `work-with-me/index.html` — Work With Me
+- `case-studies/index.html` — Case Studies overview
+- `case-studies/cdnow/index.html` — CDNOW
+- `case-studies/rossmann/index.html` — Rossmann
+- `case-studies/stocksense/index.html` — StockSense
+- `case-studies/zephyr/index.html` — Zephyr
+- `blog/index.html` — Insights / Blog
+- `free-ecom-tools/index.html` — Free Tools
+- `sample-analysis/index.html` — Sample Analysis
+- `contact/index.html` — Contact
+- `privacy/index.html` — Privacy
+
+## Repository guide
+
+- `assets/css/` — shared site stylesheets and design tokens
+- `assets/css/pages/` — page-owned stylesheets
+- `assets/js/` — shared site behaviour
+- `assets/images/` — page-owned images and charts
+- `docs/PAGE-BY-PAGE-RESOURCE-MAP.md` — exact page-to-file ownership and stylesheet loading order
+- `docs/ASSET-REGISTER.md` — active shared assets, page-specific assets and review-only legacy candidates
+- `PUBLISHED-RESOURCES.md` — audit history and publishing inventory
+- `CNAME` — custom domain
+- `robots.txt` and `sitemap.xml` — crawler discovery
+
+## How to work on the website
+
+1. Open the page's HTML path in the page map.
+2. Check that page's exact CSS loading order before changing styles.
+3. Keep page-specific edits in that page's stylesheet.
+4. Change shared styles only when the rule genuinely applies across pages.
+5. Check all 12 pages after a shared change.
+6. Preserve current public paths and do not delete review-only files without dependency checks.
+7. Verify the GitHub Pages deployment before describing a change as published.
 
 ## Content integrity
 
-Portfolio studies use public datasets or explicitly fictionalised scenarios. They are not presented as client engagements, realised savings, or guaranteed business outcomes. Update any claims only when supporting evidence is available.
+Portfolio studies use public datasets or explicitly fictionalised scenarios. They are not presented as client engagements, realised savings, or guaranteed business outcomes. Update claims only when supporting evidence is available.

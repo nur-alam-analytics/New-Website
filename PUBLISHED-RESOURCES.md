@@ -241,3 +241,14 @@ Targeted corrections:
 The shared interior stylesheet already raises ordinary paragraph/list prose, including case-study methodology and limitations, Sample Analysis readouts and Privacy content. Small chart axes, metric labels, timestamps and compact data annotations remain separate from prose.
 
 No HTML content, navigation destinations, calculator logic, imagery, or published URLs were changed. These are source-level CSS corrections; live responsive browser verification remains outstanding.
+
+
+## Ninth audit — page-by-page repository organisation (2026-12-09)
+
+The repository now has a dedicated page-to-resource map and asset register under `docs/`. The root README links to these documents. The published HTML paths have deliberately not been moved: the page folders and URLs remain stable while ownership and dependencies are documented explicitly.
+
+The current scan confirms that all 12 HTML pages include a menu toggle and load `assets/js/site-polish.js`. This supersedes the earlier fourth-audit note that described Sample Analysis as having no menu toggle; that note reflected an earlier source state.
+
+The StockSense page previously depended on two image URLs hosted in the separate `nur-alam-analytics/stocksense` repository. Both images have been copied into `assets/images/case-studies/stocksense/` in this repository, and the StockSense HTML now references the local copies. New-Website is therefore the source for those published chart assets.
+
+Review-only files remain preserved: `assets/css/nuralam-homepage.css`, `assets/css/pages/home.css`, `assets/js/fresh-home.js`, and `assets/nur-a-alam-portrait.jpg`. No unverified deletion or page-path move was made.
