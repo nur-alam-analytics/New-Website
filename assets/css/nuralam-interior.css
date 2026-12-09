@@ -57,7 +57,7 @@ body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:no
  body:not(.home-page) header .navlinks.is-open{display:flex}
  body:not(.home-page) header .navlinks a{padding:12px 0;font-size:15px}
  body:not(.home-page) header .navlinks .nav-cta{justify-content:center;margin-top:9px;padding:12px 16px}
- body:not(.home-page) main p,body:not(.home-page) main li,body:not(.home-page) main dd,body:not(.home-page) main blockquote{font-size:15px;line-height:1.72}
+ body:not(.home-page) main p,body:not(.home-page) main li,body:not(.home-page) main dd,body:not(.home-page) main blockquote{font-size:16px;line-height:1.72}
  body:not(.home-page) main .lead{font-size:16px}
  body:not(.home-page) main h1{font-size:clamp(39px,9vw,55px)}
  body:not(.home-page) main h2{font-size:clamp(30px,7vw,39px)}
