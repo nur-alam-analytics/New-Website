@@ -269,3 +269,13 @@ Completed the second page in the page-by-page sequence. Added `docs/pages/WORK-W
 ## Twelfth audit — Case Studies overview ownership (2026-12-09)
 
 Added `docs/pages/CASE-STUDIES.md` to record the overview page's stylesheet stack, shared navigation script, three-section structure, and links to the four detail pages. No published page route, page content, or visual styles were changed in this documentation pass.
+
+
+## Tenth audit — shared brand identity and cache refresh (2026-12-09)
+
+- Work With Me header and footer now use the same Nuralam Analytics monogram and wordmark as the homepage instead of the older text-only “NUR A ALAM.” treatment.
+- Added the shared brand-mark and wordmark rules to the canonical `assets/css/site-consistency.css` layer, which remains the last stylesheet on the page.
+- Refreshed the shared stylesheet cache key from `20261209-v4` to `20261209-v5` on all 12 published HTML entry pages so browsers request the updated shared CSS rather than a cached copy.
+- No page URLs, navigation destinations, service copy, or page layouts were changed.
+
+GitHub source verification is complete. The latest Pages deployment was queued when checked; live desktop/mobile visual verification remains outstanding.
