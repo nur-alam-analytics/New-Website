@@ -76,3 +76,11 @@ footer{background:#10264b;color:#d8e2f2;padding:28px 0}.foot{display:flex;justif
  body.case-studies-index.chart-motion-ready .visual-bars i:nth-child(10){transition-delay:1350ms}
 }
 @media(max-width:600px){.study-visual{min-height:146px;padding:13px 12px}.visual-line{gap:8px}.visual-line span:first-child{width:88px;flex-basis:88px}.visual-track{height:32px!important}.visual-foot{font-size:8px}}
+
+
+/* Improve explanatory copy in the portfolio overview; retain compact metric labels. */
+.hero-aside{font-size:15px!important;line-height:1.7!important}
+.portfolio-brief-step{font-size:15px!important;line-height:1.65!important}
+.portfolio-brief-foot{font-size:13px!important;line-height:1.6!important}
+.actions a{font-size:13px!important}
+@media(max-width:760px){.hero-aside,.portfolio-brief-step{font-size:15px!important}}
