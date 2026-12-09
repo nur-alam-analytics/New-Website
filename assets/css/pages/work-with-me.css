@@ -60,3 +60,50 @@
 .panel-list li{font-size:15px!important;line-height:1.65!important}
 .engagement-detail p{font-size:14px!important;line-height:1.65!important}
 .engagement a{font-size:14px!important}
+
+
+/* Final Work With Me readability correction — December 2026 */
+body:not(.home-page) main .hero-panel p,
+body:not(.home-page) main .engagement p,
+body:not(.home-page) main .engagement ul,
+body:not(.home-page) main .engagement-detail p,
+body:not(.home-page) main .panel-list li,
+body:not(.home-page) main .engagement a,
+body:not(.home-page) main .guardrail-grid p,
+body:not(.home-page) main .focus p,
+body:not(.home-page) main .step p,
+body:not(.home-page) main .deliverable p,
+body:not(.home-page) main .fit li,
+body:not(.home-page) main .faq p,
+body:not(.home-page) main .sample-preview p {
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+body:not(.home-page) main .panel-list li { font-weight: 600; }
+body:not(.home-page) main .engagement-detail b,
+body:not(.home-page) main .eyebrow,
+body:not(.home-page) main .number,
+body:not(.home-page) main .panel-label,
+body:not(.home-page) main .guardrail-grid b,
+body:not(.home-page) main .deliverable b,
+body:not(.home-page) main .step b {
+  font-size: 11px !important;
+}
+body:not(.home-page) main .hero-note { font-size: 15px !important; line-height: 1.7 !important; }
+@media (max-width: 760px) {
+  body:not(.home-page) main .hero-panel p,
+  body:not(.home-page) main .engagement p,
+  body:not(.home-page) main .engagement ul,
+  body:not(.home-page) main .engagement-detail p,
+  body:not(.home-page) main .panel-list li,
+  body:not(.home-page) main .engagement a,
+  body:not(.home-page) main .guardrail-grid p,
+  body:not(.home-page) main .focus p,
+  body:not(.home-page) main .step p,
+  body:not(.home-page) main .deliverable p,
+  body:not(.home-page) main .fit li,
+  body:not(.home-page) main .faq p,
+  body:not(.home-page) main .sample-preview p {
+    font-size: 15px !important;
+  }
+}
