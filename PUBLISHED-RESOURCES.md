@@ -94,3 +94,28 @@ These are **review-only / possible legacy stylesheets**, not approved for deleti
 3. Trace CSS/JS dependencies and mark files as active, duplicate, legacy or unknown.
 4. Consolidate the design system only after dependencies are mapped.
 5. Build and verify the new site in this repository before changing any live-domain settings.
+
+
+## Second audit — local references and crawler files (2026-12-09)
+
+### Results
+
+- Checked local `href` and `src` references across all 12 HTML pages.
+- The local page routes referenced by navigation, page content and footer links map to HTML pages present in this repository.
+- The referenced local CSS and JavaScript paths exist in the repository.
+- The homepage references `assets/professional-man-navy-suit-glasses.png` as its hero portrait asset.
+- No CSS `@import` or `url(...)` asset dependencies were found in the CSS files checked, apart from a non-asset selector/comment match in the shared stylesheet scan.
+- `sitemap.xml` contains all 12 current page URLs, including the sample-analysis page.
+- `robots.txt` allows crawling and points to `https://nuralamanalytics.com/sitemap.xml`.
+- `CNAME` contains `nuralamanalytics.com`.
+
+### Items still requiring review
+
+- `assets/nur-a-alam-portrait.jpg` was not identified in the HTML `href/src` scan or CSS asset URL scan. Keep it; it may still be used in metadata or historical content.
+- `assets/css/nuralam-homepage.css` and `assets/css/pages/home.css` remain present but are not directly linked by the current HTML pages. Keep them classified as possible legacy until history and other dependencies are checked.
+- Google Fonts, the external booking calendar, LinkedIn, GitHub and the contact email are external dependencies/links; they are not missing local files.
+- The repository contains a root `index.html` and a root `CNAME`, which are consistent with a branch-root GitHub Pages setup. The actual Pages publishing setting and latest deployment status have **not** been independently verified because the repository Pages settings endpoint was not available through the current connection.
+
+### Decision
+
+No file moves, deletions, URL changes or live-domain changes are justified by this audit. Preserve the current structure while the remaining dependency and publishing checks are completed.
