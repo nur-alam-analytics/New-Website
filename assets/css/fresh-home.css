@@ -251,3 +251,16 @@ body.home-page{font-size:17px!important;line-height:1.7!important}
   .hero-note{font-size:12px!important}
   .footer-links a,.footer-bottom{font-size:12px!important}
 }
+
+/* Match the shared interior-page navigation structure and shared menu controller. */
+@media(max-width:760px){
+  .menu-toggle{
+    display:flex;align-items:center;justify-content:center;flex-direction:row;
+    width:40px;height:40px;margin-left:auto;border:1px solid var(--line);
+    border-radius:6px;background:#fff;color:var(--deep);font-size:23px;
+    line-height:1;cursor:pointer;
+  }
+  .primary-nav.open{display:grid;gap:0}
+  .primary-nav.open>a{padding:13px 0;border-bottom:1px solid #f1edf3}
+  .primary-nav.open>a.nav-cta{justify-self:start;margin-top:12px;padding:11px 12px;border:0}
+}
