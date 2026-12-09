@@ -86,3 +86,48 @@ footer nav a,footer .foot-links a,footer .footer-links a{
   }
   header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{font-size:15px!important}
 }
+
+
+/* Final cascade guard: keep page-specific hero selectors on the same shared heading scale. */
+body main h1,
+body main .hero h1,
+body main .contact-hero h1,
+body.home-page main .home-hero h1{
+  font-family:var(--site-font)!important;
+  font-size:clamp(40px,5.2vw,68px)!important;
+  line-height:1.06!important;
+  letter-spacing:-.055em!important;
+  font-weight:700!important;
+}
+body main h2,
+body main .section h2,
+body main .section-head h2,
+body main .section-heading h2{
+  font-family:var(--site-font)!important;
+  font-size:clamp(30px,3.6vw,46px)!important;
+  line-height:1.13!important;
+  letter-spacing:-.04em!important;
+  font-weight:700!important;
+}
+body main h3{
+  font-family:var(--site-font)!important;
+  font-size:clamp(21px,2.1vw,26px)!important;
+  line-height:1.25!important;
+  letter-spacing:-.025em!important;
+  font-weight:650!important;
+}
+@media(max-width:760px){
+  body main h1,
+  body main .hero h1,
+  body main .contact-hero h1,
+  body.home-page main .home-hero h1{
+    font-size:clamp(37px,9vw,52px)!important;
+  }
+  body main h2,
+  body main .section h2,
+  body main .section-head h2,
+  body main .section-heading h2{
+    font-size:clamp(29px,7vw,38px)!important;
+  }
+  body main h3{font-size:22px!important}
+}
