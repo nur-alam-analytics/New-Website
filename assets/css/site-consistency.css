@@ -1,400 +1,94 @@
-/* Nuralam Analytics — canonical typography and shared component standard.
-   This stylesheet is intentionally loaded last on every published page.
-   Page-specific layouts and colour systems remain intact; typography is governed here. */
+/* Nuralam Analytics — canonical site-wide design system.
+   Load after page CSS. Page-specific layout and data visualisations stay local. */
 :root{
   --site-font:"DM Sans",Arial,sans-serif;
   --site-mono:"DM Mono",ui-monospace,monospace;
   --site-ink:#17242b;
+  --site-deep:#102f32;
+  --site-primary:#176b67;
+  --site-accent:#1b8178;
+  --site-paper:#f7f8f5;
+  --site-surface:#fff;
+  --site-soft:#eaf0ed;
   --site-muted:#59696b;
-  --site-body:17px;
+  --site-muted-soft:#71817d;
+  --site-border:#dce4e2;
+  --site-border-strong:#cbd8d2;
+  --site-radius:12px;
+  --site-shadow:0 10px 30px rgba(16,47,50,.045);
+  --site-body:16.5px;
   --site-body-mobile:16px;
-  --site-leading:1.72;
 }
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body,button,input,select,textarea{font-family:var(--site-font)!important}
-body{font-size:17px!important;line-height:1.7!important;color:var(--site-ink)}
-main{font-family:var(--site-font)!important}
+body{background:var(--site-paper);color:var(--site-ink);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body.home-page{background:var(--site-paper);color:var(--site-ink)}
+main{font-family:var(--site-font)!important;color:var(--site-ink)}
 main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
-main li:not(.eyebrow):not(.kicker):not(.tag),
-main dd,main blockquote{
-  font-size:var(--site-body)!important;
-  line-height:var(--site-leading)!important;
+main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
+  font-size:var(--site-body)!important;line-height:1.72!important;
 }
-main .lead,main p.lead,main .hero-lede,main .section-intro,
-main .hero-copy>p:not(.eyebrow){
-  font-size:18px!important;line-height:1.72!important;
+main .lead,main p.lead,main .hero-lede,main .section-intro{
+  font-size:17.5px!important;line-height:1.72!important;
 }
-main h1{font-size:clamp(40px,5.2vw,68px)!important;line-height:1.06!important;letter-spacing:-.055em!important;font-weight:700!important}
-main h2{font-size:clamp(30px,3.6vw,46px)!important;line-height:1.13!important;letter-spacing:-.04em!important;font-weight:700!important}
-main h3{font-size:clamp(21px,2.1vw,26px)!important;line-height:1.25!important;letter-spacing:-.025em!important;font-weight:650!important}
-main h4{font-size:19px!important;line-height:1.35!important;font-weight:650!important}
-main .service-card p,main .work-card-copy p,main .approach-steps p,
-main .step p,main .mini p,main .limit p,main .hero-card p,
-main .cta p,main .panel p,main .section-copy,main .about-copy{
-  font-size:15px!important;line-height:1.7!important;
+main h1{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-size:clamp(40px,5.1vw,66px)!important;line-height:1.06!important;letter-spacing:-.055em!important;font-weight:700!important;text-wrap:balance}
+main h2{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-size:clamp(30px,3.5vw,44px)!important;line-height:1.13!important;letter-spacing:-.04em!important;font-weight:700!important;text-wrap:balance}
+main h3{font-family:var(--site-font)!important;color:var(--site-ink)!important;font-size:clamp(21px,2.1vw,26px)!important;line-height:1.25!important;letter-spacing:-.025em!important;font-weight:650!important}
+main h4{font-family:var(--site-font)!important;color:var(--site-ink)!important;font-size:19px!important;line-height:1.35!important;font-weight:650!important}
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,main .panel-label,main .foot-heading,main .tag,main .metric-label,main .chart-label,main .axis-label,main .legend-label,main .visual-kicker,main .visual-key{
+  font-family:var(--site-mono)!important;font-size:11px!important;line-height:1.5!important;letter-spacing:.08em!important;color:var(--site-primary);
 }
-main .eyebrow,main .kicker,main .case-label,main .num,main .number,
-main .panel-label,main .foot-heading,main .tag,main .metric-label,
-main .chart-label,main .axis-label,main .legend-label,
-main .visual-kicker,main .visual-key,main .chart-title span{
-  font-family:var(--site-mono)!important;
-  font-size:11px!important;line-height:1.5!important;letter-spacing:.08em!important;
-}
-main small,main figcaption,main .caption,main .fine-print,main .note,
-main .form-note,main .field-hint,main .tool-meta,main .hero-note,
-main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
+main small,main figcaption,main .caption,main .fine-print,main .note,main .form-note,main .field-hint,main .tool-meta,main .hero-note,main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
   font-size:13px!important;line-height:1.6!important;
 }
+main .service-card p,main .work-card-copy p,main .approach-steps p,main .step p,main .mini p,main .limit p,main .hero-card p,main .cta p,main .panel p,main .section-copy,main .about-copy{
+  font-size:15.5px!important;line-height:1.7!important;
+}
 main label{font-size:14px!important;line-height:1.5!important;font-weight:600!important}
-main input,main select,main textarea{font-size:15px!important;line-height:1.5!important}
-main button,main .button,main a.button,main .btn,main .contact-btn{
-  font-family:var(--site-font)!important;font-size:14px!important;
-  font-weight:650!important;line-height:1.35!important;
+main input,main select,main textarea{font-family:var(--site-font)!important;font-size:15px!important;line-height:1.5!important;border-color:var(--site-border-strong)}
+main input:focus,main select:focus,main textarea:focus{border-color:var(--site-primary);outline:3px solid rgba(23,107,103,.13)}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-underline-offset:4px;text-decoration-color:#a9c9be}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:var(--site-deep)}
+main .button,main .btn,main a.button,main .contact-btn,main button:not(.menu){font-family:var(--site-font)!important;font-size:14px!important;font-weight:650!important;line-height:1.35!important}
+main a.button,main a.btn,main .button.primary,main .btn.primary,main .contact-submit,main .contact-btn:not(.secondary),header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
+  display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 18px;border:1px solid var(--site-deep);border-radius:4px;background:var(--site-deep);color:#fff;text-decoration:none;
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,main .contact-submit:hover,main .contact-btn:not(.secondary):hover,header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+  background:#1b625b;border-color:#1b625b;color:#fff;
 }
 header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
-  font-family:var(--site-font)!important;font-size:14px!important;
-  font-style:normal!important;font-weight:600!important;
-  line-height:1.35!important;letter-spacing:0!important;
-  text-transform:none!important;text-decoration:none;
+  font-family:var(--site-font)!important;font-size:14px!important;font-style:normal!important;font-weight:600!important;line-height:1.35!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important;
 }
-header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
-  font-size:14px!important;font-weight:650!important;
+header .brand,footer .brand{font-family:var(--site-font)!important}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,main .study,main .engagement,main .focus,main .deliverable,main .contact-form-card,main .contact-aside{
+  border-color:var(--site-border)!important;border-radius:var(--site-radius)!important;box-shadow:var(--site-shadow);
 }
-footer{font-family:var(--site-font)!important}
-footer nav a,footer .foot-links a,footer .footer-links a{
-  font-family:var(--site-font)!important;font-size:13px!important;
-  font-weight:500!important;line-height:1.5!important;
-}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,main .study,main .engagement,main .focus,main .deliverable{background:var(--site-surface)}
+main .metric strong,main .big-num,main .viz-big,main .case-metric strong{color:var(--site-deep)}
+main .fill,main .viz-fill{background:var(--site-primary)}
+main .soft,main .section.soft,main .disclaimer{background:var(--site-soft)}
+main .hero,main .contact-hero{border-color:var(--site-border)}
+body:not(.home-page) header{background:rgba(247,248,245,.97);border-bottom:1px solid var(--site-border)}
+body:not(.home-page) header .navlinks a{color:var(--site-muted)}
+body:not(.home-page) header .navlinks a:hover,body:not(.home-page) header .navlinks a[aria-current=page]{color:var(--site-primary)}
+body:not(.home-page) header .navlinks .nav-cta{background:var(--site-deep);border-color:var(--site-deep);border-radius:4px;color:#fff}
+body:not(.home-page) main .hero,body:not(.home-page) main .contact-hero{background:linear-gradient(118deg,#edf3ef 0%,#f7f8f5 58%,#fff 100%)}
+body:not(.home-page) main em{color:var(--site-primary)}
+body:not(.home-page) footer,body.home-page footer{background:var(--site-deep);color:#e5efea}
+body:not(.home-page) footer a,body.home-page footer a{color:#c8ddd5}
+body:not(.home-page) footer a:hover,body.home-page footer a:hover{color:#fff}
+body:not(.home-page) :focus-visible,body.home-page :focus-visible{outline:3px solid rgba(27,129,120,.45);outline-offset:4px}
+::selection{background:#dcebe4;color:var(--site-deep)}
 @media(max-width:760px){
-  body{font-size:16px!important}
+  body{font-size:16px}
   main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
-  main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
-    font-size:16px!important;line-height:1.72!important;
-  }
-  main .lead,main p.lead,main .hero-lede,main .section-intro,
-  main .hero-copy>p:not(.eyebrow){font-size:16px!important}
-  main h1{font-size:clamp(37px,9vw,52px)!important}
+  main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{font-size:var(--site-body-mobile)!important;line-height:1.72!important}
+  main .lead,main p.lead,main .hero-lede,main .section-intro{font-size:16px!important}
+  main h1{font-size:clamp(37px,8.8vw,51px)!important}
   main h2{font-size:clamp(29px,7vw,38px)!important}
   main h3{font-size:22px!important}
-  main .service-card p,main .work-card-copy p,main .approach-steps p,
-  main .step p,main .mini p,main .limit p,main .hero-card p,
-  main .cta p,main .panel p,main .section-copy,main .about-copy{
-    font-size:15px!important;line-height:1.68!important;
-  }
-  header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
-    font-size:15px!important;font-weight:600!important;
-  }
+  main .service-card p,main .work-card-copy p,main .approach-steps p,main .step p,main .mini p,main .limit p,main .hero-card p,main .cta p,main .panel p,main .section-copy,main .about-copy{font-size:15.5px!important;line-height:1.68!important}
+  header nav a,header .primary-nav a,header .navlinks a,header nav.links a{font-size:15px!important}
   header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{font-size:15px!important}
 }
-
-
-/* Final cascade guard: keep page-specific hero selectors on the same shared heading scale. */
-body main h1,
-body main .hero h1,
-body main .contact-hero h1,
-body.home-page main .home-hero h1{
-  font-family:var(--site-font)!important;
-  font-size:clamp(40px,5.2vw,68px)!important;
-  line-height:1.06!important;
-  letter-spacing:-.055em!important;
-  font-weight:700!important;
-}
-body main h2,
-body main .section h2,
-body main .section-head h2,
-body main .section-heading h2{
-  font-family:var(--site-font)!important;
-  font-size:clamp(30px,3.6vw,46px)!important;
-  line-height:1.13!important;
-  letter-spacing:-.04em!important;
-  font-weight:700!important;
-}
-body main h3{
-  font-family:var(--site-font)!important;
-  font-size:clamp(21px,2.1vw,26px)!important;
-  line-height:1.25!important;
-  letter-spacing:-.025em!important;
-  font-weight:650!important;
-}
-@media(max-width:760px){
-  body main h1,
-  body main .hero h1,
-  body main .contact-hero h1,
-  body.home-page main .home-hero h1{
-    font-size:clamp(37px,9vw,52px)!important;
-  }
-  body main h2,
-  body main .section h2,
-  body main .section-head h2,
-  body main .section-heading h2{
-    font-size:clamp(29px,7vw,38px)!important;
-  }
-  body main h3{font-size:22px!important}
-}
-
-
-/* Work With Me page: one deliberate component and reading-size standard. */
-body:not(.home-page) main .hero-panel p,
-body:not(.home-page) main .engagement>p,
-body:not(.home-page) main .engagement ul,
-body:not(.home-page) main .engagement-detail p,
-body:not(.home-page) main .panel-list li,
-body:not(.home-page) main .guardrail-grid p,
-body:not(.home-page) main .focus p,
-body:not(.home-page) main .step p,
-body:not(.home-page) main .deliverable p,
-body:not(.home-page) main .fit li,
-body:not(.home-page) main .faq p,
-body:not(.home-page) main .sample-preview p {
-  font-size:16px!important;
-  line-height:1.72!important;
-}
-body:not(.home-page) main .hero-panel,
-body:not(.home-page) main .engagement,
-body:not(.home-page) main .focus,
-body:not(.home-page) main .deliverable,
-body:not(.home-page) main .guardrail-grid article,
-body:not(.home-page) main .sample-preview-inner {
-  border-radius:12px!important;
-}
-body:not(.home-page) main .engagement {
-  padding:28px!important;
-  border-color:#dce4e2!important;
-  box-shadow:0 10px 28px rgba(16,29,54,.055)!important;
-}
-body:not(.home-page) main .engagement:nth-child(2) {
-  border-color:#91c8bd!important;
-  box-shadow:0 16px 38px rgba(23,107,103,.10)!important;
-}
-body:not(.home-page) main .engagement-detail {
-  padding:16px!important;
-  background:#f7f8f5!important;
-  border-radius:9px!important;
-}
-body:not(.home-page) main .engagement-detail b,
-body:not(.home-page) main .number,
-body:not(.home-page) main .panel-label,
-body:not(.home-page) main .guardrail-grid b,
-body:not(.home-page) main .deliverable b,
-body:not(.home-page) main .step b {
-  font-size:11px!important;
-  line-height:1.5!important;
-}
-body:not(.home-page) main .engagement a,
-body:not(.home-page) main .sample-preview-link {
-  font-size:14px!important;
-  font-weight:650!important;
-}
-body:not(.home-page) main .focus,
-body:not(.home-page) main .deliverable,
-body:not(.home-page) main .guardrail-grid article {
-  padding:22px!important;
-}
-body:not(.home-page) main .faq summary {
-  font-size:16px!important;
-  line-height:1.5!important;
-}
-body:not(.home-page) main .step h3,
-body:not(.home-page) main .focus h3,
-body:not(.home-page) main .deliverable h3,
-body:not(.home-page) main .guardrail-grid h3 {
-  font-size:20px!important;
-  line-height:1.3!important;
-}
-@media(max-width:760px){
-  body:not(.home-page) header .nav {
-    flex-direction:row!important;
-    align-items:center!important;
-  }
-  body:not(.home-page) header .navlinks.open {
-    display:flex!important;
-    flex-direction:column!important;
-    align-items:stretch!important;
-    gap:0!important;
-  }
-  body:not(.home-page) header .navlinks.open>a {
-    display:block;
-    padding:13px 0!important;
-    border-bottom:1px solid #eaf0ed;
-    font-size:15px!important;
-  }
-  body:not(.home-page) header .navlinks.open>a.nav-cta {
-    display:flex;
-    justify-content:center;
-    margin-top:10px;
-    padding:12px 16px!important;
-    border:0;
-    border-radius:7px;
-  }
-  body:not(.home-page) main .engagement,
-  body:not(.home-page) main .focus,
-  body:not(.home-page) main .deliverable,
-  body:not(.home-page) main .guardrail-grid article {
-    padding:20px!important;
-  }
-  body:not(.home-page) main .hero-panel p,
-  body:not(.home-page) main .engagement>p,
-  body:not(.home-page) main .engagement ul,
-  body:not(.home-page) main .engagement-detail p,
-  body:not(.home-page) main .panel-list li,
-  body:not(.home-page) main .guardrail-grid p,
-  body:not(.home-page) main .focus p,
-  body:not(.home-page) main .step p,
-  body:not(.home-page) main .deliverable p,
-  body:not(.home-page) main .fit li,
-  body:not(.home-page) main .faq p,
-  body:not(.home-page) main .sample-preview p {
-    font-size:16px!important;
-  }
-}
-
-
-/* Shared Nuralam Analytics identity: use the same mark and wordmark on every page. */
-body:not(.home-page) header .brand,
-body:not(.home-page) footer .brand,
-body.home-page header .brand,
-body.home-page footer .brand{
-  display:inline-flex;align-items:center;gap:11px;flex-shrink:0;
-  color:var(--site-ink);text-decoration:none;
-}
-body:not(.home-page) .brand-mark,
-body.home-page .brand-mark{
-  width:35px;height:35px;flex:0 0 35px;border-radius:10px;
-  display:grid;place-items:center;background:#102f32;color:#fff;
-  font-family:var(--site-font);font-size:20px;font-weight:750;letter-spacing:-.08em;
-}
-body:not(.home-page) .brand-mark span,
-body.home-page .brand-mark span{color:#91c8bd}
-body:not(.home-page) .brand-name,
-body.home-page .brand-name{
-  color:var(--site-ink);font-family:var(--site-font);
-  font-size:12px;font-weight:650;letter-spacing:.13em;line-height:1.3;
-}
-body:not(.home-page) .brand-name b,
-body.home-page .brand-name b{color:#788780;font-weight:450}
-body:not(.home-page) footer .footer-brand .brand-mark,
-body.home-page footer .footer-brand .brand-mark{background:#f7f8f5;color:#102f32}
-body:not(.home-page) footer .footer-brand .brand-name,
-body.home-page footer .footer-brand .brand-name{color:#fff}
-body:not(.home-page) footer .footer-brand .brand-name b,
-body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
-
-
-/* Conversion and portfolio improvements: signature offer + complete project set. */
-.signature-feature{
-  display:grid;
-  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
-  gap:clamp(28px,5vw,72px);
-  align-items:center;
-  margin:0 auto;
-  padding-top:clamp(54px,7vw,88px);
-  padding-bottom:clamp(54px,7vw,88px);
-  border-top:1px solid #eaf0ed;
-}
-.signature-feature-copy h2{
-  max-width:610px;
-  margin:0;
-  color:#102f32;
-  font-size:clamp(32px,4vw,49px);
-  font-weight:600;
-  line-height:1.08;
-  letter-spacing:-.055em;
-  text-wrap:balance;
-}
-.signature-feature-copy>p:not(.eyebrow){
-  max-width:560px;
-  margin:20px 0 25px;
-  color:#59696b;
-  font-size:16px;
-  line-height:1.75;
-}
-.signature-feature-link{
-  display:inline-flex;
-  align-items:center;
-  gap:12px;
-  color:#176b67;
-  font-size:14px;
-  font-weight:700;
-  text-decoration:none;
-  border-bottom:1px solid #91c8bd;
-  padding-bottom:7px;
-}
-.signature-feature-link:hover{color:#102f32;border-color:#102f32}
-.signature-feature-points{
-  padding:25px 28px;
-  background:#f7f8f5;
-  border:1px solid #eaf0ed;
-}
-.signature-feature-points>div{
-  display:grid;
-  grid-template-columns:34px 1fr;
-  gap:13px;
-  padding:14px 0;
-  border-bottom:1px solid #dce4e2;
-}
-.signature-feature-points>div:first-child{padding-top:0}
-.signature-feature-points>div>span{
-  color:#1b8178;
-  font:500 11px/1.7 "DM Mono",monospace;
-}
-.signature-feature-points>div p{
-  margin:0;
-  color:#59696b;
-  font-size:14px;
-  line-height:1.65;
-}
-.signature-feature-points>div strong{
-  display:block;
-  margin-bottom:3px;
-  color:#102f32;
-  font-size:14px;
-}
-.signature-feature-note{
-  margin:17px 0 0;
-  color:#71817d;
-  font-size:11px;
-  line-height:1.6;
-}
-.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.work-card-large .work-art,.work-art{min-height:220px}
-.art-churn{background:linear-gradient(145deg,#152b3b,#244f5b)}
-.churn-signal{
-  position:absolute;
-  left:25px;right:25px;top:76px;
-  display:grid;
-  grid-template-columns:repeat(6,1fr);
-  gap:8px;
-}
-.churn-signal i{
-  display:block;
-  height:20px;
-  border:1px solid rgba(194,229,225,.32);
-  background:rgba(125,197,184,.22);
-}
-.churn-signal i:nth-child(3n){background:rgba(188,224,217,.72)}
-.churn-signal i:nth-child(4n){background:rgba(125,197,184,.48)}
-.churn-signal i:nth-child(7n){background:rgba(225,193,133,.72)}
-.work-proof{
-  display:grid;
-  grid-template-columns:auto 1fr auto 1fr;
-  align-items:baseline;
-  gap:5px 9px;
-  margin:13px 0 4px;
-  padding:11px 0;
-  border-top:1px solid #eaf0ed;
-  border-bottom:1px solid #eaf0ed;
-}
-.work-proof strong{color:#176b67;font-size:19px;letter-spacing:-.04em}
-.work-proof span{color:#71817d;font-size:10px;line-height:1.4}
-.work-caveat{
-  display:block;
-  margin-top:10px;
-  color:#71817d;
-  font-size:10px;
-  line-height:1.55;
-}
-@media(max-width:760px){
-  .signature-feature{grid-template-columns:1fr;gap:25px;padding-top:58px;padding-bottom:58px}
-  .signature-feature-points{padding:20px}
-  .work-grid{grid-template-columns:1fr}
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
