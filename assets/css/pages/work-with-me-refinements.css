@@ -14,7 +14,7 @@
 .sample-preview-inner>div{max-width:690px}
 .sample-preview h2{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.04em;margin:10px 0}
 .sample-preview p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
-.sample-preview-link{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;padding:13px 17px;background:linear-gradient(110deg,#176b67,#1b8178);color:#fff;text-decoration:none;font-size:12px;font-weight:700;border-radius:7px;box-shadow:0 8px 20px rgba(98,88,232,.16)}
+.sample-preview-link{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;padding:13px 17px;background:linear-gradient(110deg,#176b67,#1b8178);color:#fff;text-decoration:none;font-size:12px;font-weight:700;border-radius:7px;box-shadow:0 8px 20px rgba(23,107,103,.16)}
 .sample-preview-link:hover{transform:translateY(-2px)}
 @media(max-width:700px){.sample-preview-inner{align-items:flex-start;flex-direction:column;padding:23px}.sample-preview-link{white-space:normal}}
 
@@ -28,7 +28,7 @@
  border:1px solid var(--na-line-strong,#dce4e2);
  border-top:3px solid var(--na-violet,#176b67);
  border-radius:14px;background:linear-gradient(125deg,#fff 0%,#f7f8f5 100%);
- box-shadow:0 14px 38px rgba(37,21,61,.055);
+ box-shadow:0 14px 38px rgba(16,47,50,.055);
 }
 .signature-offer-copy{min-width:0}
 .signature-offer-copy h2{max-width:620px;margin:13px 0 16px;color:var(--na-ink-strong,#17242b)}
