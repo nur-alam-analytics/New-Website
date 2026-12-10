@@ -164,9 +164,9 @@ button{font:inherit}
 
 /* Restore the original professional portrait and homepage credentials. */
 .portrait-visual img{object-position:center 18%}
-.hero-specialties{max-width:590px;margin:22px 0 0;color:#63566a;font-size:13px;line-height:1.9}
-.hero-specialties span,.hero-credentials span{padding:0 5px;color:#9a7daf}
-.hero-credentials{max-width:620px;margin:22px 0 0;color:#887b8e;font:9px/1.9 "DM Mono",monospace;letter-spacing:.055em}
+.hero-specialties{max-width:590px;margin:22px 0 0;color:#59696b;font-size:13px;line-height:1.9}
+.hero-specialties span,.hero-credentials span{padding:0 5px;color:#8abbb0}
+.hero-credentials{max-width:620px;margin:22px 0 0;color:#59696b;font:9px/1.9 "DM Mono",monospace;letter-spacing:.055em}
 @media(max-width:650px){.hero-specialties{font-size:12px}.hero-credentials{font-size:8px}}
 
 /* Keep the seven-item primary navigation consistent on desktop and mobile. */
