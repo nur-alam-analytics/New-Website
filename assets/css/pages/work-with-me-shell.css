@@ -48,3 +48,5 @@ body.work-with-me-page .site-footer .footer-bottom a{color:#71817d!important}
  body.work-with-me-page .site-footer .footer-bottom{width:calc(100% - 46px);flex-wrap:wrap;line-height:1.6}
 }
 @media(max-width:420px){body.work-with-me-page .site-footer .footer-main{grid-template-columns:1fr}body.work-with-me-page .site-footer .footer-main>p{display:none}body.work-with-me-page .site-footer .footer-links{grid-column:auto}}
+
+body.work-with-me-page main em{font-style:normal!important;color:#176b67}
