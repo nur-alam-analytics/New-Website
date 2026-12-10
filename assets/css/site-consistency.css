@@ -243,3 +243,21 @@ main .diagnostic-output>span{
     font-size:13.5px!important;
   }
 }
+
+
+/* Targeted readability pass: homepage, service and project cards. */
+main .service-card p,
+main .work-card-copy p,
+main .guardrail-grid p,
+main .sample-preview p,
+main .engagement-detail p,
+main .panel-list li,
+main .study .takeaway,
+main .hero-aside{
+  font-size:14px!important;
+  line-height:1.65!important;
+}
+main .service-card li{font-size:13px!important;line-height:1.6!important}
+main .section-link-row,main .work-footer{font-size:13px!important}
+main .study .metric span{font-size:11px!important;line-height:1.5!important}
+main .study .actions a{font-size:13px!important}
