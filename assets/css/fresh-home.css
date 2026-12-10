@@ -17,7 +17,7 @@ button{font:inherit}
 .primary-nav{display:flex;align-items:center;gap:clamp(18px,3vw,38px);margin-left:auto}
 .primary-nav a,.nav-cta{font-size:13px;font-weight:550}
 .primary-nav a{color:#59696b;transition:color .2s}
-.primary-nav a:hover,.text-link:hover{color:var(--violet)}
+.primary-nav a:hover,.text-link:hover{color:var(--primary)}
 .nav-cta{display:inline-flex;gap:14px;align-items:center;padding:13px 17px;background:var(--deep);color:#fff;border-radius:3px;transition:background .2s}
 .nav-cta:hover,.button-primary:hover{background:#174d49}
 .menu-toggle{display:none}
@@ -31,7 +31,7 @@ button{font:inherit}
 .hero-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:34px}
 .button{display:inline-flex;align-items:center;gap:24px;padding:16px 19px;font-size:13px;font-weight:600;transition:background .2s,color .2s}
 .button-primary{background:var(--deep);color:#fff}
-.text-link{display:inline-flex;align-items:center;gap:9px;color:var(--violet);font-size:13px;font-weight:650;transition:color .2s}
+.text-link{display:inline-flex;align-items:center;gap:9px;color:var(--primary);font-size:13px;font-weight:650;transition:color .2s}
 .hero-note{display:flex;align-items:center;gap:10px;margin-top:43px;color:#59696b;font-size:11px;letter-spacing:.015em}
 .note-dot,.live-mark i{width:6px;height:6px;border-radius:50%;background:#1b8178;display:inline-block}
 .hero-visual{position:relative;isolation:isolate;overflow:hidden;min-height:470px;padding:30px 30px 22px;background:var(--deep);color:#fff;box-shadow:0 28px 65px rgba(16,47,50,.13)}
@@ -84,7 +84,7 @@ button{font:inherit}
 .service-card li{position:relative;margin:0 0 9px;padding-left:14px;color:#17242b;font-size:12px;line-height:1.5}
 .service-card li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;background:#176b67;border-radius:50%}
 .section-link-row,.work-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:22px;color:#59696b;font-size:12px}
-.section-link-row a,.work-footer a{color:var(--violet);font-weight:650}
+.section-link-row a,.work-footer a{color:var(--primary);font-weight:650}
 .work-section{padding:105px 0 96px;background:#f7f8f5;border-block:1px solid #eaf0ed}
 .work-heading{margin-bottom:43px}
 .work-grid{display:grid;grid-template-columns:1.18fr 1fr 1fr;gap:18px}
@@ -107,7 +107,7 @@ button{font:inherit}
 .work-card-copy{padding:22px 23px 24px}
 .work-card-copy h3{margin:11px 0 8px;color:var(--deep);font-size:20px;font-weight:600;letter-spacing:-.035em}
 .work-card-copy p{min-height:48px;margin:0;color:#59696b;font-size:12px;line-height:1.65}
-.work-link{display:inline-flex;gap:15px;margin-top:18px;color:var(--violet);font-size:11px;font-weight:650}
+.work-link{display:inline-flex;gap:15px;margin-top:18px;color:var(--primary);font-size:11px;font-weight:650}
 .work-footer{margin-top:8px}
 .approach-section{display:grid;grid-template-columns:.9fr 1.1fr;gap:100px;padding-top:115px;padding-bottom:115px}
 .approach-lead h2{font-size:clamp(35px,4vw,49px)}
@@ -275,7 +275,7 @@ body.home-page{font-size:17px!important;line-height:1.7!important}
    Homepage-only visual system. Content, destinations and interactions remain intact. */
 :root{
  --ink:#17242b;--muted:#5d6b70;--line:#dce4e2;--paper:#f7f8f5;--wash:#edf2ef;
- --violet:#176b67;--deep:#102f32;--electric:#1b8178;--blue:#b8d7d1;
+ --primary:#176b67;--deep:#102f32;--electric:#1b8178;
  --max:1280px;--gutter:clamp(22px,5.2vw,84px);
 }
 html{scroll-padding-top:88px;background:var(--paper)}
