@@ -2,8 +2,8 @@
 body:not(.home-page){background:var(--na-paper);color:var(--na-ink);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-size:16px;line-height:1.7}
 body:not(.home-page) a{color:var(--na-violet);text-underline-offset:4px}
 body:not(.home-page) a:hover{color:var(--na-deep)}
-body:not(.home-page) :focus-visible{outline:3px solid rgba(98,70,181,.48);outline-offset:4px}
-body:not(.home-page) ::selection{background:#e7d8f7;color:var(--na-deep)}
+body:not(.home-page) :focus-visible{outline:3px solid rgba(27,129,120,.38);outline-offset:4px}
+body:not(.home-page) ::selection{background:#dcebe4;color:var(--na-deep)}
 body:not(.home-page) .wrap{width:min(var(--na-content),calc(100% - 64px));margin-inline:auto}
 body:not(.home-page) header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--na-line);backdrop-filter:blur(12px)}
 body:not(.home-page) header .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
@@ -36,8 +36,8 @@ body:not(.home-page) main .card,body:not(.home-page) main .case-card,body:not(.h
 body:not(.home-page) main .metric strong,body:not(.home-page) main .big-num,body:not(.home-page) main .viz-big,body:not(.home-page) main .case-metric strong{color:var(--na-deep)}
 body:not(.home-page) main .fill,body:not(.home-page) main .viz-fill{background:var(--na-violet)}
 body:not(.home-page) main input,body:not(.home-page) main select,body:not(.home-page) main textarea{font:inherit;border-color:#d8d1e0;border-radius:6px}
-body:not(.home-page) main input:focus,body:not(.home-page) main select:focus,body:not(.home-page) main textarea:focus{border-color:var(--na-violet);outline:3px solid rgba(98,70,181,.12)}
-body:not(.home-page) footer{background:#1c1027;color:#e8e0ed;border-top:3px solid var(--na-violet)}
+body:not(.home-page) main input:focus,body:not(.home-page) main select:focus,body:not(.home-page) main textarea:focus{border-color:var(--na-violet);outline:3px solid rgba(27,129,120,.12)}
+body:not(.home-page) footer{background:#102f32;color:#e8e0ed;border-top:3px solid #1b8178}
 body:not(.home-page) footer .wrap,body:not(.home-page) footer .site-footer{padding-top:42px;padding-bottom:34px}
 body:not(.home-page) footer .brand,body:not(.home-page) footer strong{color:#fff}
 body:not(.home-page) footer nav a,body:not(.home-page) footer .foot-links a,body:not(.home-page) footer a{color:#d6cadd;text-decoration:none}
@@ -53,7 +53,7 @@ body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:no
  body:not(.home-page) .wrap{width:calc(100% - 40px)}
  body:not(.home-page) header .nav{min-height:70px}
  body:not(.home-page) header .menu{display:block}
- body:not(.home-page) header .navlinks{display:none;position:absolute;top:70px;left:0;right:0;z-index:60;padding:16px 22px 22px;background:#fff;border-bottom:1px solid var(--na-line);box-shadow:0 14px 25px rgba(31,18,48,.08);flex-direction:column;align-items:stretch;gap:0}
+ body:not(.home-page) header .navlinks{display:none;position:absolute;top:70px;left:0;right:0;z-index:60;padding:16px 22px 22px;background:#fff;border-bottom:1px solid var(--na-line);box-shadow:0 14px 25px rgba(16,47,50,.08);flex-direction:column;align-items:stretch;gap:0}
  body:not(.home-page) header .navlinks.is-open{display:flex}
  body:not(.home-page) header .navlinks a{padding:12px 0;font-size:15px}
  body:not(.home-page) header .navlinks .nav-cta{justify-content:center;margin-top:9px;padding:12px 16px}
@@ -130,3 +130,60 @@ body.home-page header .primary-nav>a.nav-cta{
     text-transform:none!important;
   }
 }
+
+
+/* One coherent Nuralam Analytics identity across every interior page.
+   Page-specific layouts remain distinct; shared chrome, accents and surfaces do not. */
+body:not(.home-page){background:#f7f8f5!important;color:#17242b}
+body:not(.home-page) main{color:#17242b}
+body:not(.home-page) header{background:rgba(247,248,245,.96)!important;border-bottom:1px solid #dce4e2!important}
+body:not(.home-page) header .navlinks a:hover,
+body:not(.home-page) header .navlinks a[aria-current=page]{color:#176b67!important}
+body:not(.home-page) header .navlinks .nav-cta{background:#102f32!important;border-color:#102f32!important;border-radius:2px!important}
+body:not(.home-page) header .navlinks .nav-cta:hover{background:#1b625b!important;border-color:#1b625b!important}
+body:not(.home-page) main .hero,
+body:not(.home-page) main .contact-hero{
+ background:linear-gradient(118deg,#edf3ef 0%,#f7f8f5 58%,#fff 100%)!important;
+ border-color:#dce4e2!important;
+}
+body:not(.home-page) main .eyebrow,
+body:not(.home-page) main .kicker,
+body:not(.home-page) main .case-label,
+body:not(.home-page) main .num{color:#176b67!important}
+body:not(.home-page) main em{color:#267c72!important}
+body:not(.home-page) main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-decoration-color:#a9c9be}
+body:not(.home-page) main a.button,
+body:not(.home-page) main a.btn,
+body:not(.home-page) main .button.primary,
+body:not(.home-page) main .btn.primary,
+body:not(.home-page) main .contact-submit,
+body:not(.home-page) main .contact-btn:not(.secondary){
+ background:#102f32!important;border-color:#102f32!important;border-radius:2px!important;color:#fff!important;
+}
+body:not(.home-page) main a.button:hover,
+body:not(.home-page) main a.btn:hover,
+body:not(.home-page) main .button.primary:hover,
+body:not(.home-page) main .btn.primary:hover,
+body:not(.home-page) main .contact-submit:hover,
+body:not(.home-page) main .contact-btn:not(.secondary):hover{
+ background:#1b625b!important;border-color:#1b625b!important;
+}
+body:not(.home-page) main .card,
+body:not(.home-page) main .case-card,
+body:not(.home-page) main .tool,
+body:not(.home-page) main .study,
+body:not(.home-page) main .engagement,
+body:not(.home-page) main .focus,
+body:not(.home-page) main .deliverable,
+body:not(.home-page) main .contact-form-card,
+body:not(.home-page) main .contact-aside{
+ border-color:#dce4e2!important;box-shadow:0 10px 30px rgba(16,47,50,.045)!important;
+}
+body:not(.home-page) main .section.soft,
+body:not(.home-page) main .soft,
+body:not(.home-page) main .disclaimer{background:#eaf0ed!important}
+body:not(.home-page) main .result{background:#edf4f0!important;border-color:#d5e4dc!important}
+body:not(.home-page) footer{background:#102f32!important;border-top:3px solid #1b8178!important}
+body:not(.home-page) footer .brand-mark{background:#f7f8f5!important;color:#102f32!important}
+body:not(.home-page) footer .brand-mark span{color:#267c72!important}
+body:not(.home-page) :focus-visible{outline-color:rgba(27,129,120,.48)!important}
