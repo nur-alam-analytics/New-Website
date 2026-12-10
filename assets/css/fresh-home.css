@@ -165,8 +165,8 @@ button{font:inherit}
 .portrait-visual img{object-position:center 18%}
 .hero-specialties{max-width:590px;margin:22px 0 0;color:#59696b;font-size:13px;line-height:1.9}
 .hero-specialties span,.hero-credentials span{padding:0 5px;color:#8abbb0}
-.hero-credentials{max-width:620px;margin:22px 0 0;color:#59696b;font:9px/1.9 "DM Mono",monospace;letter-spacing:.055em}
-@media(max-width:650px){.hero-specialties{font-size:12px}.hero-credentials{font-size:8px}}
+.hero-credentials{max-width:620px;margin:22px 0 0;color:#59696b;font:11px/1.75 "DM Mono",monospace;letter-spacing:.035em}
+@media(max-width:650px){.hero-specialties{font-size:13px}.hero-credentials{font-size:10px;line-height:1.7}}
 
 /* Keep the seven-item primary navigation consistent on desktop and mobile. */
 .primary-nav a.nav-cta,
@@ -256,7 +256,7 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
 .hero h1{max-width:760px;color:var(--deep);font-size:clamp(54px,6.3vw,88px);font-weight:600;line-height:.99;letter-spacing:-.075em}
 .hero h1 em,.section-heading h2 em,.intro-grid h2 em,.approach-lead h2 em,.about-grid h2 em,.insight-strip h2 em,.closing-inner h2 em{color:#267c72}
 .hero-lede{max-width:590px;margin-top:30px;color:#526168;font-size:17px;line-height:1.8}
-.hero-specialties{max-width:600px;margin-top:20px;color:#42615e;font-size:13px;line-height:1.85;letter-spacing:.015em}
+.hero-specialties{max-width:600px;margin-top:20px;color:#42615e;font-size:14px;line-height:1.8;letter-spacing:.01em}
 .hero-specialties span,.hero-credentials span{color:#2b8b80}
 .hero-actions{gap:24px;margin-top:33px}
 .button{padding:17px 21px;font-size:14px}
