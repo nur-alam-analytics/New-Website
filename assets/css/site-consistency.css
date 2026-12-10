@@ -4,8 +4,8 @@
 :root{
   --site-font:"DM Sans",Arial,sans-serif;
   --site-mono:"DM Mono",ui-monospace,monospace;
-  --site-ink:#20152a;
-  --site-muted:#625d6b;
+  --site-ink:#17242b;
+  --site-muted:#59696b;
   --site-body:17px;
   --site-body-mobile:16px;
   --site-leading:1.72;
@@ -260,24 +260,24 @@ body.home-page footer .brand{
 body:not(.home-page) .brand-mark,
 body.home-page .brand-mark{
   width:35px;height:35px;flex:0 0 35px;border-radius:10px;
-  display:grid;place-items:center;background:#210235;color:#fff;
+  display:grid;place-items:center;background:#102f32;color:#fff;
   font-family:var(--site-font);font-size:20px;font-weight:750;letter-spacing:-.08em;
 }
 body:not(.home-page) .brand-mark span,
-body.home-page .brand-mark span{color:#d78bff}
+body.home-page .brand-mark span{color:#91c8bd}
 body:not(.home-page) .brand-name,
 body.home-page .brand-name{
   color:var(--site-ink);font-family:var(--site-font);
   font-size:12px;font-weight:650;letter-spacing:.13em;line-height:1.3;
 }
 body:not(.home-page) .brand-name b,
-body.home-page .brand-name b{color:#766b7c;font-weight:450}
+body.home-page .brand-name b{color:#788780;font-weight:450}
 body:not(.home-page) footer .footer-brand .brand-mark,
-body.home-page footer .footer-brand .brand-mark{background:#fff;color:#210235}
+body.home-page footer .footer-brand .brand-mark{background:#f7f8f5;color:#102f32}
 body:not(.home-page) footer .footer-brand .brand-name,
 body.home-page footer .footer-brand .brand-name{color:#fff}
 body:not(.home-page) footer .footer-brand .brand-name b,
-body.home-page footer .footer-brand .brand-name b{color:#a99aae}
+body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
 
 
 /* Conversion and portfolio improvements: signature offer + complete project set. */
