@@ -228,3 +228,21 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
 @media(prefers-reduced-motion:reduce){
   :where(a,button,[tabindex]){scroll-behavior:auto}
 }
+
+
+/* Homepage CTA rhythm: one clear primary action, followed by a distinct supporting link. */
+.signature-feature-copy > a{
+  display:flex;
+  width:fit-content;
+  max-width:100%;
+  margin-top:24px;
+}
+.signature-feature-copy > a + a{margin-top:14px}
+.signature-feature-copy > .signature-feature-link{
+  text-decoration:underline;
+  text-decoration-color:#a9c9be;
+  text-underline-offset:4px;
+}
+@media(max-width:760px){
+  .signature-feature-copy > a{max-width:100%;white-space:normal}
+}
