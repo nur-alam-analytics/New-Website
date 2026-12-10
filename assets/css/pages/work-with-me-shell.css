@@ -1,50 +1,50 @@
 /* Homepage-matched site shell: shared navigation, typography, and footer treatment. */
-.site-header{
+body.work-with-me-page .site-header{
   height:84px!important;position:sticky!important;top:0;z-index:50;
   background:rgba(255,255,255,.94)!important;border-bottom:1px solid rgba(16,47,50,.08)!important;
   backdrop-filter:blur(16px);
 }
-.site-header .nav-shell{
+body.work-with-me-page .site-header .nav-shell{
   width:min(1380px,calc(100% - 48px))!important;height:100%!important;min-height:0!important;
   margin:0 auto!important;padding:0!important;display:flex!important;flex-direction:row!important;
   align-items:center!important;justify-content:space-between!important;gap:32px!important;
 }
-.site-header .brand{display:inline-flex!important;align-items:center!important;gap:11px!important;flex-shrink:0;text-decoration:none!important;font-size:12px!important;font-weight:650!important;letter-spacing:.13em!important}
-.site-header .brand-mark{width:35px;height:35px;border-radius:10px;background:#102f32!important;color:#fff!important;display:grid;place-items:center;font-size:20px;font-weight:750;letter-spacing:-.08em}
-.site-header .brand-mark span{color:#8abbb0!important}
-.site-header .brand-name{font-size:12px!important;letter-spacing:.13em!important;font-weight:650!important;color:#102f32!important}
-.site-header .brand-name b{font-weight:450!important;color:#59696b!important}
-.site-header .primary-nav{display:flex;align-items:center;gap:clamp(18px,3vw,38px);margin-left:auto;width:auto;overflow:visible;padding:0}
-.site-header .primary-nav a{padding:0;border:0;background:none;color:#59696b!important;font-size:13px!important;font-weight:550!important;white-space:nowrap}
-.site-header .primary-nav a:hover,.site-header .primary-nav a[aria-current="page"]{color:#176b67!important}
-.site-header .primary-nav .nav-cta{display:inline-flex;gap:14px;align-items:center;justify-content:center;min-height:46px;padding:13px 17px!important;background:#102f32!important;border:1px solid #102f32!important;border-radius:3px;color:#fff!important;font-size:13px!important;font-weight:600!important}
-.site-header .primary-nav .nav-cta:hover{background:#174d49!important;border-color:#174d49!important;color:#fff!important}
-.site-header .menu-toggle{display:none}
-footer.site-footer{margin:0!important;padding:0!important;border:0!important;background:#0c2427!important;color:#fff!important}
-.site-footer .footer-main{width:min(1160px,calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1.2fr;align-items:center;gap:30px;padding:39px 0 37px}
-.site-footer .footer-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
-.site-footer .footer-brand .brand-mark{width:35px;height:35px;border-radius:10px;background:#fff!important;color:#102f32!important}
-.site-footer .footer-brand .brand-mark span{color:#2c897e!important}
-.site-footer .footer-brand .brand-name{color:#fff!important}
-.site-footer .footer-brand .brand-name b{color:#b2c4bd!important}
-.site-footer .footer-main>p{margin:0;color:#71817d!important;font-size:12px!important;line-height:1.6!important}
-.site-footer .footer-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:14px 22px}
-.site-footer .footer-links a,.site-footer .footer-bottom{color:#71817d!important;font-size:10px!important;text-decoration:none}
-.site-footer .footer-links a:hover,.site-footer .footer-bottom a:hover{color:#fff!important}
-.site-footer .footer-bottom{width:min(1160px,calc(100% - 48px));margin:0 auto;display:flex;justify-content:space-between;gap:18px;padding:17px 0 18px;border-top:1px solid rgba(255,255,255,.12);font:9px "DM Mono",monospace!important;letter-spacing:.03em}
-.site-footer .footer-bottom a{color:#71817d!important}
+body.work-with-me-page .site-header .brand{display:inline-flex!important;align-items:center!important;gap:11px!important;flex-shrink:0;text-decoration:none!important;font-size:12px!important;font-weight:650!important;letter-spacing:.13em!important}
+body.work-with-me-page .site-header .brand-mark{width:35px;height:35px;border-radius:10px;background:#102f32!important;color:#fff!important;display:grid;place-items:center;font-size:20px;font-weight:750;letter-spacing:-.08em}
+body.work-with-me-page .site-header .brand-mark span{color:#8abbb0!important}
+body.work-with-me-page .site-header .brand-name{font-size:12px!important;letter-spacing:.13em!important;font-weight:650!important;color:#102f32!important}
+body.work-with-me-page .site-header .brand-name b{font-weight:450!important;color:#59696b!important}
+body.work-with-me-page .site-header .primary-nav{display:flex;align-items:center;gap:clamp(18px,3vw,38px);margin-left:auto;width:auto;overflow:visible;padding:0}
+body.work-with-me-page .site-header .primary-nav a{padding:0;border:0;background:none;color:#59696b!important;font-size:13px!important;font-weight:550!important;white-space:nowrap}
+body.work-with-me-page .site-header .primary-nav a:hover,body.work-with-me-page .site-header .primary-nav a[aria-current="page"]{color:#176b67!important}
+body.work-with-me-page .site-header .primary-nav .nav-cta{display:inline-flex;gap:14px;align-items:center;justify-content:center;min-height:46px;padding:13px 17px!important;background:#102f32!important;border:1px solid #102f32!important;border-radius:3px;color:#fff!important;font-size:13px!important;font-weight:600!important}
+body.work-with-me-page .site-header .primary-nav .nav-cta:hover{background:#174d49!important;border-color:#174d49!important;color:#fff!important}
+body.work-with-me-page .site-header .menu-toggle{display:none}
+body.work-with-me-page footerbody.work-with-me-page .site-footer{margin:0!important;padding:0!important;border:0!important;background:#0c2427!important;color:#fff!important}
+body.work-with-me-page .site-footer .footer-main{width:min(1160px,calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1.2fr;align-items:center;gap:30px;padding:39px 0 37px}
+body.work-with-me-page .site-footer .footer-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
+body.work-with-me-page .site-footer .footer-brand .brand-mark{width:35px;height:35px;border-radius:10px;background:#fff!important;color:#102f32!important}
+body.work-with-me-page .site-footer .footer-brand .brand-mark span{color:#2c897e!important}
+body.work-with-me-page .site-footer .footer-brand .brand-name{color:#fff!important}
+body.work-with-me-page .site-footer .footer-brand .brand-name b{color:#b2c4bd!important}
+body.work-with-me-page .site-footer .footer-main>p{margin:0;color:#71817d!important;font-size:12px!important;line-height:1.6!important}
+body.work-with-me-page .site-footer .footer-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:14px 22px}
+body.work-with-me-page .site-footer .footer-links a,body.work-with-me-page .site-footer .footer-bottom{color:#71817d!important;font-size:10px!important;text-decoration:none}
+body.work-with-me-page .site-footer .footer-links a:hover,body.work-with-me-page .site-footer .footer-bottom a:hover{color:#fff!important}
+body.work-with-me-page .site-footer .footer-bottom{width:min(1160px,calc(100% - 48px));margin:0 auto;display:flex;justify-content:space-between;gap:18px;padding:17px 0 18px;border-top:1px solid rgba(255,255,255,.12);font:9px "DM Mono",monospace!important;letter-spacing:.03em}
+body.work-with-me-page .site-footer .footer-bottom a{color:#71817d!important}
 @media(max-width:760px){
- .site-header{height:72px!important}
- .site-header .nav-shell{width:calc(100% - 36px)!important;min-height:0!important;padding:0!important;align-items:center!important;flex-direction:row!important}
- .site-header .brand-mark{width:32px;height:32px}
- .site-header .brand-name{font-size:10px!important}
- .site-header .menu-toggle{display:flex!important;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;min-height:44px;margin-left:auto;border:1px solid #dce4e2;background:#fff;color:#102f32;font-size:22px;line-height:1}
- .site-header .primary-nav{display:none;position:absolute;left:0;right:0;top:71px;width:auto;overflow:visible;padding:15px 22px 22px;background:#fff;border-bottom:1px solid #dce4e2;box-shadow:0 16px 24px rgba(16,47,50,.07)}
- .site-header .primary-nav.open{display:grid;gap:0}
- .site-header .primary-nav a{padding:13px 0;border-bottom:1px solid #dce4e2;font-size:14px!important}
- .site-header .primary-nav .nav-cta{margin-top:12px;padding:12px 14px!important;border-bottom:0}
- .site-footer .footer-main{width:calc(100% - 46px);grid-template-columns:1fr 1fr;gap:22px;padding:30px 0}
- .site-footer .footer-links{grid-column:1/-1;justify-content:flex-start;padding-top:17px;border-top:1px solid rgba(255,255,255,.12)}
- .site-footer .footer-bottom{width:calc(100% - 46px);flex-wrap:wrap;line-height:1.6}
+ body.work-with-me-page .site-header{height:72px!important}
+ body.work-with-me-page .site-header .nav-shell{width:calc(100% - 36px)!important;min-height:0!important;padding:0!important;align-items:center!important;flex-direction:row!important}
+ body.work-with-me-page .site-header .brand-mark{width:32px;height:32px}
+ body.work-with-me-page .site-header .brand-name{font-size:10px!important}
+ body.work-with-me-page .site-header .menu-toggle{display:flex!important;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;min-height:44px;margin-left:auto;border:1px solid #dce4e2;background:#fff;color:#102f32;font-size:22px;line-height:1}
+ body.work-with-me-page .site-header .primary-nav{display:none;position:absolute;left:0;right:0;top:71px;width:auto;overflow:visible;padding:15px 22px 22px;background:#fff;border-bottom:1px solid #dce4e2;box-shadow:0 16px 24px rgba(16,47,50,.07)}
+ body.work-with-me-page .site-header .primary-nav.open{display:grid;gap:0}
+ body.work-with-me-page .site-header .primary-nav a{padding:13px 0;border-bottom:1px solid #dce4e2;font-size:14px!important}
+ body.work-with-me-page .site-header .primary-nav .nav-cta{margin-top:12px;padding:12px 14px!important;border-bottom:0}
+ body.work-with-me-page .site-footer .footer-main{width:calc(100% - 46px);grid-template-columns:1fr 1fr;gap:22px;padding:30px 0}
+ body.work-with-me-page .site-footer .footer-links{grid-column:1/-1;justify-content:flex-start;padding-top:17px;border-top:1px solid rgba(255,255,255,.12)}
+ body.work-with-me-page .site-footer .footer-bottom{width:calc(100% - 46px);flex-wrap:wrap;line-height:1.6}
 }
-@media(max-width:420px){.site-footer .footer-main{grid-template-columns:1fr}.site-footer .footer-main>p{display:none}.site-footer .footer-links{grid-column:auto}}
+@media(max-width:420px){body.work-with-me-page .site-footer .footer-main{grid-template-columns:1fr}body.work-with-me-page .site-footer .footer-main>p{display:none}body.work-with-me-page .site-footer .footer-links{grid-column:auto}}
