@@ -1,5 +1,5 @@
-:root{--contact-ink:#101d36;--contact-muted:#586579;--contact-line:#dce2ea;--contact-blue:#176b67;--contact-soft:#f5f7fa}
-.contact-hero{padding:clamp(54px,7vw,82px) 0;background:linear-gradient(115deg,#f6f8fb 0%,#fff 72%);border-bottom:1px solid var(--contact-line)}
+:root{--contact-ink:#17242b;--contact-muted:#59696b;--contact-line:#dce4e2;--contact-blue:#176b67;--contact-soft:#f7f8f5}
+.contact-hero{padding:clamp(54px,7vw,82px) 0;background:linear-gradient(115deg,#f7f8f5 0%,#fff 72%);border-bottom:1px solid var(--contact-line)}
 .contact-hero h1{max-width:800px;font-size:clamp(42px,5.2vw,66px);line-height:1.045;letter-spacing:-.055em;margin:14px 0 18px}
 .contact-hero h1 em{font-style:normal;color:var(--contact-blue)}
 .contact-hero .lead{max-width:650px;color:#59696b;font-size:17px;line-height:1.7}
@@ -11,7 +11,7 @@
 .contact-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .contact-field{display:grid;gap:7px;min-width:0}
 .contact-field label{font-size:12px;font-weight:700;color:#59696b}
-.contact-field input,.contact-field select,.contact-field textarea{width:100%;min-height:46px;border:1px solid #cbd5e1;border-radius:7px;padding:11px 13px;background:#fff;color:var(--contact-ink);font:14px "DM Sans",sans-serif}
+.contact-field input,.contact-field select,.contact-field textarea{width:100%;min-height:46px;border:1px solid #cbd8d2;border-radius:7px;padding:11px 13px;background:#fff;color:var(--contact-ink);font:14px "DM Sans",sans-serif}
 .contact-field textarea{min-height:145px;resize:vertical;line-height:1.6}
 .contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{outline:3px solid rgba(23,105,224,.14);border-color:var(--contact-blue)}
 .contact-field small{font-size:11px;line-height:1.5;color:var(--contact-muted)}
@@ -39,7 +39,7 @@
 @media(max-width:480px){.contact-fields{grid-template-columns:1fr}.contact-form-card,.contact-aside{padding:19px}}
 
 /* Optional form-field label */
-.contact-field label .optional-label{font-weight:400;color:#718096}
+.contact-field label .optional-label{font-weight:400;color:#71817d}
 
 
 /* Make the consent instruction comfortable to read on desktop and mobile. */
