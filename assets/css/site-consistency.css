@@ -215,7 +215,7 @@ body:not(.home-page) main .guardrail-grid h3 {
   body:not(.home-page) header .navlinks.open>a {
     display:block;
     padding:13px 0!important;
-    border-bottom:1px solid #eeeaf2;
+    border-bottom:1px solid #eaf0ed;
     font-size:15px!important;
   }
   body:not(.home-page) header .navlinks.open>a.nav-cta {
@@ -289,12 +289,12 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
   margin:0 auto;
   padding-top:clamp(54px,7vw,88px);
   padding-bottom:clamp(54px,7vw,88px);
-  border-top:1px solid #eee8f1;
+  border-top:1px solid #eaf0ed;
 }
 .signature-feature-copy h2{
   max-width:610px;
   margin:0;
-  color:#210235;
+  color:#102f32;
   font-size:clamp(32px,4vw,49px);
   font-weight:600;
   line-height:1.08;
@@ -319,10 +319,10 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
   border-bottom:1px solid #cbb4dc;
   padding-bottom:7px;
 }
-.signature-feature-link:hover{color:#210235;border-color:#210235}
+.signature-feature-link:hover{color:#102f32;border-color:#102f32}
 .signature-feature-points{
   padding:25px 28px;
-  background:#f8f6fa;
+  background:#f7f8f5;
   border:1px solid #ebe4ef;
 }
 .signature-feature-points>div{
@@ -346,7 +346,7 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
 .signature-feature-points>div strong{
   display:block;
   margin-bottom:3px;
-  color:#210235;
+  color:#102f32;
   font-size:14px;
 }
 .signature-feature-note{
@@ -381,8 +381,8 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
   gap:5px 9px;
   margin:13px 0 4px;
   padding:11px 0;
-  border-top:1px solid #eee8f1;
-  border-bottom:1px solid #eee8f1;
+  border-top:1px solid #eaf0ed;
+  border-bottom:1px solid #eaf0ed;
 }
 .work-proof strong{color:#54228a;font-size:19px;letter-spacing:-.04em}
 .work-proof span{color:#766d7b;font-size:10px;line-height:1.4}
