@@ -3270,24 +3270,24 @@ footer nav a:hover,footer a:hover{color:#d8c4e2}
 
 /* Refined violet tokens for interior pages; homepage hero remains unchanged. */
 body:not(.home-page){
-  --blue:#6842A6;
-  --deep:#2B1740;
-  --ux-blue:#6842A6;
-  --ux-navy:#2B1740;
-  --ux-line:#E5DDEC;
-  --ux-paper:#FAF8FC;
+  --blue:#176B67;
+  --deep:#102F32;
+  --ux-blue:#176B67;
+  --ux-navy:#102F32;
+  --ux-line:#DCE4E2;
+  --ux-paper:#F7F8F5;
 }
 body:not(.home-page) .eyebrow,
 body:not(.home-page) .num,
 body:not(.home-page) .case-label,
 body:not(.home-page) .step span,
-body:not(.home-page) .step b{color:#6842A6}
+body:not(.home-page) .step b{color:#176B67}
 body:not(.home-page) .hero h1 em,
 body:not(.home-page) .metric strong,
 body:not(.home-page) .big-num,
-body:not(.home-page) .viz-big{color:#6842A6}
+body:not(.home-page) .viz-big{color:#176B67}
 body:not(.home-page) .fill,
-body:not(.home-page) .viz-fill{background:#6842A6}
+body:not(.home-page) .viz-fill{background:#176B67}
 body:not(.home-page) a:hover{color:#56308F}
 
 
