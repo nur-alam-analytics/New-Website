@@ -10,14 +10,14 @@ body:not(.home-page) header .nav{min-height:78px;display:flex;align-items:center
 body:not(.home-page) header .brand{color:var(--na-ink-strong);font-size:18px;font-weight:800;letter-spacing:-.06em;text-decoration:none;white-space:nowrap}
 body:not(.home-page) header .brand span{color:var(--na-violet)}
 body:not(.home-page) header .navlinks{display:flex;align-items:center;gap:clamp(13px,1.9vw,25px)}
-body:not(.home-page) header .navlinks a{color:#514b5b;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+body:not(.home-page) header .navlinks a{color:#59696b;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
 body:not(.home-page) header .navlinks a:hover{color:var(--na-violet)}
 body:not(.home-page) header .navlinks .nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid var(--na-deep);border-radius:7px;background:var(--na-deep);color:#fff}
 body:not(.home-page) header .navlinks .nav-cta:hover{background:var(--na-violet);border-color:var(--na-violet);color:#fff}
 body:not(.home-page) header .menu{display:none;border:0;background:transparent;color:var(--na-ink);font-size:26px;cursor:pointer}
 body:not(.home-page) main{color:var(--na-ink)}
 body:not(.home-page) main p,body:not(.home-page) main li,body:not(.home-page) main dd,body:not(.home-page) main blockquote{color:var(--na-muted);font-size:16px;line-height:1.75}
-body:not(.home-page) main .lead{max-width:760px;color:#514b5b;font-size:18px;line-height:1.75}
+body:not(.home-page) main .lead{max-width:760px;color:#59696b;font-size:18px;line-height:1.75}
 body:not(.home-page) main h1{color:var(--na-ink-strong);font-size:clamp(44px,5.4vw,68px);font-weight:700;line-height:1.055;letter-spacing:-.06em;text-wrap:balance}
 body:not(.home-page) main h2{color:var(--na-ink-strong);font-size:clamp(32px,3.8vw,48px);font-weight:700;line-height:1.1;letter-spacing:-.05em;text-wrap:balance}
 body:not(.home-page) main h3{color:var(--na-ink);font-size:clamp(22px,2.4vw,29px);font-weight:650;line-height:1.22;letter-spacing:-.035em}
@@ -35,15 +35,15 @@ body:not(.home-page) main .card,body:not(.home-page) main .case-card,body:not(.h
 body:not(.home-page) main .card,body:not(.home-page) main .case-card,body:not(.home-page) main .tool,body:not(.home-page) main .proof-card,body:not(.home-page) main .evidence-card{background:var(--na-surface)}
 body:not(.home-page) main .metric strong,body:not(.home-page) main .big-num,body:not(.home-page) main .viz-big,body:not(.home-page) main .case-metric strong{color:var(--na-deep)}
 body:not(.home-page) main .fill,body:not(.home-page) main .viz-fill{background:var(--na-violet)}
-body:not(.home-page) main input,body:not(.home-page) main select,body:not(.home-page) main textarea{font:inherit;border-color:#d8d1e0;border-radius:6px}
+body:not(.home-page) main input,body:not(.home-page) main select,body:not(.home-page) main textarea{font:inherit;border-color:#dce4e2;border-radius:6px}
 body:not(.home-page) main input:focus,body:not(.home-page) main select:focus,body:not(.home-page) main textarea:focus{border-color:var(--na-violet);outline:3px solid rgba(27,129,120,.12)}
-body:not(.home-page) footer{background:#102f32;color:#e8e0ed;border-top:3px solid #1b8178}
+body:not(.home-page) footer{background:#102f32;color:#e5efea;border-top:3px solid #1b8178}
 body:not(.home-page) footer .wrap,body:not(.home-page) footer .site-footer{padding-top:42px;padding-bottom:34px}
 body:not(.home-page) footer .brand,body:not(.home-page) footer strong{color:#fff}
-body:not(.home-page) footer nav a,body:not(.home-page) footer .foot-links a,body:not(.home-page) footer a{color:#d6cadd;text-decoration:none}
+body:not(.home-page) footer nav a,body:not(.home-page) footer .foot-links a,body:not(.home-page) footer a{color:#c8ddd5;text-decoration:none}
 body:not(.home-page) footer nav a:hover,body:not(.home-page) footer .foot-links a:hover,body:not(.home-page) footer a:hover{color:#fff;text-decoration:underline}
-body:not(.home-page) footer .foot-heading{color:#d7c5e7;font:11px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
-body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:not(.home-page) footer .foot-bottom{color:#c5b8ce;font-size:12px;line-height:1.65}
+body:not(.home-page) footer .foot-heading{color:#a9cec3;font:11px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:not(.home-page) footer .foot-bottom{color:#b7cfc6;font-size:12px;line-height:1.65}
 @media(max-width:900px){
  body:not(.home-page) header .navlinks{gap:12px}
  body:not(.home-page) header .navlinks a{font-size:13px}
