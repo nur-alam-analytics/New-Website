@@ -261,3 +261,38 @@ main .service-card li{font-size:13px!important;line-height:1.6!important}
 main .section-link-row,main .work-footer{font-size:13px!important}
 main .study .metric span{font-size:11px!important;line-height:1.5!important}
 main .study .actions a{font-size:13px!important}
+
+
+/* Homepage final type scale: keep supporting copy comfortably readable. */
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .signature-feature-copy > p:not(.eyebrow),
+body.home-page main .signature-feature-points p,
+body.home-page main .approach-steps p,
+body.home-page main .about-copy,
+body.home-page main .section-copy {
+  font-size:16px!important;
+  line-height:1.72!important;
+}
+body.home-page main .service-card li {
+  font-size:15px!important;
+  line-height:1.65!important;
+}
+body.home-page main .work-caveat,
+body.home-page main .signature-feature-note {
+  font-size:13px!important;
+  line-height:1.6!important;
+}
+@media(max-width:760px){
+  body.home-page main .service-card p,
+  body.home-page main .work-card-copy p,
+  body.home-page main .signature-feature-copy > p:not(.eyebrow),
+  body.home-page main .signature-feature-points p,
+  body.home-page main .approach-steps p,
+  body.home-page main .about-copy,
+  body.home-page main .section-copy {
+    font-size:16px!important;
+    line-height:1.7!important;
+  }
+  body.home-page main .service-card li {font-size:15px!important;}
+}
