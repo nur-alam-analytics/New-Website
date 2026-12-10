@@ -159,16 +159,16 @@ body:not(.home-page) main .sample-preview-inner {
 }
 body:not(.home-page) main .engagement {
   padding:28px!important;
-  border-color:#dce2ea!important;
+  border-color:#dce4e2!important;
   box-shadow:0 10px 28px rgba(16,29,54,.055)!important;
 }
 body:not(.home-page) main .engagement:nth-child(2) {
-  border-color:#9bbcf0!important;
-  box-shadow:0 16px 38px rgba(23,105,224,.10)!important;
+  border-color:#91c8bd!important;
+  box-shadow:0 16px 38px rgba(23,107,103,.10)!important;
 }
 body:not(.home-page) main .engagement-detail {
   padding:16px!important;
-  background:#f5f7fa!important;
+  background:#f7f8f5!important;
   border-radius:9px!important;
 }
 body:not(.home-page) main .engagement-detail b,
@@ -304,7 +304,7 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
 .signature-feature-copy>p:not(.eyebrow){
   max-width:560px;
   margin:20px 0 25px;
-  color:#655a6b;
+  color:#59696b;
   font-size:16px;
   line-height:1.75;
 }
@@ -312,34 +312,34 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
   display:inline-flex;
   align-items:center;
   gap:12px;
-  color:#54228a;
+  color:#176b67;
   font-size:14px;
   font-weight:700;
   text-decoration:none;
-  border-bottom:1px solid #cbb4dc;
+  border-bottom:1px solid #91c8bd;
   padding-bottom:7px;
 }
 .signature-feature-link:hover{color:#102f32;border-color:#102f32}
 .signature-feature-points{
   padding:25px 28px;
   background:#f7f8f5;
-  border:1px solid #ebe4ef;
+  border:1px solid #eaf0ed;
 }
 .signature-feature-points>div{
   display:grid;
   grid-template-columns:34px 1fr;
   gap:13px;
   padding:14px 0;
-  border-bottom:1px solid #e9e1ed;
+  border-bottom:1px solid #dce4e2;
 }
 .signature-feature-points>div:first-child{padding-top:0}
 .signature-feature-points>div>span{
-  color:#8752b2;
+  color:#1b8178;
   font:500 11px/1.7 "DM Mono",monospace;
 }
 .signature-feature-points>div p{
   margin:0;
-  color:#655a6b;
+  color:#59696b;
   font-size:14px;
   line-height:1.65;
 }
@@ -351,7 +351,7 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
 }
 .signature-feature-note{
   margin:17px 0 0;
-  color:#776d7c;
+  color:#71817d;
   font-size:11px;
   line-height:1.6;
 }
@@ -384,12 +384,12 @@ body.home-page footer .footer-brand .brand-name b{color:#b7cec4}
   border-top:1px solid #eaf0ed;
   border-bottom:1px solid #eaf0ed;
 }
-.work-proof strong{color:#54228a;font-size:19px;letter-spacing:-.04em}
-.work-proof span{color:#766d7b;font-size:10px;line-height:1.4}
+.work-proof strong{color:#176b67;font-size:19px;letter-spacing:-.04em}
+.work-proof span{color:#71817d;font-size:10px;line-height:1.4}
 .work-caveat{
   display:block;
   margin-top:10px;
-  color:#776d7c;
+  color:#71817d;
   font-size:10px;
   line-height:1.55;
 }
