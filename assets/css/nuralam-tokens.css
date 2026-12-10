@@ -4,14 +4,14 @@
  --na-ink-strong:#102f32;
  --na-muted:#59696b;
  --na-muted-soft:#71817d;
- --na-soft:#71817d;
+ --na-soft:#eaf0ed;
  --na-paper:#f7f8f5;
  --na-surface:#ffffff;
- --na-surface-violet:#eaf0ed;
- --na-lavender:#eaf0ed;
+ --na-surface-violet:var(--na-soft);
+ --na-lavender:var(--na-soft);
  --na-line:#dce4e2;
  --na-line-strong:#cbd8d2;
- --na-violet:#176b67;
+ --na-violet:#176b67; /* legacy alias: primary teal */
  --na-violet-dark:#174d49;
  --na-violet-deep:#102f32;
  --na-deep:#102f32;
