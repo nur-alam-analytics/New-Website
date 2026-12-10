@@ -1,27 +1,27 @@
 /* Nuralam Analytics — single source of truth for the visual system. */
 :root{
- --na-ink:#211b2b;
- --na-ink-strong:#17121f;
- --na-muted:#625d6b;
- --na-muted-soft:#777181;
- --na-soft:#777181;
- --na-paper:#fff;
- --na-surface:#f8f7fb;
- --na-surface-violet:#f4f0fb;
- --na-lavender:#f4f0fb;
- --na-line:#e7e2ed;
- --na-line-strong:#d8d0e3;
- --na-violet:#6246b5;
- --na-violet-dark:#32164f;
- --na-violet-deep:#210235;
- --na-deep:#210235;
- --na-electric:#c231ff;
- --na-sapphire:#1f22b2;
- --na-sky:#5aafff;
- --na-radius:14px;
+ --na-ink:#17242b;
+ --na-ink-strong:#102f32;
+ --na-muted:#59696b;
+ --na-muted-soft:#71817d;
+ --na-soft:#71817d;
+ --na-paper:#f7f8f5;
+ --na-surface:#ffffff;
+ --na-surface-violet:#eaf0ed;
+ --na-lavender:#eaf0ed;
+ --na-line:#dce4e2;
+ --na-line-strong:#cbd8d2;
+ --na-violet:#176b67;
+ --na-violet-dark:#174d49;
+ --na-violet-deep:#102f32;
+ --na-deep:#102f32;
+ --na-electric:#1b8178;
+ --na-sapphire:#176b67;
+ --na-sky:#8abbb0;
+ --na-radius:10px;
  --na-content:1160px;
  --na-body:17px;
  --na-small:14px;
  --na-label:12px;
- --na-shadow:0 12px 34px rgba(37,21,61,.06);
+ --na-shadow:0 14px 36px rgba(16,47,50,.07);
 }
