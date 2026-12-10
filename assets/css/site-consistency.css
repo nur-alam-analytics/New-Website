@@ -225,3 +225,21 @@ main .about-copy p,main .finder-result p,main .tool-description{
   line-height:1.7!important;
 }
 
+/* Readability refinement: slightly strengthen supporting text without enlarging the overall hierarchy. */
+main small,main figcaption,main .caption,main .fine-print,main .note,main .form-note,main .field-hint,main .tool-meta,main .hero-note,main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
+  font-size:13.5px!important;
+  line-height:1.65!important;
+}
+main .study-meta,main .study-kicker,main .study-method>span,
+main .study-result-label,main .portfolio-label,main .portfolio-card-top,
+main .decision-proof-top,main .diagnostic-console-top,
+main .diagnostic-question>span,main .diagnostic-evidence-label,
+main .diagnostic-output>span{
+  font-size:11.5px!important;
+  line-height:1.6!important;
+}
+@media(max-width:760px){
+  main small,main figcaption,main .caption,main .fine-print,main .note,main .form-note,main .field-hint,main .tool-meta,main .hero-note,main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
+    font-size:13.5px!important;
+  }
+}
