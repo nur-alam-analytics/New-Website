@@ -45,3 +45,10 @@
 /* Make the consent instruction comfortable to read on desktop and mobile. */
 .contact-consent{font-size:14px!important;line-height:1.6!important}
 @media(max-width:480px){.contact-consent{font-size:14px!important}}
+
+/* Keep the two primary contact routes visible before the form, including on mobile. */
+.contact-hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.contact-hero-actions .contact-btn{min-height:46px;padding:0 18px;font-size:13px}
+.contact-hero-actions .contact-btn.secondary{background:#fff;border:1px solid var(--contact-line);color:var(--contact-ink)}
+.contact-aside .contact-btn+.contact-btn{margin-top:10px}
+@media(max-width:480px){.contact-hero-actions{display:grid;grid-template-columns:1fr}.contact-hero-actions .contact-btn{width:100%}}
