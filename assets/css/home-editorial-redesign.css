@@ -201,3 +201,30 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
     line-height:1.5;
   }
 }
+
+/* Keyboard accessibility: make focused controls easy to identify without changing pointer styling. */
+:where(a,button,[tabindex]):focus-visible{
+  outline:3px solid #176b67;
+  outline-offset:4px;
+  border-radius:3px;
+}
+.site-header :where(a,button):focus-visible{
+  outline-color:#0b7168;
+  outline-offset:3px;
+}
+.primary-nav a:focus-visible{
+  background:#eaf3ef;
+  color:#102f32;
+}
+.primary-nav a.nav-cta:focus-visible{
+  background:#174d49;
+  color:#fff;
+}
+.hero-actions .button-primary:focus-visible,
+.button-light:focus-visible{
+  outline-color:#8abbb0;
+  outline-offset:4px;
+}
+@media(prefers-reduced-motion:reduce){
+  :where(a,button,[tabindex]){scroll-behavior:auto}
+}
