@@ -20,7 +20,7 @@ body.work-with-me-page .site-header .primary-nav a:hover,body.work-with-me-page 
 body.work-with-me-page .site-header .primary-nav .nav-cta{display:inline-flex;gap:14px;align-items:center;justify-content:center;min-height:46px;padding:13px 17px!important;background:#102f32!important;border:1px solid #102f32!important;border-radius:3px;color:#fff!important;font-size:13px!important;font-weight:600!important}
 body.work-with-me-page .site-header .primary-nav .nav-cta:hover{background:#174d49!important;border-color:#174d49!important;color:#fff!important}
 body.work-with-me-page .site-header .menu-toggle{display:none}
-body.work-with-me-page footerbody.work-with-me-page .site-footer{margin:0!important;padding:0!important;border:0!important;background:#0c2427!important;color:#fff!important}
+body.work-with-me-page footer.site-footer{margin:0!important;padding:0!important;border:0!important;background:#0c2427!important;color:#fff!important}
 body.work-with-me-page .site-footer .footer-main{width:min(1160px,calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1.2fr;align-items:center;gap:30px;padding:39px 0 37px}
 body.work-with-me-page .site-footer .footer-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
 body.work-with-me-page .site-footer .footer-brand .brand-mark{width:35px;height:35px;border-radius:10px;background:#fff!important;color:#102f32!important}
