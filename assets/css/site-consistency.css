@@ -206,4 +206,22 @@ body.home-page .home-portfolio .portfolio-card>a span:hover{
   border-color:var(--site-primary)!important;
   color:#fff!important;
 }
+/* Shared metadata and compact supporting-copy scale. */
+main .study-meta,main .study-kicker,main .study-method>span,
+main .study-result-label,main .portfolio-label,main .portfolio-card-top,
+main .decision-proof-top,main .diagnostic-console-top,
+main .diagnostic-question>span,main .diagnostic-evidence-label,
+main .diagnostic-output>span{
+  font-family:var(--site-mono)!important;
+  font-size:11px!important;
+  line-height:1.55!important;
+}
+main .offer p,main .problem p,main .step p,main .path-grid p,
+main .case-card>p,main .study-description,main .study-method p,
+main .portfolio-summary,main .portfolio-heading>div:last-child p,
+main .section-head p,main .cta-inner p,main .proof-copy>p,
+main .about-copy p,main .finder-result p,main .tool-description{
+  font-size:15.5px!important;
+  line-height:1.7!important;
+}
 
