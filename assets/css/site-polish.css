@@ -622,19 +622,19 @@ main .button:hover,main .btn:hover,main a.button:hover{
 /* CommerceIQ-inspired color and motion language, adapted for Nur A Alam.
    Original palette application: no copied logos, assets, or proprietary animation. */
 :root{
-  --ux-cosmos:#210235;
-  --ux-purple:#c231ff;
-  --ux-sapphire:#1f22b2;
-  --ux-sky:#5aaffe;
-  --ux-blue:#315fe8;
-  --ux-navy:#210235;
-  --ux-ink:#171126;
-  --ux-line:#e8e3ed;
-  --ux-paper:#faf8fc;
-  --ux-shadow:0 18px 46px rgba(33,2,53,.10);
+  --ux-cosmos:#102f32;
+  --ux-purple:#1b8178;
+  --ux-sapphire:#174d49;
+  --ux-sky:#8abbb0;
+  --ux-blue:#176b67;
+  --ux-navy:#102f32;
+  --ux-ink:#17242b;
+  --ux-line:#dce4e2;
+  --ux-paper:#f7f8f5;
+  --ux-shadow:0 18px 46px rgba(16,47,50,.10);
 }
-::selection{background:rgba(194,49,255,.2);color:#210235}
-header{border-bottom-color:rgba(33,2,53,.10)}
+::selection{background:rgba(27,129,120,.2);color:#102f32}
+header{border-bottom-color:rgba(16,47,50,.10)}
 header .brand span,header nav a:hover,header nav a[aria-current=page]{color:var(--ux-sapphire)!important}
 header nav a[aria-current=page]:after{background:linear-gradient(90deg,var(--ux-sapphire),var(--ux-purple))}
 header button.menu{border-color:#e4dbea;color:var(--ux-cosmos)}
@@ -671,15 +671,15 @@ main .focus:hover,main .deliverable:hover{
  box-shadow:0 20px 42px rgba(33,2,53,.11)!important;
 }
 main .soft,main .section.soft{
- background:linear-gradient(135deg,#faf7fc 0%,#f3f6ff 58%,#f5faff 100%)!important;
+ background:linear-gradient(135deg,#faf7fc 0%,#eaf0ed 58%,#f7f8f5 100%)!important;
 }
 footer{
- background:linear-gradient(118deg,#210235 0%,#25104a 58%,#1f22b2 130%)!important;
+ background:linear-gradient(118deg,#102f32 0%,#174d49 58%,#174d49 130%)!important;
  border-top:3px solid transparent!important;
- border-image:linear-gradient(90deg,#c231ff,#5aaffe) 1!important;
+ border-image:linear-gradient(90deg,#1b8178,#8abbb0) 1!important;
 }
-footer .foot-brand span{color:#cfa0ff!important}
-footer a:hover{color:#fff!important;text-decoration-color:#c231ff}
+footer .foot-brand span{color:#8abbb0!important}
+footer a:hover{color:#fff!important;text-decoration-color:#1b8178}
 main .live-dot,main .legend-dot{background:var(--ux-purple)}
 main .metric strong,main .metric-row strong,main .case-metric strong,
 main .proof-metric strong,main .decision-proof-number,main .viz-big{
@@ -733,8 +733,8 @@ main .button:focus-visible,main a.button:focus-visible{
 .model-name small{display:inline-block;margin-left:7px;color:#a29aab;font:9px var(--data-font)}
 .model-row strong{font:700 13px var(--brand-font);font-variant-numeric:tabular-nums;text-align:right}
 .model-bar{height:32px;background:#e9eaf7;border-radius:6px;overflow:hidden}
-.model-bar i{display:block;width:var(--bar);height:100%;border-radius:6px;background:linear-gradient(100deg,#4146c8 0%,#6258e8 58%,#9a72f2 100%);transform-origin:left;transition:filter .2s ease,opacity .2s ease}
-.model-row:not(.is-selected) .model-bar i{opacity:.78;background:linear-gradient(100deg,#4146c8 0%,#6258e8 58%,#9a72f2 100%)}
+.model-bar i{display:block;width:var(--bar);height:100%;border-radius:6px;background:linear-gradient(100deg,#176b67 0%,#1b8178 58%,#8abbb0 100%);transform-origin:left;transition:filter .2s ease,opacity .2s ease}
+.model-row:not(.is-selected) .model-bar i{opacity:.78;background:linear-gradient(100deg,#176b67 0%,#1b8178 58%,#8abbb0 100%)}
 @media(max-width:760px){.model-bar{height:32px}}
 .model-row.is-selected .model-name,.model-row.is-selected strong{color:var(--ux-sapphire)}
 .model-row:focus-visible{outline:3px solid rgba(194,49,255,.4);outline-offset:3px}
@@ -938,11 +938,11 @@ main .button:focus-visible,main a.button:focus-visible{
   position:relative;overflow:hidden;align-self:stretch;padding:27px 25px 20px;
   border:1px solid rgba(194,49,255,.25);border-radius:18px;
   color:#f7f3ff;background:
-    radial-gradient(ellipse at 92% 0%,rgba(90,175,254,.22),transparent 42%),
-    linear-gradient(145deg,#210235 0%,#17102f 58%,#1f22b2 130%);
-  box-shadow:0 22px 55px rgba(33,2,53,.18);
+    radial-gradient(ellipse at 92% 0%,rgba(138,187,176,.22),transparent 42%),
+    linear-gradient(145deg,#102f32 0%,#17102f 58%,#174d49 130%);
+  box-shadow:0 22px 55px rgba(16,47,50,.12);
 }
-.portfolio-brief:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,#c231ff,#5aaffe)}
+.portfolio-brief:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,#1b8178,#8abbb0)}
 .portfolio-brief-top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#c9b8e3;font:10px "DM Mono",monospace;letter-spacing:.12em}
 .portfolio-live{display:inline-flex;align-items:center;gap:7px;color:#b8d9ff;font-size:9px;white-space:nowrap}
 .portfolio-live i{width:6px;height:6px;border-radius:50%;background:#70d9c0;box-shadow:0 0 0 4px rgba(112,217,192,.12)}
@@ -1023,8 +1023,8 @@ main .button:focus-visible,main a.button:focus-visible{
 /* Commerce performance chart system — consistent with the sales-plan benchmark.
    Original implementation for this portfolio; no copied brand assets. */
 :root{
- --chart-primary:#6258e8;
- --chart-primary-deep:#4146c8;
+ --chart-primary:#1b8178;
+ --chart-primary-deep:#176b67;
  --chart-secondary:#a7a9ed;
  --chart-track:#e9eaf7;
  --chart-ink:#252b49;
@@ -1041,7 +1041,7 @@ main .button:focus-visible,main a.button:focus-visible{
 .track .fill,
 .bar-track i,
 .progress-fill{
- background:linear-gradient(90deg,var(--chart-primary-deep) 0%,#6258e8 58%,#9a72f2 100%)!important;
+ background:linear-gradient(90deg,var(--chart-primary-deep) 0%,#1b8178 58%,#8abbb0 100%)!important;
  border-radius:999px!important;
  box-shadow:0 1px 7px rgba(98,88,232,.16);
 }
@@ -1065,7 +1065,7 @@ main .button:focus-visible,main a.button:focus-visible{
 .visual-foot strong{color:var(--chart-primary-deep)!important}
 .visual-bars{gap:8px}
 .visual-bars i{
- background:linear-gradient(180deg,#9b82ef 0%,#6258e8 100%)!important;
+ background:linear-gradient(180deg,#9b82ef 0%,#1b8178 100%)!important;
  border-radius:5px 5px 2px 2px!important;
  box-shadow:0 3px 9px rgba(98,88,232,.12);
 }
@@ -1095,7 +1095,7 @@ main .button:focus-visible,main a.button:focus-visible{
 
 /* Homepage KPI comparison bars use the same benchmark palette and timing. */
 .viz-track{height:9px!important;background:var(--chart-track)!important;border-radius:999px!important;border:1px solid rgba(98,88,232,.07);overflow:hidden}
-.viz-fill{height:100%;background:linear-gradient(90deg,var(--chart-primary-deep),#6258e8 58%,#9a72f2)!important;border-radius:999px!important;box-shadow:0 1px 7px rgba(98,88,232,.16)}
+.viz-fill{height:100%;background:linear-gradient(90deg,var(--chart-primary-deep),#1b8178 58%,#8abbb0)!important;border-radius:999px!important;box-shadow:0 1px 7px rgba(98,88,232,.16)}
 .viz-fill.muted{background:linear-gradient(90deg,#8992c9,#b8bce5)!important;box-shadow:none}
 
 
@@ -1114,7 +1114,7 @@ main .button:focus-visible,main a.button:focus-visible{
  display:block;
  height:100%;
  border-radius:6px!important;
- background:linear-gradient(90deg,#4146c8 0%,#6258e8 58%,#9a72f2 100%)!important;
+ background:linear-gradient(90deg,#176b67 0%,#1b8178 58%,#8abbb0 100%)!important;
  box-shadow:0 2px 8px rgba(98,88,232,.2);
 }
 .bar-list .track .fill.green{
@@ -1588,7 +1588,7 @@ main .viz-meta,main .viz-foot{
 
 
 /* HOMEPAGE SIGNATURE PASS — stronger editorial hierarchy, quieter surfaces, clearer proof. */
-body.home-page{--home-ink:#111d36;--home-blue:#315fe8;--home-violet:#7257df}
+body.home-page{--home-ink:#111d36;--home-blue:#176b67;--home-violet:#7257df}
 body.home-page .home-hero{
  min-height:0;padding-top:clamp(72px,8vw,108px);padding-bottom:clamp(58px,7vw,86px);
  grid-template-columns:minmax(0,1.08fr) minmax(390px,.92fr);
@@ -2791,10 +2791,10 @@ body.home-page .home-portfolio .portfolio-card:hover{
 /* Commerce-inspired brand palette: Deep Cosmos, Electric Purple,
    Vivid Sapphire and Sky Pulse — adapted to this site's own identity. */
 :root{
- --brand-cosmos:#210235;
- --brand-electric:#c231ff;
- --brand-sapphire:#1f22b2;
- --brand-sky:#5aaffe;
+ --brand-cosmos:#102f32;
+ --brand-electric:#1b8178;
+ --brand-sapphire:#174d49;
+ --brand-sky:#8abbb0;
 }
 body.home-page .home-portfolio{
  isolation:isolate;
@@ -2804,7 +2804,7 @@ body.home-page .home-portfolio:after{
   radial-gradient(ellipse at 13% 12%,rgba(194,49,255,.34),transparent 31%),
   radial-gradient(ellipse at 88% 82%,rgba(90,175,254,.17),transparent 32%),
   radial-gradient(ellipse at 62% 35%,rgba(31,34,178,.62),transparent 52%),
-  linear-gradient(112deg,#210235 0%,#321052 34%,#1f22b2 100%);
+  linear-gradient(112deg,#102f32 0%,#321052 34%,#174d49 100%);
 }
 body.home-page .home-portfolio .portfolio-heading .eyebrow,
 body.home-page .home-portfolio .portfolio-label{color:#e9d8ff}
@@ -2821,7 +2821,7 @@ body.home-page .home-portfolio .portfolio-card{
  box-shadow:0 16px 42px rgba(10,2,28,.3),inset 0 1px 0 rgba(255,255,255,.95);
 }
 body.home-page .home-portfolio .portfolio-card:before{
- background:linear-gradient(90deg,#c231ff 0%,#8c4bff 48%,#5aaffe 100%);
+ background:linear-gradient(90deg,#1b8178 0%,#8c4bff 48%,#8abbb0 100%);
 }
 body.home-page .home-portfolio .portfolio-card:after{
  background:radial-gradient(circle,rgba(194,49,255,.24),rgba(90,175,254,0) 70%);
@@ -2839,36 +2839,36 @@ body.home-page .home-portfolio .portfolio-visual{
 }
 body.home-page .home-portfolio .portfolio-visual{
  background:
-  radial-gradient(ellipse at 100% 0%,rgba(194,49,255,.2),transparent 48%),
+  radial-gradient(ellipse at 100% 0%,rgba(27,129,120,.2),transparent 48%),
   linear-gradient(145deg,#fbf7ff 0%,#eee3ff 100%);
 }
 body.home-page .home-portfolio .portfolio-visual-head{color:#4e3765}
 body.home-page .home-portfolio .portfolio-bars i{background:#ded1ec}
 body.home-page .home-portfolio .portfolio-bars i b{
- background:linear-gradient(90deg,#1f22b2 0%,#8a39df 55%,#c231ff 100%);
+ background:linear-gradient(90deg,#174d49 0%,#8a39df 55%,#1b8178 100%);
 }
 body.home-page .home-portfolio .portfolio-bars i b.neutral{background:#bcb0cb}
 body.home-page .home-portfolio .portfolio-result strong{color:#7625b7}
 body.home-page .home-portfolio .portfolio-caveat{
- border-left-color:#c231ff;background:#f0e5fc;color:#4d3a5c;
+ border-left-color:#1b8178;background:#f0e5fc;color:#4d3a5c;
 }
 body.home-page .home-portfolio .portfolio-card>a{color:#5c238e}
 body.home-page .home-portfolio .portfolio-card>a span{
  border-color:#d7b9f2;background:#f8f1ff;color:#54217c;
 }
 body.home-page .home-portfolio .portfolio-card>a:hover span{
- border-color:#c231ff;background:#c231ff;color:#210235;
+ border-color:#1b8178;background:#1b8178;color:#102f32;
 }
 body.home-page .home-portfolio .portfolio-footer{
  border-color:rgba(226,205,255,.28);color:#e9def5;
 }
 body.home-page .home-portfolio .portfolio-footer a{color:#fff}
-body.home-page .home-portfolio .portfolio-footer a:hover{color:#5aaffe}
+body.home-page .home-portfolio .portfolio-footer a:hover{color:#8abbb0}
 @media(max-width:760px){
  body.home-page .home-portfolio:after{
   background:
    radial-gradient(ellipse at 12% 8%,rgba(194,49,255,.32),transparent 34%),
-   linear-gradient(145deg,#210235 0%,#321052 45%,#1f22b2 100%);
+   linear-gradient(145deg,#102f32 0%,#321052 45%,#174d49 100%);
  }
 }
 
@@ -2878,15 +2878,15 @@ body.home-page .home-portfolio .portfolio-footer a:hover{color:#5aaffe}
    Violet is reserved for navigation, actions, data accents and focus states;
    reading surfaces stay light and calm. */
 :root{
- --brand-cosmos:#210235;
- --brand-electric:#c231ff;
- --brand-sapphire:#1f22b2;
- --brand-sky:#5aaffe;
+ --brand-cosmos:#102f32;
+ --brand-electric:#1b8178;
+ --brand-sapphire:#174d49;
+ --brand-sky:#8abbb0;
  --brand-violet-ink:#472064;
  --brand-violet-line:#e4d7f1;
  --brand-violet-wash:#f7f2fc;
 }
-::selection{background:#ead5ff;color:#210235}
+::selection{background:#ead5ff;color:#102f32}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
  outline:3px solid rgba(194,49,255,.48);outline-offset:3px;
 }
@@ -2904,11 +2904,11 @@ header .navlinks a:not(.nav-cta){
 }
 header .navlinks a:not(.nav-cta):hover,
 header .navlinks a:not(.nav-cta):focus-visible{
- color:#7024a4;text-decoration-color:#c231ff;
+ color:#7024a4;text-decoration-color:#1b8178;
 }
 header .navlinks .nav-cta{
  color:#fff!important;
- background:linear-gradient(112deg,#210235 0%,#43206f 48%,#1f22b2 100%);
+ background:linear-gradient(112deg,#102f32 0%,#43206f 48%,#174d49 100%);
  border:1px solid rgba(194,49,255,.42);
  box-shadow:0 7px 18px rgba(55,18,91,.16);
  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
@@ -2927,7 +2927,7 @@ main .button,main .btn,main a.button,main .contact-btn{
 }
 main .button:not(.secondary),main .btn:not(.secondary),main a.button:not(.secondary),main .contact-btn:not(.secondary){
  color:#fff;
- background:linear-gradient(112deg,#210235 0%,#492078 52%,#1f22b2 100%);
+ background:linear-gradient(112deg,#102f32 0%,#492078 52%,#174d49 100%);
  box-shadow:0 8px 22px rgba(57,19,91,.16);
 }
 main .button:not(.secondary):hover,main .btn:not(.secondary):hover,main a.button:not(.secondary):hover,main .contact-btn:not(.secondary):hover{
@@ -2945,7 +2945,7 @@ main a:not(.button):not(.btn):not(.quiet-link):not(.nav-cta){
  text-decoration-color:rgba(126,67,164,.28);
 }
 main a:not(.button):not(.btn):not(.quiet-link):not(.nav-cta):hover{
- color:#7024a4;text-decoration-color:#c231ff;
+ color:#7024a4;text-decoration-color:#1b8178;
 }
 main .eyebrow:before{background:#a65bd0}
 main .metric strong,main .stat strong{color:#692da0}
@@ -2957,11 +2957,11 @@ main .card:hover,main .study:hover,main .engagement:hover,main .focus:hover,main
  box-shadow:0 18px 38px rgba(49,19,76,.1);
 }
 footer{
- background:linear-gradient(112deg,#210235 0%,#2e124d 48%,#1f22b2 100%);
- border-top:3px solid #c231ff;
+ background:linear-gradient(112deg,#102f32 0%,#2e124d 48%,#174d49 100%);
+ border-top:3px solid #1b8178;
 }
-footer .foot-brand span{color:#cfa0ff!important}
-footer nav a:hover,footer a:hover{color:#cfa0ff}
+footer .foot-brand span{color:#8abbb0!important}
+footer nav a:hover,footer a:hover{color:#8abbb0}
 @media(prefers-reduced-motion:reduce){
  header .navlinks .nav-cta,main .button,main .btn,main a.button,main .contact-btn{transition:none!important}
 }
@@ -2983,14 +2983,14 @@ body.home-page .home-hero .eyebrow{
 }
 body.home-page .home-hero .eyebrow:before{
  width:28px;height:2px;border-radius:2px;
- background:linear-gradient(90deg,#c231ff,#5aaffe);
+ background:linear-gradient(90deg,#1b8178,#8abbb0);
 }
 body.home-page .home-hero h1{
- color:#210235;
+ color:#102f32;
 }
 body.home-page .home-hero h1 em{
  color:#7024a4;
- background:linear-gradient(100deg,#8b27c4 0%,#c231ff 43%,#4546c9 100%);
+ background:linear-gradient(100deg,#8b27c4 0%,#1b8178 43%,#4546c9 100%);
  -webkit-background-clip:text;background-clip:text;
  -webkit-text-fill-color:transparent;
 }
@@ -2999,7 +2999,7 @@ body.home-page .home-hero .hero-copy>p:not(.eyebrow){
 }
 body.home-page .home-hero .button{
  color:#fff;
- background:linear-gradient(112deg,#210235 0%,#542078 50%,#1f22b2 100%);
+ background:linear-gradient(112deg,#102f32 0%,#542078 50%,#174d49 100%);
  border:1px solid rgba(194,49,255,.3);
  box-shadow:0 11px 27px rgba(48,12,76,.19);
 }
@@ -3010,7 +3010,7 @@ body.home-page .home-hero .button:hover{
 }
 body.home-page .home-hero .quiet-link{color:#542477}
 body.home-page .home-hero .quiet-link:after{
- background:linear-gradient(90deg,#c231ff,#5aaffe);
+ background:linear-gradient(90deg,#1b8178,#8abbb0);
 }
 body.home-page .home-hero .microproof{
  border-top-color:#e8dff0;
@@ -3153,11 +3153,11 @@ body.home-page .final-cta{
 body.home-page .final-cta .eyebrow{
  color:#75419c!important;
 }
-body.home-page .cta-inner h2{color:#210235}
+body.home-page .cta-inner h2{color:#102f32}
 body.home-page .cta-inner p{color:#5b5265}
 body.home-page .cta-inner .button{
  color:#fff;
- background:linear-gradient(112deg,#210235 0%,#542078 52%,#1f22b2 100%);
+ background:linear-gradient(112deg,#102f32 0%,#542078 52%,#174d49 100%);
  border:1px solid rgba(194,49,255,.28);
  box-shadow:0 10px 24px rgba(48,12,76,.16);
 }
@@ -3165,8 +3165,8 @@ body.home-page .cta-inner .button:hover{
  background:linear-gradient(112deg,#32104f 0%,#7024a4 52%,#3438c9 100%);
 }
 body.home-page footer{
- background:linear-gradient(112deg,#210235 0%,#321052 48%,#1f22b2 100%);
- border-top:3px solid #c231ff;
+ background:linear-gradient(112deg,#102f32 0%,#321052 48%,#174d49 100%);
+ border-top:3px solid #1b8178;
 }
 @media(max-width:700px){
  body.home-page #services .offer p,
