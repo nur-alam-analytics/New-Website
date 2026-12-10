@@ -1,189 +1,29 @@
-/* Tokens are defined once in nuralam-tokens.css. */
-body:not(.home-page){background:var(--na-paper);color:var(--na-ink);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-size:16px;line-height:1.7}
-body:not(.home-page) a{color:var(--na-violet);text-underline-offset:4px}
-body:not(.home-page) a:hover{color:var(--na-deep)}
-body:not(.home-page) :focus-visible{outline:3px solid rgba(27,129,120,.38);outline-offset:4px}
-body:not(.home-page) ::selection{background:#dcebe4;color:var(--na-deep)}
+/* Interior-page structure only. Shared typography, colours and components live in site-consistency.css. */
+body:not(.home-page){background:var(--na-paper);color:var(--na-ink);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 body:not(.home-page) .wrap{width:min(var(--na-content),calc(100% - 64px));margin-inline:auto}
-body:not(.home-page) header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--na-line);backdrop-filter:blur(12px)}
+body:not(.home-page) header{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px)}
 body:not(.home-page) header .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
 body:not(.home-page) header .brand{color:var(--na-ink-strong);font-size:18px;font-weight:800;letter-spacing:-.06em;text-decoration:none;white-space:nowrap}
 body:not(.home-page) header .brand span{color:var(--na-violet)}
 body:not(.home-page) header .navlinks{display:flex;align-items:center;gap:clamp(13px,1.9vw,25px)}
-body:not(.home-page) header .navlinks a{color:#59696b;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
-body:not(.home-page) header .navlinks a:hover{color:var(--na-violet)}
-body:not(.home-page) header .navlinks .nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid var(--na-deep);border-radius:7px;background:var(--na-deep);color:#fff}
-body:not(.home-page) header .navlinks .nav-cta:hover{background:var(--na-violet);border-color:var(--na-violet);color:#fff}
+body:not(.home-page) header .navlinks a{white-space:nowrap;text-decoration:none}
 body:not(.home-page) header .menu{display:none;border:0;background:transparent;color:var(--na-ink);font-size:26px;cursor:pointer}
-body:not(.home-page) main{color:var(--na-ink)}
-body:not(.home-page) main p,body:not(.home-page) main li,body:not(.home-page) main dd,body:not(.home-page) main blockquote{color:var(--na-muted);font-size:16px;line-height:1.75}
-body:not(.home-page) main .lead{max-width:760px;color:#59696b;font-size:18px;line-height:1.75}
-body:not(.home-page) main h1{color:var(--na-ink-strong);font-size:clamp(44px,5.4vw,68px);font-weight:700;line-height:1.055;letter-spacing:-.06em;text-wrap:balance}
-body:not(.home-page) main h2{color:var(--na-ink-strong);font-size:clamp(32px,3.8vw,48px);font-weight:700;line-height:1.1;letter-spacing:-.05em;text-wrap:balance}
-body:not(.home-page) main h3{color:var(--na-ink);font-size:clamp(22px,2.4vw,29px);font-weight:650;line-height:1.22;letter-spacing:-.035em}
-body:not(.home-page) main h4{color:var(--na-ink);font-size:19px;font-weight:650;line-height:1.35}
-body:not(.home-page) main .eyebrow,body:not(.home-page) main .kicker,body:not(.home-page) main .case-label,body:not(.home-page) main .num{color:var(--na-violet);font:500 11px/1.6 "DM Mono",monospace;letter-spacing:.09em}
-body:not(.home-page) main em{color:var(--na-violet)}
-body:not(.home-page) main .button,body:not(.home-page) main .btn,body:not(.home-page) main .contact-btn,body:not(.home-page) main button:not(.menu){font-family:"DM Sans",Arial,sans-serif}
-body:not(.home-page) main a.button,body:not(.home-page) main a.btn,body:not(.home-page) main .button.primary,body:not(.home-page) main .btn.primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border:1px solid var(--na-deep);border-radius:7px;background:var(--na-deep);color:#fff;font-size:14px;font-weight:700;line-height:1.35;text-decoration:none}
-body:not(.home-page) main a.button:hover,body:not(.home-page) main a.btn:hover,body:not(.home-page) main .button.primary:hover,body:not(.home-page) main .btn.primary:hover{background:var(--na-violet);border-color:var(--na-violet);color:#fff}
-body:not(.home-page) main .section{padding-top:clamp(60px,7vw,90px);padding-bottom:clamp(60px,7vw,90px)}
-body:not(.home-page) main .hero{padding-top:clamp(55px,7vw,88px);padding-bottom:clamp(48px,6vw,76px)}
-body:not(.home-page) main .hero h1{max-width:850px}
-body:not(.home-page) main .hero .lead{max-width:760px}
-body:not(.home-page) main .card,body:not(.home-page) main .case-card,body:not(.home-page) main .tool,body:not(.home-page) main .proof-card,body:not(.home-page) main .evidence-card,body:not(.home-page) main .contact-form-card,body:not(.home-page) main .contact-aside{border-color:var(--na-line);border-radius:12px}
-body:not(.home-page) main .card,body:not(.home-page) main .case-card,body:not(.home-page) main .tool,body:not(.home-page) main .proof-card,body:not(.home-page) main .evidence-card{background:var(--na-surface)}
-body:not(.home-page) main .metric strong,body:not(.home-page) main .big-num,body:not(.home-page) main .viz-big,body:not(.home-page) main .case-metric strong{color:var(--na-deep)}
-body:not(.home-page) main .fill,body:not(.home-page) main .viz-fill{background:var(--na-violet)}
-body:not(.home-page) main input,body:not(.home-page) main select,body:not(.home-page) main textarea{font:inherit;border-color:#dce4e2;border-radius:6px}
-body:not(.home-page) main input:focus,body:not(.home-page) main select:focus,body:not(.home-page) main textarea:focus{border-color:var(--na-violet);outline:3px solid rgba(27,129,120,.12)}
-body:not(.home-page) footer{background:#102f32;color:#e5efea;border-top:3px solid #1b8178}
 body:not(.home-page) footer .wrap,body:not(.home-page) footer .site-footer{padding-top:42px;padding-bottom:34px}
 body:not(.home-page) footer .brand,body:not(.home-page) footer strong{color:#fff}
-body:not(.home-page) footer nav a,body:not(.home-page) footer .foot-links a,body:not(.home-page) footer a{color:#c8ddd5;text-decoration:none}
-body:not(.home-page) footer nav a:hover,body:not(.home-page) footer .foot-links a:hover,body:not(.home-page) footer a:hover{color:#fff;text-decoration:underline}
-body:not(.home-page) footer .foot-heading{color:#a9cec3;font:11px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
-body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:not(.home-page) footer .foot-bottom{color:#b7cfc6;font-size:12px;line-height:1.65}
+body:not(.home-page) footer .foot-heading{font:11px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#a9cec3}
+body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:not(.home-page) footer .foot-bottom{color:#b7cfc6}
 @media(max-width:900px){
  body:not(.home-page) header .navlinks{gap:12px}
- body:not(.home-page) header .navlinks a{font-size:13px}
  body:not(.home-page) header .brand{font-size:16px}
 }
 @media(max-width:760px){
  body:not(.home-page) .wrap{width:calc(100% - 40px)}
  body:not(.home-page) header .nav{min-height:70px}
  body:not(.home-page) header .menu{display:block}
- body:not(.home-page) header .navlinks{display:none;position:absolute;top:70px;left:0;right:0;z-index:60;padding:16px 22px 22px;background:#fff;border-bottom:1px solid var(--na-line);box-shadow:0 14px 25px rgba(16,47,50,.08);flex-direction:column;align-items:stretch;gap:0}
+ body:not(.home-page) header .navlinks{display:none;position:absolute;top:70px;left:0;right:0;z-index:60;padding:16px 22px 22px;background:var(--na-paper);border-bottom:1px solid var(--na-line);box-shadow:0 14px 25px rgba(16,47,50,.08);flex-direction:column;align-items:stretch;gap:0}
  body:not(.home-page) header .navlinks.is-open{display:flex}
- body:not(.home-page) header .navlinks a{padding:12px 0;font-size:15px}
+ body:not(.home-page) header .navlinks a{padding:12px 0}
  body:not(.home-page) header .navlinks .nav-cta{justify-content:center;margin-top:9px;padding:12px 16px}
- body:not(.home-page) main p,body:not(.home-page) main li,body:not(.home-page) main dd,body:not(.home-page) main blockquote{font-size:16px;line-height:1.72}
- body:not(.home-page) main .lead{font-size:16px}
- body:not(.home-page) main h1{font-size:clamp(39px,9vw,55px)}
- body:not(.home-page) main h2{font-size:clamp(30px,7vw,39px)}
- body:not(.home-page) main h3{font-size:23px}
- body:not(.home-page) main .hero{padding-top:48px;padding-bottom:45px}
- body:not(.home-page) main .section{padding-top:52px;padding-bottom:52px}
  body:not(.home-page) footer .wrap,body:not(.home-page) footer .site-footer{padding-top:32px;padding-bottom:28px}
 }
-@media(max-width:420px){
- body:not(.home-page) .wrap{width:calc(100% - 32px)}
- body:not(.home-page) main h1{font-size:clamp(37px,9.5vw,46px)}
- body:not(.home-page) main a.button,body:not(.home-page) main a.btn{max-width:100%}
-}
-@media(prefers-reduced-motion:reduce){body:not(.home-page) *,body:not(.home-page) *:before,body:not(.home-page) *:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-
-
-/* Site-wide readability and navigation standardisation — December 2026 */
-:root{--type-body:17px;--type-body-mobile:16px}
-body{font-family:"DM Sans",Arial,sans-serif!important;font-size:17px!important;line-height:1.7!important}
-main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note),main li,main dd,main blockquote{font-size:17px!important;line-height:1.72!important}
-main .lead,main .hero .lead,main .hero-copy>p:not(.eyebrow){font-size:18px!important;line-height:1.7!important}
-main small,main figcaption,main .caption,main .tool-meta,main .form-note,main .field-hint,main .fine-print,footer small,footer .foot-note{font-size:13px!important;line-height:1.6!important}
-main label,main .field label,main input,main select,main textarea{font-size:15px!important}
-main button,main .button,main a.button,main .btn{font-size:14px!important}
-header nav.primary-nav>a,header nav.navlinks>a,header .nav nav.navlinks>a{font-family:"DM Sans",Arial,sans-serif!important;font-size:14px!important;font-style:normal!important;font-weight:600!important;letter-spacing:0!important;line-height:1.35!important;text-transform:none!important}
-header nav.primary-nav>a.nav-cta,header nav.navlinks>a.nav-cta,header .nav nav.navlinks>a.nav-cta{font-size:14px!important;font-weight:600!important}
-@media(max-width:760px){
- body{font-size:16px!important}
- main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note),main li,main dd,main blockquote{font-size:16px!important;line-height:1.72!important}
- main .lead,main .hero .lead,main .hero-copy>p:not(.eyebrow){font-size:17px!important}
- header nav.primary-nav>a,header nav.navlinks>a,header .nav nav.navlinks>a,header nav.primary-nav>a.nav-cta,header nav.navlinks>a.nav-cta,header .nav nav.navlinks>a.nav-cta{font-size:15px!important;font-weight:600!important}
-}
-
-
-/* Final navigation type lock: equalise every menu link, including the booking link. */
-body:not(.home-page) header .navlinks>a,
-body.home-page header .primary-nav>a{
-  font-family:"DM Sans",Arial,sans-serif!important;
-  font-size:14px!important;
-  font-style:normal!important;
-  font-weight:600!important;
-  font-stretch:normal!important;
-  letter-spacing:0!important;
-  line-height:1.35!important;
-  text-transform:none!important;
-  font-variant:normal!important;
-  text-decoration:none!important;
-}
-body:not(.home-page) header .navlinks>a.nav-cta,
-body.home-page header .primary-nav>a.nav-cta{
-  font-family:"DM Sans",Arial,sans-serif!important;
-  font-size:14px!important;
-  font-style:normal!important;
-  font-weight:600!important;
-  letter-spacing:0!important;
-  line-height:1.35!important;
-  text-transform:none!important;
-}
-@media(max-width:760px){
-  body:not(.home-page) header .navlinks>a,
-  body.home-page header .primary-nav>a,
-  body:not(.home-page) header .navlinks>a.nav-cta,
-  body.home-page header .primary-nav>a.nav-cta{
-    font-family:"DM Sans",Arial,sans-serif!important;
-    font-size:15px!important;
-    font-style:normal!important;
-    font-weight:600!important;
-    letter-spacing:0!important;
-    line-height:1.4!important;
-    text-transform:none!important;
-  }
-}
-
-
-/* One coherent Nuralam Analytics identity across every interior page.
-   Page-specific layouts remain distinct; shared chrome, accents and surfaces do not. */
-body:not(.home-page){background:#f7f8f5!important;color:#17242b}
-body:not(.home-page) main{color:#17242b}
-body:not(.home-page) header{background:rgba(247,248,245,.96)!important;border-bottom:1px solid #dce4e2!important}
-body:not(.home-page) header .navlinks a:hover,
-body:not(.home-page) header .navlinks a[aria-current=page]{color:#176b67!important}
-body:not(.home-page) header .navlinks .nav-cta{background:#102f32!important;border-color:#102f32!important;border-radius:2px!important}
-body:not(.home-page) header .navlinks .nav-cta:hover{background:#1b625b!important;border-color:#1b625b!important}
-body:not(.home-page) main .hero,
-body:not(.home-page) main .contact-hero{
- background:linear-gradient(118deg,#edf3ef 0%,#f7f8f5 58%,#fff 100%)!important;
- border-color:#dce4e2!important;
-}
-body:not(.home-page) main .eyebrow,
-body:not(.home-page) main .kicker,
-body:not(.home-page) main .case-label,
-body:not(.home-page) main .num{color:#176b67!important}
-body:not(.home-page) main em{color:#267c72!important}
-body:not(.home-page) main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-decoration-color:#a9c9be}
-body:not(.home-page) main a.button,
-body:not(.home-page) main a.btn,
-body:not(.home-page) main .button.primary,
-body:not(.home-page) main .btn.primary,
-body:not(.home-page) main .contact-submit,
-body:not(.home-page) main .contact-btn:not(.secondary){
- background:#102f32!important;border-color:#102f32!important;border-radius:2px!important;color:#fff!important;
-}
-body:not(.home-page) main a.button:hover,
-body:not(.home-page) main a.btn:hover,
-body:not(.home-page) main .button.primary:hover,
-body:not(.home-page) main .btn.primary:hover,
-body:not(.home-page) main .contact-submit:hover,
-body:not(.home-page) main .contact-btn:not(.secondary):hover{
- background:#1b625b!important;border-color:#1b625b!important;
-}
-body:not(.home-page) main .card,
-body:not(.home-page) main .case-card,
-body:not(.home-page) main .tool,
-body:not(.home-page) main .study,
-body:not(.home-page) main .engagement,
-body:not(.home-page) main .focus,
-body:not(.home-page) main .deliverable,
-body:not(.home-page) main .contact-form-card,
-body:not(.home-page) main .contact-aside{
- border-color:#dce4e2!important;box-shadow:0 10px 30px rgba(16,47,50,.045)!important;
-}
-body:not(.home-page) main .section.soft,
-body:not(.home-page) main .soft,
-body:not(.home-page) main .disclaimer{background:#eaf0ed!important}
-body:not(.home-page) main .result{background:#edf4f0!important;border-color:#d5e4dc!important}
-body:not(.home-page) footer{background:#102f32!important;border-top:3px solid #1b8178!important}
-body:not(.home-page) footer .brand-mark{background:#f7f8f5!important;color:#102f32!important}
-body:not(.home-page) footer .brand-mark span{color:#267c72!important}
-body:not(.home-page) :focus-visible{outline-color:rgba(27,129,120,.48)!important}
+@media(max-width:420px){body:not(.home-page) .wrap{width:calc(100% - 32px)}}
