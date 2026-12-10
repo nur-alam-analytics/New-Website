@@ -127,7 +127,7 @@ button{font:inherit}
 .insight-strip h2{font-size:42px}
 .insight-strip .section-copy{max-width:440px;margin:0 0 20px}
 .closing-section{padding:83px 0 88px;background:var(--deep);color:#fff;text-align:center;position:relative;overflow:hidden}
-.closing-section:before,.closing-section:after{content:"";position:absolute;border:1px solid rgba(194,49,255,.18);border-radius:50%;width:580px;height:580px;top:-390px;left:-190px}
+.closing-section:before,.closing-section:after{content:"";position:absolute;border:1px solid rgba(138,187,176,.18);border-radius:50%;width:580px;height:580px;top:-390px;left:-190px}
 .closing-section:after{left:auto;right:-240px;top:auto;bottom:-500px;width:680px;height:680px}
 .closing-inner{position:relative;z-index:1}
 .closing-inner .eyebrow{justify-content:center;color:#a9c9be}
