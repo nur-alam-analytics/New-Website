@@ -46,25 +46,6 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
 });
 
-/* Preserve the existing homepage hero entrance treatment; all later sections stay still. */
-(()=>{
- const init=()=>{
-  const hero=document.querySelector('body.home-page .home-hero');
-  if(!hero)return;
-  const targets=[hero.querySelector('.hero-copy'),hero.querySelector('.portrait-panel'),hero.querySelector('.hero-visual')].filter(Boolean);
-  if(!targets.length||!('IntersectionObserver' in window))return;
-  targets.forEach(el=>el.setAttribute('data-reveal',''));
-  document.body.classList.add('motion-ready');
-  const observer=new IntersectionObserver(entries=>{
-   entries.forEach(entry=>{
-    if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
-   });
-  },{threshold:.12,rootMargin:'0px 0px -45px 0px'});
-  targets.forEach(el=>observer.observe(el));
- };
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
-})();
-
 /* Customer-value model comparison: interaction changes the evidence, not the layout. */
 (()=>{
  const init=()=>{
