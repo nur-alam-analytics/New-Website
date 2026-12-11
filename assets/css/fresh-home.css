@@ -478,3 +478,17 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
   .signature-feature-copy > a{max-width:100%;white-space:normal}
 }
 
+/* Real project result charts reused from the individual case studies */
+.work-art.project-chart-art{min-height:260px;padding:25px 24px 20px;background:#fff;color:#173d3e;display:flex;flex-direction:column;justify-content:center;gap:15px}
+.project-chart-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:11px;border-bottom:1px solid #dce7e2;font:10px "DM Mono",monospace;letter-spacing:.045em;color:#526765}
+.project-chart-heading b{font-size:9px;font-weight:500;color:#176b67;white-space:nowrap}
+.project-chart-rows{display:grid;gap:11px}
+.project-chart-row{display:grid;grid-template-columns:minmax(105px,1.1fr) minmax(55px,1fr) 48px;align-items:center;gap:9px;font-size:10px;color:#344c4b}
+.project-chart-row>span{line-height:1.25}
+.project-chart-row>i{display:block;height:8px;border-radius:20px;background:#eaf0ed;overflow:hidden}
+.project-chart-row>i>b{display:block;height:100%;border-radius:20px;background:#176b67}
+.project-chart-row>i>b.soft{background:#6b9b91}
+.project-chart-row>i>b.pale{background:#a9c6bd}
+.project-chart-row>strong{text-align:right;font:10px "DM Mono",monospace;font-weight:500;color:#263f3e;white-space:nowrap}
+.project-chart-foot{padding-top:10px;border-top:1px solid #dce7e2;font:9px "DM Mono",monospace;letter-spacing:.06em;color:#71817d}
+@media(max-width:760px){.work-art.project-chart-art{min-height:220px;padding:21px 19px 17px}.project-chart-row{grid-template-columns:minmax(100px,1.05fr) minmax(45px,1fr) 45px;gap:7px}}
