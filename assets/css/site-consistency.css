@@ -1199,3 +1199,26 @@ body.home-page main #work .work-footer{
   body.home-page main #work .work-card-copy .work-link b{transition:none!important}
   body.home-page main #work .work-card:hover{transform:none}
 }
+
+
+/* Show the complete professional portrait inside the hero frame without cropping. */
+body.home-page .portrait-visual{
+  overflow:hidden!important;
+  background:#e8eeea!important;
+}
+body.home-page .portrait-visual img{
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  min-height:0!important;
+  max-height:none!important;
+  box-sizing:border-box;
+  padding:10px 10px 66px!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+}
+@media(max-width:760px){
+  body.home-page .portrait-visual img{
+    padding:8px 8px 58px!important;
+  }
+}
