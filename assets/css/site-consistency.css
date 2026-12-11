@@ -901,3 +901,130 @@ body.case-studies-index main .section-head a{
 body.home-page main .closing-inner>p:not(.eyebrow){
   color:#fff!important;
 }
+
+
+/* Homepage selected work: a balanced, readable four-study portfolio grid. */
+body.home-page main #work .work-heading{
+  align-items:end!important;
+  gap:clamp(24px,4vw,58px)!important;
+  margin-bottom:34px!important;
+}
+body.home-page main #work .work-heading h2{
+  max-width:620px;
+  line-height:1.08;
+}
+body.home-page main #work .work-heading .heading-copy{
+  max-width:480px;
+  margin:0;
+  color:#526563!important;
+  font-size:14px!important;
+  line-height:1.75!important;
+}
+body.home-page main #work .work-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:18px!important;
+  align-items:stretch!important;
+}
+body.home-page main #work .work-card,
+body.home-page main #work .work-card-large{
+  min-width:0;
+  display:grid!important;
+  grid-template-columns:minmax(190px,.82fr) minmax(0,1fr)!important;
+  align-items:stretch!important;
+  border:1px solid #dbe5df!important;
+  border-radius:10px!important;
+  overflow:hidden;
+  background:#fff!important;
+  box-shadow:0 7px 22px rgba(16,47,50,.035)!important;
+}
+body.home-page main #work .work-card:hover{
+  border-color:#9dbdb1!important;
+  box-shadow:0 14px 30px rgba(16,47,50,.075)!important;
+}
+body.home-page main #work .work-art,
+body.home-page main #work .work-card-large .work-art{
+  min-height:245px!important;
+  height:100%;
+  border-radius:0!important;
+}
+body.home-page main #work .work-card-copy{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:22px!important;
+}
+body.home-page main #work .work-card-copy h3{
+  margin:10px 0 8px!important;
+  font-size:clamp(18px,1.7vw,21px)!important;
+  line-height:1.25!important;
+}
+body.home-page main #work .work-card-copy p{
+  min-height:0!important;
+  margin:0!important;
+  color:#526563!important;
+  font-size:12.5px!important;
+  line-height:1.65!important;
+}
+body.home-page main #work .work-link{
+  margin-top:auto!important;
+  padding-top:17px;
+  font-size:11px!important;
+}
+body.home-page main #work .work-caveat{
+  display:block;
+  margin-top:9px;
+  color:#667773!important;
+  font-size:10px!important;
+  line-height:1.55!important;
+}
+body.home-page main #work .work-result-number{
+  font-size:clamp(35px,4vw,49px)!important;
+}
+body.home-page main #work .work-result-description{
+  max-width:240px;
+  font-size:12px!important;
+  line-height:1.6!important;
+}
+body.home-page main #work .work-result-meta{
+  font-size:8px!important;
+  line-height:1.5!important;
+}
+body.home-page main #work .work-project-figures{
+  gap:8px!important;
+}
+body.home-page main #work .work-project-figure{
+  width:100%;
+  min-width:0;
+  height:auto;
+  object-fit:contain;
+}
+body.home-page main #work .work-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  margin-top:20px!important;
+  padding-top:17px;
+  border-top:1px solid #dce6e1;
+  color:#596b67!important;
+  font-size:11px!important;
+}
+body.home-page main #work .work-footer a{
+  white-space:nowrap;
+  color:#176b67!important;
+  font-weight:700;
+}
+@media(max-width:900px){
+  body.home-page main #work .work-grid{grid-template-columns:1fr!important}
+  body.home-page main #work .work-card,
+  body.home-page main #work .work-card-large{grid-template-columns:minmax(200px,.78fr) minmax(0,1fr)!important}
+}
+@media(max-width:600px){
+  body.home-page main #work .work-card,
+  body.home-page main #work .work-card-large{grid-template-columns:1fr!important}
+  body.home-page main #work .work-art,
+  body.home-page main #work .work-card-large .work-art{min-height:205px!important}
+  body.home-page main #work .work-card-copy{padding:20px!important}
+  body.home-page main #work .work-footer{align-items:flex-start;flex-direction:column;gap:9px}
+}
