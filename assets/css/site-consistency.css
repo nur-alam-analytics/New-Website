@@ -3131,3 +3131,69 @@ body header .menu:focus-visible {
     transform: none !important;
   }
 }
+
+
+/* Homepage portrait sizing and alignment: give the profile image equal visual weight
+   with the hero copy while preserving the original portrait and natural crop. */
+@media (min-width: 901px) {
+  body.home-page main > .hero {
+    grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+    align-items: center;
+    gap: clamp(38px, 5vw, 76px);
+  }
+  body.home-page main > .hero .portrait-visual {
+    width: 100%;
+    min-width: 0;
+    min-height: 0 !important;
+    height: clamp(560px, 48vw, 700px);
+    max-height: 700px;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    border-radius: 6px;
+    background: #eaf0ed !important;
+  }
+  body.home-page main > .hero .portrait-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0 !important;
+    max-height: none;
+    object-fit: cover;
+    object-position: center 18%;
+  }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  body.home-page main > .hero .portrait-visual {
+    min-height: 480px !important;
+    height: 54vw;
+    max-height: 590px;
+  }
+  body.home-page main > .hero .portrait-visual img {
+    width: 100%;
+    height: 100%;
+    min-height: 0 !important;
+    max-height: none;
+    object-fit: cover;
+    object-position: center 18%;
+  }
+}
+@media (max-width: 760px) {
+  body.home-page main > .hero .portrait-visual {
+    width: min(100%, 560px);
+    min-height: 0 !important;
+    height: auto;
+    aspect-ratio: 4 / 4.25;
+    margin: 12px auto 0 !important;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+  body.home-page main > .hero .portrait-visual img {
+    width: 100%;
+    height: 100%;
+    min-height: 0 !important;
+    max-height: none;
+    object-fit: cover;
+    object-position: center 18%;
+  }
+}
