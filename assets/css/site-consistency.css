@@ -2985,3 +2985,149 @@ body.home-page .hero-lede{
 @media (prefers-reduced-motion: reduce) {
   .na-reveal { opacity: 1 !important; transform: none !important; }
 }
+
+
+/* Premium navigation interaction: crisp underline, clear active state and a smooth mobile panel. */
+@media (prefers-reduced-motion: no-preference) {
+  body header .navlinks a:not(.nav-cta),
+  body header nav a:not(.nav-cta),
+  body header .primary-nav a:not(.nav-cta) {
+    position: relative;
+    isolation: isolate;
+    transition: color 220ms ease, transform 220ms cubic-bezier(.2,.7,.2,1);
+  }
+  body header .navlinks a:not(.nav-cta)::after,
+  body header nav a:not(.nav-cta)::after,
+  body header .primary-nav a:not(.nav-cta)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -7px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--site-primary, #16836f);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 260ms cubic-bezier(.2,.7,.2,1);
+  }
+  body header .navlinks a:not(.nav-cta):hover,
+  body header nav a:not(.nav-cta):hover,
+  body header .primary-nav a:not(.nav-cta):hover {
+    transform: translateY(-2px);
+  }
+  body header .navlinks a:not(.nav-cta):hover::after,
+  body header nav a:not(.nav-cta):hover::after,
+  body header .primary-nav a:not(.nav-cta):hover::after,
+  body header .navlinks a[aria-current="page"]:not(.nav-cta)::after,
+  body header nav a[aria-current="page"]:not(.nav-cta)::after,
+  body header .primary-nav a[aria-current="page"]:not(.nav-cta)::after {
+    transform: scaleX(1);
+  }
+  body header .nav-cta {
+    position: relative;
+    overflow: hidden;
+    transition: transform 220ms ease, background-color 220ms ease,
+                border-color 220ms ease, box-shadow 220ms ease;
+  }
+  body header .nav-cta span {
+    display: inline-block;
+    transition: transform 220ms ease;
+  }
+  body header .nav-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(13, 43, 39, .16);
+  }
+  body header .nav-cta:hover span {
+    transform: translate(3px, -2px);
+  }
+}
+body header .navlinks a:focus-visible,
+body header nav a:focus-visible,
+body header .primary-nav a:focus-visible,
+body header .menu:focus-visible {
+  outline: 3px solid var(--site-primary, #16836f);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+/* The shared script toggles .open. Keep the mobile menu animated and usable on every page. */
+@media (max-width: 760px) {
+  body header .navlinks,
+  body header nav.links,
+  body header nav.primary-nav {
+    display: flex !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 100 !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 12px 22px 20px !important;
+    background: rgba(255,255,255,.985) !important;
+    border-bottom: 1px solid var(--site-border, #dce3e0) !important;
+    box-shadow: 0 18px 34px rgba(15,35,31,.12) !important;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-9px);
+    transform-origin: top center;
+    transition: opacity 220ms ease, transform 260ms cubic-bezier(.2,.7,.2,1),
+                visibility 220ms ease !important;
+  }
+  body header .navlinks.open,
+  body header nav.links.open,
+  body header nav.primary-nav.open {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateY(0);
+  }
+  body header .navlinks a,
+  body header nav.links a,
+  body header nav.primary-nav a {
+    display: flex !important;
+    align-items: center;
+    min-height: 46px;
+    padding: 10px 2px !important;
+    border-bottom: 1px solid rgba(25,48,43,.07);
+    font-size: 16px !important;
+    transform: none !important;
+  }
+  body header .navlinks a:not(.nav-cta)::after,
+  body header nav.links a:not(.nav-cta)::after,
+  body header nav.primary-nav a:not(.nav-cta)::after {
+    left: 0;
+    right: auto;
+    bottom: 5px;
+    width: 32px;
+  }
+  body header .navlinks .nav-cta,
+  body header nav.links .nav-cta,
+  body header nav.primary-nav .nav-cta {
+    justify-content: center;
+    margin-top: 13px;
+    padding: 13px 16px !important;
+    border-bottom: 0;
+  }
+  body header .menu {
+    transition: transform 220ms ease, background-color 220ms ease;
+  }
+  body header .menu[aria-expanded="true"] {
+    transform: rotate(90deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body header .navlinks a,
+  body header nav a,
+  body header .nav-cta,
+  body header .menu {
+    transition: none !important;
+  }
+  body header .navlinks,
+  body header nav {
+    transform: none !important;
+  }
+}
