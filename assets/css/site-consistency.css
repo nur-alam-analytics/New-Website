@@ -350,3 +350,107 @@ main h1 em,main h2 em,main .hero h1 em{color:var(--site-primary)!important}
  body:not(.home-page) footer .wrap{padding-top:32px;padding-bottom:28px}
 }
 @media(max-width:420px){body:not(.home-page) .wrap{width:calc(100% - 32px)}}
+
+
+/* Homepage audit — restore its editorial hierarchy while retaining the shared brand system. */
+body.home-page main .hero h1{
+  max-width:760px!important;
+  font-size:clamp(50px,6.1vw,82px)!important;
+  line-height:1.02!important;
+  letter-spacing:-.065em!important;
+  font-weight:650!important;
+}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{
+  font-size:clamp(36px,4.2vw,55px)!important;
+  line-height:1.09!important;
+  letter-spacing:-.055em!important;
+  font-weight:650!important;
+}
+body.home-page main h3,
+body.home-page main .service-card h3,
+body.home-page main .work-card-copy h3{
+  font-size:clamp(21px,2vw,24px)!important;
+  line-height:1.25!important;
+  letter-spacing:-.03em!important;
+}
+body.home-page main .hero-lede{
+  max-width:590px!important;
+  font-size:17px!important;
+  line-height:1.78!important;
+  color:#526168!important;
+}
+body.home-page main .section-copy,
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .approach-steps p,
+body.home-page main .about-copy,
+body.home-page main .signature-feature-copy>p:not(.eyebrow),
+body.home-page main .signature-feature-points p,
+body.home-page main .closing-inner>p:not(.eyebrow){
+  font-size:16px!important;
+  line-height:1.72!important;
+  color:#526168;
+}
+body.home-page main .service-card li{
+  font-size:14px!important;
+  line-height:1.65!important;
+  color:#405653!important;
+}
+body.home-page main .eyebrow,
+body.home-page main .card-index,
+body.home-page main .work-type{
+  font-size:11px!important;
+  line-height:1.55!important;
+  letter-spacing:.12em!important;
+}
+body.home-page header .primary-nav>a:not(.nav-cta){font-size:13px!important}
+body.home-page header .primary-nav>a.nav-cta{
+  min-height:46px;padding:12px 17px;border-radius:4px;
+  background:var(--site-deep)!important;border-color:var(--site-deep)!important;color:#fff!important;
+}
+body.home-page header .primary-nav>a.nav-cta:hover{background:var(--site-primary)!important;border-color:var(--site-primary)!important}
+body.home-page main .button-primary{
+  min-height:48px;padding:14px 19px;border-radius:4px;
+  background:var(--site-deep)!important;border-color:var(--site-deep)!important;color:#fff!important;
+}
+body.home-page main .button-primary:hover{background:var(--site-primary)!important;border-color:var(--site-primary)!important}
+body.home-page main .work-card,
+body.home-page main .service-card,
+body.home-page main .signature-feature-points{
+  border-color:var(--site-border)!important;
+}
+body.home-page main .work-card{border-radius:var(--site-radius)!important;overflow:hidden}
+body.home-page main .service-card{border-radius:var(--site-radius)!important}
+body.home-page main .work-caveat,
+body.home-page main .signature-feature-note{
+  color:#52645f!important;font-size:13px!important;line-height:1.62!important;
+}
+body.home-page .hero-bottomline{color:#59696b!important;border-color:var(--site-border)!important}
+body.home-page .intro-band,
+body.home-page .work-section,
+body.home-page .about-strip{
+  background:var(--site-soft)!important;border-color:var(--site-border)!important;
+}
+body.home-page .service-card-featured,
+body.home-page .signature-feature-points{background:#edf3ef!important}
+body.home-page .closing-section,
+body.home-page .site-footer{background:var(--site-deep)!important}
+body.home-page .closing-inner h2 em{color:#a9cec3!important}
+@media(max-width:760px){
+  body.home-page main .hero h1{font-size:clamp(43px,10.8vw,60px)!important;line-height:1.04!important}
+  body.home-page main .intro-grid h2,
+  body.home-page main .section-heading h2,
+  body.home-page main .approach-lead h2,
+  body.home-page main .about-grid h2,
+  body.home-page main .insight-strip h2,
+  body.home-page main .signature-feature-copy h2,
+  body.home-page main .closing-inner h2{font-size:clamp(31px,7.6vw,40px)!important;line-height:1.12!important}
+  body.home-page main .hero-lede{font-size:16px!important;line-height:1.7!important}
+  body.home-page header .primary-nav>a:not(.nav-cta){font-size:15px!important}
+}
