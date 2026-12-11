@@ -2902,3 +2902,14 @@ body.home-page main>.hero .hero-lede{
     font-size:21px!important;
   }
 }
+
+/* Typography audit fix: use a direct class selector for the homepage hero copy. */
+body.home-page .hero-lede{
+  font-size:22px!important;
+  line-height:1.65!important;
+}
+@media(max-width:760px){
+  body.home-page .hero-lede{
+    font-size:21px!important;
+  }
+}
