@@ -454,3 +454,167 @@ body.home-page .closing-inner h2 em{color:#a9cec3!important}
   body.home-page main .hero-lede{font-size:16px!important;line-height:1.7!important}
   body.home-page header .primary-nav>a:not(.nav-cta){font-size:15px!important}
 }
+
+
+/* Work With Me page audit — align the service page with the homepage system. */
+body.work-with-me-page main .hero{
+  background:linear-gradient(112deg,#f7f8f5 0%,#fff 58%,#eaf0ed 100%)!important;
+  border-bottom:1px solid var(--site-border)!important;
+}
+body.work-with-me-page main .hero h1{
+  max-width:760px!important;
+  font-size:clamp(46px,5.8vw,76px)!important;
+  line-height:1.04!important;
+  letter-spacing:-.06em!important;
+  font-weight:650!important;
+}
+body.work-with-me-page main .hero .lead{
+  max-width:650px!important;
+  font-size:17px!important;
+  line-height:1.75!important;
+  color:#526168!important;
+}
+body.work-with-me-page main .hero-note{
+  color:#526168!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+  border-left-color:var(--site-primary)!important;
+}
+body.work-with-me-page main .section h2,
+body.work-with-me-page main .section-head h2,
+body.work-with-me-page main .cta h2{
+  font-size:clamp(34px,4.1vw,52px)!important;
+  line-height:1.1!important;
+  letter-spacing:-.05em!important;
+  font-weight:650!important;
+}
+body.work-with-me-page main .hero-panel h2,
+body.work-with-me-page main .engagement h3,
+body.work-with-me-page main .focus h3,
+body.work-with-me-page main .deliverable h3,
+body.work-with-me-page main .step h3,
+body.work-with-me-page main .sample-preview h2{
+  font-size:clamp(19px,2vw,23px)!important;
+  line-height:1.27!important;
+  letter-spacing:-.03em!important;
+  font-weight:650!important;
+}
+body.work-with-me-page main .section-intro,
+body.work-with-me-page main .engagement p,
+body.work-with-me-page main .engagement ul,
+body.work-with-me-page main .engagement-detail p,
+body.work-with-me-page main .panel-list li,
+body.work-with-me-page main .focus p,
+body.work-with-me-page main .step p,
+body.work-with-me-page main .deliverable p,
+body.work-with-me-page main .fit li,
+body.work-with-me-page main .faq p,
+body.work-with-me-page main .guardrail-grid p,
+body.work-with-me-page main .sample-preview p,
+body.work-with-me-page main .signature-offer-details li,
+body.work-with-me-page main .signature-data-note p{
+  font-size:15.5px!important;
+  line-height:1.7!important;
+  color:#526168;
+}
+body.work-with-me-page main .signature-offer-copy .signature-offer-lead{
+  font-size:18px!important;
+  line-height:1.65!important;
+  color:var(--site-deep)!important;
+}
+body.work-with-me-page main .hero-panel,
+body.work-with-me-page main .signature-offer-panel,
+body.work-with-me-page main .signature-offer-details,
+body.work-with-me-page main .engagement,
+body.work-with-me-page main .focus,
+body.work-with-me-page main .deliverable,
+body.work-with-me-page main .sample-preview-inner{
+  border-radius:var(--site-radius)!important;
+  border-color:var(--site-border)!important;
+  box-shadow:var(--site-shadow)!important;
+}
+body.work-with-me-page main .engagement:nth-child(2){
+  border-color:var(--site-border-strong)!important;
+  box-shadow:var(--site-shadow)!important;
+}
+body.work-with-me-page main .engagement:nth-child(2):before{
+  border-radius:3px!important;
+  background:var(--site-soft)!important;
+  color:var(--site-primary)!important;
+}
+body.work-with-me-page main .engagement-detail{
+  border-radius:8px!important;
+  background:var(--site-soft)!important;
+}
+body.work-with-me-page main .btn,
+body.work-with-me-page main .sample-preview-link,
+body.work-with-me-page .site-header .primary-nav .nav-cta,
+body.work-with-me-page main .cta .btn{
+  min-height:46px!important;
+  padding:12px 18px!important;
+  border:1px solid var(--site-deep)!important;
+  border-radius:4px!important;
+  background:var(--site-deep)!important;
+  color:#fff!important;
+  box-shadow:none!important;
+  font-size:14px!important;
+  font-weight:650!important;
+}
+body.work-with-me-page main .btn:hover,
+body.work-with-me-page main .sample-preview-link:hover,
+body.work-with-me-page .site-header .primary-nav .nav-cta:hover,
+body.work-with-me-page main .cta .btn:hover{
+  background:var(--site-primary)!important;
+  border-color:var(--site-primary)!important;
+  color:#fff!important;
+  transform:none!important;
+}
+body.work-with-me-page main .btn.secondary{
+  background:#fff!important;
+  color:var(--site-deep)!important;
+  border-color:var(--site-border-strong)!important;
+}
+body.work-with-me-page main .btn.secondary:hover{
+  background:var(--site-soft)!important;
+  color:var(--site-deep)!important;
+  border-color:var(--site-primary)!important;
+}
+body.work-with-me-page main .section.soft,
+body.work-with-me-page main .sample-preview-inner{
+  background:var(--site-soft)!important;
+}
+body.work-with-me-page main .cta{
+  background:var(--site-deep)!important;
+}
+body.work-with-me-page main .cta .eyebrow{color:#a9cec3!important}
+body.work-with-me-page main .cta p{color:#d0dfd9!important}
+body.work-with-me-page main .number,
+body.work-with-me-page main .panel-label,
+body.work-with-me-page main .engagement-detail b,
+body.work-with-me-page main .signature-offer-details b,
+body.work-with-me-page main .guardrail-grid b,
+body.work-with-me-page main .step b,
+body.work-with-me-page main .deliverable b{
+  color:var(--site-primary)!important;
+}
+@media(max-width:760px){
+  body.work-with-me-page main .hero h1{font-size:clamp(42px,9.8vw,60px)!important;line-height:1.06!important}
+  body.work-with-me-page main .section h2,
+  body.work-with-me-page main .section-head h2,
+  body.work-with-me-page main .cta h2{font-size:clamp(31px,7.6vw,40px)!important;line-height:1.12!important}
+  body.work-with-me-page main .hero .lead{font-size:16px!important;line-height:1.7!important}
+  body.work-with-me-page main .section-intro,
+  body.work-with-me-page main .engagement p,
+  body.work-with-me-page main .engagement ul,
+  body.work-with-me-page main .engagement-detail p,
+  body.work-with-me-page main .panel-list li,
+  body.work-with-me-page main .focus p,
+  body.work-with-me-page main .step p,
+  body.work-with-me-page main .deliverable p,
+  body.work-with-me-page main .fit li,
+  body.work-with-me-page main .faq p,
+  body.work-with-me-page main .guardrail-grid p,
+  body.work-with-me-page main .sample-preview p,
+  body.work-with-me-page main .signature-offer-details li,
+  body.work-with-me-page main .signature-data-note p{font-size:15px!important}
+}
