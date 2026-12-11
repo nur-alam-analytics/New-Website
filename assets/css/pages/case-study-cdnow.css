@@ -30,3 +30,19 @@ footer{background:#102f32;color:#d5e4df;padding:28px 0}.foot{display:flex;justif
 
 /* Readability refinement: explanatory copy, not data labels. */
 @media(min-width:0px){.head p{font-size:14px}.mini p{font-size:14px}.step p{font-size:14px}.callout p{font-size:14px}.limit p{font-size:14px}.chart-foot{font-size:14px}.hero-card p{font-size:14px}.cta p{font-size:14px}}
+
+
+/* Holdout walkthrough metric strip: use a light surface with dark, high-contrast figures and labels. */
+.analysis-walkthrough .evidence-visual {
+  background: #f3f6f4 !important;
+  border-color: #d5e0db !important;
+}
+.analysis-walkthrough .evidence-stat strong {
+  color: #102f32 !important;
+}
+.analysis-walkthrough .evidence-stat span {
+  color: #263b38 !important;
+}
+.analysis-walkthrough .evidence-divider {
+  background: #c4d1cb !important;
+}
