@@ -3285,3 +3285,130 @@ body.home-page main > .hero figure.portrait-visual > img {
     aspect-ratio: auto !important;
   }
 }
+
+
+/* CTA buttons: consistent Nuralam cobalt system, clear alignment and polished hover feedback. */
+body.home-page main .section-link-row {
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 16px 24px !important;
+}
+body.home-page main .section-link-row .section-link-button,
+body.home-page main .signature-feature-link.button,
+body.home-page main .about-grid .light-link.button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  min-height: 48px !important;
+  padding: 13px 19px !important;
+  border: 1px solid #2456d6 !important;
+  border-radius: 4px !important;
+  background: #2456d6 !important;
+  color: #fff !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 14px rgba(36,86,214,.16) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+body.home-page main .section-link-row .section-link-button:hover,
+body.home-page main .signature-feature-link.button:hover,
+body.home-page main .about-grid .light-link.button:hover {
+  transform: translateY(-2px) !important;
+  background: #173fae !important;
+  border-color: #173fae !important;
+  color: #fff !important;
+  box-shadow: 0 9px 22px rgba(36,86,214,.25) !important;
+}
+body.home-page main .section-link-row .section-link-button:focus-visible,
+body.home-page main .signature-feature-link.button:focus-visible,
+body.home-page main .about-grid .light-link.button:focus-visible {
+  outline: 3px solid rgba(36,86,214,.3) !important;
+  outline-offset: 3px !important;
+}
+@media (max-width: 650px) {
+  body.home-page main .section-link-row {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+  }
+  body.home-page main .section-link-row .section-link-button,
+  body.home-page main .signature-feature-link.button,
+  body.home-page main .about-grid .light-link.button {
+    width: fit-content !important;
+    max-width: 100% !important;
+  }
+}
+
+/* Work With Me page: teal buttons match its established deep-green palette. */
+body.work-with-me-page main .btn,
+body.work-with-me-page main .sample-preview-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  min-height: 47px !important;
+  padding: 13px 19px !important;
+  border-radius: 5px !important;
+  background: #102f32 !important;
+  border: 1px solid #102f32 !important;
+  color: #fff !important;
+  font-size: 14px !important;
+  font-weight: 650 !important;
+  line-height: 1.3 !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 14px rgba(16,47,50,.12) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+body.work-with-me-page main .btn:hover,
+body.work-with-me-page main .sample-preview-link:hover {
+  transform: translateY(-2px) !important;
+  background: #176b67 !important;
+  border-color: #176b67 !important;
+  color: #fff !important;
+  box-shadow: 0 9px 22px rgba(23,107,103,.22) !important;
+}
+body.work-with-me-page main .btn.secondary {
+  background: #fff !important;
+  border-color: #b9cbc5 !important;
+  color: #102f32 !important;
+  box-shadow: 0 3px 10px rgba(16,47,50,.06) !important;
+}
+body.work-with-me-page main .btn.secondary:hover {
+  background: #edf5f1 !important;
+  border-color: #176b67 !important;
+  color: #125b56 !important;
+}
+body.work-with-me-page main .btn:focus-visible,
+body.work-with-me-page main .sample-preview-link:focus-visible {
+  outline: 3px solid rgba(23,107,103,.28) !important;
+  outline-offset: 3px !important;
+}
+body.work-with-me-page main .engagement a.btn {
+  align-self: flex-start !important;
+  margin-top: auto !important;
+}
+body.work-with-me-page main .signature-offer-actions,
+body.work-with-me-page main .sample-preview-inner {
+  align-items: center !important;
+}
+@media (max-width: 600px) {
+  body.work-with-me-page main .signature-offer-actions,
+  body.work-with-me-page main .sample-preview-inner {
+    align-items: flex-start !important;
+  }
+  body.work-with-me-page main .signature-offer-actions .btn,
+  body.work-with-me-page main .sample-preview-link {
+    max-width: 100% !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.home-page main .section-link-button,
+  body.home-page main .signature-feature-link.button,
+  body.home-page main .light-link.button,
+  body.work-with-me-page main .btn,
+  body.work-with-me-page main .sample-preview-link {
+    transition: none !important;
+  }
+}
