@@ -2570,3 +2570,153 @@ body.home-page main #services .service-card li:before{
 @media(prefers-reduced-motion:reduce){
   body.home-page main #services .service-card{transition:none!important}
 }
+
+
+/* Unified black treatment across every homepage card group. */
+body.home-page main #work .work-card,
+body.home-page main .evidence-card,
+body.home-page main .process-card,
+body.home-page main .resource-card,
+body.home-page main .signature-feature-points>article,
+body.home-page main .faq-list details{
+  color:#f5f5f3!important;
+  background:linear-gradient(150deg,#171a20 0%,#0b0c0e 78%)!important;
+  border:1px solid #303541!important;
+  border-top:2px solid #2456d6!important;
+  border-radius:9px!important;
+  box-shadow:0 12px 30px rgba(10,12,15,.10)!important;
+}
+body.home-page main #work .work-card{
+  overflow:hidden!important;
+  text-decoration:none!important;
+}
+body.home-page main #work .work-card:hover,
+body.home-page main .resource-card:hover,
+body.home-page main .faq-list details:hover{
+  transform:translateY(-4px)!important;
+  border-color:#657bb8!important;
+  box-shadow:0 20px 42px rgba(10,12,15,.20)!important;
+}
+body.home-page main #work .work-card-copy h3,
+body.home-page main .evidence-card strong,
+body.home-page main .process-card h3,
+body.home-page main .resource-card strong,
+body.home-page main .signature-feature-points>article strong,
+body.home-page main .faq-list summary{
+  color:#fff!important;
+}
+body.home-page main #work .work-type,
+body.home-page main .evidence-standard .evidence-kicker,
+body.home-page main .process-card>span,
+body.home-page main .process-card small,
+body.home-page main .resource-card>span,
+body.home-page main .signature-feature-points>article>span{
+  color:#a9bdf7!important;
+}
+body.home-page main #work .work-card-copy p,
+body.home-page main #work .work-caveat,
+body.home-page main .evidence-standard>span:last-child,
+body.home-page main .process-card p,
+body.home-page main .resource-card p,
+body.home-page main .signature-feature-points>article p,
+body.home-page main .faq-list details p{
+  color:#c4c8d0!important;
+}
+body.home-page main #work .work-result{
+  color:#e4eaff!important;
+  background:rgba(36,86,214,.18)!important;
+  border-left-color:#7897f2!important;
+}
+body.home-page main #work .work-link,
+body.home-page main .resource-card>b{
+  color:#a9bdf7!important;
+}
+body.home-page main .evidence-card.evidence-standard{
+  min-height:164px!important;
+  padding:22px 21px!important;
+}
+body.home-page main .process-grid{
+  gap:12px!important;
+  border:0!important;
+}
+body.home-page main .process-card,
+body.home-page main .process-card+.process-card,
+body.home-page main .process-card:nth-child(3),
+body.home-page main .process-card:nth-child(4){
+  min-height:244px!important;
+  padding:24px 21px!important;
+  border:1px solid #303541!important;
+  border-top:2px solid #2456d6!important;
+  border-radius:9px!important;
+  background:linear-gradient(150deg,#171a20 0%,#0b0c0e 78%)!important;
+}
+body.home-page main .process-card h3{margin-top:20px!important}
+body.home-page main .signature-feature-points{
+  gap:10px!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  overflow:visible!important;
+}
+body.home-page main .signature-feature-points>article,
+body.home-page main .signature-feature-points>article+article{
+  padding:20px!important;
+  border:1px solid #303541!important;
+  border-top:2px solid #2456d6!important;
+  border-radius:9px!important;
+}
+body.home-page main .signature-feature-points>article>span{
+  background:rgba(36,86,214,.2)!important;
+}
+body.home-page main .resource-card{
+  min-height:220px!important;
+  padding:25px 26px!important;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease!important;
+}
+body.home-page main .faq-list{
+  gap:10px!important;
+}
+body.home-page main .faq-list details{
+  padding:20px 23px!important;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease!important;
+}
+body.home-page main .faq-list summary{
+  font-weight:650!important;
+}
+body.home-page main .faq-list details p{
+  border-top-color:rgba(255,255,255,.15)!important;
+}
+body.home-page .career-timeline article{
+  margin:7px!important;
+  padding:19px!important;
+  border:1px solid rgba(255,255,255,.18)!important;
+  border-top:2px solid #6d8ff0!important;
+  border-radius:8px!important;
+  background:linear-gradient(150deg,#171a20 0%,#0b0c0e 78%)!important;
+}
+@media(max-width:900px){
+  body.home-page main .process-grid{gap:10px!important}
+  body.home-page main .process-card,
+  body.home-page main .process-card+.process-card,
+  body.home-page main .process-card:nth-child(3),
+  body.home-page main .process-card:nth-child(4){min-height:220px!important;padding:20px!important}
+  body.home-page main .signature-feature-points{grid-template-columns:1fr!important}
+  body.home-page main .signature-feature-points>article+article{border-top:2px solid #2456d6!important}
+}
+@media(max-width:760px){
+  body.home-page main #work .work-card,
+  body.home-page main .evidence-card,
+  body.home-page main .process-card,
+  body.home-page main .resource-card,
+  body.home-page main .signature-feature-points>article,
+  body.home-page main .faq-list details{border-radius:8px!important}
+  body.home-page main .evidence-card.evidence-standard{min-height:145px!important;padding:18px 16px!important}
+  body.home-page main .resource-card{min-height:190px!important;padding:21px!important}
+  body.home-page main .faq-list details{padding:17px 18px!important}
+  body.home-page .career-timeline article{margin:6px 0!important;padding:17px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main #work .work-card,
+  body.home-page main .resource-card,
+  body.home-page main .faq-list details{transition:none!important}
+}
