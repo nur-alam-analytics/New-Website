@@ -1,97 +1,78 @@
 # Website asset register
 
-This register classifies assets in `nur-alam-analytics/New-Website`. It is deliberately separate from the live page paths so the repository can be organised without breaking published URLs.
+**Repository:** `nur-alam-analytics/New-Website`  
+**Branch:** `main`  
+**Current inventory:** 13 published HTML pages, checked 12 December 2026.
 
-## Shared, active resources
+## Shared active resources
 
 | Path | Responsibility | Used by |
 |---|---|---|
-| `assets/css/site-consistency.css` | Final shared typography and component consistency layer | All 12 pages |
-| `assets/css/site-polish.css` | Shared interior visual refinements | Interior pages |
-| `assets/css/nuralam-interior.css` | Interior-page layout, navigation and base visual system | Interior pages |
-| `assets/css/nuralam-tokens.css` | Shared interior design tokens | Interior pages |
-| `assets/js/site-polish.js` | Shared navigation and interactive behaviours | All 12 pages |
-| `favicon.svg` | Shared browser/site icon | All 12 pages |
+| `assets/css/site-consistency.css` | Final site-wide typography, colour, spacing and component overrides | All 13 pages |
+| `assets/js/site-polish.js` | Shared mobile navigation and page interactions | All 13 pages |
+| `favicon.svg` | Browser/site icon | All 13 pages |
 | `CNAME` | Custom domain declaration | GitHub Pages |
 | `robots.txt` | Crawler instructions and sitemap pointer | Site-wide |
 | `sitemap.xml` | Published URL inventory | Site-wide |
 
-## Page-owned stylesheets
+## Page stylesheets and additional shared layers
 
-| Page | Stylesheet |
+| Page | Active stylesheet files, in HTML load order |
 |---|---|
-| Home | `assets/css/fresh-home.css` |
-| Work With Me | `assets/css/pages/work-with-me.css`; `assets/css/pages/work-with-me-refinements.css` |
-| Case Studies overview | `assets/css/pages/case-studies.css` |
-| CDNOW | `assets/css/pages/case-study-cdnow.css` |
-| Rossmann | `assets/css/pages/case-study-rossmann.css` |
-| StockSense | `assets/css/pages/case-study-stocksense.css` |
-| Zephyr | `assets/css/pages/case-study-zephyr.css` |
-| Insights / Blog | `assets/css/pages/blog.css` |
-| Free Tools | `assets/css/pages/free-ecom-tools.css` |
-| Sample Analysis | `assets/css/pages/sample-analysis.css` |
-| Contact | `assets/css/pages/contact.css` |
-| Privacy | `assets/css/pages/privacy.css` |
+| Home | `assets/css/fresh-home.css`; `assets/css/site-consistency.css` |
+| Work With Me | `assets/css/pages/work-with-me.css`; `assets/css/pages/work-with-me-refinements.css`; `assets/css/pages/work-with-me-shell.css`; `assets/css/site-consistency.css` |
+| Services | `assets/css/pages/work-with-me.css`; `assets/css/pages/work-with-me-shell.css`; `assets/css/pages/services.css`; `assets/css/site-consistency.css` |
+| Case Studies overview | `assets/css/pages/case-studies.css`; `assets/css/site-consistency.css` |
+| CDNOW | `assets/css/pages/case-study-cdnow.css`; `assets/css/site-consistency.css` |
+| Rossmann | `assets/css/pages/case-study-rossmann.css`; `assets/css/site-consistency.css` |
+| StockSense | `assets/css/pages/case-study-stocksense.css`; `assets/css/site-consistency.css` |
+| Zephyr | `assets/css/pages/case-study-zephyr.css`; `assets/css/site-consistency.css` |
+| Insights / Blog | `assets/css/pages/blog.css`; `assets/css/site-consistency.css` |
+| Free Tools | `assets/css/pages/free-ecom-tools.css`; `assets/css/site-consistency.css` |
+| Sample Analysis | `assets/css/pages/sample-analysis.css`; `assets/css/nuralam-tokens.css`; `assets/css/site-polish.css`; `assets/css/nuralam-interior.css`; `assets/css/site-consistency.css` |
+| Contact | `assets/css/pages/contact.css`; `assets/css/site-consistency.css` |
+| Privacy | `assets/css/pages/privacy.css`; `assets/css/site-consistency.css` |
 
-## Image ownership
+## Active image assets
 
-| Path | Owner | Status |
+| Path | Used by | Notes |
 |---|---|---|
-| `assets/images/home/hero-portrait.png` | Home | Active homepage portrait; stored under page-owned image folder |
-| `assets/images/case-studies/stocksense/forecast_vs_actual.png` | StockSense | Active local chart image |
-| `assets/images/case-studies/stocksense/business_impact.png` | StockSense | Active local chart image |
-| `assets/nur-a-alam-portrait.jpg` | Unassigned | Review-only; preserve until metadata, CSS and history are checked |
-| `favicon.svg` | Site-wide | Active |
+| `assets/nur-alam-professional-portrait-3507x4035-Photoroom (1).png` | Home | Main portrait; approximately 4.6 MB. High-priority performance optimisation candidate. |
+| `assets/Repeat Purchase & Retention Analytics.png` | Home | Service visual; approximately 1.6 MB. |
+| `assets/Customer Value & Segmentation Dashboard.png` | Home | Service visual; approximately 1.5 MB. |
+| `assets/Marketing & Demand Analytics.png` | Home | Service visual; approximately 1.6 MB. |
+| `assets/01-customer-cohort-analytics.png` | Home | Portfolio thumbnail. |
+| `assets/02-customer-retention-risk.png` | Home | Portfolio thumbnail. |
+| `assets/03-demand-inventory-forecasting.png` | Home | Portfolio thumbnail. |
+| `assets/04-retail-sales-analytics.png` | Home | Portfolio thumbnail. |
+| `assets/Repeat Purchase Cohort Analytics.png` | Work With Me | Demonstration cohort visual; not client data. |
+| `assets/images/case-studies/stocksense/forecast_vs_actual.png` | StockSense | Local case-study chart. |
+| `assets/images/case-studies/stocksense/business_impact.png` | StockSense | Local case-study chart. |
+| `favicon.svg` | All pages | Site icon. |
+
+## Review-only image assets
+
+- `assets/images/home/hero-portrait.png` — not referenced by the current homepage HTML. Preserve until visual/history checks establish whether it is still needed.
+- `assets/nur-a-alam-portrait.jpg` — not referenced by the current page HTML scan. Preserve as an archive/reference asset until confirmed.
+  
+## Review-only / historical CSS
+
+- `assets/css/no-black-panels.css` — present but not directly linked by current HTML.
+- Any CSS files not listed in the active stylesheet table should be treated as review-only until HTML, CSS, JavaScript and Git history dependencies have been checked.
 
 ## JavaScript
 
-| Path | Status | Notes |
-|---|---|---|
-| `assets/js/site-polish.js` | Active | Referenced by all 12 current pages |
-| `assets/js/fresh-home.js` | Review-only | Not referenced by the 12 current HTML entry pages in the current source scan; do not delete until history and inline dependencies are reviewed |
+- `assets/js/site-polish.js` — active on all 13 pages. It controls the shared navigation state and additional page interactions.
+- No `assets/js/fresh-home.js` file exists in the current repository tree. Older audit notes that describe it as an active or preserved file are outdated.
 
-## Review-only / historical CSS
+## Performance observations
 
-These files are present but are not directly linked by the 12 current HTML pages:
+The current repository contains several large PNG assets. The homepage portrait is approximately 4.6 MB, and three homepage service visuals are each approximately 1.5–1.6 MB. The portrait is loaded with high fetch priority; the service visuals are lazy-loaded. Convert suitable large raster images to appropriately sized WebP or AVIF variants and update their HTML references only after visual comparison confirms that portrait detail, transparency and layout are preserved.
 
-- `assets/css/nuralam-homepage.css`
-- `assets/css/pages/home.css`
+## Maintenance rules
 
-Preserve both. They may be useful historical references, but should not be treated as active page styles unless a current dependency is found.
-
-## Rules for future additions
-
-- Put a page-specific stylesheet in `assets/css/pages/` and name it for the page.
-- Put a page-specific image in `assets/images/<page-or-section>/`.
-- Keep genuinely shared assets directly under `assets/css/` or `assets/js/`.
-- Do not duplicate shared files into each page folder.
-- Do not use raw GitHub URLs from another repository for production images or scripts; copy required assets into this repository and use local paths.
-- Before removing an asset, search every HTML, CSS, JS, metadata and sitemap reference and check Git history.
-
-
-## Home page asset ownership
-
-The homepage portrait is stored at `assets/images/home/hero-portrait.png`. The homepage HTML references this local path. The previous root-level portrait path was removed from the current tree after the page reference was updated.
-
-The homepage's old `assets/js/fresh-home.js` remains review-only because the current page loads the shared `assets/js/site-polish.js` instead. Preserve the old script until its history and any external consumers have been checked.
-
-
-## Work With Me ownership
-
-- Page CSS: `assets/css/pages/work-with-me.css` and `assets/css/pages/work-with-me-refinements.css`.
-- Shared CSS dependencies: `assets/css/nuralam-tokens.css`, `assets/css/site-polish.css`, `assets/css/nuralam-interior.css`, and `assets/css/site-consistency.css`.
-- Shared JS: `assets/js/site-polish.js`.
-- Page-owned images: none found in the current HTML reference scan (the shared favicon is not page-owned).
-
-See `docs/pages/WORK-WITH-ME.md` for the exact stylesheet order and maintenance boundaries.
-
-
-## Case Studies overview ownership
-
-- HTML: `case-studies/index.html`.
-- Page CSS: `assets/css/pages/case-studies.css`.
-- Shared CSS: `assets/css/nuralam-tokens.css`, `assets/css/site-polish.css`, `assets/css/nuralam-interior.css`, `assets/css/site-consistency.css`.
-- Shared JS: `assets/js/site-polish.js`.
-- Page-owned images: none found in the overview HTML; detail pages own their chart and case-study imagery.
-
-See `docs/pages/CASE-STUDIES.md` for the dependency order and route ownership.
+- Keep page-specific styles in `assets/css/pages/` and genuinely shared styles in `assets/css/`.
+- Preserve published HTML paths and current local asset references.
+- Do not delete review-only files until all HTML, CSS, JavaScript, metadata and history references have been checked.
+- After changing a shared stylesheet or script, regression-check all 13 pages at desktop and mobile widths.
+- Verify the GitHub Pages deployment before describing source changes as live.
