@@ -2714,3 +2714,34 @@ body main .visual-kicker{
   body header .navlinks a,
   body header nav.links a{font-size:14px!important}
 }
+
+/* Unified homepage image-panel treatment; no dependency on a separate stylesheet. */
+body.home-page main .service-card .service-image-visual,
+body.home-page main .service-card .service-image-visual:hover,
+body.home-page main .service-card:hover .service-image-visual,
+body.home-page main .service-card-featured .service-image-visual,
+body.home-page main .service-card-featured:hover .service-image-visual{
+  background:#f5f7f5!important;
+  border:1px solid #e1e6e2!important;
+  border-top:1px solid #e1e6e2!important;
+  border-radius:4px!important;
+  box-shadow:none!important;
+  filter:none!important;
+  opacity:1!important;
+}
+body.home-page main .service-card .service-image-visual img,
+body.home-page main .service-card:hover .service-image-visual img,
+body.home-page main .service-card-featured .service-image-visual img,
+body.home-page main .service-card-featured:hover .service-image-visual img{
+  display:block!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  filter:none!important;
+  opacity:1!important;
+  transform:none!important;
+}
+body.home-page main .service-card .service-image-visual:before,
+body.home-page main .service-card .service-image-visual:after{
+  content:none!important;
+  display:none!important;
+}
