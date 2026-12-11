@@ -174,3 +174,13 @@
 .signature-visual-card .sv-bar-label{fill:#45615b;font:10px "DM Sans",sans-serif}
 @media(max-width:900px){.signature-visuals{grid-template-columns:1fr 1fr}.signature-visual-card:last-child{grid-column:1/-1}}
 @media(max-width:560px){.signature-visuals{grid-template-columns:1fr}.signature-visual-card:last-child{grid-column:auto}.signature-visuals-heading{align-items:flex-start;flex-direction:column;gap:3px}.signature-visual-card{padding:16px}}
+
+/* Work With Me: make the core engagement unmistakable without competing CTAs. */
+#engagements .engagements{align-items:stretch}
+#engagements .engagement{min-width:0}
+#engagements .engagement-featured{border-color:#8fb8aa;border-top:3px solid #176b67;background:linear-gradient(150deg,#fff 0%,#f4f8f5 100%);box-shadow:0 12px 30px rgba(16,47,50,.07)}
+#engagements .engagement-featured .number{color:#176b67}
+#engagements .engagement-featured h3{color:#173b39}
+#engagements .engagement a{display:inline-flex;align-items:center;gap:6px;text-underline-offset:3px}
+@media(max-width:900px){#engagements .engagements{grid-template-columns:1fr 1fr}#engagements .engagement-featured{grid-column:1/-1;grid-row:1}}
+@media(max-width:600px){#engagements .engagements{grid-template-columns:1fr}#engagements .engagement-featured{grid-column:auto}}
