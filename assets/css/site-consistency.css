@@ -1279,3 +1279,29 @@ body.home-page .portrait-visual img{
   margin-left:auto!important;
   margin-right:auto!important;
 }
+
+/* Align both portrait labels to the same centered 85% width as the image. */
+body.home-page .portrait-visual .portrait-caption{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:12px!important;
+  width:85%!important;
+  max-width:85%!important;
+  margin:0 auto!important;
+  box-sizing:border-box!important;
+  text-align:left!important;
+}
+body.home-page .portrait-visual .portrait-caption span{
+  margin:0!important;
+  line-height:1.3!important;
+}
+body.home-page .portrait-visual .portrait-caption span:last-child{
+  text-align:right!important;
+}
+@media(max-width:520px){
+  body.home-page .portrait-visual .portrait-caption{
+    gap:8px!important;
+    font-size:9px!important;
+  }
+}
