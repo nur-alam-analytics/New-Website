@@ -5,6 +5,6 @@
 .privacy-content h2{font-size:21px;letter-spacing:-.025em;margin:34px 0 9px}
 .privacy-content p,.privacy-content li{font-size:14px;line-height:1.8;color:#59696b}
 .privacy-content ul{padding-left:22px}
-.privacy-content a{color:#176b67}
-.privacy-date{font:11px "DM Mono",monospace;letter-spacing:.08em;color:#176b67}
+.privacy-content a{color:var(--site-primary,#2456d6)}
+.privacy-date{font:11px "DM Mono",monospace;letter-spacing:.08em;color:var(--site-primary,#2456d6)}
 @media(max-width:600px){.privacy-hero{padding:48px 0 36px}.privacy-content{padding:36px 0 60px}}
