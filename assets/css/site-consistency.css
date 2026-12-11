@@ -296,3 +296,57 @@ body.home-page main .signature-feature-note {
   }
   body.home-page main .service-card li {font-size:15px!important;}
 }
+
+
+/* Unified Nuralam site shell: one palette and shared components on every page. */
+:root{
+  --na-ink:var(--site-ink);--na-ink-strong:var(--site-deep);--na-muted:var(--site-muted);
+  --na-muted-soft:var(--site-muted-soft);--na-soft:var(--site-soft);--na-paper:var(--site-paper);
+  --na-surface:var(--site-surface);--na-line:var(--site-border);--na-line-strong:var(--site-border-strong);
+  --na-violet:var(--site-primary);--na-violet-dark:var(--site-deep);--na-violet-deep:var(--site-deep);
+  --na-deep:var(--site-deep);--na-electric:var(--site-accent);--na-sapphire:var(--site-primary);
+  --na-sky:#8abbb0;--na-radius:var(--site-radius);--na-content:1160px;
+}
+body:not(.home-page){background:var(--site-paper)!important;color:var(--site-ink)!important;font-family:var(--site-font)!important}
+body:not(.home-page) .wrap{width:min(1160px,calc(100% - 64px));margin-inline:auto}
+body:not(.home-page) header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--site-border);backdrop-filter:blur(12px)}
+body:not(.home-page) header .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+body:not(.home-page) header .brand{color:var(--site-deep);font-size:16px;font-weight:800;text-decoration:none;white-space:nowrap}
+body:not(.home-page) header .brand span{color:var(--site-primary)}
+body:not(.home-page) header nav,body:not(.home-page) header .navlinks,body:not(.home-page) header nav.links{display:flex;align-items:center;gap:clamp(12px,1.8vw,24px)}
+body:not(.home-page) header nav a{color:var(--site-muted);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+body:not(.home-page) header nav a:hover,body:not(.home-page) header nav a[aria-current=page]{color:var(--site-primary)}
+body:not(.home-page) header .menu{display:none;border:0;background:transparent;color:var(--site-deep);font-size:26px;cursor:pointer}
+body:not(.home-page) footer{background:var(--site-deep);color:#fff}
+body:not(.home-page) footer .wrap{padding-top:42px;padding-bottom:34px}
+body:not(.home-page) footer .brand,body:not(.home-page) footer strong{color:#fff}
+body:not(.home-page) footer .foot-heading{color:#a9cec3}
+body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:not(.home-page) footer .foot-bottom{color:#c2d4ce}
+main .card,main .study,main .tier,main .tool,main .panel,main .note-card,main .contact-form-card,main .contact-aside{
+  border-color:var(--site-border)!important;box-shadow:var(--site-shadow)!important;
+}
+main .button,main .btn,main .contact-btn,main .nav-cta,main button:not(.menu){
+  border-radius:4px;
+}
+main .button-primary,main .btn-primary,main .contact-btn,main .nav-cta{
+  background:var(--site-deep);color:#fff;
+}
+main .button-primary:hover,main .btn-primary:hover,main .contact-btn:hover,main .nav-cta:hover{background:var(--site-primary);color:#fff}
+main .hero,main .contact-hero,main .privacy-hero{background:linear-gradient(120deg,var(--site-paper),var(--site-surface) 74%)!important;border-color:var(--site-border)!important}
+main h1 em,main h2 em,main .hero h1 em{color:var(--site-primary)!important}
+@media(max-width:900px){body:not(.home-page) header nav,body:not(.home-page) header .navlinks,body:not(.home-page) header nav.links{gap:10px}}
+@media(max-width:760px){
+ body:not(.home-page) .wrap{width:calc(100% - 40px)}
+ body:not(.home-page) header .nav{min-height:70px}
+ body:not(.home-page) header .menu{display:block}
+ body:not(.home-page) header nav,body:not(.home-page) header .navlinks,body:not(.home-page) header nav.links{
+  display:none;position:absolute;top:70px;left:0;right:0;z-index:60;padding:16px 22px 22px;
+  background:var(--site-surface);border-bottom:1px solid var(--site-border);box-shadow:var(--site-shadow);
+  flex-direction:column;align-items:stretch;gap:0
+ }
+ body:not(.home-page) header nav.is-open,body:not(.home-page) header .navlinks.is-open,body:not(.home-page) header nav.links.is-open{display:flex}
+ body:not(.home-page) header nav a{padding:12px 0}
+ body:not(.home-page) header nav .nav-cta{justify-content:center;margin-top:9px;padding:12px 16px}
+ body:not(.home-page) footer .wrap{padding-top:32px;padding-bottom:28px}
+}
+@media(max-width:420px){body:not(.home-page) .wrap{width:calc(100% - 32px)}}
