@@ -2194,3 +2194,74 @@ body.home-page .signature-image-card strong{color:#151719!important}
 body.home-page .career-timeline article strong{color:#fff!important}
 body.home-page .career-timeline article small,
 body.home-page .career-timeline article span{color:#c5c8ce!important}
+
+
+/* Homepage final consistency pass: remove remaining legacy green accents. */
+body.home-page main .process-section{
+  background:#eeeeec!important;
+  border-block:1px solid #dedfdd!important;
+}
+body.home-page main .process-grid,
+body.home-page main .process-card+.process-card,
+body.home-page main .process-card:nth-child(3),
+body.home-page main .process-card:nth-child(4){
+  border-color:#cfd1ce!important;
+}
+body.home-page main .process-card>span,
+body.home-page main .process-card small{
+  color:#62676d!important;
+}
+body.home-page main .process-card h3{color:#151719!important}
+body.home-page main .process-card p{color:#4b5056!important}
+body.home-page main .process-card small{font-weight:650!important}
+body.home-page main .service-card li:before{
+  background:#2456d6!important;
+}
+body.home-page main .signature-feature-image{
+  border-color:#dedfdd!important;
+  background:linear-gradient(145deg,#f5f5f3,#eeeeec)!important;
+  box-shadow:0 18px 42px rgba(10,12,15,.07)!important;
+}
+body.home-page main .signature-image-top,
+body.home-page main .signature-image-top span:last-child,
+body.home-page main .signature-image-heading span,
+body.home-page main .signature-image-legend{
+  color:#62676d!important;
+}
+body.home-page main .signature-image-card{
+  border-color:#dedfdd!important;
+}
+body.home-page main .signature-image-heading b,
+body.home-page main .signature-image-metrics b{
+  color:#151719!important;
+}
+body.home-page main .signature-image-legend i,
+body.home-page main .signature-image-metrics svg circle,
+body.home-page main .signature-image-metrics svg rect:first-child{
+  background:#2456d6!important;
+  fill:#2456d6!important;
+}
+body.home-page main .signature-image-metrics svg rect{fill:#9bb0ed!important}
+body.home-page main .signature-image-metrics svg path{stroke:#9bb0ed!important}
+body.home-page main .signature-image-metrics span{color:#62676d!important}
+body.home-page main .signature-feature-points{
+  border-color:#dedfdd!important;
+}
+body.home-page main .signature-feature-points>article+article{
+  border-color:#dedfdd!important;
+}
+body.home-page main .signature-feature-points>article>span{
+  background:#edf1fc!important;color:#2456d6!important;
+}
+body.home-page main .signature-feature-points>article strong{color:#151719!important}
+body.home-page main .signature-feature-points>article p{color:#4b5056!important}
+body.home-page main .signature-feature-note{
+  border-left-color:#2456d6!important;
+  background:#eeeeec!important;color:#4b5056!important;
+}
+@media(max-width:760px){
+  body.home-page main .process-section{padding-block:68px!important}
+  body.home-page main .signature-feature-points>article+article{
+    border-top-color:#dedfdd!important;
+  }
+}
