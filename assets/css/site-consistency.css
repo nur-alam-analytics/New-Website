@@ -1814,3 +1814,129 @@ body.home-page footer .footer-bottom{font-size:13px!important;line-height:1.6!im
  body.home-page main .card-index,
  body.home-page main .work-type{font-size:11px!important}
 }
+
+
+/* Corporate typography system — IBM Plex Sans across every page.
+   Page layouts and the homepage's established display scale remain intact. */
+:root{
+  --site-font:"IBM Plex Sans",Arial,sans-serif;
+  --site-mono:"DM Mono",ui-monospace,monospace;
+  --site-body:17px;
+  --site-body-mobile:16px;
+}
+html,body,button,input,select,textarea,
+body *,body *::before,body *::after{
+  font-family:var(--site-font);
+}
+body{
+  font-family:var(--site-font)!important;
+  font-size:17px;
+  line-height:1.7;
+  font-weight:400;
+  letter-spacing:0;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+main,main p,main li,main dd,main blockquote,
+header,header a,footer,footer a{
+  font-family:var(--site-font)!important;
+}
+main h1,main h2,main h3,main h4,
+main h5,main h6{
+  font-family:var(--site-font)!important;
+  font-style:normal;
+  font-weight:600!important;
+  letter-spacing:-.035em!important;
+  text-wrap:balance;
+}
+main h1{
+  font-size:clamp(42px,5vw,64px)!important;
+  line-height:1.08!important;
+}
+main h2{
+  font-size:clamp(30px,3.5vw,44px)!important;
+  line-height:1.15!important;
+}
+main h3{
+  font-size:clamp(21px,2.1vw,27px)!important;
+  line-height:1.25!important;
+}
+main h4{font-size:19px!important;line-height:1.35!important}
+main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
+  font-size:17px!important;
+  line-height:1.72!important;
+}
+main .lead,main p.lead,main .hero-lede,main .section-intro{
+  font-size:18px!important;
+  line-height:1.72!important;
+}
+main .service-card p,main .work-card-copy p,main .approach-steps p,
+main .step p,main .mini p,main .limit p,main .hero-card p,
+main .cta p,main .panel p,main .section-copy,main .about-copy,
+main .engagement p,main .engagement ul,main .focus p,
+main .deliverable p,main .fit li,main .faq p,
+main .sample-preview p,main .guardrail-grid p{
+  font-size:16px!important;
+  line-height:1.7!important;
+}
+main .eyebrow,main .kicker,main .case-label,main .num,
+main .number,main .panel-label,main .foot-heading,main .tag,
+main .metric-label,main .chart-label,main .axis-label,
+main .legend-label,main .visual-kicker,main .visual-key,
+main .study-meta,main .study-kicker,main .portfolio-label{
+  font-family:var(--site-mono)!important;
+  font-size:11px!important;
+  line-height:1.55!important;
+  letter-spacing:.08em!important;
+  font-weight:500!important;
+}
+main small,main figcaption,main .caption,main .fine-print,
+main .note,main .form-note,main .field-hint,main .tool-meta,
+main .hero-note,main .chart-foot,main .source,
+footer small,footer .foot-note,footer .foot-bottom{
+  font-family:var(--site-font)!important;
+  font-size:13px!important;
+  line-height:1.6!important;
+}
+header nav a,header .primary-nav a,header .navlinks a,
+header nav.links a{
+  font-family:var(--site-font)!important;
+  font-size:14px!important;
+  font-weight:500!important;
+  letter-spacing:0!important;
+}
+main .button,main .btn,main a.button,main .contact-btn,
+main button:not(.menu),header .nav-cta{
+  font-family:var(--site-font)!important;
+  font-size:15px!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+}
+body.home-page main h1,
+body.home-page main h2,
+body.home-page main h3{
+  font-family:var(--site-font)!important;
+  font-weight:600!important;
+}
+body.home-page main .hero h1{font-weight:650!important}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{font-weight:600!important}
+@media(max-width:760px){
+  body{font-size:16px}
+  main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+  main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
+    font-size:16px!important;
+    line-height:1.7!important;
+  }
+  body:not(.home-page) main h1{font-size:clamp(36px,8vw,48px)!important;line-height:1.1!important}
+  body:not(.home-page) main h2{font-size:clamp(28px,7vw,36px)!important;line-height:1.16!important}
+  body:not(.home-page) main h3{font-size:21px!important}
+  main .lead,main p.lead,main .hero-lede,main .section-intro{font-size:17px!important}
+  header nav a,header .primary-nav a,header .navlinks a,header nav.links a{font-size:15px!important}
+}
