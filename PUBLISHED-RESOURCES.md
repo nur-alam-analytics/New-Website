@@ -13,33 +13,30 @@ This inventory is a classification, not a deletion or migration. No existing fil
 
 ## Website pages currently present
 
-These 12 HTML entry pages are in the repository root/page folders:
+These 13 HTML entry pages are in the current repository:
 
 | Page | Repository path | Role |
 |---|---|---|
 | Homepage | `index.html` | Main landing page |
-| Work With Me | `work-with-me/index.html` | Services and engagement |
+| Work With Me | `work-with-me/index.html` | Engagement and project process |
+| Services | `services/index.html` | Service overview and pricing |
 | Case studies | `case-studies/index.html` | Portfolio index |
-| CDNOW | `case-studies/cdnow/index.html` | Case study |
-| Rossmann | `case-studies/rossmann/index.html` | Case study |
-| StockSense | `case-studies/stocksense/index.html` | Case study |
-| Zephyr | `case-studies/zephyr/index.html` | Case study |
+| CDNOW | `case-studies/cdnow/index.html` | Customer value case study |
+| Rossmann | `case-studies/rossmann/index.html` | Retail forecasting case study |
+| StockSense | `case-studies/stocksense/index.html` | Demand planning case study |
+| Zephyr | `case-studies/zephyr/index.html` | Churn analysis case study |
 | Insights / Blog | `blog/index.html` | Articles and insights |
-| Free e-commerce tools | `free-ecom-tools/index.html` | Tools |
-| Sample analysis | `sample-analysis/index.html` | Demonstration analysis |
-| Contact | `contact/index.html` | Contact page |
+| Free e-commerce tools | `free-ecom-tools/index.html` | Browser-based calculators |
+| Sample analysis | `sample-analysis/index.html` | Synthetic demonstration report |
+| Contact | `contact/index.html` | Email and booking links |
 | Privacy | `privacy/index.html` | Privacy information |
 
 ## Shared assets and site support files
 
-- `assets/js/site-polish.js` — shared site interactions (referenced by interior pages).
-- `assets/js/fresh-home.js` — homepage interaction script.
-- `assets/css/site-polish.css` — shared interior-page visual layer.
-- `assets/css/nuralam-interior.css` — shared interior-page navigation/layout layer.
-- `assets/css/nuralam-tokens.css` — design tokens.
-- `assets/css/fresh-home.css` — homepage stylesheet.
-- `assets/css/pages/*.css` — page-specific stylesheets; see active/needs-review list below.
-- `assets/nur-a-alam-portrait.jpg` and `assets/professional-man-navy-suit-glasses.png` — image assets; verify usage before treating either as removable.
+- `assets/js/site-polish.js` — active shared navigation and page interactions on all 13 pages.
+- `assets/css/site-consistency.css` — final shared design and typography layer on all 13 pages.
+- `assets/css/fresh-home.css` — homepage layout and visual system.
+- `assets/css/pages/*.css` — page-owned stylesheets; see `docs/ASSET-REGISTER.md` for the current exact stack.
 - `favicon.svg` — site icon.
 - `CNAME` — custom domain declaration.
 - `robots.txt` and `sitemap.xml` — crawler discovery.
@@ -50,9 +47,10 @@ These 12 HTML entry pages are in the repository root/page folders:
 ### Directly referenced by current HTML
 
 - `assets/css/fresh-home.css`
-- `assets/css/nuralam-interior.css`
+- `assets/css/site-consistency.css`
 - `assets/css/nuralam-tokens.css`
 - `assets/css/site-polish.css`
+- `assets/css/nuralam-interior.css`
 - `assets/css/pages/blog.css`
 - `assets/css/pages/case-studies.css`
 - `assets/css/pages/case-study-cdnow.css`
@@ -63,21 +61,23 @@ These 12 HTML entry pages are in the repository root/page folders:
 - `assets/css/pages/free-ecom-tools.css`
 - `assets/css/pages/privacy.css`
 - `assets/css/pages/sample-analysis.css`
+- `assets/css/pages/services.css`
 - `assets/css/pages/work-with-me.css`
 - `assets/css/pages/work-with-me-refinements.css`
+- `assets/css/pages/work-with-me-shell.css`
 
-### Present but not directly referenced by the 12 current HTML pages
+### Present but not directly referenced by current HTML
 
-- `assets/css/nuralam-homepage.css`
-- `assets/css/pages/home.css`
+- `assets/css/no-black-panels.css`
+- `assets/images/home/hero-portrait.png`
+- `assets/nur-a-alam-portrait.jpg`
 
-These are **review-only / possible legacy stylesheets**, not approved for deletion. Check CSS imports, scripts, history and visual dependencies before changing them.
+These are review-only candidates, not approved for deletion. Check CSS, JavaScript, metadata and history before changing them.
 
-## Page-level script references
+## Current page-level script references
 
-- `assets/js/fresh-home.js` is referenced by `index.html`.
-- `assets/js/site-polish.js` is referenced by the interior pages that use shared interactions.
-- Keep both until their functionality has been verified.
+- `assets/js/site-polish.js` is referenced by all 13 current HTML pages.
+- `assets/js/fresh-home.js` is not present in the current repository tree. Earlier inventory notes describing it as an active or preserved file are superseded by this source check.
 
 ## Important boundaries
 
