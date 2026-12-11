@@ -1271,3 +1271,11 @@ body.home-page .portrait-visual .portrait-caption{
   border:0!important;
   box-shadow:none!important;
 }
+
+/* Slightly reduce the homepage portrait while keeping its full proportions. */
+body.home-page .portrait-visual img{
+  width:85%!important;
+  height:auto!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
