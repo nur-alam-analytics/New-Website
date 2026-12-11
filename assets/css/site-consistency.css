@@ -2163,91 +2163,23 @@ body.home-page main .signature-feature-note{
 
 
 /* Signature homepage hero: full-bleed black editorial layout with a restrained cobalt signal. */
-body.home-page main>.hero.section-shell{
-  width:100%!important;
-  max-width:none!important;
-  margin:0!important;
-  padding:clamp(72px,8vw,112px) max(28px,calc((100% - 1380px)/2)) 64px!important;
-  min-height:760px!important;
-  grid-template-columns:minmax(0,1.03fr) minmax(360px,.87fr)!important;
-  gap:clamp(42px,6vw,92px)!important;
-  color:#fff!important;
-  background:
-    radial-gradient(ellipse at 5% 0%,rgba(36,86,214,.22),transparent 38%),
-    radial-gradient(ellipse at 90% 100%,rgba(36,86,214,.12),transparent 32%),
-    #0b0c0e!important;
-  overflow:hidden;
-}
-body.home-page main>.hero.section-shell:before{
-  content:"";
-  position:absolute;
-  width:520px;height:520px;
-  right:34%;top:-340px;
-  border:1px solid rgba(155,180,255,.14);
-  border-radius:50%;
-  box-shadow:0 0 0 65px rgba(155,180,255,.025),0 0 0 130px rgba(155,180,255,.018);
-  pointer-events:none;
-}
-body.home-page main>.hero .hero-copy{padding:0 0 48px;max-width:760px}
-body.home-page main>.hero .eyebrow{
-  color:#b8c4e4!important;
-  font-size:11px!important;
-  letter-spacing:.16em!important;
-}
-body.home-page main>.hero .eyebrow-line{
-  width:34px;height:2px;background:#6f91f1!important;
-}
-body.home-page main>.hero h1{
-  max-width:790px!important;
-  color:#fff!important;
-  font-size:clamp(54px,6.15vw,88px)!important;
-  line-height:.99!important;
-  letter-spacing:-.065em!important;
-  font-weight:700!important;
-}
-body.home-page main>.hero h1 em{
-  color:#9bb4ff!important;
-  font-style:normal;
-}
-body.home-page main>.hero .hero-lede{
-  max-width:620px!important;
-  margin-top:30px!important;
-  color:#c4c9d3!important;
-  font-size:18px!important;
-  line-height:1.75!important;
-}
-body.home-page main>.hero .hero-actions{margin-top:36px!important;gap:22px}
-body.home-page main>.hero .button-primary{
-  min-height:54px;padding:17px 22px!important;
-  background:#fff!important;border:1px solid #fff!important;
-  color:#0b0c0e!important;font-weight:700!important;
-  box-shadow:0 8px 28px rgba(0,0,0,.2);
-}
-body.home-page main>.hero .button-primary:hover{
-  background:#2456d6!important;border-color:#2456d6!important;color:#fff!important;
-}
-body.home-page main>.hero .text-link{
-  color:#dce4ff!important;font-weight:600!important;
-}
-body.home-page main>.hero .text-link:hover{color:#9bb4ff!important}
-body.home-page main>.hero .portrait-visual{
-  min-height:570px!important;height:570px!important;max-height:660px!important;
-  padding:0!important;
-  border:1px solid rgba(155,180,255,.45)!important;
-  border-radius:3px!important;
-  background:#171a20!important;
-  box-shadow:0 28px 80px rgba(0,0,0,.42),12px 12px 0 rgba(36,86,214,.18)!important;
-}
-body.home-page main>.hero .portrait-visual img{
-  width:100%;height:100%;min-height:570px!important;max-height:660px!important;
-  object-fit:cover!important;object-position:center 18%!important;
-  filter:saturate(.88) contrast(1.035)!important;
-}
-body.home-page main>.hero .hero-bottomline{
-  color:#aeb7c8!important;
-  border-top-color:rgba(255,255,255,.2)!important;
-}
-body.home-page main>.hero .hero-bottomline span:last-child{color:#9bb4ff!important}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 body.home-page main>.intro-band{
   background:#f0f0ee!important;
   border-color:#dedfdd!important;
@@ -2280,38 +2212,22 @@ body.home-page main .evidence-card.evidence-result{
 body.home-page main .evidence-result strong{color:#111315!important}
 body.home-page main .evidence-result .evidence-kicker{color:#53689f!important}
 @media(max-width:980px){
-  body.home-page main>.hero.section-shell{
-    min-height:0!important;
-    grid-template-columns:minmax(0,1fr) minmax(300px,.82fr)!important;
-    gap:34px!important;
-    padding-top:76px!important;padding-bottom:66px!important;
-  }
-  body.home-page main>.hero h1{font-size:clamp(48px,6vw,68px)!important}
-  body.home-page main>.hero .portrait-visual,
-  body.home-page main>.hero .portrait-visual img{min-height:490px!important;height:490px!important}
+
+
+
 }
 @media(max-width:760px){
-  body.home-page main>.hero.section-shell{
-    display:flex!important;flex-direction:column!important;align-items:stretch!important;
-    gap:34px!important;padding:66px 23px 62px!important;
-  }
-  body.home-page main>.hero .hero-copy{padding:0!important}
-  body.home-page main>.hero h1{font-size:clamp(48px,11vw,70px)!important;line-height:1.02!important}
-  body.home-page main>.hero .hero-lede{font-size:16px!important;margin-top:23px!important}
-  body.home-page main>.hero .portrait-visual,
-  body.home-page main>.hero .portrait-visual img{
-    width:100%!important;min-height:440px!important;height:440px!important;max-height:440px!important;
-  }
-  body.home-page main>.hero .hero-bottomline{
-    position:static!important;margin-top:0!important;padding-top:15px!important;
-    font-size:8px!important;letter-spacing:.08em!important;
-  }
+
+
+
+
+
+
 }
 @media(max-width:420px){
-  body.home-page main>.hero.section-shell{padding-inline:18px!important}
-  body.home-page main>.hero h1{font-size:47px!important}
-  body.home-page main>.hero .portrait-visual,
-  body.home-page main>.hero .portrait-visual img{min-height:380px!important;height:380px!important;max-height:380px!important}
+
+
+
 }
 @media(prefers-reduced-motion:reduce){
   body.home-page main .service-card,body.home-page main .work-card{transition:none!important}
@@ -2633,18 +2549,8 @@ body.home-page main .service-card .service-image-visual:after{
 }
 
 /* Homepage portrait: remove the visible frame and offset box effect. */
-body.home-page main>.hero .portrait-visual,
-body.home-page main>.hero .portrait-visual:hover{
-  border:0!important;
-  outline:0!important;
-  box-shadow:none!important;
-  background:transparent!important;
-}
-body.home-page main>.hero .portrait-visual img{
-  border:0!important;
-  outline:0!important;
-  box-shadow:none!important;
-}
+
+
 
 
 /* Site-wide text enlargement: +2px for reading text, controls and navigation.
@@ -2780,13 +2686,9 @@ body h6{
 }
 
 /* Homepage hero description: add 2px beyond the current site-wide body text size. */
-body.home-page main>.hero .hero-lede{
-  font-size:22px!important;
-}
+
 @media(max-width:760px){
-  body.home-page main>.hero .hero-lede{
-    font-size:21px!important;
-  }
+
 }
 
 /* Typography audit fix: use a direct class selector for the homepage hero copy. */
