@@ -612,3 +612,36 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
   object-fit:contain;
   object-position:center;
 }
+
+/* Correct service artwork sizing: use each uploaded image's natural aspect ratio. */
+.service-card .service-image-visual{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  height:auto!important;
+  min-height:0!important;
+  aspect-ratio:auto!important;
+  margin:22px 0 24px!important;
+  padding:0!important;
+  overflow:visible!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.service-card .service-image-visual img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  object-fit:unset!important;
+  object-position:center!important;
+  margin:0!important;
+}
+@media(max-width:760px){
+  .service-card .service-image-visual{
+    max-width:none!important;
+    margin:20px 0 22px!important;
+  }
+}
