@@ -1344,3 +1344,28 @@ body.home-page .portrait-visual .portrait-caption{
 body.home-page .portrait-visual .portrait-caption span{
   font-weight:700!important;
 }
+
+/* Place the name and role evenly across the width directly below the portrait. */
+body.home-page .portrait-visual .portrait-caption{
+  justify-content:space-between!important;
+  padding-right:0!important;
+  font-size:9px!important;
+  font-weight:700!important;
+  letter-spacing:.08em!important;
+}
+body.home-page .portrait-visual .portrait-caption span{
+  font-size:inherit!important;
+  font-weight:700!important;
+}
+body.home-page .portrait-visual .portrait-caption span:first-child{
+  text-align:left!important;
+}
+body.home-page .portrait-visual .portrait-caption span:last-child{
+  text-align:right!important;
+}
+@media(max-width:520px){
+  body.home-page .portrait-visual .portrait-caption{
+    font-size:8px!important;
+    letter-spacing:.05em!important;
+  }
+}
