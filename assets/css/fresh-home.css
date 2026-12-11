@@ -645,3 +645,15 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
     margin:20px 0 22px!important;
   }
 }
+
+/* Uploaded repeat-purchase cohort artwork in the homepage signature showcase. */
+.signature-feature-image .signature-cohort-artwork{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  margin:10px 0;
+  object-fit:contain;
+  object-position:center;
+  border-radius:6px;
+}
