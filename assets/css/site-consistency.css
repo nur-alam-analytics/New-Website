@@ -2446,3 +2446,38 @@ body.home-page main .resource-card:hover{border-color:#9aaee8!important}
 body.home-page main .signature-feature-points>article>span{background:#e9edfb!important;color:#2456d6!important}
 body.home-page main .signature-feature-note{border-left-color:#2456d6!important;background:#f1f3fa!important}
 @media(max-width:980px){body.home-page main>.hero h1{font-size:clamp(48px,6vw,68px)!important}}
+
+
+/* Evidence standards replace duplicated headline metrics below the work cards. */
+body.home-page main .evidence-card.evidence-standard{
+  min-height:164px!important;
+  padding:22px 21px!important;
+  border:1px solid #dedfdd!important;
+  border-top:3px solid #2456d6!important;
+  background:#fff!important;
+  box-shadow:0 5px 18px rgba(10,12,15,.035)!important;
+}
+body.home-page main .evidence-standard .evidence-kicker{
+  color:#53689f!important;
+  font:600 9px/1.5 var(--site-mono,monospace)!important;
+  letter-spacing:.1em!important;
+}
+body.home-page main .evidence-standard strong{
+  margin:13px 0 2px!important;
+  color:#151719!important;
+  font-size:19px!important;
+  line-height:1.2!important;
+  letter-spacing:-.025em!important;
+  font-weight:750!important;
+}
+body.home-page main .evidence-standard>span:last-child{
+  color:#62676d!important;
+  font-size:13px!important;
+  line-height:1.55!important;
+  font-weight:450!important;
+}
+@media(max-width:560px){
+  body.home-page main .evidence-card.evidence-standard{min-height:145px!important;padding:17px 14px!important}
+  body.home-page main .evidence-standard strong{font-size:17px!important}
+  body.home-page main .evidence-standard>span:last-child{font-size:12px!important}
+}
