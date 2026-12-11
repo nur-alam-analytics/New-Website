@@ -1323,3 +1323,14 @@ body.home-page .portrait-visual .portrait-caption span{
     gap:6px!important;
   }
 }
+
+/* Bring the name closer to the consultant title and align the pair to the right. */
+body.home-page .portrait-visual .portrait-caption{
+  justify-content:flex-end!important;
+  gap:14px!important;
+}
+@media(max-width:520px){
+  body.home-page .portrait-visual .portrait-caption{
+    gap:9px!important;
+  }
+}
