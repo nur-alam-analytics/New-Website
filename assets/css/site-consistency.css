@@ -1334,3 +1334,13 @@ body.home-page .portrait-visual .portrait-caption{
     gap:9px!important;
   }
 }
+
+/* Final caption alignment: shift the pair slightly left and strengthen both labels. */
+body.home-page .portrait-visual .portrait-caption{
+  justify-content:flex-end!important;
+  padding-right:3%!important;
+  font-weight:700!important;
+}
+body.home-page .portrait-visual .portrait-caption span{
+  font-weight:700!important;
+}
