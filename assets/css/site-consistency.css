@@ -3714,3 +3714,119 @@ body.work-with-me-page main .sample-preview-link:hover {
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
 }
+
+
+/* FINAL TYPOGRAPHY STANDARD — one consistent editorial system across the site.
+   IBM Plex Sans carries all reading and interface text; DM Mono is reserved
+   for compact technical metadata. Only type is normalised here. */
+:root{
+  --na-font-sans:"IBM Plex Sans",Arial,sans-serif;
+  --na-font-mono:"DM Mono",ui-monospace,monospace;
+  --na-weight-regular:400;
+  --na-weight-medium:500;
+  --na-weight-semibold:600;
+  --na-weight-bold:700;
+}
+html,body,button,input,select,textarea{
+  font-family:var(--na-font-sans)!important;
+  font-synthesis:weight;
+}
+body{
+  font-weight:var(--na-weight-regular)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+  text-rendering:optimizeLegibility;
+}
+body main h1,
+body main h2{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-bold)!important;
+  letter-spacing:-.045em!important;
+  text-wrap:balance;
+}
+body main h1{
+  line-height:1.08!important;
+}
+body main h2{
+  line-height:1.14!important;
+  letter-spacing:-.035em!important;
+}
+body main h3,
+body main h4,
+body main h5,
+body main h6{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-semibold)!important;
+  letter-spacing:-.02em!important;
+  line-height:1.28!important;
+  text-wrap:balance;
+}
+body main p,
+body main li,
+body main dd,
+body main blockquote{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-regular)!important;
+  font-kerning:normal;
+}
+body main strong,
+body main b,
+body main th,
+body main label,
+body header nav a,
+body header .navlinks a,
+body header .primary-nav a{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-semibold)!important;
+}
+body main .eyebrow,
+body main .kicker,
+body main .case-label,
+body main .num,
+body main .number,
+body main .panel-label,
+body main .foot-heading,
+body main .tag,
+body main .metric-label,
+body main .chart-label,
+body main .axis-label,
+body main .legend-label,
+body main .visual-kicker,
+body main .visual-key,
+body main .study-meta,
+body main .study-kicker,
+body main .portfolio-label,
+body main .portfolio-card-top,
+body main .decision-proof-top,
+body main .diagnostic-console-top,
+body main .diagnostic-question>span,
+body main .diagnostic-evidence-label,
+body main .diagnostic-output>span{
+  font-family:var(--na-font-mono)!important;
+  font-weight:500!important;
+  letter-spacing:.055em!important;
+}
+body main a.button,
+body main a.btn,
+body main .button,
+body main .btn,
+body main .contact-btn,
+body main .contact-submit,
+body main button,
+body main input[type="submit"],
+body header .nav-cta{
+  font-family:var(--na-font-sans)!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+}
+body main input,
+body main select,
+body main textarea{
+  font-family:var(--na-font-sans)!important;
+  font-weight:400!important;
+}
+@media(max-width:760px){
+  body main h1{line-height:1.1!important;letter-spacing:-.04em!important}
+  body main h2{line-height:1.16!important;letter-spacing:-.03em!important}
+  body main h3,body main h4{line-height:1.3!important}
+}
