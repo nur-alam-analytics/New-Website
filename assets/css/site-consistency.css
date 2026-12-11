@@ -399,7 +399,7 @@ body:not(.home-page){background:var(--site-paper)!important;color:var(--site-ink
 body:not(.home-page) .wrap{width:min(1160px,calc(100% - 64px));margin-inline:auto}
 body:not(.home-page) header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--site-border);backdrop-filter:blur(12px)}
 body:not(.home-page) header .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-body:not(.home-page) header .brand{color:var(--site-deep);font-size:16px;font-weight:800;text-decoration:none;white-space:nowrap}
+body:not(.home-page) header .brand{color:var(--site-deep);font-size:16px;font-weight:700;text-decoration:none;white-space:nowrap}
 body:not(.home-page) header .brand span{color:var(--site-primary)}
 body:not(.home-page) header nav,body:not(.home-page) header .navlinks,body:not(.home-page) header nav.links{display:flex;align-items:center;gap:clamp(12px,1.8vw,24px)}
 body:not(.home-page) header nav a{color:var(--site-muted);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
@@ -714,18 +714,18 @@ header .brand, footer .brand, header a.brand, footer a.brand{
   display:inline-flex!important;align-items:center!important;gap:10px!important;
   min-height:42px;color:var(--site-deep,#102f32)!important;
   font-family:"IBM Plex Sans",sans-serif!important;font-size:14px!important;
-  font-weight:800!important;letter-spacing:.055em!important;line-height:1!important;
+  font-weight:700!important;letter-spacing:.055em!important;line-height:1!important;
   text-decoration:none!important;white-space:nowrap!important;
 }
 header .brand .brand-mark,footer .brand .brand-mark{
   display:inline-flex!important;align-items:baseline!important;
   color:var(--site-primary,#176b67)!important;font-size:27px!important;
-  font-weight:800!important;letter-spacing:-.08em!important;line-height:1!important;
+  font-weight:700!important;letter-spacing:-.08em!important;line-height:1!important;
 }
 header .brand .brand-mark span,footer .brand .brand-mark span{color:#8abbb0!important}
 header .brand .brand-name,footer .brand .brand-name{
   display:inline-block!important;color:var(--site-deep,#102f32)!important;
-  font-size:13px!important;font-weight:800!important;letter-spacing:.075em!important;line-height:1.15!important;
+  font-size:13px!important;font-weight:700!important;letter-spacing:.075em!important;line-height:1.15!important;
 }
 header .brand .brand-name b,footer .brand .brand-name b{color:var(--site-primary,#176b67)!important;font-weight:700!important}
 footer.site-footer,body.home-page footer.site-footer,body:not(.home-page) footer.site-footer{
