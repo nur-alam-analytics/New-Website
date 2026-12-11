@@ -492,3 +492,32 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
 .project-chart-row>strong{text-align:right;font:10px "DM Mono",monospace;font-weight:500;color:#263f3e;white-space:nowrap}
 .project-chart-foot{padding-top:10px;border-top:1px solid #dce7e2;font:9px "DM Mono",monospace;letter-spacing:.06em;color:#71817d}
 @media(max-width:760px){.work-art.project-chart-art{min-height:220px;padding:21px 19px 17px}.project-chart-row{grid-template-columns:minmax(100px,1.05fr) minmax(45px,1fr) 45px;gap:7px}}
+
+
+/* Homepage selected-work cards: consistent, readable project evidence panels. */
+.work-result-panel{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:23px 24px 21px}
+.work-result-number{display:block;color:#fff;font:500 clamp(48px,5.2vw,64px)/.98 "DM Sans",sans-serif;letter-spacing:-.065em}
+.work-result-description{display:block;max-width:290px;color:#e0ece7;font-size:13px;line-height:1.55}
+.work-result-meta{display:block;margin-top:3px;color:#c3d9d0;font:9px/1.5 "DM Mono",monospace;letter-spacing:.075em}
+.work-result-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:3px 0 1px;padding:12px 0;border-top:1px solid rgba(255,255,255,.24);border-bottom:1px solid rgba(255,255,255,.24)}
+.work-result-stat{display:flex;flex-direction:column;gap:4px;min-width:0}
+.work-result-stat+ .work-result-stat{padding-left:15px;border-left:1px solid rgba(255,255,255,.2)}
+.work-result-stat strong{color:#fff;font:500 clamp(30px,3.2vw,39px)/1 "DM Sans",sans-serif;letter-spacing:-.055em;white-space:nowrap}
+.work-result-stat span{color:#e0ece7;font-size:11px;line-height:1.4}
+.work-project-figures{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;align-items:center}
+.work-project-figure{display:block;width:100%;height:128px;object-fit:contain;background:#fff;border-radius:5px}
+@media(max-width:760px){
+ .work-result-panel{min-height:210px;padding:22px 20px}
+ .work-result-number{font-size:52px}
+ .work-result-stat strong{font-size:34px}
+ .work-project-figures{gap:8px;margin-top:18px}
+ .work-project-figure{height:clamp(105px,32vw,145px)}
+}
+@media(max-width:380px){
+ .work-result-stats{gap:10px}
+ .work-result-stat+ .work-result-stat{padding-left:10px}
+ .work-result-stat strong{font-size:30px}
+ .work-result-stat span{font-size:10px}
+ .work-project-figures{grid-template-columns:1fr}
+ .work-project-figure{height:auto;max-height:190px}
+}
