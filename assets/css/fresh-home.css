@@ -763,3 +763,15 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
  .resource-card{min-height:190px;padding:21px}
  .resource-card strong{font-size:21px}
 }
+
+/* Portfolio proof: put evaluated outcomes on the work cards and link the result tiles to the full methods. */
+.work-result{display:block;margin:13px 0 10px;padding:10px 12px;border-left:3px solid #5b8d7c;background:#edf4f0;color:#173f3a;font-size:13px;line-height:1.45;font-weight:650}
+.evidence-grid{align-items:stretch}
+.evidence-card.evidence-result{min-height:230px;padding:22px 21px;text-decoration:none;color:inherit;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.evidence-card.evidence-result:hover,.evidence-card.evidence-result:focus-visible{transform:translateY(-3px);border-color:#527f73;box-shadow:0 10px 26px rgba(16,47,50,.08)}
+.evidence-result .evidence-kicker{font-family:var(--site-mono,monospace);font-size:10px;line-height:1.5;letter-spacing:.09em;font-weight:500;color:#5b7773}
+.evidence-result strong{margin:8px 0 2px}
+.evidence-result>span:not(.evidence-kicker){font-size:14px;line-height:1.5;font-weight:600}
+.evidence-result small{margin-top:auto;padding-top:14px;font-size:11px;line-height:1.55;color:#596c6b}
+.evidence-result small b{display:block;margin-top:7px;color:#174f4b;font-size:11px}
+@media(max-width:560px){.evidence-card.evidence-result{min-height:205px;padding:17px 14px}.work-result{font-size:12px}}
