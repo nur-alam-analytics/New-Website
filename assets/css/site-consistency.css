@@ -3233,3 +3233,55 @@ body.home-page .portrait-visual img{
   background:transparent!important;
   filter:none!important;
 }
+
+
+/* 2026-12-11 final portrait fix: later responsive rules must not restore a coloured frame or crop the image. */
+body.home-page main > .hero figure.portrait-visual,
+body.home-page main > .hero figure.portrait-visual:hover {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  aspect-ratio: auto !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body.home-page main > .hero figure.portrait-visual::before,
+body.home-page main > .hero figure.portrait-visual::after {
+  content: none !important;
+  display: none !important;
+}
+body.home-page main > .hero figure.portrait-visual > img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+@media (max-width: 760px) {
+  body.home-page main > .hero figure.portrait-visual,
+  body.home-page main > .hero figure.portrait-visual > img {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+  }
+}
