@@ -546,3 +546,44 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
 .visual-demand .visual-dots circle{fill:#176b67;stroke:#f7faf7;stroke-width:1.5}
 @media(max-width:760px){.service-visual{max-width:340px;height:116px;margin:20px 0 22px}}
 @media(prefers-reduced-motion:reduce){.service-visual *{animation:none!important;transition:none!important}}
+
+/* Homepage signature project: structured offer with a custom illustrative analytics image. */
+.signature-feature{display:block!important;padding-top:82px!important;padding-bottom:82px!important}
+.signature-feature-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,.92fr);gap:clamp(30px,5vw,68px);align-items:center}
+.signature-feature-copy{min-width:0}
+.signature-feature-copy h2{max-width:650px;margin:13px 0 18px;font-size:clamp(36px,4vw,54px)!important;line-height:1.08;letter-spacing:-.06em}
+.signature-feature-copy>p:not(.eyebrow){max-width:650px;margin-bottom:24px;font-size:15px!important;line-height:1.75}
+.signature-feature-link{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.signature-feature-image{min-width:0;padding:18px;border:1px solid #d9e6df;border-radius:14px;background:linear-gradient(145deg,#f5faf7,#eaf2ed);box-shadow:0 18px 42px rgba(16,47,50,.08)}
+.signature-image-top,.signature-image-heading{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.signature-image-top{margin-bottom:12px;color:#55766e;font:600 9px/1.5 "DM Mono",monospace;letter-spacing:.1em}
+.signature-image-top span:last-child,.signature-image-heading span{color:#81958d;font:500 8px/1.5 "DM Mono",monospace}
+.signature-image-card{padding:17px 16px 12px;border:1px solid #e0e9e4;border-radius:9px;background:#fff}
+.signature-image-heading b{color:#173b39;font-size:13px}
+.signature-image-card svg{display:block;width:100%;height:auto;margin-top:8px}
+.sf-axis,.sf-row{fill:#80938c;font:9px "DM Mono",monospace}
+.sf-heat rect{fill:#267e72;opacity:.17}
+.sf-heat rect:nth-child(4n+1){opacity:.8}.sf-heat rect:nth-child(4n+2){opacity:.52}.sf-heat rect:nth-child(4n+3){opacity:.3}
+.signature-image-legend{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#81918b;font-size:9px}
+.signature-image-legend i{display:inline-block;width:7px;height:7px;margin-right:5px;border-radius:50%;background:#267e72}
+.signature-image-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.signature-image-metrics>div{padding:12px;border:1px solid #dfe9e4;border-radius:8px;background:#fff}
+.signature-image-metrics span{display:block;color:#6b8980;font:600 8px/1.5 "DM Mono",monospace;letter-spacing:.08em}
+.signature-image-metrics b{display:block;margin:4px 0 2px;color:#173b39;font-size:11px}
+.signature-image-metrics svg{display:block;width:100%;height:auto}
+.signature-image-metrics svg path{stroke:#9ebfb2;stroke-width:3;stroke-linecap:round}
+.signature-image-metrics svg circle{fill:#176b67}
+.signature-image-metrics svg text{fill:#7b8e86;font:7px "DM Mono",monospace}
+.signature-image-metrics svg rect{fill:#78a99b}
+.signature-image-metrics svg rect:first-child{fill:#176b67}
+.signature-feature-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:32px;padding:0!important;background:#fff!important;border:1px solid #dce6e1!important;border-radius:11px;overflow:hidden}
+.signature-feature-points>article{display:flex;gap:13px;min-width:0;padding:21px 20px;border:0!important}
+.signature-feature-points>article+article{border-left:1px solid #dce6e1!important}
+.signature-feature-points>article>span{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#e6f1eb;color:#176b67!important;font-size:12px;font-weight:700}
+.signature-feature-points>article>div{min-width:0}
+.signature-feature-points>article p{margin:7px 0 0;color:#526563;font-size:12px!important;line-height:1.65}
+.signature-feature-points>article strong{display:block;color:#173b39;font-size:14px}
+.signature-feature-note{margin:16px 0 0;padding:15px 18px;border-left:3px solid #6ba394;background:#f1f6f2;color:#536963!important;font-size:11px!important;line-height:1.7}
+@media(max-width:900px){.signature-feature-main{grid-template-columns:1fr 1fr;gap:25px}.signature-feature-points{grid-template-columns:1fr}.signature-feature-points>article+article{border-left:0!important;border-top:1px solid #dce6e1!important}}
+@media(max-width:760px){.signature-feature{padding-top:62px!important;padding-bottom:62px!important}.signature-feature-main{grid-template-columns:1fr}.signature-feature-image{max-width:620px;width:100%}.signature-feature-copy h2{font-size:clamp(34px,8vw,46px)!important}.signature-feature-points{margin-top:22px}}
+@media(max-width:430px){.signature-feature-image{padding:12px}.signature-image-card{padding:13px 10px 10px}.signature-image-metrics>div{padding:9px}.signature-image-metrics b{font-size:10px}.signature-feature-points>article{padding:17px 15px}}
