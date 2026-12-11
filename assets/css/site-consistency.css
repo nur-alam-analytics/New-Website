@@ -3412,3 +3412,78 @@ body.work-with-me-page main .sample-preview-inner {
     transition: none !important;
   }
 }
+
+
+/* 2026-12-11 homepage CTA consistency: one button size, cobalt treatment and hover response. */
+body.home-page main .hero-actions a.button,
+body.home-page main .section-link-row a.button,
+body.home-page main .signature-feature-copy a.button,
+body.home-page main .work-footer a.button,
+body.home-page main .about-grid a.button {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  min-height: 48px !important;
+  padding: 13px 19px !important;
+  border: 1px solid #2456d6 !important;
+  border-radius: 4px !important;
+  background: #2456d6 !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 650 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 14px rgba(36,86,214,.16) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+body.home-page main .hero-actions a.button:hover,
+body.home-page main .section-link-row a.button:hover,
+body.home-page main .signature-feature-copy a.button:hover,
+body.home-page main .work-footer a.button:hover,
+body.home-page main .about-grid a.button:hover {
+  transform: translateY(-2px) !important;
+  border-color: #173fae !important;
+  background: #173fae !important;
+  color: #fff !important;
+  box-shadow: 0 9px 22px rgba(36,86,214,.25) !important;
+}
+body.home-page main .hero-actions a.button:focus-visible,
+body.home-page main .section-link-row a.button:focus-visible,
+body.home-page main .signature-feature-copy a.button:focus-visible,
+body.home-page main .work-footer a.button:focus-visible,
+body.home-page main .about-grid a.button:focus-visible {
+  outline: 3px solid rgba(36,86,214,.3) !important;
+  outline-offset: 3px !important;
+}
+body.home-page main .work-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 16px 24px !important;
+}
+@media(max-width:650px) {
+  body.home-page main .work-footer {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+  }
+  body.home-page main .hero-actions a.button,
+  body.home-page main .section-link-row a.button,
+  body.home-page main .signature-feature-copy a.button,
+  body.home-page main .work-footer a.button,
+  body.home-page main .about-grid a.button {
+    max-width: 100% !important;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  body.home-page main .hero-actions a.button,
+  body.home-page main .section-link-row a.button,
+  body.home-page main .signature-feature-copy a.button,
+  body.home-page main .work-footer a.button,
+  body.home-page main .about-grid a.button {
+    transition: none !important;
+  }
+}
