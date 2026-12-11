@@ -1222,3 +1222,52 @@ body.home-page .portrait-visual img{
     padding:8px 8px 58px!important;
   }
 }
+
+
+/* Final portrait correction: preserve the complete image and keep the frame transparent. */
+body.home-page .portrait-visual{
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:flex-start!important;
+  align-items:stretch!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  padding:0!important;
+  overflow:visible!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  border:0!important;
+}
+body.home-page .portrait-visual:after,
+body.home-page .portrait-visual:before{
+  display:none!important;
+  content:none!important;
+}
+body.home-page .portrait-visual img{
+  display:block!important;
+  flex:0 0 auto!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  margin:0!important;
+  padding:0!important;
+  object-fit:contain!important;
+  object-position:center top!important;
+  filter:none!important;
+  background:transparent!important;
+}
+body.home-page .portrait-visual .portrait-caption{
+  position:static!important;
+  inset:auto!important;
+  display:flex!important;
+  margin:0!important;
+  padding:12px 0 0!important;
+  background:transparent!important;
+  color:#59696b!important;
+  border:0!important;
+  box-shadow:none!important;
+}
