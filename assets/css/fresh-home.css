@@ -661,3 +661,69 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"DM Sans",Ar
 /* Four selected-work card images */
 .work-art.work-image-art{min-height:0!important;aspect-ratio:3/2;padding:0!important;overflow:hidden;background:#f2f5f5}
 .work-card-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+
+/* Homepage competitive proof, engagement process and FAQ */
+.evidence-section{padding-top:clamp(64px,8vw,108px);padding-bottom:clamp(64px,8vw,108px)}
+.evidence-section .section-heading,.process-section .section-heading,.faq-section .section-heading{margin-bottom:34px}
+.evidence-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.evidence-card{min-height:154px;padding:24px 22px;border:1px solid rgba(16,47,50,.16);background:#fff;display:flex;flex-direction:column;justify-content:flex-start;gap:7px}
+.evidence-card strong{font-size:clamp(34px,4vw,48px);line-height:1;font-weight:600;letter-spacing:-.055em;color:#102f32}
+.evidence-card span{font-size:15px;font-weight:600;color:#183b3d}
+.evidence-card small{margin-top:auto;padding-top:10px;font-size:11px;line-height:1.45;letter-spacing:.08em;text-transform:uppercase;color:#637476}
+.evidence-disclaimer,.process-note{max-width:850px;margin:18px 0 0;font-size:13px;line-height:1.65;color:#687779}
+.process-section{padding:clamp(68px,8vw,112px) 0;background:#f1f5f3}
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid rgba(16,47,50,.22);border-bottom:1px solid rgba(16,47,50,.22)}
+.process-card{min-height:244px;padding:25px 22px 23px 0;display:flex;flex-direction:column;align-items:flex-start}
+.process-card+.process-card{padding-left:22px;border-left:1px solid rgba(16,47,50,.16)}
+.process-card>span,.process-card small{font-family:var(--site-mono,monospace);font-size:10px;letter-spacing:.11em;font-weight:500;color:#537072}
+.process-card h3{margin:23px 0 10px;font-size:22px;line-height:1.2;font-weight:600;color:#102f32}
+.process-card p{margin:0 0 18px;font-size:15px;line-height:1.65;color:#46585a}
+.process-card small{margin-top:auto;font-size:9px;line-height:1.5}
+.career-proof{margin-top:54px;padding-top:32px;border-top:1px solid rgba(255,255,255,.22)}
+.career-proof-heading{display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:start}
+.career-proof-heading .eyebrow{margin:0}
+.career-proof-heading>p:last-child{max-width:570px;margin:0;color:rgba(255,255,255,.82);font-size:16px;line-height:1.6}
+.career-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2)}
+.career-timeline article{padding:20px 20px 21px 0;display:flex;flex-direction:column;gap:8px}
+.career-timeline article+article{padding-left:20px;border-left:1px solid rgba(255,255,255,.18)}
+.career-timeline span{font-family:var(--site-mono,monospace);font-size:10px;letter-spacing:.1em;color:#b8d0cc}
+.career-timeline strong{font-size:17px;line-height:1.35;font-weight:600;color:#fff}
+.career-timeline small{font-size:10px;line-height:1.5;letter-spacing:.09em;color:rgba(255,255,255,.68)}
+.credential-line{display:flex;flex-wrap:wrap;align-items:center;gap:13px;margin-top:22px;font-family:var(--site-mono,monospace);font-size:10px;letter-spacing:.09em;color:#d8e5e1}
+.credential-line i{width:4px;height:4px;border-radius:50%;background:#a8c4bd}
+.placeholder-note{margin:18px 0 0;padding:12px 14px;border:1px dashed rgba(255,255,255,.35);color:#f4dfad;font-size:12px;line-height:1.6}
+.faq-section{padding-top:clamp(68px,8vw,112px);padding-bottom:clamp(68px,8vw,112px)}
+.faq-list{max-width:920px;margin-left:auto;border-top:1px solid rgba(16,47,50,.2)}
+.faq-list details{border-bottom:1px solid rgba(16,47,50,.2)}
+.faq-list summary{position:relative;padding:21px 42px 21px 0;cursor:pointer;list-style:none;font-size:17px;line-height:1.4;font-weight:600;color:#102f32}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";position:absolute;right:4px;top:17px;font-size:24px;font-weight:400;color:#537072}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{max-width:780px;margin:0;padding:0 35px 22px 0;font-size:15px;line-height:1.75;color:#526365}
+@media(max-width:800px){
+ .evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .process-card{min-height:225px;padding:22px 18px 20px 0}
+ .process-card+.process-card{padding-left:18px}
+ .process-card:nth-child(3){padding-left:0;border-left:0;border-top:1px solid rgba(16,47,50,.16)}
+ .process-card:nth-child(4){border-top:1px solid rgba(16,47,50,.16)}
+ .career-proof-heading{grid-template-columns:1fr;gap:12px}
+}
+@media(max-width:560px){
+ .evidence-grid{gap:9px}
+ .evidence-card{min-height:135px;padding:17px 14px}
+ .evidence-card strong{font-size:36px}
+ .evidence-card span{font-size:13px}
+ .evidence-card small{font-size:9px}
+ .process-grid{grid-template-columns:1fr}
+ .process-card,.process-card+.process-card,.process-card:nth-child(3){min-height:0;padding:21px 0;border-left:0;border-top:1px solid rgba(16,47,50,.16)}
+ .process-card:first-child{border-top:0}
+ .process-card h3{margin-top:14px}
+ .career-timeline{grid-template-columns:1fr}
+ .career-timeline article,.career-timeline article+article{padding:16px 0;border-left:0;border-top:1px solid rgba(255,255,255,.16)}
+ .career-timeline article:first-child{border-top:0}
+ .credential-line{gap:9px;font-size:9px}
+ .faq-list summary{font-size:16px;padding:18px 36px 18px 0}
+ .faq-list details p{font-size:14px}
+}
