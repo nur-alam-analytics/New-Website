@@ -2177,3 +2177,20 @@ body:not(.home-page) .analysis-walkthrough .walkthrough-tab:focus-visible{
 @media(max-width:760px){
   body.home-page .site-header{background:rgba(255,255,255,.98)!important}
 }
+
+/* Final polish for the dark sections and homepage portrait frame. */
+body.home-page .site-footer,body.home-page footer{
+  background:#0b0c0e!important;color:#fff!important;border-color:#24272b!important;
+}
+body.home-page .site-footer p,body.home-page .site-footer small,
+body.home-page .site-footer .foot-note,body.home-page .site-footer .foot-bottom,
+body.home-page .site-footer a{color:#d2d5da!important}
+body.home-page .site-footer a:hover{color:#a9baff!important}
+body.home-page .site-footer .foot-heading{color:#a9baff!important}
+body.home-page .hero-visual{background:#0b0c0e!important}
+body.home-page .signature-image-card{background:#fff!important;color:#151719!important}
+body.home-page .signature-image-card b,
+body.home-page .signature-image-card strong{color:#151719!important}
+body.home-page .career-timeline article strong{color:#fff!important}
+body.home-page .career-timeline article small,
+body.home-page .career-timeline article span{color:#c5c8ce!important}
