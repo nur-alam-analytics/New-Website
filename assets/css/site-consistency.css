@@ -2892,3 +2892,13 @@ body h5,
 body h6{
   zoom:1.15!important;
 }
+
+/* Homepage hero description: add 2px beyond the current site-wide body text size. */
+body.home-page main>.hero .hero-lede{
+  font-size:22px!important;
+}
+@media(max-width:760px){
+  body.home-page main>.hero .hero-lede{
+    font-size:21px!important;
+  }
+}
