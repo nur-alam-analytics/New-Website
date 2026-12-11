@@ -1369,3 +1369,14 @@ body.home-page .portrait-visual .portrait-caption span:last-child{
     letter-spacing:.05em!important;
   }
 }
+
+/* Keep the caption pair together, with the name closer to the title and shifted right. */
+body.home-page .portrait-visual .portrait-caption{
+  justify-content:flex-end!important;
+  gap:18px!important;
+}
+@media(max-width:520px){
+  body.home-page .portrait-visual .portrait-caption{
+    gap:12px!important;
+  }
+}
