@@ -3487,3 +3487,24 @@ body.home-page main .work-footer {
     transition: none !important;
   }
 }
+
+
+/* Homepage “Explore all case studies” CTA: force white text on the label and arrow in every state. */
+body.home-page main .work-footer > a.button,
+body.home-page main .work-footer > a.button:link,
+body.home-page main .work-footer > a.button:visited,
+body.home-page main .work-footer > a.button:hover,
+body.home-page main .work-footer > a.button:focus-visible,
+body.home-page main .work-footer > a.button span,
+body.home-page main .work-footer > a.button span[aria-hidden="true"] {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+body.home-page main .work-footer > a.button {
+  background: #2456d6 !important;
+  border-color: #2456d6 !important;
+}
+body.home-page main .work-footer > a.button:hover {
+  background: #173fae !important;
+  border-color: #173fae !important;
+}
