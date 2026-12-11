@@ -103,3 +103,43 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Subtle, accessible scroll reveals and staggered card entrances. */
+(()=>{
+ const init=()=>{
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(!('IntersectionObserver' in window))return;
+  const selectors=[
+   'main > .hero .hero-grid > *',
+   'main > section > .wrap > .section-head',
+   'main .service-card','main .work-card','main .portfolio-card',
+   'main .offer','main .problem','main .tool-item','main .case-card',
+   'main .study','main .engagement','main .deliverable','main .focus',
+   'main .services-method-grid > article','main .services-value-grid > article',
+   'main .services-cases > article','main .steps > .step',
+   'main .faq details','main .guardrail-grid > *'
+  ];
+  const elements=[...new Set(document.querySelectorAll(selectors.join(',')))];
+  if(!elements.length)return;
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){
+     entry.target.classList.add('is-visible');
+     observer.unobserve(entry.target);
+    }
+   });
+  },{threshold:.12,rootMargin:'0px 0px -36px 0px'});
+  const cards='main .service-card,main .work-card,main .portfolio-card,main .offer,main .problem,main .tool-item,main .case-card,main .study,main .engagement,main .deliverable,main .focus,main .services-method-grid > article,main .services-value-grid > article,main .services-cases > article,main .steps > .step';
+  elements.forEach(element=>{
+   if(element.closest('header,footer'))return;
+   element.classList.add('na-reveal');
+   if(element.matches(cards)){
+    const siblings=[...element.parentElement.children].filter(node=>node.matches('article,.service-card,.work-card,.portfolio-card,.offer,.problem,.tool-item,.case-card,.study,.engagement,.deliverable,.focus,.step'));
+    element.style.setProperty('--na-reveal-delay',Math.max(0,siblings.indexOf(element))*75+'ms');
+   }
+   observer.observe(element);
+  });
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
