@@ -291,3 +291,21 @@
 .about-practice-grid>div>p:last-child{margin-bottom:0}
 @media(max-width:950px){.layer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ltv-trust-grid{grid-template-columns:1fr}.decision-outcomes-grid,.about-practice-grid{grid-template-columns:1fr;gap:16px}}
 @media(max-width:600px){.ltv-trust-section,.decision-outcomes,.about-practice{padding:40px 0}.ltv-trust-points,.layer-grid,.track-record-grid{grid-template-columns:1fr}.portfolio-track-record{padding-top:46px;padding-bottom:46px}.track-record-grid article{padding:19px}.signature-section-intro h2{font-size:25px}}
+
+
+/* Explicit customer-value calculations and fit boundaries. */
+.value-method{padding:62px 0;background:#fff}
+.value-method-heading{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:end;margin-bottom:25px}
+.value-method-heading h2{margin:9px 0 0;color:#173b39;font-size:clamp(27px,3vw,36px);line-height:1.16;letter-spacing:-.04em}
+.value-method-heading>p{margin:0;color:#526563;font-size:14px;line-height:1.8}
+.value-method-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.value-method-grid article{padding:21px 19px;border:1px solid #dce6e2;border-radius:10px;background:#f8faf9}
+.value-method-grid article>span{color:#176b67;font:600 10px/1.6 "DM Mono",monospace;letter-spacing:.08em}
+.value-method-grid h3{margin:9px 0;color:#173b39;font-size:16px;line-height:1.35}
+.value-method-grid p{margin:8px 0 0;color:#5c6e69;font-size:12px;line-height:1.7}
+.value-method-grid p strong{color:#284c45;font-size:12px}
+.value-method-note{margin:17px 0 0;padding:15px 18px;border-left:3px solid #398276;background:#f2f7f4;color:#4d635c;font-size:13px;line-height:1.75}
+.fit-boundary{margin:18px 0 0;padding:14px 16px;border-left:3px solid #398276;background:#f2f7f4;color:#526563;font-size:13px;line-height:1.7}
+.fit-boundary strong{color:#173b39}
+@media(max-width:950px){.value-method-heading{grid-template-columns:1fr;gap:12px}.value-method-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.value-method{padding:42px 0}.value-method-grid{grid-template-columns:1fr}.value-method-grid article{padding:18px}}
