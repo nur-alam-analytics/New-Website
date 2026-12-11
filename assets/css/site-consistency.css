@@ -99,11 +99,11 @@ body.home-page main .closing-inner h2{
   --site-surface:#fff;
   --site-soft:#eeeeec;
   --site-muted:#62676d;
-  --site-muted-soft:#777c82;
+  --site-muted-soft:#7b8086;
   --site-border:#dedfdd;
-  --site-border-strong:#c8cbd0;
+  --site-border-strong:#c8cac7;
   --site-radius:12px;
-  --site-shadow:0 10px 30px rgba(16,47,50,.045);
+  --site-shadow:0 12px 32px rgba(10,12,15,.055);
   --site-body:16.5px;
   --site-body-mobile:16px;
 }
