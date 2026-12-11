@@ -1639,3 +1639,65 @@ body.home-page header .nav-cta{font-size:17px!important}
  body.home-page main .hero h1{font-size:clamp(46px,11.8vw,54px)!important}
  body.home-page main .hero-lede{font-size:17px!important}
 }
+
+
+/* Competitor-scale typography: larger display headings and confident, readable copy. */
+body.home-page main{font-size:20px!important;line-height:1.75!important}
+body.home-page main .hero h1{font-size:clamp(68px,8vw,108px)!important;line-height:.99!important;letter-spacing:-.075em!important}
+body.home-page main .hero-lede{font-size:21px!important;line-height:1.68!important}
+body.home-page main .hero-specialties{font-size:18px!important;line-height:1.75!important}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2{font-size:clamp(50px,5.5vw,74px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+body.home-page main .signature-feature-copy h2{font-size:clamp(50px,5.7vw,76px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+body.home-page main .closing-inner h2{font-size:clamp(52px,6vw,80px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+body.home-page main .section-copy,
+body.home-page main .about-copy,
+body.home-page main .signature-feature-copy>p:not(.eyebrow),
+body.home-page main .closing-inner>p:not(.eyebrow){font-size:19px!important;line-height:1.72!important}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{font-size:clamp(27px,2.7vw,32px)!important;line-height:1.12!important;letter-spacing:-.04em!important}
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .approach-steps p,
+body.home-page main .signature-feature-points>article p,
+body.home-page main .service-card li{font-size:18px!important;line-height:1.68!important}
+body.home-page main .work-link,
+body.home-page main .signature-feature-link,
+body.home-page main .text-link,
+body.home-page main .section-link-row,
+body.home-page main .work-footer{font-size:17px!important}
+body.home-page main .button,
+body.home-page header .nav-cta{font-size:18px!important}
+@media(max-width:980px){
+ body.home-page main .hero h1{font-size:clamp(60px,8.2vw,88px)!important}
+}
+@media(max-width:760px){
+ body.home-page main{font-size:18px!important}
+ body.home-page main .hero h1{font-size:clamp(52px,11.5vw,70px)!important;line-height:1.03!important}
+ body.home-page main .hero-lede{font-size:18.5px!important}
+ body.home-page main .intro-grid h2,
+ body.home-page main .section-heading h2,
+ body.home-page main .approach-lead h2,
+ body.home-page main .about-grid h2,
+ body.home-page main .insight-strip h2,
+ body.home-page main .signature-feature-copy h2{font-size:clamp(42px,9vw,58px)!important;line-height:1.06!important}
+ body.home-page main .closing-inner h2{font-size:clamp(44px,9.5vw,60px)!important;line-height:1.06!important}
+ body.home-page main .section-copy,
+ body.home-page main .about-copy,
+ body.home-page main .signature-feature-copy>p:not(.eyebrow),
+ body.home-page main .closing-inner>p:not(.eyebrow){font-size:17.5px!important}
+ body.home-page main .service-card h3,
+ body.home-page main #work .work-card-copy h3{font-size:26px!important}
+ body.home-page main .service-card p,
+ body.home-page main .work-card-copy p,
+ body.home-page main .approach-steps p,
+ body.home-page main .service-card li{font-size:17px!important}
+}
+@media(max-width:420px){
+ body.home-page main .hero h1{font-size:clamp(47px,12vw,56px)!important}
+ body.home-page main .hero-lede{font-size:17.5px!important}
+}
