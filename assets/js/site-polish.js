@@ -7,14 +7,14 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(!nav.id)nav.id='site-navigation';
   button.setAttribute('aria-controls',nav.id);
   const close=({restoreFocus=false}={})=>{
-   nav.classList.remove('open');
+   nav.classList.remove('open','is-open');
    button.setAttribute('aria-expanded','false');
    button.setAttribute('aria-label','Open navigation');
    button.textContent='☰';
    if(restoreFocus)button.focus();
   };
   const open=()=>{
-   nav.classList.add('open');
+   nav.classList.add('open','is-open');
    button.setAttribute('aria-expanded','true');
    button.setAttribute('aria-label','Close navigation');
    button.textContent='×';
