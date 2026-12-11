@@ -1380,3 +1380,8 @@ body.home-page .portrait-visual .portrait-caption{
     gap:12px!important;
   }
 }
+
+/* Shift the complete portrait caption pair one inch left. */
+body.home-page .portrait-visual .portrait-caption{
+  transform:translateX(-1in)!important;
+}
