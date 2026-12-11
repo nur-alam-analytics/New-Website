@@ -2759,3 +2759,127 @@ body.home-page main>.hero .portrait-visual img{
   outline:0!important;
   box-shadow:none!important;
 }
+
+
+/* Site-wide text enlargement: +2px for reading text, controls and navigation.
+   Heading titles (h1-h6) retain their existing sizes. */
+body{font-size:20px!important}
+body main p,
+body main li,
+body main dd,
+body main dt,
+body main blockquote,
+body main .lead,
+body main .intro,
+body main .section-copy,
+body main .card-copy,
+body main .description,
+body main .service-card li,
+body main .work-card-copy p,
+body main .case-card p,
+body main .tool p,
+body main .deliverable p,
+body main .contact-aside p{
+  font-size:20px!important;
+}
+body main label,
+body main input,
+body main select,
+body main textarea,
+body main button,
+body main .button,
+body main .btn,
+body main .contact-btn,
+body main .contact-submit{
+  font-size:18px!important;
+}
+body header nav a,
+body header .primary-nav a,
+body header .navlinks a,
+body header nav.links a{
+  font-size:17px!important;
+}
+body footer p,
+body footer li,
+body footer a{
+  font-size:17px!important;
+}
+body main small,
+body main .fine-print,
+body main .note,
+body main .source,
+body main .chart-foot,
+body main .form-note,
+body main .field-hint,
+body main .tool-meta,
+body main figcaption{
+  font-size:16px!important;
+}
+body main .eyebrow,
+body main .kicker,
+body main .case-label,
+body main .num,
+body main .number,
+body main .panel-label,
+body main .foot-heading,
+body main .tag,
+body main .metric-label,
+body main .chart-label,
+body main .visual-kicker{
+  font-size:14px!important;
+}
+@media(max-width:760px){
+  body{font-size:19px!important}
+  body main p,
+  body main li,
+  body main dd,
+  body main dt,
+  body main blockquote,
+  body main .lead,
+  body main .intro,
+  body main .section-copy,
+  body main .card-copy,
+  body main .description,
+  body main .service-card li,
+  body main .work-card-copy p,
+  body main .case-card p,
+  body main .tool p,
+  body main .deliverable p,
+  body main .contact-aside p{
+    font-size:19px!important;
+  }
+  body main small,
+  body main .fine-print,
+  body main .note,
+  body main .source,
+  body main .chart-foot,
+  body main .form-note,
+  body main .field-hint,
+  body main .tool-meta,
+  body main figcaption{font-size:15px!important}
+  body header nav a,
+  body header .primary-nav a,
+  body header .navlinks a,
+  body header nav.links a{font-size:16px!important}
+  body main label,
+  body main input,
+  body main select,
+  body main textarea,
+  body main button,
+  body main .button,
+  body main .btn,
+  body main .contact-btn,
+  body main .contact-submit{font-size:18px!important}
+  body footer p,body footer li,body footer a{font-size:17px!important}
+  body main .eyebrow,
+  body main .kicker,
+  body main .case-label,
+  body main .num,
+  body main .number,
+  body main .panel-label,
+  body main .foot-heading,
+  body main .tag,
+  body main .metric-label,
+  body main .chart-label,
+  body main .visual-kicker{font-size:14px!important}
+}
