@@ -1305,3 +1305,21 @@ body.home-page .portrait-visual .portrait-caption span:last-child{
     font-size:9px!important;
   }
 }
+
+/* Keep both portrait captions compact and on one line at all screen sizes. */
+body.home-page .portrait-visual .portrait-caption{
+  font-size:8px!important;
+  letter-spacing:.08em!important;
+  white-space:nowrap!important;
+  gap:8px!important;
+}
+body.home-page .portrait-visual .portrait-caption span{
+  white-space:nowrap!important;
+}
+@media(max-width:520px){
+  body.home-page .portrait-visual .portrait-caption{
+    font-size:7px!important;
+    letter-spacing:.05em!important;
+    gap:6px!important;
+  }
+}
