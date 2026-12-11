@@ -11,13 +11,13 @@
 .contact-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .contact-field{display:grid;gap:7px;min-width:0}
 .contact-field label{font-size:12px;font-weight:700;color:#59696b}
-.contact-field input,.contact-field select,.contact-field textarea{width:100%;min-height:46px;border:1px solid #cbd8d2;border-radius:7px;padding:11px 13px;background:#fff;color:var(--contact-ink);font:14px "DM Sans",sans-serif}
+.contact-field input,.contact-field select,.contact-field textarea{width:100%;min-height:46px;border:1px solid #cbd8d2;border-radius:7px;padding:11px 13px;background:#fff;color:var(--contact-ink);font:14px "IBM Plex Sans",sans-serif}
 .contact-field textarea{min-height:145px;resize:vertical;line-height:1.6}
 .contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{outline:3px solid rgba(23,105,224,.14);border-color:var(--contact-blue)}
 .contact-field small{font-size:11px;line-height:1.5;color:var(--contact-muted)}
 .contact-consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.55;color:var(--contact-muted)}
 .contact-consent input{margin:3px 0 0;accent-color:var(--contact-blue)}
-.contact-submit{min-height:47px;padding:0 19px;border:0;border-radius:7px;background:var(--contact-blue);color:#fff;font:700 13px "DM Sans",sans-serif;cursor:pointer}
+.contact-submit{min-height:47px;padding:0 19px;border:0;border-radius:7px;background:var(--contact-blue);color:#fff;font:700 13px "IBM Plex Sans",sans-serif;cursor:pointer}
 .contact-submit:hover{background:#174d49}
 .contact-note{margin:0;color:var(--contact-muted);font-size:11px;line-height:1.6}
 .contact-aside{position:sticky;top:96px;background:#f7f8f5}
@@ -87,7 +87,7 @@
   border:1px solid #cbd8d2!important;
   border-radius:8px!important;
   color:var(--site-deep,#102f32)!important;
-  font-family:"DM Sans",sans-serif!important;
+  font-family:"IBM Plex Sans",sans-serif!important;
 }
 .contact-field textarea{min-height:145px!important}
 .contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{
@@ -102,7 +102,7 @@
   background:var(--site-deep,#102f32)!important;
   border:1px solid var(--site-deep,#102f32)!important;
   color:#fff!important;
-  font-family:"DM Sans",sans-serif!important;
+  font-family:"IBM Plex Sans",sans-serif!important;
   font-size:13px!important;
   font-weight:700!important;
   transition:background-color .18s ease,border-color .18s ease,color .18s ease!important;
