@@ -1356,19 +1356,14 @@ body.home-page .portrait-visual img{
   margin-left:auto!important;
   margin-right:auto!important;
 }
-@media(max-width:520px){
-}
-@media(max-width:520px){
-}
-@media(max-width:520px){
-}
-@media(max-width:520px){
-}/* Keep the caption pair together{
+
+
+
+/* Keep the caption pair together{
   justify-content:flex-end!important;
   gap:18px!important;
 }
-@media(max-width:520px){
-}
+
 
 /* Homepage type scale: larger, more readable copy without enlarging utility labels. */
 body.home-page main{
@@ -2162,7 +2157,7 @@ body.home-page main .signature-feature-note{
 }
 
 
-/* Signature homepage hero: full-bleed black editorial layout with a restrained cobalt signal. */
+/* Legacy dark hero styling removed; the light Carbon hero is defined in the final brand layer. */
 
 
 
@@ -2211,24 +2206,9 @@ body.home-page main .evidence-card.evidence-result{
 }
 body.home-page main .evidence-result strong{color:#111315!important}
 body.home-page main .evidence-result .evidence-kicker{color:#53689f!important}
-@media(max-width:980px){
 
 
 
-}
-@media(max-width:760px){
-
-
-
-
-
-
-}
-@media(max-width:420px){
-
-
-
-}
 @media(prefers-reduced-motion:reduce){
   body.home-page main .service-card,body.home-page main .work-card{transition:none!important}
 }
@@ -2687,9 +2667,7 @@ body h6{
 
 /* Homepage hero description: add 2px beyond the current site-wide body text size. */
 
-@media(max-width:760px){
 
-}
 
 /* Typography audit fix: use a direct class selector for the homepage hero copy. */
 body.home-page .hero-lede{
