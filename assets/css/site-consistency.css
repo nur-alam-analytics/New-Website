@@ -895,3 +895,9 @@ body.case-studies-index main .section-head a{
   body.case-studies-index main .stat strong{font-size:25px!important}
   body.case-studies-index main .hero-foot span{font-size:9.5px!important}
 }
+
+
+/* Keep the homepage closing call-to-action copy legible on its dark background. */
+body.home-page main .closing-inner>p:not(.eyebrow){
+  color:#fff!important;
+}
