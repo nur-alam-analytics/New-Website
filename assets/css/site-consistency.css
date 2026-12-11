@@ -3508,3 +3508,209 @@ body.home-page main .work-footer > a.button:hover {
   background: #173fae !important;
   border-color: #173fae !important;
 }
+
+
+/* 2026-12-11 site-wide CTA system: one consistent, accessible button language on every page. */
+:root {
+  --na-button-primary: #2456d6;
+  --na-button-hover: #173fae;
+  --na-button-text: #ffffff;
+  --na-button-radius: 5px;
+  --na-button-height: 48px;
+}
+body main a.button,
+body main a.btn,
+body main .button,
+body main .btn,
+body main .contact-btn,
+body main .contact-submit,
+body main .sample-preview-link,
+body main button[type="submit"],
+body main input[type="submit"],
+body header .nav-cta {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  min-height: var(--na-button-height) !important;
+  padding: 13px 21px !important;
+  border: 1px solid var(--na-button-primary) !important;
+  border-radius: var(--na-button-radius) !important;
+  background: var(--na-button-primary) !important;
+  color: var(--na-button-text) !important;
+  -webkit-text-fill-color: var(--na-button-text) !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 650 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .005em !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 12px rgba(36,86,214,.16) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease, color .2s ease !important;
+}
+body main a.button:hover,
+body main a.btn:hover,
+body main .button:hover,
+body main .btn:hover,
+body main .contact-btn:hover,
+body main .contact-submit:hover,
+body main .sample-preview-link:hover,
+body main button[type="submit"]:hover,
+body main input[type="submit"]:hover,
+body header .nav-cta:hover {
+  transform: translateY(-2px) !important;
+  border-color: var(--na-button-hover) !important;
+  background: var(--na-button-hover) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  box-shadow: 0 8px 20px rgba(36,86,214,.24) !important;
+}
+body main a.button:focus-visible,
+body main a.btn:focus-visible,
+body main .button:focus-visible,
+body main .btn:focus-visible,
+body main .contact-btn:focus-visible,
+body main .contact-submit:focus-visible,
+body main .sample-preview-link:focus-visible,
+body main button[type="submit"]:focus-visible,
+body main input[type="submit"]:focus-visible,
+body header .nav-cta:focus-visible {
+  outline: 3px solid rgba(36,86,214,.32) !important;
+  outline-offset: 3px !important;
+}
+body main a.button:active,
+body main a.btn:active,
+body main .button:active,
+body main .btn:active,
+body main .contact-btn:active,
+body main .contact-submit:active,
+body main .sample-preview-link:active,
+body main button[type="submit"]:active,
+body main input[type="submit"]:active,
+body header .nav-cta:active {
+  transform: translateY(0) scale(.985) !important;
+  box-shadow: 0 2px 6px rgba(36,86,214,.16) !important;
+}
+body main a.button:disabled,
+body main .button:disabled,
+body main .btn:disabled,
+body main button:disabled,
+body main input[type="submit"]:disabled {
+  opacity: .55 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+/* Secondary actions remain quieter but share the same geometry and hover language. */
+body main a.button-secondary,
+body main a.btn-secondary,
+body main .button-secondary,
+body main .btn-secondary,
+body main a.button.secondary,
+body main a.btn.secondary,
+body main .button.secondary,
+body main .btn.secondary {
+  background: #ffffff !important;
+  border-color: #b9c9df !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+  box-shadow: 0 2px 8px rgba(16,47,50,.06) !important;
+}
+body main a.button-secondary:hover,
+body main a.btn-secondary:hover,
+body main .button-secondary:hover,
+body main .btn-secondary:hover,
+body main a.button.secondary:hover,
+body main a.btn.secondary:hover,
+body main .button.secondary:hover,
+body main .btn.secondary:hover {
+  background: #edf3ff !important;
+  border-color: var(--na-button-primary) !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+  box-shadow: 0 7px 18px rgba(36,86,214,.12) !important;
+}
+/* Keep the intentional light CTA on the dark closing panel legible. */
+body main a.button-light,
+body main .button-light {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+}
+body main a.button-light:hover,
+body main .button-light:hover {
+  background: #edf3ff !important;
+  border-color: #edf3ff !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+}
+/* Ensure nested labels and directional icons inherit the correct contrast. */
+body main a.button span,
+body main a.btn span,
+body main .button span,
+body main .btn span,
+body header .nav-cta span {
+  color: inherit !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+@media (max-width: 650px) {
+  body main a.button,
+  body main a.btn,
+  body main .button,
+  body main .btn,
+  body main .contact-btn,
+  body main .contact-submit,
+  body main .sample-preview-link,
+  body main button[type="submit"],
+  body main input[type="submit"] {
+    min-height: 46px !important;
+    max-width: 100% !important;
+    padding: 12px 17px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body main a.button,
+  body main a.btn,
+  body main .button,
+  body main .btn,
+  body main .contact-btn,
+  body main .contact-submit,
+  body main .sample-preview-link,
+  body main button[type="submit"],
+  body main input[type="submit"],
+  body header .nav-cta {
+    transition: none !important;
+  }
+  body main a.button:hover,
+  body main a.btn:hover,
+  body main .button:hover,
+  body main .btn:hover,
+  body main .contact-btn:hover,
+  body main .contact-submit:hover,
+  body main .sample-preview-link:hover,
+  body main button[type="submit"]:hover,
+  body main input[type="submit"]:hover,
+  body header .nav-cta:hover {
+    transform: none !important;
+  }
+}
+
+/* Work With Me used an older teal override; align it with the shared site-wide system. */
+body.work-with-me-page main .btn:not(.secondary),
+body.work-with-me-page main .sample-preview-link {
+  background: var(--na-button-primary) !important;
+  border-color: var(--na-button-primary) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  border-radius: var(--na-button-radius) !important;
+}
+body.work-with-me-page main .btn:not(.secondary):hover,
+body.work-with-me-page main .sample-preview-link:hover {
+  background: var(--na-button-hover) !important;
+  border-color: var(--na-button-hover) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
