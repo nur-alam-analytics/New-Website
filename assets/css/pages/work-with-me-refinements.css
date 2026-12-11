@@ -55,3 +55,90 @@
  .signature-offer-copy .signature-offer-lead{font-size:17px!important}
  .signature-offer-actions{align-items:flex-start;flex-direction:column}
 }
+
+
+/* Work With Me: current, sourced U.S. ecommerce market context. */
+.market-context{
+  padding:54px 0 60px;
+  background:#fff;
+  border-bottom:1px solid var(--site-border,#dce4e2);
+}
+.market-context-heading{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(280px,.78fr);
+  gap:clamp(24px,4vw,58px);
+  align-items:end;
+  margin-bottom:25px;
+}
+.market-context-heading h2{
+  max-width:690px;
+  margin:11px 0 0;
+  color:var(--site-deep,#102f32);
+  font-size:clamp(29px,3.3vw,40px);
+  line-height:1.13;
+  letter-spacing:-.04em;
+}
+.market-context-heading>p{
+  margin:0;
+  color:#526563;
+  font-size:15px!important;
+  line-height:1.72!important;
+}
+.market-stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  border:1px solid var(--site-border,#dce4e2);
+  border-radius:12px;
+  overflow:hidden;
+  background:#fff;
+}
+.market-stat{
+  min-width:0;
+  padding:22px 25px 23px;
+  background:#f7f8f5;
+}
+.market-stat+.market-stat{border-left:1px solid var(--site-border,#dce4e2)}
+.market-stat strong{
+  display:block;
+  color:var(--site-deep,#102f32);
+  font-size:clamp(30px,3.2vw,39px);
+  line-height:1.08;
+  letter-spacing:-.045em;
+  font-weight:750;
+}
+.market-stat span{
+  display:block;
+  max-width:230px;
+  margin-top:9px;
+  color:#526563;
+  font-size:13px;
+  line-height:1.55;
+}
+.market-implication{
+  max-width:980px;
+  margin:22px 0 10px;
+  color:#344c49;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+.market-implication strong{color:var(--site-deep,#102f32)}
+.market-sources{
+  max-width:1050px;
+  margin:0;
+  color:#657572;
+  font-size:11px!important;
+  line-height:1.7!important;
+}
+.market-sources a{
+  color:var(--site-primary,#176b67);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+@media(max-width:760px){
+  .market-context{padding:40px 0 44px}
+  .market-context-heading{grid-template-columns:1fr;gap:12px}
+  .market-stats{grid-template-columns:1fr}
+  .market-stat{padding:17px 19px}
+  .market-stat+.market-stat{border-left:0;border-top:1px solid var(--site-border,#dce4e2)}
+  .market-stat strong{font-size:31px}
+}
