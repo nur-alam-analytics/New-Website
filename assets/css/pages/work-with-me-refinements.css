@@ -254,3 +254,40 @@
 .steps .step h3{line-height:1.3}
 @media(max-width:900px){#areas-of-work .focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){#areas-of-work .focus-grid{grid-template-columns:1fr}#areas-of-work .focus{padding:18px}.service-scope-note{grid-template-columns:1fr;gap:7px;padding:17px}}
+
+
+/* Evidence-led Shopify specialist page: method, decisions, track record and direct practice. */
+.ltv-trust-section{padding:58px 0;background:#f5f8f6;border-top:1px solid #dce6e2;border-bottom:1px solid #dce6e2}
+.ltv-trust-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,70px);align-items:start}
+.ltv-trust-grid h2,.decision-outcomes h2,.about-practice h2{margin:10px 0 14px;color:#173b39;font-size:clamp(27px,3vw,36px);line-height:1.16;letter-spacing:-.04em}
+.ltv-trust-grid>div:first-child>p,.decision-outcomes-grid>div>p,.about-practice-grid>div>p{color:#526563;font-size:14px;line-height:1.8}
+.ltv-trust-points{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1px solid #d7e2dc}
+.ltv-trust-points article{padding:16px 0;border-bottom:1px solid #d7e2dc}
+.ltv-trust-points b,.track-record-grid>article>span,.layer-grid article>span{color:#176b67;font:600 10px/1.6 "DM Mono",monospace;letter-spacing:.08em}
+.ltv-trust-points p{margin:6px 0 0;color:#586d66;font-size:13px;line-height:1.7}
+.signature-section-intro{grid-column:1/-1;max-width:760px;margin:4px 0 2px}
+.signature-section-intro h2{margin:8px 0;color:#173b39;font-size:clamp(24px,2.8vw,32px);line-height:1.2;letter-spacing:-.035em}
+.signature-section-intro p{margin:0;color:#5c6e69;font-size:14px;line-height:1.7}
+.analytical-layers{padding-top:62px;padding-bottom:62px}
+.layer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.layer-grid article{padding:21px 19px;border:1px solid #dce6e2;border-radius:10px;background:#fff}
+.layer-grid h3{margin:10px 0 8px;color:#173b39;font-size:17px;line-height:1.3;letter-spacing:-.02em}
+.layer-grid p{margin:0;color:#5c6e69;font-size:13px;line-height:1.7}
+.decision-outcomes{padding:54px 0;background:#f5f8f6;border-top:1px solid #dce6e2;border-bottom:1px solid #dce6e2}
+.decision-outcomes-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.decision-outcomes ul{margin:0;padding:0;list-style:none;border-top:1px solid #d7e2dc}
+.decision-outcomes li{position:relative;padding:12px 0 12px 23px;border-bottom:1px solid #d7e2dc;color:#405b54;font-size:14px;line-height:1.65}
+.decision-outcomes li:before{content:"";position:absolute;left:2px;top:21px;width:7px;height:7px;border-radius:50%;background:#398276}
+.portfolio-track-record{padding-top:66px;padding-bottom:66px}
+.track-record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.track-record-grid article{display:flex;flex-direction:column;align-items:flex-start;padding:23px;border:1px solid #dce6e2;border-radius:11px;background:#fff}
+.track-record-grid h3{margin:10px 0 8px;color:#173b39;font-size:18px;line-height:1.35;letter-spacing:-.025em}
+.track-record-grid p{margin:0 0 17px;color:#5c6e69;font-size:13px;line-height:1.75}
+.track-record-grid a{margin-top:auto;color:#176b67;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.track-record-note{margin:17px 0 0;color:#71827d;font-size:11px;line-height:1.7}
+.about-practice{padding:52px 0;background:#f5f8f6;border-top:1px solid #dce6e2;border-bottom:1px solid #dce6e2}
+.about-practice-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:42px;align-items:start}
+.about-practice-grid>div>p:first-child{margin-top:0}
+.about-practice-grid>div>p:last-child{margin-bottom:0}
+@media(max-width:950px){.layer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ltv-trust-grid{grid-template-columns:1fr}.decision-outcomes-grid,.about-practice-grid{grid-template-columns:1fr;gap:16px}}
+@media(max-width:600px){.ltv-trust-section,.decision-outcomes,.about-practice{padding:40px 0}.ltv-trust-points,.layer-grid,.track-record-grid{grid-template-columns:1fr}.portfolio-track-record{padding-top:46px;padding-bottom:46px}.track-record-grid article{padding:19px}.signature-section-intro h2{font-size:25px}}
