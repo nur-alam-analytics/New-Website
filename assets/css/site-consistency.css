@@ -1348,17 +1348,6 @@ body.home-page .portrait-visual img{
   filter:none!important;
   background:transparent!important;
 }
-body.home-page .portrait-visual .portrait-caption{
-  position:static!important;
-  inset:auto!important;
-  display:flex!important;
-  margin:0!important;
-  padding:12px 0 0!important;
-  background:transparent!important;
-  color:#59696b!important;
-  border:0!important;
-  box-shadow:none!important;
-}
 
 /* Slightly reduce the homepage portrait while keeping its full proportions. */
 body.home-page .portrait-visual img{
@@ -1367,111 +1356,18 @@ body.home-page .portrait-visual img{
   margin-left:auto!important;
   margin-right:auto!important;
 }
-
-/* Align both portrait labels to the same centered 85% width as the image. */
-body.home-page .portrait-visual .portrait-caption{
-  display:flex!important;
-  align-items:center!important;
-  justify-content:space-between!important;
-  gap:12px!important;
-  width:85%!important;
-  max-width:85%!important;
-  margin:0 auto!important;
-  box-sizing:border-box!important;
-  text-align:left!important;
-}
-body.home-page .portrait-visual .portrait-caption span{
-  margin:0!important;
-  line-height:1.3!important;
-}
-body.home-page .portrait-visual .portrait-caption span:last-child{
-  text-align:right!important;
+@media(max-width:520px){
 }
 @media(max-width:520px){
-  body.home-page .portrait-visual .portrait-caption{
-    gap:8px!important;
-    font-size:9px!important;
-  }
-}
-
-/* Keep both portrait captions compact and on one line at all screen sizes. */
-body.home-page .portrait-visual .portrait-caption{
-  font-size:8px!important;
-  letter-spacing:.08em!important;
-  white-space:nowrap!important;
-  gap:8px!important;
-}
-body.home-page .portrait-visual .portrait-caption span{
-  white-space:nowrap!important;
 }
 @media(max-width:520px){
-  body.home-page .portrait-visual .portrait-caption{
-    font-size:7px!important;
-    letter-spacing:.05em!important;
-    gap:6px!important;
-  }
-}
-
-/* Bring the name closer to the consultant title and align the pair to the right. */
-body.home-page .portrait-visual .portrait-caption{
-  justify-content:flex-end!important;
-  gap:14px!important;
 }
 @media(max-width:520px){
-  body.home-page .portrait-visual .portrait-caption{
-    gap:9px!important;
-  }
-}
-
-/* Final caption alignment: shift the pair slightly left and strengthen both labels. */
-body.home-page .portrait-visual .portrait-caption{
-  justify-content:flex-end!important;
-  padding-right:3%!important;
-  font-weight:700!important;
-}
-body.home-page .portrait-visual .portrait-caption span{
-  font-weight:700!important;
-}
-
-/* Place the name and role evenly across the width directly below the portrait. */
-body.home-page .portrait-visual .portrait-caption{
-  justify-content:space-between!important;
-  padding-right:0!important;
-  font-size:9px!important;
-  font-weight:700!important;
-  letter-spacing:.08em!important;
-}
-body.home-page .portrait-visual .portrait-caption span{
-  font-size:inherit!important;
-  font-weight:700!important;
-}
-body.home-page .portrait-visual .portrait-caption span:first-child{
-  text-align:left!important;
-}
-body.home-page .portrait-visual .portrait-caption span:last-child{
-  text-align:right!important;
-}
-@media(max-width:520px){
-  body.home-page .portrait-visual .portrait-caption{
-    font-size:8px!important;
-    letter-spacing:.05em!important;
-  }
-}
-
-/* Keep the caption pair together, with the name closer to the title and shifted right. */
-body.home-page .portrait-visual .portrait-caption{
+}/* Keep the caption pair together{
   justify-content:flex-end!important;
   gap:18px!important;
 }
 @media(max-width:520px){
-  body.home-page .portrait-visual .portrait-caption{
-    gap:12px!important;
-  }
-}
-
-/* Shift the complete portrait caption pair one inch left. */
-body.home-page .portrait-visual .portrait-caption{
-  transform:translateX(-1in)!important;
 }
 
 /* Homepage type scale: larger, more readable copy without enlarging utility labels. */
@@ -1753,7 +1649,6 @@ body.home-page main .text-link,
 body.home-page main .section-link-row,
 body.home-page main .work-footer{font-size:16px!important;line-height:1.5!important}
 body.home-page main .button{font-size:17px!important}
-body.home-page main .portrait-caption{font-size:11px!important;line-height:1.5!important}
 body.home-page main .work-result-description{font-size:16px!important;line-height:1.6!important}
 body.home-page main .work-result-stat strong{font-size:38px!important;line-height:1.05!important}
 body.home-page main .work-result-stat span{font-size:13px!important;line-height:1.45!important}
@@ -2348,14 +2243,6 @@ body.home-page main>.hero .portrait-visual img{
   object-fit:cover!important;object-position:center 18%!important;
   filter:saturate(.88) contrast(1.035)!important;
 }
-body.home-page main>.hero .portrait-caption{
-  left:16px!important;right:16px!important;bottom:16px!important;
-  padding:15px 17px!important;
-  background:rgba(11,12,14,.88)!important;
-  border:1px solid rgba(255,255,255,.2)!important;
-  color:#fff!important;backdrop-filter:blur(12px);
-}
-body.home-page main>.hero .portrait-caption span:last-child{color:#b8c4e4!important}
 body.home-page main>.hero .hero-bottomline{
   color:#aeb7c8!important;
   border-top-color:rgba(255,255,255,.2)!important;
@@ -2425,7 +2312,6 @@ body.home-page main .evidence-result .evidence-kicker{color:#53689f!important}
   body.home-page main>.hero h1{font-size:47px!important}
   body.home-page main>.hero .portrait-visual,
   body.home-page main>.hero .portrait-visual img{min-height:380px!important;height:380px!important;max-height:380px!important}
-  body.home-page main>.hero .portrait-caption{left:9px!important;right:9px!important;bottom:9px!important;padding:11px!important}
 }
 @media(prefers-reduced-motion:reduce){
   body.home-page main .service-card,body.home-page main .work-card{transition:none!important}
