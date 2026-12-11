@@ -227,3 +227,16 @@
   object-position:center;
   border-radius:5px;
 }
+
+
+/* Expanded analytical scope: seven clear deliverables and conditional advanced work. */
+.signature-deliverables{grid-template-columns:repeat(4,minmax(0,1fr))}
+.signature-deliverables article{align-items:flex-start}
+.signature-deliverables article>span{flex-basis:32px;width:32px;height:32px;font-size:12px}
+.signature-deliverables h3{font-size:14px;line-height:1.35}
+.signature-deliverables p{font-size:13px!important;line-height:1.65!important}
+.signature-advanced-scope{grid-column:1/-1;padding:20px 22px;border:1px solid #d5e2dc;border-radius:10px;background:#f4f8f5}
+.signature-advanced-scope b{display:block;margin-bottom:8px;color:#176b67;font:600 10px/1.6 "DM Mono",monospace;letter-spacing:.08em}
+.signature-advanced-scope p{margin:0;color:#425c55;font-size:14px!important;line-height:1.75!important}
+@media(max-width:1050px){.signature-deliverables{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.signature-deliverables{grid-template-columns:1fr}.signature-advanced-scope{padding:17px}}
