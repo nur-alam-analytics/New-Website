@@ -89,7 +89,7 @@ body.home-page main .closing-inner h2{
 /* Nuralam Analytics — canonical site-wide design system.
    Load after page CSS. Page-specific layout and data visualisations stay local. */
 :root{
-  --site-font:"DM Sans",Arial,sans-serif;
+  --site-font:"IBM Plex Sans",Arial,sans-serif;
   --site-mono:"DM Mono",ui-monospace,monospace;
   --site-ink:#151719;
   --site-deep:#0b0c0e;
