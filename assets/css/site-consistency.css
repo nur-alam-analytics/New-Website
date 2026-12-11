@@ -2745,3 +2745,17 @@ body.home-page main .service-card .service-image-visual:after{
   content:none!important;
   display:none!important;
 }
+
+/* Homepage portrait: remove the visible frame and offset box effect. */
+body.home-page main>.hero .portrait-visual,
+body.home-page main>.hero .portrait-visual:hover{
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  background:transparent!important;
+}
+body.home-page main>.hero .portrait-visual img{
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+}
