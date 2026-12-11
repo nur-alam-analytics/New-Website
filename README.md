@@ -12,6 +12,7 @@ The published HTML paths are intentionally kept stable:
 
 - `index.html` — Home
 - `work-with-me/index.html` — Work With Me
+- `services/index.html` — Services
 - `case-studies/index.html` — Case Studies overview
 - `case-studies/cdnow/index.html` — CDNOW
 - `case-studies/rossmann/index.html` — Rossmann
@@ -41,7 +42,7 @@ The published HTML paths are intentionally kept stable:
 2. Check that page's exact CSS loading order before changing styles.
 3. Keep page-specific edits in that page's stylesheet.
 4. Change shared styles only when the rule genuinely applies across pages.
-5. Check all 12 pages after a shared change.
+5. Check all 13 pages after a shared change.
 6. Preserve current public paths and do not delete review-only files without dependency checks.
 7. Verify the GitHub Pages deployment before describing a change as published.
 
