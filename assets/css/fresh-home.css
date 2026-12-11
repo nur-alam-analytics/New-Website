@@ -739,3 +739,31 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"IBM Plex Sa
 }
 @media(max-width:650px){
 }
+
+
+/* Refine homepage portrait scale: keep the same image and crop, with more breathing room. */
+.hero .portrait-visual{
+  width:88%!important;
+  justify-self:center!important;
+  height:470px!important;
+  min-height:470px!important;
+  max-height:470px!important;
+}
+.hero .portrait-visual img{
+  width:100%!important;
+  height:100%!important;
+  min-height:470px!important;
+  max-height:470px!important;
+}
+@media(max-width:980px){
+  .hero .portrait-visual{width:92%!important;height:430px!important;min-height:430px!important;max-height:430px!important}
+  .hero .portrait-visual img{height:430px!important;min-height:430px!important;max-height:430px!important}
+}
+@media(max-width:760px){
+  .hero .portrait-visual{width:92%!important;height:360px!important;min-height:360px!important;max-height:360px!important;margin-inline:auto!important}
+  .hero .portrait-visual img{height:360px!important;min-height:360px!important;max-height:360px!important}
+}
+@media(max-width:420px){
+  .hero .portrait-visual{width:100%!important;height:340px!important;min-height:340px!important;max-height:340px!important}
+  .hero .portrait-visual img{height:340px!important;min-height:340px!important;max-height:340px!important}
+}
