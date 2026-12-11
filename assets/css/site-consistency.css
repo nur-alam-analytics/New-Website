@@ -1991,3 +1991,189 @@ body.home-page main .career-proof-note{
   body.home-page main .about-grid h2{font-size:clamp(36px,8.5vw,50px)!important}
   body.home-page main .hero-lede{font-size:18px!important}
 }
+
+
+/* Nuralam Analytics — black, white and cobalt corporate palette.
+   Applied consistently across the homepage, service pages and case studies. */
+:root{
+  --site-ink:#151719;
+  --site-deep:#0b0c0e;
+  --site-primary:#2456d6;
+  --site-accent:#2456d6;
+  --site-paper:#f5f5f3;
+  --site-surface:#ffffff;
+  --site-soft:#eeeeec;
+  --site-muted:#62676d;
+  --site-muted-soft:#7b8086;
+  --site-border:#dedfdd;
+  --site-border-strong:#c8cac7;
+  --site-shadow:0 12px 32px rgba(10,12,15,.055);
+}
+html{background:#f5f5f3}
+body,body.home-page{background:#f5f5f3!important;color:#151719!important}
+body:not(.home-page) header,.site-header,header.site-header{
+  background:rgba(255,255,255,.97)!important;
+  border-bottom:1px solid #dedfdd!important;
+}
+header .brand-mark,.brand-mark{background:#0b0c0e!important;color:#fff!important}
+header .brand-mark span,.brand-mark span{color:#8ea9f4!important}
+header .brand-name,header .brand-name b{color:#151719!important}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
+  color:#34383d!important;
+}
+header nav a:hover,header .primary-nav a:hover,header .navlinks a:hover,
+header nav a[aria-current="page"],header .navlinks a[aria-current="page"]{
+  color:#2456d6!important;
+}
+header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
+  background:#0b0c0e!important;border-color:#0b0c0e!important;color:#fff!important;
+}
+header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+  background:#2456d6!important;border-color:#2456d6!important;color:#fff!important;
+}
+main h1,main h2,main h3,main h4{color:#111315!important}
+main h1 em,main h2 em,main h3 em,
+body.home-page .hero h1 em,body.home-page .section-heading h2 em,
+body.home-page .intro-grid h2 em,body.home-page .about-grid h2 em,
+body.home-page .signature-feature-copy h2 em,body.home-page .closing-inner h2 em{
+  color:#2456d6!important;
+}
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,
+main .panel-label,main .tag,main .study-meta,main .study-kicker,
+main .portfolio-label{color:#5d6269!important}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){
+  text-decoration-color:#9bb0ed!important;
+}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{
+  color:#2456d6!important;
+}
+main .text-link,main .section-link-row a,main .work-footer a,
+main .engagement a,main .fit li:before,main .faq summary:after{
+  color:#2456d6!important;
+}
+main a.button,main a.btn,main .button.primary,main .btn.primary,
+main .contact-submit,main .contact-btn:not(.secondary),
+main button:not(.menu),header .nav-cta{
+  background:#0b0c0e!important;border-color:#0b0c0e!important;color:#fff!important;
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,
+main .btn.primary:hover,main .contact-submit:hover,
+main .contact-btn:not(.secondary):hover,main button:not(.menu):hover{
+  background:#2456d6!important;border-color:#2456d6!important;color:#fff!important;
+}
+main .button.secondary,main .btn.secondary,main .contact-btn.secondary{
+  background:#fff!important;border-color:#c8cac7!important;color:#151719!important;
+}
+main .button.secondary:hover,main .btn.secondary:hover,
+main .contact-btn.secondary:hover{border-color:#2456d6!important;color:#2456d6!important}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,
+main .study,main .engagement,main .focus,main .deliverable,
+main .contact-form-card,main .contact-aside{
+  border-color:#dedfdd!important;box-shadow:0 10px 28px rgba(10,12,15,.045)!important;
+}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,
+main .study,main .engagement,main .focus,main .deliverable{background:#fff!important}
+main .soft,main .section.soft,main .disclaimer,main .callout{
+  background:#eeeeec!important;
+}
+main .metric strong,main .big-num,main .viz-big,main .case-metric strong{color:#111315!important}
+main .fill,main .viz-fill{background:#2456d6!important}
+main input,main select,main textarea{border-color:#c8cac7!important}
+main input:focus,main select:focus,main textarea:focus{
+  border-color:#2456d6!important;outline:3px solid rgba(36,86,214,.14)!important;
+}
+body.home-page .intro-band,body.home-page .work-section{
+  background:#eeeeec!important;border-color:#dedfdd!important;
+}
+body.home-page .service-card,body.home-page .work-card{
+  background:#fff!important;border-color:#dedfdd!important;
+}
+body.home-page .service-card-featured{
+  background:#f0f0ee!important;border-top-color:#2456d6!important;
+}
+body.home-page .hero h1,body.home-page .intro-grid h2,
+body.home-page .section-heading h2,body.home-page .about-grid h2,
+body.home-page .signature-feature-copy h2{color:#111315!important}
+body.home-page .about-strip,body.home-page .closing-section,
+body.home-page .hero-visual,body.home-page .signature-image-card{
+  background:#0b0c0e!important;
+}
+body.home-page .about-strip,body.home-page .closing-section{color:#fff!important}
+body.home-page .about-strip h2,body.home-page .about-strip p,
+body.home-page .closing-section h2,body.home-page .closing-section p{
+  color:#fff!important;
+}
+body.home-page .about-strip h2 em,body.home-page .closing-section h2 em{
+  color:#9bb4ff!important;
+}
+body.home-page .about-strip .eyebrow,body.home-page .closing-section .eyebrow{
+  color:#b8c0cf!important;
+}
+body.home-page .career-proof{border-color:rgba(255,255,255,.2)!important}
+body.home-page .career-timeline article{border-color:rgba(255,255,255,.2)!important}
+body.home-page .career-proof-note{color:rgba(255,255,255,.76)!important}
+body.home-page .closing-section .button-light{
+  background:#fff!important;border-color:#fff!important;color:#0b0c0e!important;
+}
+body.home-page .closing-section .button-light:hover{
+  background:#2456d6!important;border-color:#2456d6!important;color:#fff!important;
+}
+body.home-page .work-result{
+  background:#edf1fc!important;border-left-color:#2456d6!important;color:#172b60!important;
+}
+body.home-page .evidence-result .evidence-kicker{color:#596b9b!important}
+body.home-page .evidence-result small b{color:#2456d6!important}
+body:not(.home-page) .hero h1 em,body:not(.home-page) .hero h2 em{
+  color:#2456d6!important;
+}
+body:not(.home-page) .hero-card,body:not(.home-page) .cta,
+body:not(.home-page) footer,body:not(.home-page) .closing-section{
+  background:#0b0c0e!important;color:#fff!important;
+}
+body:not(.home-page) .hero-card h2,body:not(.home-page) .cta h2,
+body:not(.home-page) footer h2{color:#fff!important}
+body:not(.home-page) .hero-card p,body:not(.home-page) .cta p,
+body:not(.home-page) footer p,body:not(.home-page) footer small{
+  color:#c5c8ce!important;
+}
+body:not(.home-page) .hero-card .eyebrow,body:not(.home-page) .cta .eyebrow{
+  color:#a9baff!important;
+}
+body:not(.home-page) .hero-card .btn,body:not(.home-page) .cta .btn{
+  background:#fff!important;color:#0b0c0e!important;border-color:#fff!important;
+}
+body:not(.home-page) .hero-card .btn:hover,body:not(.home-page) .cta .btn:hover{
+  background:#2456d6!important;color:#fff!important;border-color:#2456d6!important;
+}
+body:not(.home-page) footer a{color:#fff!important}
+body:not(.home-page) footer a:hover{color:#a9baff!important}
+body:not(.home-page) .eyebrow,body:not(.home-page) .number,
+body:not(.home-page) .panel-label,body:not(.home-page) .case-label{
+  color:#4f5b70!important;
+}
+body:not(.home-page) .step,body:not(.home-page) .engagement{
+  border-color:#dedfdd!important;
+}
+body:not(.home-page) .step{border-top-color:#2456d6!important}
+body:not(.home-page) .engagement:nth-child(2){
+  border-color:#aebce7!important;box-shadow:0 14px 36px rgba(36,86,214,.08)!important;
+}
+body:not(.home-page) .engagement:nth-child(2):before{
+  color:#2456d6!important;background:#edf1fc!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-shell,
+body:not(.home-page) .analysis-walkthrough .walkthrough-detail{
+  background:#0b0c0e!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-rail{
+  background:#15181d!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-tab.active{
+  background:rgba(36,86,214,.18)!important;border-color:rgba(155,180,255,.42)!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-tab:focus-visible{
+  outline-color:#9bb4ff!important;
+}
+@media(max-width:760px){
+  body.home-page .site-header{background:rgba(255,255,255,.98)!important}
+}
