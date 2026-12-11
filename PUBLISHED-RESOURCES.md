@@ -3,7 +3,7 @@
 **Repository:** `nur-alam-analytics/New-Website`  
 **Branch:** `main`  
 **Custom domain file:** `CNAME` → `nuralamanalytics.com`  
-**Inventory date:** 2026-12-09
+**Inventory date:** 2026-12-12
 
 ## Scope and working rule
 
@@ -279,3 +279,32 @@ Added `docs/pages/CASE-STUDIES.md` to record the overview page's stylesheet stac
 - No page URLs, navigation destinations, service copy, or page layouts were changed.
 
 GitHub source verification is complete. The latest Pages deployment was queued when checked; live desktop/mobile visual verification remains outstanding.
+
+
+## Sixth audit — full source consistency review (2026-12-12)
+
+### Confirmed and corrected
+
+- The current source contains 13 published HTML pages, including the Services page. The current sitemap contains exactly those 13 page URLs.
+- The repository guide, page resource map and asset register have been updated to include Services and the current stylesheet/script loading order.
+- The Privacy Policy previously described an on-page enquiry form and FormSubmit, but the Contact page currently offers email and an external booking link. The policy now describes the actual email and booking flow.
+- The Sample Analysis footer now includes the Services route and booking link used by the rest of the site.
+- The Insights page's featured article heading now follows the H1 with an H2, preserving its smaller visual scale.
+- Two case-study links previously targeted the missing `#areas-of-work` fragment on Work With Me. They now point to the existing `#engagements` section.
+- The shared navigation script now toggles both `open` and `is-open` classes so it matches the two state selectors used by the current styles.
+
+### Source checks
+
+- All 13 pages have a canonical URL, page title, meta description, viewport declaration, favicon reference and a working skip-link target.
+- JSON-LD blocks parsed successfully where present.
+- Heading levels were checked; the Insights page heading skip was corrected.
+- The sitemap and CNAME match the current custom domain. `robots.txt` points to the sitemap.
+- Local page routes and the repaired in-page anchors were checked against the current source tree.
+- CSS files checked have balanced opening and closing braces.
+
+### Remaining risks and checks
+
+- The homepage portrait PNG is approximately 4.6 MB. Three homepage service visuals are approximately 1.5–1.6 MB each. These are strong candidates for responsive WebP/AVIF optimisation, but replacement assets should be visually compared before deployment.
+- The shared `site-consistency.css` is approximately 133 KB and contains many accumulated overrides. It is a maintainability and regression risk; consolidate only after computed-style and responsive visual comparisons.
+- The homepage has no explicit Open Graph image metadata. Social previews may therefore use a platform-selected image or text-only preview.
+- Static source checks cannot confirm actual browser rendering, mobile menu operation, hover/focus states, image loading, layout shifts, Core Web Vitals or successful GitHub Pages deployment. These still require a live browser check.
