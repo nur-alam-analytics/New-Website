@@ -1,3 +1,91 @@
+
+ 
+/* Homepage authority pass: stronger type, clearer hierarchy, same layout and content. */
+body.home-page main .hero h1{
+  font-weight:750!important;
+  letter-spacing:-.068em!important;
+  line-height:1.015!important;
+}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{
+  font-weight:750!important;
+  letter-spacing:-.06em!important;
+  line-height:1.06!important;
+}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{
+  font-weight:750!important;
+  letter-spacing:-.035em!important;
+}
+body.home-page main .card-index,
+body.home-page main .work-type,
+body.home-page main .eyebrow{
+  font-weight:700!important;
+  letter-spacing:.15em!important;
+}
+body.home-page main .service-card{
+  border:1px solid #d5e0da!important;
+  border-top:4px solid #6e9e90!important;
+  box-shadow:0 5px 18px rgba(16,47,50,.035)!important;
+}
+body.home-page main .service-card-featured{
+  background:#edf3ef!important;
+  border-top-color:#173f3d!important;
+}
+body.home-page main .service-card h3{
+  font-size:clamp(22px,2.1vw,25px)!important;
+  line-height:1.16!important;
+}
+body.home-page main .service-card li{
+  color:#263e3b!important;
+  font-weight:550!important;
+}
+body.home-page main .signature-feature-copy h2{
+  max-width:700px;
+}
+body.home-page main .signature-feature-link,
+body.home-page main .text-link,
+body.home-page main .work-link,
+body.home-page main .section-link-row a,
+body.home-page main .work-footer a{
+  font-weight:750!important;
+}
+body.home-page main .button,
+body.home-page header .nav-cta{
+  font-weight:750!important;
+  letter-spacing:.005em!important;
+  box-shadow:0 5px 14px rgba(16,47,50,.12)!important;
+}
+body.home-page main #work .work-card{
+  border-color:#d5e0da!important;
+  box-shadow:0 6px 20px rgba(16,47,50,.05)!important;
+}
+body.home-page main #work .work-card-copy h3{
+  font-weight:750!important;
+  line-height:1.16!important;
+}
+body.home-page main #work .work-card-copy .work-link{
+  font-weight:750!important;
+}
+body.home-page main .closing-inner h2{
+  font-weight:750!important;
+}
+@media(max-width:760px){
+  body.home-page main .hero h1{line-height:1.04!important}
+  body.home-page main .intro-grid h2,
+  body.home-page main .section-heading h2,
+  body.home-page main .approach-lead h2,
+  body.home-page main .about-grid h2,
+  body.home-page main .insight-strip h2,
+  body.home-page main .signature-feature-copy h2,
+  body.home-page main .closing-inner h2{line-height:1.1!important}
+}
 /* Nuralam Analytics — canonical site-wide design system.
    Load after page CSS. Page-specific layout and data visualisations stay local. */
 :root{
