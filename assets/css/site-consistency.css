@@ -2487,7 +2487,6 @@ body.home-page main .evidence-standard>span:last-child{
    Content cards remain on their existing light surfaces. */
 body main .service-image-visual,
 body main .work-image-art,
-body main .signature-image-card,
 body main .study-visual,
 body main .evidence-visual,
 body main .tradeoff-visual,
@@ -2509,7 +2508,6 @@ body main .signature-cohort-image{
   display:block;
   background:#08090b!important;
 }
-body main .signature-image-card,
 body main .study-visual,
 body main .evidence-visual,
 body main .tradeoff-visual,
@@ -2523,7 +2521,6 @@ body main .signature-image-card .signature-image-legend{
 @media(max-width:760px){
   body main .service-image-visual,
   body main .work-image-art,
-  body main .signature-image-card,
   body main .study-visual,
   body main .evidence-visual,
   body main .tradeoff-visual,
@@ -2727,4 +2724,32 @@ body main .visual-kicker{
   body header .primary-nav a,
   body header .navlinks a,
   body header nav.links a{font-size:14px!important}
+}
+
+
+/* The signature project artwork sits on a light surface, not a black frame.
+   Keep the image itself unchanged and remove the dark panel behind it. */
+body.home-page main .signature-feature-image{
+  background:#f5f5f3!important;
+  border-color:#dedfdd!important;
+  box-shadow:none!important;
+}
+body.home-page main .signature-image-card{
+  background:#fff!important;
+  color:#151719!important;
+  border:1px solid #dedfdd!important;
+  border-top:1px solid #dedfdd!important;
+  box-shadow:none!important;
+}
+body.home-page main .signature-image-card img{
+  background:transparent!important;
+}
+body.home-page main .signature-image-card .signature-image-heading,
+body.home-page main .signature-image-card .signature-image-heading b,
+body.home-page main .signature-image-card .signature-image-heading span,
+body.home-page main .signature-image-card .signature-image-legend{
+  color:#151719!important;
+}
+body.home-page main .signature-image-card .signature-image-legend{
+  color:#62676d!important;
 }
