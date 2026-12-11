@@ -2883,3 +2883,12 @@ body main .visual-kicker{
   body main .chart-label,
   body main .visual-kicker{font-size:14px!important}
 }
+
+/* Heading enlargement: H2-H6 are visibly larger across every page using this shared stylesheet. H1 remains unchanged. */
+body h2,
+body h3,
+body h4,
+body h5,
+body h6{
+  zoom:1.15!important;
+}
