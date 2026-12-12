@@ -409,3 +409,98 @@ body.home-page main .hero-insight-pulse{
   body.home-page main .hero-insight-step,
   body.home-page main .hero-insight-step:hover{transform:none}
 }
+
+
+/* Portrait-first refinement: keep the insight panel below the image, never over the person. */
+body.home-page main .hero .portrait-visual{
+  padding-bottom:174px;
+}
+body.home-page main .hero-insight-card{
+  left:auto;
+  right:0;
+  bottom:0;
+  width:min(258px,76%);
+  gap:9px;
+  padding:14px 15px 13px;
+  border:1px solid rgba(34,83,68,.13);
+  border-radius:12px;
+  background:rgba(255,255,255,.98);
+  box-shadow:0 12px 34px rgba(16,47,50,.12),0 2px 7px rgba(16,47,50,.04);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  animation:none;
+}
+body.home-page main .hero-insight-label{
+  font-size:8px;
+  letter-spacing:.13em;
+}
+body.home-page main .hero-insight-counter-row{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-height:43px;
+}
+body.home-page main .hero-insight-counter{
+  display:block;
+  color:#176b67;
+  font:600 38px/.95 "IBM Plex Sans",sans-serif;
+  letter-spacing:-.075em;
+  font-variant-numeric:tabular-nums;
+}
+body.home-page main .hero-insight-counter-copy{
+  color:#61756d;
+  font:500 10px/1.35 "IBM Plex Sans",sans-serif;
+}
+body.home-page main .hero-insight-steps{gap:5px}
+body.home-page main .hero-insight-step{
+  grid-template-columns:25px minmax(0,1fr);
+  min-height:37px;
+  gap:8px;
+  padding:5px 7px;
+  border-radius:7px;
+  animation:none;
+}
+body.home-page main .hero-step-number{
+  width:24px;
+  height:24px;
+  border-radius:6px;
+  font-size:9px;
+}
+body.home-page main .hero-step-copy b{font-size:10px}
+body.home-page main .hero-step-copy small{font-size:9px}
+body.home-page main .hero-insight-step:hover{transform:translateX(2px)}
+@media(max-width:1050px){
+  body.home-page main .hero .portrait-visual{padding-bottom:166px}
+  body.home-page main .hero-insight-card{left:auto;right:0;width:248px}
+}
+@media(max-width:760px){
+  body.home-page main .hero .portrait-visual{
+    padding-bottom:158px;
+    max-width:390px!important;
+  }
+  body.home-page main .hero-insight-card{
+    left:auto;
+    right:0;
+    bottom:0;
+    width:244px;
+    padding:13px 14px 12px;
+  }
+}
+@media(max-width:480px){
+  body.home-page main .hero .portrait-visual{
+    max-width:340px!important;
+    padding-bottom:150px;
+  }
+  body.home-page main .hero-insight-card{
+    left:auto;
+    right:0;
+    bottom:0;
+    width:232px;
+    gap:7px;
+    padding:12px 13px 11px;
+  }
+  body.home-page main .hero-insight-counter{font-size:34px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .hero-insight-counter{transition:none}
+}
