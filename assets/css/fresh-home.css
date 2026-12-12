@@ -846,3 +846,29 @@ body.home-page main .about-grid a.light-link.button * {
 .about-principles b{color:#263b3b;font-weight:650}
 .about-principles span{color:#647274}
 @media(max-width:760px){.about-principles li{grid-template-columns:1fr;gap:3px}}
+
+
+/* Restrained technology marquee directly below the homepage hero. */
+body.home-page main .toolkit-strip{overflow:hidden;margin:0 auto 58px;padding:19px 0 21px;border-top:1px solid #edf0f0;border-bottom:1px solid #edf0f0;background:#fff}
+body.home-page main .toolkit-inner{width:min(100% - 48px,1240px);margin:0 auto}
+body.home-page main .toolkit-label{margin:0 0 15px;color:#777f80;text-align:center;font:10px/1.4 "DM Mono",monospace;letter-spacing:.16em}
+body.home-page main .toolkit-marquee{position:relative;overflow:hidden}
+body.home-page main .toolkit-track{display:flex;width:max-content;animation:toolkit-drift 38s linear infinite}
+body.home-page main .toolkit-list{display:flex;flex:0 0 auto;align-items:center;gap:clamp(30px,5vw,72px);margin:0;padding:0 36px;list-style:none}
+body.home-page main .toolkit-list li{display:flex;align-items:center;gap:10px;min-height:38px;white-space:nowrap;color:#3f4b4d;font-size:13px;font-weight:550;letter-spacing:-.01em}
+body.home-page main .toolkit-list img{display:block;width:27px;height:27px;object-fit:contain}
+body.home-page main .toolkit-marquee:hover .toolkit-track,
+body.home-page main .toolkit-marquee:focus-within .toolkit-track{animation-play-state:paused}
+@keyframes toolkit-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:760px){
+  body.home-page main .toolkit-strip{margin-bottom:42px;padding:16px 0 18px}
+  body.home-page main .toolkit-inner{width:calc(100% - 32px)}
+  body.home-page main .toolkit-list{gap:30px;padding:0 22px}
+  body.home-page main .toolkit-list li{font-size:12px}
+  body.home-page main .toolkit-list img{width:24px;height:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .toolkit-track{width:100%;animation:none}
+  body.home-page main .toolkit-list[aria-hidden="true"]{display:none}
+  body.home-page main .toolkit-list{justify-content:center;flex-wrap:wrap;gap:18px 28px;padding:0}
+}
