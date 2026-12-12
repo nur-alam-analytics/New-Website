@@ -802,3 +802,36 @@ body.home-page main .hero-insight-card.hero-project-card:hover{
   border-color:rgba(224,220,255,.88);
   box-shadow:0 25px 54px rgba(18,31,91,.44),0 0 30px rgba(133,119,255,.24),inset 0 1px 0 rgba(255,255,255,.24);
 }
+
+
+/* Final text-contrast pass for the royal-blue, white and violet hero card. */
+body.home-page main .hero-project-kicker{
+  color:#ffffff;
+}
+body.home-page main .hero-project-index{
+  color:#c8d7ff;
+}
+body.home-page main .hero-project-caption{
+  color:#ffffff;
+}
+body.home-page main .hero-project-context p{
+  color:#f8f9ff;
+}
+body.home-page main .hero-project-tag{
+  color:#ffffff;
+  border-color:rgba(190,205,255,.68);
+}
+body.home-page main .hero-project-footer{
+  color:#e4eaff;
+}
+body.home-page main .hero-project-footer a{
+  color:#c6d5ff;
+  text-shadow:0 0 12px rgba(111,151,255,.28);
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
+  background:linear-gradient(105deg,#ffffff 0%,#e5eaff 52%,#c4b5ff 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 3px 12px rgba(181,190,255,.22));
+}
