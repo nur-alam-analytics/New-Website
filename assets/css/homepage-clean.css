@@ -1,0 +1,82 @@
+/* Nuralam Analytics homepage: one restrained finishing layer.
+   Layout and component styling live in fresh-home.css. This file only
+   standardises the homepage palette, image treatment and responsive details. */
+:root{
+  --paper:#f7f8f5;
+  --wash:#edf2ef;
+  --ink:#17242b;
+  --deep:#102f32;
+  --primary:#176b67;
+  --electric:#1b8178;
+  --line:#dce4e2;
+}
+html{scroll-padding-top:88px}
+body.home-page{background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans",Arial,sans-serif}
+body.home-page .site-header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+body.home-page .primary-nav a:not(.nav-cta){color:#536267}
+body.home-page .primary-nav a:not(.nav-cta):hover{color:var(--primary)}
+body.home-page .nav-cta,
+body.home-page main .button-primary{background:var(--deep);border-color:var(--deep);color:#fff}
+body.home-page .nav-cta:hover,
+body.home-page main .button-primary:hover{background:var(--primary);border-color:var(--primary);color:#fff}
+body.home-page main .hero h1,
+body.home-page main h2{color:var(--deep)}
+body.home-page main .hero h1 em,
+body.home-page main h2 em{color:var(--primary)}
+body.home-page main .eyebrow,
+body.home-page main .card-index,
+body.home-page main .work-type{color:#55706c}
+body.home-page main .hero-lede,
+body.home-page main .section-copy,
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .about-copy{color:#526168}
+body.home-page main .service-card,
+body.home-page main .work-card,
+body.home-page main .home-price-card{border-color:var(--line);box-shadow:0 8px 24px rgba(16,47,50,.045)}
+body.home-page main .service-card-featured,
+body.home-page main .home-price-support{background:#f0f5f1}
+body.home-page main .home-price-featured{border-color:var(--deep);background:linear-gradient(150deg,#fff,#eef5f0)}
+body.home-page main .service-image-visual,
+body.home-page main .work-image-art{background:#f1f5f2;border-color:var(--line)}
+body.home-page main .service-image-visual img{display:block;width:100%;height:auto;object-fit:contain}
+body.home-page main .work-image-art img{display:block;width:100%;height:100%;object-fit:cover}
+body.home-page main .portrait-visual{width:100%;max-width:500px;min-height:0;height:auto;margin:0 auto;padding:0;overflow:hidden;background:#eaf0ed;border:0;border-radius:2px;box-shadow:0 22px 54px rgba(16,47,50,.12)}
+body.home-page main .portrait-visual img{display:block;width:100%;height:auto;min-height:0;max-height:none;object-fit:cover;object-position:center 18%}
+body.home-page main .signature-feature{border-color:var(--line)}
+body.home-page main .signature-feature-points>article{border-color:rgba(255,255,255,.16)}
+body.home-page main .home-pricing-cta{border-color:var(--line)}
+body.home-page main .closing-section{background:var(--deep)}
+body.home-page main .closing-inner h2 em{color:#a9c9be}
+body.home-page .site-footer{background:#0b2426}
+body.home-page .footer-links a,
+body.home-page .footer-bottom,
+body.home-page .footer-main>p{color:#b2c2bc}
+body.home-page :focus-visible{outline:3px solid rgba(23,107,103,.35);outline-offset:3px}
+@media(max-width:980px){
+  body.home-page main .hero{gap:34px}
+  body.home-page main .portrait-visual{max-width:440px}
+}
+@media(max-width:760px){
+  body.home-page .site-header{height:72px}
+  body.home-page .primary-nav{max-height:calc(100svh - 82px);overflow-y:auto;overscroll-behavior:contain}
+  body.home-page main .hero{gap:30px}
+  body.home-page main .portrait-visual{width:100%;max-width:400px}
+  body.home-page main .hero-actions{align-items:flex-start}
+  body.home-page main .hero-actions .button{max-width:100%;white-space:normal}
+  body.home-page main .evidence-grid,
+  body.home-page main .process-grid{grid-template-columns:1fr 1fr}
+  body.home-page main .process-card{padding:20px 14px 20px 0;min-height:210px}
+  body.home-page main .process-card+.process-card{padding-left:14px}
+}
+@media(max-width:480px){
+  body.home-page main .evidence-grid,
+  body.home-page main .process-grid{grid-template-columns:1fr}
+  body.home-page main .process-card,
+  body.home-page main .process-card+.process-card{padding:20px 0;border-left:0}
+  body.home-page main .footer-main{grid-template-columns:1fr}
+  body.home-page main .footer-links{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page *,body.home-page *::before,body.home-page *::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
