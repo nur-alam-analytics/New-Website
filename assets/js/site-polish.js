@@ -231,57 +231,65 @@ document.addEventListener('DOMContentLoaded',()=>{
 })();;
 
 
-/* Accessible rotating homepage portfolio results display. */
+
+
+/* Rotate verified case-study highlights inside the original compact hero card. */
 (()=>{
  const init=()=>{
-  const root=document.querySelector('[data-results-board]');if(!root)return;
-  const slides=[...root.querySelectorAll('[data-result-slide]')];
-  const dots=[...root.querySelectorAll('[data-results-go]')];
-  const progress=root.querySelector('[data-results-progress]');
-  const index=document.querySelector('#results-current-index');
-  if(!slides.length)return;
+  const card=document.querySelector('.hero-insight-card.hero-project-card');
+  if(!card)return;
+  const metric=card.querySelector('[data-count-to]');
+  const kicker=card.querySelector('[data-project-kicker]');
+  const index=card.querySelector('[data-project-index]');
+  const caption=card.querySelector('[data-project-caption]');
+  const tag=card.querySelector('[data-project-tag]');
+  const description=card.querySelector('[data-project-description]');
+  const footer=card.querySelector('[data-project-footer]');
+  const link=card.querySelector('[data-project-link]');
+  const track=card.querySelector('[data-project-track]');
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const delay=6800;let active=0,timer=null,paused=false;
-  const animateCounter=slide=>{
-   const el=slide.querySelector('[data-result-counter]');if(!el)return;
-   const target=Number(el.dataset.resultCounter)||0;
-   const decimals=Math.max(0,Math.min(2,Number(el.dataset.resultDecimals)||0));
-   if(reduced){el.textContent=target.toFixed(decimals);return;}
-   const start=performance.now(),duration=1050;
+  const studies=[
+   {name:'CDNOW',topic:'CUSTOMER VALUE',value:69.3,decimals:1,sign:'',caption:'of holdout revenue captured',tag:'TOP 20% OF CUSTOMERS',description:'The top-ranked 20% of customers generated 69.3% of observed holdout revenue.',footer:'39-WEEK HOLDOUT',href:'/case-studies/cdnow/',bar:69.3},
+   {name:'REPEAT REVENUE',topic:'CUSTOMER RETENTION',value:35.90,decimals:2,sign:'',caption:'90-day repeat purchase rate',tag:'PAID ORDERS · REFUNDS RECONCILED',description:'35.90% of customers made another successful paid purchase within 90 days.',footer:'2023–2025 DATA',href:'/case-studies/repeat-revenue/',bar:35.9},
+   {name:'STOCKSENSE',topic:'INVENTORY PLANNING',value:38.5,decimals:1,sign:'−',caption:'estimated stockout lost-sales value',tag:'VERSUS BASELINE SIMULATION',description:'The inventory simulation estimated 38.5% lower stockout lost-sales value; this is a proxy, not realised savings.',footer:'PUBLIC-DATA SIMULATION',href:'/case-studies/stocksense/',bar:38.5},
+   {name:'ROSSMANN',topic:'SALES FORECASTING',value:13.2,decimals:1,sign:'',caption:'XGBoost RMSPE',tag:'ABOUT 40% LOWER THAN BASELINE',description:'XGBoost reached 13.2% RMSPE in a rolling evaluation across a 100-store sample.',footer:'ROLLING EVALUATION',href:'/case-studies/rossmann/',bar:13.2}
+  ];
+  let active=0,timer=null,paused=false;
+  const format=(value,decimals,sign)=>sign+(Math.abs(value)).toFixed(decimals)+'%';
+  const animate=study=>{
+   const target=study.value,decimals=study.decimals,sign=study.sign;
+   const duration=1150,start=performance.now();
+   if(reduced){metric.textContent=format(target,decimals,sign);return;}
+   metric.textContent=format(0,decimals,sign);
    const tick=now=>{
-    if(!slide.classList.contains('is-active'))return;
+    if(!card.isConnected)return;
     const p=Math.min(1,(now-start)/duration),ease=1-Math.pow(1-p,3);
-    el.textContent=(target*ease).toFixed(decimals);
+    metric.textContent=format(target*ease,decimals,sign);
     if(p<1)requestAnimationFrame(tick);
    };
-   el.textContent=(0).toFixed(decimals);requestAnimationFrame(tick);
+   requestAnimationFrame(tick);
   };
-  const resetProgress=()=>{
-   if(!progress)return;
-   progress.classList.remove('is-running');progress.style.animation='none';void progress.offsetWidth;progress.style.animation='';
-   if(!reduced)progress.classList.add('is-running');
-  };
-  const show=(next)=>{
-   active=(next+slides.length)%slides.length;
-   slides.forEach((slide,i)=>{
-    const selected=i===active;slide.classList.toggle('is-active',selected);slide.setAttribute('aria-hidden',String(!selected));
-   });
-   dots.forEach((dot,i)=>{
-    const selected=i===active;dot.classList.toggle('is-active',selected);dot.setAttribute('aria-pressed',String(selected));
-   });
-   if(index)index.textContent=String(active+1).padStart(2,'0');
-   animateCounter(slides[active]);resetProgress();
+  const show=(n)=>{
+   active=(n+studies.length)%studies.length;
+   const s=studies[active];
+   card.classList.add('is-changing');
+   if(kicker)kicker.textContent='PORTFOLIO RESULT / '+s.name;
+   if(index)index.textContent=String(active+1).padStart(2,'0')+' — '+String(studies.length).padStart(2,'0');
+   if(caption)caption.textContent=s.caption;
+   if(tag)tag.textContent=s.tag;
+   if(description)description.textContent=s.description;
+   if(footer)footer.textContent=s.footer;
+   if(link)link.href=s.href;
+   if(track){track.style.setProperty('--result-progress',s.bar+'%');track.classList.remove('is-running');void track.offsetWidth;if(!reduced)track.classList.add('is-running');}
+   if(metric){metric.dataset.countTo=String(s.value);metric.dataset.countDecimals=String(s.decimals);metric.textContent=format(s.value,s.decimals,s.sign);}
+   requestAnimationFrame(()=>{card.classList.remove('is-changing');animate(s);});
   };
   const stop=()=>{if(timer){clearInterval(timer);timer=null;}};
-  const start=()=>{stop();if(!paused&&!reduced)timer=setInterval(()=>show(active+1),delay);};
-  const select=next=>{show(next);start();};
-  dots.forEach(dot=>dot.addEventListener('click',()=>select(Number(dot.dataset.resultsGo))));
-  root.querySelector('[data-results-prev]')?.addEventListener('click',()=>select(active-1));
-  root.querySelector('[data-results-next]')?.addEventListener('click',()=>select(active+1));
-  root.addEventListener('mouseenter',()=>{paused=true;stop();});
-  root.addEventListener('mouseleave',()=>{paused=false;start();});
-  root.addEventListener('focusin',()=>{paused=true;stop();});
-  root.addEventListener('focusout',event=>{if(!root.contains(event.relatedTarget)){paused=false;start();}});
+  const start=()=>{stop();if(!paused&&!reduced)timer=setInterval(()=>show(active+1),6500);};
+  card.addEventListener('mouseenter',()=>{paused=true;stop();});
+  card.addEventListener('mouseleave',()=>{paused=false;start();});
+  card.addEventListener('focusin',()=>{paused=true;stop();});
+  card.addEventListener('focusout',e=>{if(!card.contains(e.relatedTarget)){paused=false;start();}});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else start();});
   show(0);start();
  };
