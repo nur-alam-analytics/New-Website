@@ -9,7 +9,7 @@
 - `refunds`: one row per refund event.
 - `products`: one row per product.
 
-The main purchase table is created by selecting orders with at least one successful payment. Successful payment attempts are summed to the order. Refund events are summed to the order and subtracted from successful payments. Customer metrics are aggregated only after reaching order grain, preventing a one-to-many join from multiplying order value by line items, payment attempts or refund events.
+The main purchase table is created by selecting orders with at least one successful payment. Successful payment attempts are summed to the order. Refund events are summed to the order and subtracted from successful payments. The audit also verifies that each refund's order identifier agrees with the order linked to its payment, and checks cumulative refunds against each payment amount. Customer metrics are aggregated only after reaching order grain, preventing a one-to-many join from multiplying order value by line items, payment attempts or refund events.
 
 ## Purchase eligibility
 
