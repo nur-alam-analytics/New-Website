@@ -391,3 +391,30 @@ body.home-page main .hero-project-footer{
 body.home-page main .hero-project-footer a{
   font-size:10px;
 }
+
+/* Final readability pass for the dense retention illustration.
+   Increase annotation legibility without recolouring data-series marks or resizing cards. */
+body.home-page main .retention-story-graphic .curve-note,
+body.home-page main .retention-story-heading,
+body.home-page main .retention-story-topline,
+body.home-page main .retention-stage-index,
+body.home-page main .retention-strip-heading{
+  font-size:10px !important;
+  line-height:1.45;
+}
+body.home-page main .retention-story-graphic text,
+body.home-page main .retention-story-graphic .milestone-sub,
+body.home-page main .cohort-matrix-row > span,
+body.home-page main .retention-strip-segment small{
+  font-size:11px !important;
+}
+body.home-page main .cohort-axis-note{
+  font-size:9px !important;
+}
+body.home-page main .retention-strip-segment b{
+  font-size:10px !important;
+}
+body.home-page main .retention-story-heading,
+body.home-page main .retention-strip-heading{
+  color:#525252 !important;
+}
