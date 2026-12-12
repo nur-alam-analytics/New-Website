@@ -245,3 +245,104 @@ body.home-page main .hero-insight-steps{
 @media(prefers-reduced-motion:reduce){
   body.home-page main .hero .portrait-visual{transform:none}
 }
+
+/* Premium dark-violet portfolio result card — portrait stays fully unobstructed. */
+body.home-page main .hero .portrait-visual{padding-bottom:220px}
+body.home-page main .hero-insight-card.hero-project-card{
+  left:50%;right:auto;bottom:0;transform:translateX(-50%);
+  width:min(100%,370px);display:grid;gap:13px;padding:17px 19px 14px;overflow:hidden;
+  border:1px solid rgba(190,165,255,.28);border-radius:17px;color:#f6f2ff;
+  background:radial-gradient(ellipse at 92% 0%,rgba(135,82,255,.27),transparent 48%),linear-gradient(135deg,#11101b 0%,#19152a 55%,#211638 100%);
+  box-shadow:0 24px 58px rgba(24,13,48,.30),0 4px 14px rgba(25,14,48,.18),inset 0 1px 0 rgba(255,255,255,.10);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  animation:hero-project-card-in .8s cubic-bezier(.2,.75,.25,1) both;
+}
+body.home-page main .hero-insight-card.hero-project-card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,#c7a7ff,#8050e8 60%,#5b36b3)}
+body.home-page main .hero-project-topline,body.home-page main .hero-project-footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+body.home-page main .hero-project-kicker{display:flex;align-items:center;gap:8px;color:#c5b5e8;font:500 8px/1.4 "DM Mono",monospace;letter-spacing:.13em}
+body.home-page main .hero-project-kicker i{width:6px;height:6px;border-radius:50%;background:#b99aff;box-shadow:0 0 0 4px rgba(169,130,255,.14),0 0 13px rgba(177,139,255,.55)}
+body.home-page main .hero-project-index{color:#887ca5;font:9px/1 "DM Mono",monospace}
+body.home-page main .hero-project-main{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:15px}
+body.home-page main .hero-project-metric{display:grid;gap:3px}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{color:#fff;font:600 clamp(36px,4vw,43px)/.98 "IBM Plex Sans",sans-serif;letter-spacing:-.075em;font-variant-numeric:tabular-nums;text-shadow:0 0 25px rgba(174,135,255,.22)}
+body.home-page main .hero-project-caption{color:#b9accf;font:10px/1.3 "IBM Plex Sans",sans-serif}
+body.home-page main .hero-project-context{padding-left:14px;border-left:1px solid rgba(191,164,255,.22)}
+body.home-page main .hero-project-tag{display:inline-block;padding:5px 7px;border:1px solid rgba(174,137,255,.27);border-radius:5px;color:#d7c4ff;background:rgba(139,91,232,.14);font:500 7px/1 "DM Mono",monospace;letter-spacing:.09em;white-space:nowrap}
+body.home-page main .hero-project-context p{margin:7px 0 0;color:#c1b9d0;font:10px/1.45 "IBM Plex Sans",sans-serif}
+body.home-page main .hero-project-track{height:4px;overflow:hidden;border-radius:20px;background:rgba(255,255,255,.10)}
+body.home-page main .hero-project-track span{display:block;width:69.3%;height:100%;border-radius:inherit;background:linear-gradient(90deg,#8051dd,#c6a7ff);box-shadow:0 0 12px rgba(166,123,255,.55);transform-origin:left;animation:hero-project-bar 1.35s .25s cubic-bezier(.2,.7,.2,1) both}
+body.home-page main .hero-project-footer{color:#887e9c;font:7px/1.4 "DM Mono",monospace;letter-spacing:.11em}
+body.home-page main .hero-project-footer a{color:#d2baff;text-decoration:none;transition:color .2s ease}
+body.home-page main .hero-project-footer a:hover{color:#fff}
+body.home-page main .hero-project-footer a b{padding-left:3px;color:#b89aff}
+@keyframes hero-project-card-in{from{opacity:0;filter:blur(5px);transform:translate(-50%,12px)}to{opacity:1;filter:blur(0);transform:translate(-50%,0)}}
+@keyframes hero-project-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:1050px){body.home-page main .hero .portrait-visual{padding-bottom:216px}body.home-page main .hero-insight-card.hero-project-card{width:min(100%,360px)}}
+@media(max-width:760px){body.home-page main .hero .portrait-visual{padding-bottom:210px}body.home-page main .hero-insight-card.hero-project-card{width:min(100%,350px);padding:16px 17px 13px}}
+@media(max-width:480px){
+ body.home-page main .hero .portrait-visual{padding-bottom:205px}
+ body.home-page main .hero-insight-card.hero-project-card{width:min(100%,330px);gap:11px;padding:15px 15px 12px;border-radius:14px}
+ body.home-page main .hero-project-main{gap:10px}
+ body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{font-size:36px}
+ body.home-page main .hero-project-context{padding-left:10px}
+ body.home-page main .hero-project-context p{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){body.home-page main .hero-insight-card.hero-project-card,body.home-page main .hero-project-track span{animation:none}}
+
+
+/* Hero result placement + refined motion: keep the portrait completely clear. */
+body.home-page main .hero .portrait-visual{
+  height:auto!important;min-height:0!important;max-height:none!important;
+  padding:0!important;overflow:visible!important;
+}
+body.home-page main .hero-insight-card.hero-project-card{
+  position:relative!important;inset:auto!important;left:auto!important;right:auto!important;bottom:auto!important;
+  display:grid;width:min(390px,100%);margin:clamp(14px,2vw,22px) auto 0;
+  transform:none;opacity:0;filter:none;
+  animation:hero-project-card-arrive .95s .18s cubic-bezier(.18,.78,.22,1) forwards;
+  isolation:isolate;
+  transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s ease;
+}
+body.home-page main .hero-insight-card.hero-project-card>*{position:relative;z-index:1}
+body.home-page main .hero-insight-card.hero-project-card::before{z-index:2}
+body.home-page main .hero-insight-card.hero-project-card::after{
+  content:"";position:absolute;z-index:0;inset:-45% auto -45% -65%;width:42%;
+  background:linear-gradient(105deg,transparent 12%,rgba(220,204,255,.16) 36%,rgba(255,255,255,.42) 49%,rgba(190,155,255,.22) 58%,transparent 82%);
+  transform:translateX(-180%) rotate(12deg);pointer-events:none;
+  filter:blur(1px);mix-blend-mode:screen;
+  animation:hero-project-sheen 5.8s 1.05s ease-in-out infinite;
+}
+body.home-page main .hero-insight-card.hero-project-card:hover{
+  transform:translateY(-5px) scale(1.008);
+  border-color:rgba(205,180,255,.52);
+  box-shadow:0 30px 70px rgba(24,13,48,.36),0 5px 18px rgba(25,14,48,.2),inset 0 1px 0 rgba(255,255,255,.13);
+}
+body.home-page main .hero-project-kicker i{animation:hero-project-dot 2.8s ease-out infinite}
+body.home-page main .hero-project-tag{box-shadow:0 0 0 0 rgba(171,132,255,0);animation:hero-project-tag-glow 3.8s 1.2s ease-in-out infinite}
+body.home-page main .hero-project-track span{animation:hero-project-bar 1.55s .65s cubic-bezier(.18,.72,.2,1) both}
+body.home-page main .hero-project-footer a{display:inline-flex;align-items:center;gap:4px}
+body.home-page main .hero-project-footer a b{transition:transform .25s ease}
+body.home-page main .hero-project-footer a:hover b{transform:translate(3px,-3px)}
+@keyframes hero-project-card-arrive{
+  0%{opacity:0;filter:blur(7px);transform:translateY(24px) scale(.965)}
+  68%{opacity:1;filter:blur(0);transform:translateY(-3px) scale(1.006)}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1)}
+}
+@keyframes hero-project-sheen{0%{transform:translateX(-180%) rotate(12deg)}100%{transform:translateX(520%) rotate(12deg)}}
+@keyframes hero-project-dot{0%,100%{box-shadow:0 0 0 4px rgba(169,130,255,.14),0 0 13px rgba(177,139,255,.5)}50%{box-shadow:0 0 0 7px rgba(169,130,255,.04),0 0 21px rgba(177,139,255,.8)}}
+@keyframes hero-project-tag-glow{0%,100%{box-shadow:0 0 0 0 rgba(171,132,255,0)}50%{box-shadow:0 0 18px rgba(150,105,255,.16)}}
+@media(max-width:760px){
+  body.home-page main .hero-insight-card.hero-project-card{width:min(390px,100%);margin-top:14px}
+}
+@media(max-width:480px){
+  body.home-page main .hero-insight-card.hero-project-card{width:100%;margin-top:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .hero-insight-card.hero-project-card{opacity:1;animation:none;transform:none;transition:none}
+  body.home-page main .hero-insight-card.hero-project-card::after,
+  body.home-page main .hero-project-kicker i,
+  body.home-page main .hero-project-tag{animation:none}
+  body.home-page main .hero-project-track span{animation:none;transform:none}
+}
+
+
