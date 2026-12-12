@@ -114,3 +114,18 @@ header .navlinks .nav-cta{background:var(--blue);color:#fff;padding:11px 15px;bo
 .validation p{font-size:14px;color:#4b5563;margin:0}
 @media(max-width:820px){.metric-notes{grid-template-columns:1fr}.validation-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.importance-row{grid-template-columns:1fr 48px;gap:7px}.importance-row>span{grid-column:1/-1}.importance-row .track{grid-column:1}.importance-row b{grid-column:2;grid-row:2}.validation-grid{grid-template-columns:1fr}.evidence-table{font-size:12px}}
+
+
+/* GitHub-generated analysis visuals */
+.visual-evidence{padding-top:4px}
+.visual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.visual-card{margin:0;min-width:0;background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.visual-card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#fff;padding:12px}
+.visual-card figcaption{display:grid;gap:5px;padding:16px 18px 18px;border-top:1px solid var(--line)}
+.visual-card figcaption strong{font-size:15px;color:#111827}
+.visual-card figcaption span{font-size:13px;line-height:1.55;color:var(--muted)}
+.visual-wide{grid-column:span 2}
+.visual-wide img{aspect-ratio:16/8;object-fit:contain}
+.visual-source{margin:14px 0 0;color:var(--muted);font-size:12px}
+.visual-source a{color:var(--blue);font-weight:600;text-underline-offset:3px}
+@media(max-width:700px){.visual-grid{grid-template-columns:1fr}.visual-wide{grid-column:auto}.visual-wide img,.visual-card img{aspect-ratio:16/10}}
