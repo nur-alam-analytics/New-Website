@@ -1609,3 +1609,35 @@ body.home-page .neural-packet-core{opacity:1}
   body.home-page .neural-packet-glow,
   body.home-page .neural-packet-core{display:none}
 }
+
+
+/* Static, editorial customer-lifecycle graphic: no animation or neural-network styling. */
+body.home-page .retention-lifecycle-visual{
+  margin:18px 0 3px;
+  padding:18px 12px 5px;
+  border:1px solid #e1e9e3;
+  border-radius:8px;
+  background:linear-gradient(110deg,#fbfcfa 0%,#f5f8f5 52%,#fbfcfa 100%);
+}
+body.home-page .retention-lifecycle-svg{
+  display:block;width:100%;height:auto;max-height:168px;overflow:visible;
+}
+body.home-page .lifecycle-step-number{
+  fill:#91a399;font:500 10px "DM Mono",monospace;letter-spacing:1.8px;text-anchor:middle;
+}
+body.home-page .lifecycle-stage-labels{
+  fill:#315548;font:600 11px "DM Mono",monospace;letter-spacing:1.8px;text-anchor:middle;
+}
+body.home-page .retention-lifecycle-visual *,
+body.home-page .retention-lifecycle-visual *:before,
+body.home-page .retention-lifecycle-visual *:after{
+  animation:none!important;transition:none!important;
+}
+@media(max-width:560px){
+  body.home-page .retention-lifecycle-visual{margin:13px -5px 0;padding:14px 3px 2px}
+  body.home-page .lifecycle-step-number{font-size:12px;letter-spacing:1px}
+  body.home-page .lifecycle-stage-labels{font-size:12px;letter-spacing:.8px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .retention-lifecycle-visual *{animation:none!important;transition:none!important}
+}
