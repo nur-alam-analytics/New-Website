@@ -1388,3 +1388,37 @@ body.home-page .retention-strip-segment i{animation:none!important}
 @media(prefers-reduced-motion:reduce){
   body.home-page .retention-strip-scan{animation:none!important;display:none!important}
 }
+
+
+/* Refined single-motion lifecycle timeline. */
+body.home-page .retention-signal-strip{margin:16px 0 12px;padding:16px 20px 14px;border:1px solid #e0e8e2;border-radius:10px;background:linear-gradient(180deg,#fff 0%,#f8faf8 100%);box-shadow:0 10px 28px rgba(26,57,44,.055)}
+body.home-page .retention-strip-heading{margin-bottom:15px;color:#45675a;font-size:9px;letter-spacing:.14em}
+body.home-page .retention-strip-heading span:last-child{color:#82958a}
+body.home-page .retention-strip-track{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;min-height:78px;overflow:hidden;border-radius:0;background:transparent}
+body.home-page .retention-strip-track:before{content:"";position:absolute;z-index:0;top:17px;left:12.5%;right:12.5%;height:2px;background:linear-gradient(90deg,#4c9b9a 0%,#638bc0 36%,#9072b5 68%,#c18a55 100%);opacity:.42}
+body.home-page .retention-strip-segment{z-index:1;display:flex;align-items:center;justify-content:flex-start;min-height:78px;padding:0 8px;color:#25473d;background:transparent!important;text-align:center;overflow:visible}
+body.home-page .retention-strip-segment:after{display:none}
+body.home-page .retention-strip-segment i{position:absolute;top:7px;left:50%;right:auto;width:20px;height:20px;border:4px solid #fff;border-radius:50%;transform:translateX(-50%);box-shadow:0 0 0 1px currentColor,0 2px 7px rgba(25,55,43,.13)}
+body.home-page .strip-acquisition i{background:#318d91;color:#318d91}
+body.home-page .strip-return i{background:#527fb8;color:#527fb8}
+body.home-page .strip-repeat i{background:#8065a9;color:#8065a9}
+body.home-page .strip-action i{background:#b47a43;color:#b47a43}
+body.home-page .retention-strip-segment b{display:block;margin-top:25px;color:#29483e;font:650 10px/1.2 "DM Mono",monospace;letter-spacing:.12em}
+body.home-page .retention-strip-segment small{display:block;margin-top:4px;color:#73877c;font-size:11px;line-height:1.3}
+body.home-page .retention-strip-scan{top:13px;bottom:auto;left:10%;width:30px;height:10px;border-radius:99px;background:radial-gradient(ellipse,rgba(255,255,255,.98) 0%,rgba(255,255,255,.7) 28%,rgba(255,255,255,0) 75%);filter:drop-shadow(0 0 5px rgba(48,116,111,.55));animation:retention-strip-scan 5.2s cubic-bezier(.45,0,.35,1) infinite!important}
+@keyframes retention-strip-scan{0%{left:10%;opacity:0}12%{opacity:1}88%{opacity:1}100%{left:88%;opacity:0}}
+body.home-page .retention-journey-caption{max-width:760px;margin:13px auto 0;color:#5d7368;font-size:14px;line-height:1.7;text-align:center}
+body.home-page .signature-feature-points-compact{margin-top:19px}
+@media(max-width:560px){
+ body.home-page .retention-signal-strip{padding:13px 10px 10px}
+ body.home-page .retention-strip-heading{font-size:8px;letter-spacing:.08em}
+ body.home-page .retention-strip-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 4px;overflow:hidden}
+ body.home-page .retention-strip-track:before{display:none}
+ body.home-page .retention-strip-segment{min-height:70px;padding:0 4px}
+ body.home-page .retention-strip-segment i{top:5px}
+ body.home-page .retention-strip-segment b{margin-top:25px;font-size:9px}
+ body.home-page .retention-strip-segment small{font-size:10px}
+ body.home-page .retention-strip-scan{display:none}
+ body.home-page .retention-journey-caption{text-align:left;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){body.home-page .retention-strip-scan{animation:none!important;display:none!important}}
