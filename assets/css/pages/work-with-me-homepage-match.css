@@ -374,3 +374,27 @@ body.work-with-me-page .site-footer{
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
 }
+
+/* Final homepage-matched typography palette:
+   black headings, readable charcoal body copy, and royal-blue emphasis/links. */
+body.work-with-me-page main > section:not(.cta) :is(h1,h2,h3,h4){
+  color:#161616!important;
+}
+body.work-with-me-page main > section:not(.cta) :is(h1 em,h2 em,h3 em,h4 em){
+  color:#0f62fe!important;
+  -webkit-text-fill-color:#0f62fe!important;
+}
+body.work-with-me-page main > section:not(.cta) :is(p,li){
+  color:#525252!important;
+}
+body.work-with-me-page main > section:not(.cta) :is(.eyebrow,.panel-label,.number,.dashboard-kicker,small){
+  color:#6f6f6f!important;
+}
+body.work-with-me-page main > section:not(.cta) a:not(.btn):not(.nav-cta){
+  color:#0f62fe!important;
+  text-decoration-color:rgba(15,98,254,.32);
+  text-underline-offset:3px;
+}
+body.work-with-me-page main > section:not(.cta) :is(.step b,.engagement-detail b,.signature-offer-details b,.signature-data-note b,.signature-data-banner b,.signature-deliverables article>span){
+  color:#0f62fe!important;
+}
