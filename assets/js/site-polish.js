@@ -262,3 +262,27 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Type the hero question once, with an accessible full-text label. */
+(()=>{
+ const init=()=>{
+  const question=document.querySelector('body.home-page main .hero h1 em');
+  if(!question)return;
+  const phrase=question.textContent.trim();
+  question.setAttribute('aria-label',phrase);
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  question.classList.add('is-typing');
+  question.textContent='';
+  let position=0;
+  const typeNext=()=>{
+   if(!question.isConnected)return;
+   position++;
+   question.textContent=phrase.slice(0,position);
+   if(position<phrase.length)window.setTimeout(typeNext,58);
+   else window.setTimeout(()=>question.classList.remove('is-typing'),700);
+  };
+  window.setTimeout(typeNext,350);
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
