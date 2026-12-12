@@ -468,3 +468,103 @@ body.work-with-me-page main .hero h1 em{color:var(--wm-blue)!important}
   }
   body.work-with-me-page main .section-head{margin-bottom:25px!important}
 }
+
+
+/* Definitive Work With Me button system.
+   Keep every CTA consistent with the homepage's royal-blue and white palette,
+   overriding older teal styles and broad shared button rules. */
+body.work-with-me-page main a.btn,
+body.work-with-me-page main a.btn:not(.secondary),
+body.work-with-me-page main .cta a.btn,
+body.work-with-me-page .site-header .primary-nav a.nav-cta{
+  box-sizing:border-box!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:9px!important;
+  min-height:48px!important;
+  padding:13px 19px!important;
+  border:1px solid #0f62fe!important;
+  border-radius:4px!important;
+  background:#0f62fe!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:14px!important;
+  font-weight:600!important;
+  line-height:1.25!important;
+  letter-spacing:0!important;
+  text-align:center!important;
+  text-decoration:none!important;
+  text-transform:none!important;
+  white-space:normal!important;
+  box-shadow:none!important;
+  cursor:pointer;
+}
+body.work-with-me-page main a.btn.secondary,
+body.work-with-me-page main a.btn.secondary:link,
+body.work-with-me-page main a.btn.secondary:visited{
+  background:#fff!important;
+  border:1px solid #9bb6e8!important;
+  color:#161616!important;
+  -webkit-text-fill-color:#161616!important;
+  box-shadow:none!important;
+}
+body.work-with-me-page main a.btn:not(.secondary):hover,
+body.work-with-me-page .site-header .primary-nav a.nav-cta:hover,
+body.work-with-me-page main .cta a.btn:hover{
+  background:#0043ce!important;
+  border-color:#0043ce!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  box-shadow:0 5px 14px rgba(15,98,254,.16)!important;
+  transform:translateY(-1px);
+}
+body.work-with-me-page main a.btn.secondary:hover{
+  background:#edf3ff!important;
+  border-color:#0f62fe!important;
+  color:#0f3f9f!important;
+  -webkit-text-fill-color:#0f3f9f!important;
+  box-shadow:none!important;
+  transform:translateY(-1px);
+}
+body.work-with-me-page main a.btn:focus-visible,
+body.work-with-me-page .site-header .primary-nav a.nav-cta:focus-visible{
+  outline:3px solid rgba(15,98,254,.28)!important;
+  outline-offset:3px!important;
+}
+body.work-with-me-page main a.btn:active,
+body.work-with-me-page .site-header .primary-nav a.nav-cta:active{
+  transform:translateY(0)!important;
+}
+body.work-with-me-page main .engagement a:not(.btn){
+  color:#0f62fe!important;
+  font-weight:600!important;
+  text-decoration:underline!important;
+  text-decoration-color:rgba(15,98,254,.3)!important;
+  text-underline-offset:3px!important;
+}
+@media(max-width:760px){
+  body.work-with-me-page main .actions,
+  body.work-with-me-page main .signature-offer-actions{
+    align-items:stretch!important;
+    gap:10px!important;
+  }
+  body.work-with-me-page main .actions a.btn,
+  body.work-with-me-page main .signature-offer-actions a.btn,
+  body.work-with-me-page main .cta-grid a.btn{
+    width:100%!important;
+    max-width:100%!important;
+    min-height:48px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.work-with-me-page main a.btn,
+  body.work-with-me-page .site-header .primary-nav a.nav-cta{
+    transition:none!important;
+  }
+  body.work-with-me-page main a.btn:hover,
+  body.work-with-me-page .site-header .primary-nav a.nav-cta:hover{
+    transform:none!important;
+  }
+}
