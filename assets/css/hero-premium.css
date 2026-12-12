@@ -504,3 +504,46 @@ body.home-page main .hero-insight-step:hover{transform:translateX(2px)}
 @media(prefers-reduced-motion:reduce){
   body.home-page main .hero-insight-counter{transition:none}
 }
+
+/* Premium dark-violet portfolio result card — portrait stays fully unobstructed. */
+body.home-page main .hero .portrait-visual{padding-bottom:220px}
+body.home-page main .hero-insight-card.hero-project-card{
+  left:50%;right:auto;bottom:0;transform:translateX(-50%);
+  width:min(100%,370px);display:grid;gap:13px;padding:17px 19px 14px;overflow:hidden;
+  border:1px solid rgba(190,165,255,.28);border-radius:17px;color:#f6f2ff;
+  background:radial-gradient(ellipse at 92% 0%,rgba(135,82,255,.27),transparent 48%),linear-gradient(135deg,#11101b 0%,#19152a 55%,#211638 100%);
+  box-shadow:0 24px 58px rgba(24,13,48,.30),0 4px 14px rgba(25,14,48,.18),inset 0 1px 0 rgba(255,255,255,.10);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  animation:hero-project-card-in .8s cubic-bezier(.2,.75,.25,1) both;
+}
+body.home-page main .hero-insight-card.hero-project-card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,#c7a7ff,#8050e8 60%,#5b36b3)}
+body.home-page main .hero-project-topline,body.home-page main .hero-project-footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+body.home-page main .hero-project-kicker{display:flex;align-items:center;gap:8px;color:#c5b5e8;font:500 8px/1.4 "DM Mono",monospace;letter-spacing:.13em}
+body.home-page main .hero-project-kicker i{width:6px;height:6px;border-radius:50%;background:#b99aff;box-shadow:0 0 0 4px rgba(169,130,255,.14),0 0 13px rgba(177,139,255,.55)}
+body.home-page main .hero-project-index{color:#887ca5;font:9px/1 "DM Mono",monospace}
+body.home-page main .hero-project-main{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:15px}
+body.home-page main .hero-project-metric{display:grid;gap:3px}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{color:#fff;font:600 clamp(36px,4vw,43px)/.98 "IBM Plex Sans",sans-serif;letter-spacing:-.075em;font-variant-numeric:tabular-nums;text-shadow:0 0 25px rgba(174,135,255,.22)}
+body.home-page main .hero-project-caption{color:#b9accf;font:10px/1.3 "IBM Plex Sans",sans-serif}
+body.home-page main .hero-project-context{padding-left:14px;border-left:1px solid rgba(191,164,255,.22)}
+body.home-page main .hero-project-tag{display:inline-block;padding:5px 7px;border:1px solid rgba(174,137,255,.27);border-radius:5px;color:#d7c4ff;background:rgba(139,91,232,.14);font:500 7px/1 "DM Mono",monospace;letter-spacing:.09em;white-space:nowrap}
+body.home-page main .hero-project-context p{margin:7px 0 0;color:#c1b9d0;font:10px/1.45 "IBM Plex Sans",sans-serif}
+body.home-page main .hero-project-track{height:4px;overflow:hidden;border-radius:20px;background:rgba(255,255,255,.10)}
+body.home-page main .hero-project-track span{display:block;width:69.3%;height:100%;border-radius:inherit;background:linear-gradient(90deg,#8051dd,#c6a7ff);box-shadow:0 0 12px rgba(166,123,255,.55);transform-origin:left;animation:hero-project-bar 1.35s .25s cubic-bezier(.2,.7,.2,1) both}
+body.home-page main .hero-project-footer{color:#887e9c;font:7px/1.4 "DM Mono",monospace;letter-spacing:.11em}
+body.home-page main .hero-project-footer a{color:#d2baff;text-decoration:none;transition:color .2s ease}
+body.home-page main .hero-project-footer a:hover{color:#fff}
+body.home-page main .hero-project-footer a b{padding-left:3px;color:#b89aff}
+@keyframes hero-project-card-in{from{opacity:0;filter:blur(5px);transform:translate(-50%,12px)}to{opacity:1;filter:blur(0);transform:translate(-50%,0)}}
+@keyframes hero-project-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:1050px){body.home-page main .hero .portrait-visual{padding-bottom:216px}body.home-page main .hero-insight-card.hero-project-card{width:min(100%,360px)}}
+@media(max-width:760px){body.home-page main .hero .portrait-visual{padding-bottom:210px}body.home-page main .hero-insight-card.hero-project-card{width:min(100%,350px);padding:16px 17px 13px}}
+@media(max-width:480px){
+ body.home-page main .hero .portrait-visual{padding-bottom:205px}
+ body.home-page main .hero-insight-card.hero-project-card{width:min(100%,330px);gap:11px;padding:15px 15px 12px;border-radius:14px}
+ body.home-page main .hero-project-main{gap:10px}
+ body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{font-size:36px}
+ body.home-page main .hero-project-context{padding-left:10px}
+ body.home-page main .hero-project-context p{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){body.home-page main .hero-insight-card.hero-project-card,body.home-page main .hero-project-track span{animation:none}}
