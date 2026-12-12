@@ -280,7 +280,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    if(description)description.textContent=s.description;
    if(footer)footer.textContent=s.footer;
    if(link)link.href=s.href;
-   if(track){track.style.setProperty('--result-progress',s.bar+'%');track.classList.remove('is-running');void track.offsetWidth;if(!reduced)track.classList.add('is-running');}
+   if(track){track.style.width=s.bar+'%';track.style.animation='none';void track.offsetWidth;track.style.animation='';}
    if(metric){metric.dataset.countTo=String(s.value);metric.dataset.countDecimals=String(s.decimals);metric.textContent=format(s.value,s.decimals,s.sign);}
    requestAnimationFrame(()=>{card.classList.remove('is-changing');animate(s);});
   };
