@@ -140,3 +140,47 @@ header button.menu{
 @media(prefers-reduced-motion:reduce){
  header .navlinks a,header nav a,header button.menu{transition:none!important}
 }
+
+/* Unified navigation hover — match the homepage across every page. */
+header .primary-nav>a:not(.nav-cta),
+header .navlinks>a:not(.nav-cta),
+header nav.links>a:not(.nav-cta){
+  position:relative!important;
+  color:#161616!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  text-decoration:none!important;
+  text-decoration-line:none!important;
+  transition:color .22s ease!important;
+}
+header .primary-nav>a:not(.nav-cta)::before,
+header .primary-nav>a:not(.nav-cta)::after,
+header .navlinks>a:not(.nav-cta)::before,
+header .navlinks>a:not(.nav-cta)::after,
+header nav.links>a:not(.nav-cta)::before,
+header nav.links>a:not(.nav-cta)::after{
+  content:none!important;
+  display:none!important;
+  transform:none!important;
+  border:0!important;
+}
+header .primary-nav>a:not(.nav-cta):hover,
+header .primary-nav>a:not(.nav-cta):focus-visible,
+header .navlinks>a:not(.nav-cta):hover,
+header .navlinks>a:not(.nav-cta):focus-visible,
+header nav.links>a:not(.nav-cta):hover,
+header nav.links>a:not(.nav-cta):focus-visible{
+  color:#0f62fe!important;
+  background:transparent!important;
+  text-decoration:none!important;
+  box-shadow:none!important;
+}
+header .primary-nav>a[aria-current="page"]:not(.nav-cta),
+header .navlinks>a[aria-current="page"]:not(.nav-cta),
+header nav.links>a[aria-current="page"]:not(.nav-cta){
+  color:#0f62fe!important;
+  background:transparent!important;
+  text-decoration:none!important;
+  box-shadow:none!important;
+}
