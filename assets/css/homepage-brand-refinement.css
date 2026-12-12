@@ -87,3 +87,13 @@ body.home-page .foot-bottom {
     font-size:12px !important;
   }
 }
+
+/* Clearly separate illustrative brand examples from client credentials. */
+body.home-page .client-logos-note{
+  max-width:620px;
+  margin:10px auto 0;
+  color:#596579;
+  font-size:12px;
+  line-height:1.6;
+  text-align:center;
+}
