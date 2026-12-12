@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(nav.classList.contains('open')&&!header.contains(event.target))close();
    });
    window.addEventListener('resize',()=>{
-    if(window.matchMedia('(min-width: 761px)').matches)close();
+    if(window.matchMedia('(min-width: 901px)').matches)close();
    });
   }
   const cleanPath=value=>{const path=value.endsWith('index.html')?value.slice(0,-10):value;return path.endsWith('/')?path.slice(0,-1):path;};
