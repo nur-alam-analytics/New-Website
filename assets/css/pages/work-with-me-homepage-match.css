@@ -372,5 +372,5 @@ body.work-with-me-page .site-footer{
   }
 }
 @media(prefers-reduced-motion:reduce){
-  body.work-with-me-page html{scroll-behavior:auto}
+  html{scroll-behavior:auto}
 }
