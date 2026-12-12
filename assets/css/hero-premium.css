@@ -567,3 +567,64 @@ body.home-page main .hero-project-hand{
 @media(max-width:480px){
   body.home-page main .hero-project-hand{font-size:21px}
 }
+
+
+/* Colour refresh: a richer violet, electric-blue and teal palette, keeping the compact card layout. */
+body.home-page main .hero-insight-card.hero-project-card{
+  border:1px solid rgba(154,218,255,.48);
+  background:
+    radial-gradient(ellipse at 4% 2%,rgba(25,211,196,.22),transparent 42%),
+    radial-gradient(ellipse at 100% 0%,rgba(183,105,255,.32),transparent 46%),
+    radial-gradient(ellipse at 78% 110%,rgba(51,112,255,.22),transparent 48%),
+    linear-gradient(132deg,#101a2b 0%,#19162f 48%,#25183b 100%);
+  box-shadow:0 20px 48px rgba(35,24,79,.34),0 0 24px rgba(99,111,255,.10),inset 0 1px 0 rgba(255,255,255,.16);
+}
+body.home-page main .hero-insight-card.hero-project-card::before{
+  background:linear-gradient(110deg,rgba(87,232,219,.12),rgba(165,119,255,.12) 48%,rgba(255,126,197,.10));
+  opacity:.7;
+}
+body.home-page main .hero-insight-card.hero-project-card::after{
+  background:linear-gradient(105deg,transparent 8%,rgba(87,232,219,.22) 31%,rgba(255,255,255,.48) 48%,rgba(188,132,255,.34) 61%,rgba(255,133,198,.18) 72%,transparent 90%);
+  opacity:.72;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
+  color:#a9f4ed;
+  background:linear-gradient(105deg,#75eee0 0%,#a9c8ff 48%,#e4b4ff 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 3px 12px rgba(95,206,222,.14));
+}
+body.home-page main .hero-project-kicker{color:#d9fff9}
+body.home-page main .hero-project-kicker i{
+  background:#62eadb;
+  box-shadow:0 0 0 4px rgba(98,234,219,.14),0 0 14px rgba(98,234,219,.62);
+}
+body.home-page main .hero-project-index{color:#c9b9f3}
+body.home-page main .hero-project-caption{color:#e5eaff}
+body.home-page main .hero-project-context{border-left-color:rgba(112,220,225,.48)}
+body.home-page main .hero-project-tag{
+  color:#e8fffd;
+  border:1px solid rgba(100,226,216,.48);
+  background:linear-gradient(105deg,rgba(32,177,170,.25),rgba(117,95,220,.27) 58%,rgba(190,103,208,.22));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 4px 14px rgba(44,155,171,.10);
+}
+body.home-page main .hero-project-context p{color:#f0edff}
+body.home-page main .hero-project-footer{
+  border-top:1px solid rgba(157,184,255,.24);
+  color:#c9d7f4;
+}
+body.home-page main .hero-project-footer a{
+  color:#a9f4ed;
+  text-shadow:0 0 14px rgba(96,225,218,.18);
+}
+body.home-page main .hero-project-hand{
+  filter:drop-shadow(0 2px 5px rgba(103,226,219,.42));
+}
+body.home-page main .hero-insight-card.hero-project-card:hover{
+  border-color:rgba(134,235,226,.68);
+  box-shadow:0 25px 54px rgba(35,24,79,.40),0 0 28px rgba(102,149,255,.16),inset 0 1px 0 rgba(255,255,255,.18);
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .hero-insight-card.hero-project-card::after{animation:none}
+}
