@@ -144,3 +144,38 @@ body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
   background-clip:text;
   -webkit-text-fill-color:transparent;
 }
+
+/* White editorial canvas: retain contrast only where it serves the page. */
+html,
+body.home-page{
+  background:#ffffff;
+}
+body.home-page main{
+  background:#ffffff;
+}
+body.home-page main > section:not(.closing-section){
+  background-color:#ffffff;
+}
+body.home-page main .work-section,
+body.home-page main .intro-band,
+body.home-page main .about-strip{
+  background:#ffffff;
+  border-color:#edf0f4;
+}
+body.home-page main .hero::before{
+  background:radial-gradient(circle,rgba(15,98,254,.075) 0%,rgba(138,63,252,.035) 42%,transparent 72%);
+}
+body.home-page .site-header{
+  background:rgba(255,255,255,.96);
+  border-bottom-color:#e8edf3;
+}
+/* Keep the animated question and its typing cursor on one accessible blue. */
+body.home-page main .hero h1 em{
+  color:var(--ibm-blue);
+  background:none;
+  -webkit-text-fill-color:var(--ibm-blue);
+  filter:drop-shadow(0 3px 10px rgba(15,98,254,.12));
+}
+body.home-page main .hero h1 em.is-typing::after{
+  background:var(--ibm-blue);
+}
