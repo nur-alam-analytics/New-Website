@@ -883,9 +883,10 @@ body.home-page main .client-logos-section{margin:0 auto;padding:30px 0 42px;back
 body.home-page main .client-logos-inner{width:min(100% - 48px,1120px);margin:0 auto}
 body.home-page main .client-logos-label{margin:0 0 22px;color:#737b7c;text-align:center;font:10px/1.4 "DM Mono",monospace;letter-spacing:.16em}
 body.home-page main .client-logos-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;justify-items:center;gap:24px 34px}
-body.home-page main .client-logo{display:flex;align-items:center;justify-content:center;width:100%;min-height:66px;padding:5px 10px;text-decoration:none;transition:opacity .2s ease}
-body.home-page main .client-logo img{display:block;width:64px;height:64px;max-width:100%;object-fit:contain;filter:grayscale(1);opacity:.72;transition:filter .2s ease,opacity .2s ease}
-body.home-page main .client-logo:hover img,body.home-page main .client-logo:focus-visible img{filter:none;opacity:1}
-@media(max-width:760px){body.home-page main .client-logos-section{padding:24px 0 32px}body.home-page main .client-logos-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 10px}body.home-page main .client-logo{min-height:54px;padding:3px}body.home-page main .client-logo img{width:48px;height:48px}}
-@media(max-width:420px){body.home-page main .client-logos-inner{width:calc(100% - 32px)}body.home-page main .client-logos-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px}body.home-page main .client-logo img{width:42px;height:42px}}
+body.home-page main .client-logo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;width:100%;min-height:112px;padding:8px 10px;text-decoration:none;text-align:center}
+body.home-page main .client-logo img{display:block;width:76px;height:76px;max-width:100%;object-fit:contain;filter:none;opacity:1}
+body.home-page main .client-logo-name{display:block;color:#263238;font-size:13px;font-weight:650;line-height:1.25;letter-spacing:-.015em}
+body.home-page main .client-logo:hover .client-logo-name,body.home-page main .client-logo:focus-visible .client-logo-name{color:#0f62fe}
+@media(max-width:760px){body.home-page main .client-logos-section{padding:24px 0 32px}body.home-page main .client-logos-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 10px}body.home-page main .client-logo{min-height:94px;padding:5px 2px;gap:7px}body.home-page main .client-logo img{width:58px;height:58px}body.home-page main .client-logo-name{font-size:11px}}
+@media(max-width:420px){body.home-page main .client-logos-inner{width:calc(100% - 32px)}body.home-page main .client-logos-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px}body.home-page main .client-logo img{width:48px;height:48px}body.home-page main .client-logo-name{font-size:10px}}
 @media(prefers-reduced-motion:reduce){body.home-page main .client-logo,body.home-page main .client-logo img{transition:none}}
