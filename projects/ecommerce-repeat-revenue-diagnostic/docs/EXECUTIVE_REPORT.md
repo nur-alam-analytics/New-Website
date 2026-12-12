@@ -77,11 +77,11 @@ The top-tier group represents approximately 10.1% of paying customers and 19.1% 
 
 ## 5. Acquisition channel and customer segment
 
-First-touch acquisition channel is joined to customer-level paid-order activity. Net revenue per customer varies only modestly across the five synthetic channels, from approximately $2,995 to $3,065. The repeat-buyer rate is also tightly grouped around 95.6%–96.2%.
+First-touch acquisition channel is joined to customer-level paid-order activity. Net revenue per customer varies only modestly across the five supplied acquisition channels, from approximately $2,995 to $3,065. The repeat-buyer rate is also tightly grouped around 95.6%–96.2%.
 
 This similarity is a reason for restraint, not a reason to declare one channel superior. The dataset contains no channel spend, campaign cost, impression, click or attribution-window data. CAC, ROAS, payback, incremental lift and channel profitability cannot be calculated.
 
-Customer segment comparisons are also descriptive. Segment membership is supplied in the synthetic customer table and is not inferred from observed behavior.
+Customer segment comparisons are also descriptive. Segment membership is supplied in the source customer table and is not inferred from observed behavior.
 
 ## 6. Refund analysis
 
@@ -113,7 +113,7 @@ The distribution is relatively even. A real business should validate the reason 
 
 ### Issues that require explicit disclosure
 
-2. **Customer registration coverage:** The 20,000 customer `created_at` dates run only from 1 January to 1 April 2023, while orders continue to 31 December 2025. Among 19,850 paying customers, 15,037 first paid more than 30 days after their recorded registration; the median registration-to-first-paid-order gap is 117.03 days. This may reflect a long registration-to-purchase lag or synthetic generator design. Cohorts therefore use first paid order, not registration date.
+2. **Customer registration coverage:** The 20,000 customer `created_at` dates run only from 1 January to 1 April 2023, while orders continue to 31 December 2025. Among 19,850 paying customers, 15,037 first paid more than 30 days after their recorded registration; the median registration-to-first-paid-order gap is 117.03 days. This may reflect a long registration-to-purchase lag or the way the source data were created. Cohorts therefore use first paid order, not registration date.
 3. **Very high lifetime repeat rate:** 95.80% of paying customers have at least two paid orders over the full period. This is not a 90-day metric and should not be compared with a merchant benchmark.
 4. **No advertising cost:** First-touch channels exist, but spend and campaign data do not. CAC and ROAS are out of scope.
 5. **No causal design:** There is no treatment/control assignment or experiment. Recommendations are hypotheses to test, not measured uplift.
@@ -137,4 +137,4 @@ This report contains no client records. I do not publish or display client data 
 
 ## Conclusion
 
-The strongest part of this project is the decision discipline: reconcile the data, define a paid-order basis, account for refunds, control for observation time, separate historical value from predicted CLV, and state where the data cannot support a claim. Those practices map directly to the structure of a professional repeat-revenue diagnostic while keeping the synthetic dataset's limitations visible.
+The strongest part of this project is the decision discipline: reconcile the data, define a paid-order basis, account for refunds, control for observation time, separate historical value from predicted CLV, and state where the data cannot support a claim. Those practices map directly to the structure of a professional repeat-revenue diagnostic while keeping the source dataset's limitations visible.
