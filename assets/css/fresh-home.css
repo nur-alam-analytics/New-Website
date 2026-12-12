@@ -948,3 +948,12 @@ body.home-page main .prospect-logo-dark img{width:86px;height:56px}
 body.home-page main .prospect-brand>span{font-size:12px;font-weight:650;letter-spacing:-.01em;color:#364247;line-height:1.25;text-align:center}
 @media(max-width:760px){body.home-page main .prospect-brand{min-height:112px;padding:11px 7px;gap:8px}body.home-page main .prospect-logo{height:58px;padding:4px 7px}body.home-page main .prospect-logo img{height:48px;width:min(100%,130px)}body.home-page main .prospect-logo-dark img{width:76px;height:48px}body.home-page main .prospect-brand>span{font-size:11px}}
 @media(max-width:420px){body.home-page main .prospect-brand{min-height:104px;padding:9px 5px}body.home-page main .prospect-logo{height:54px}body.home-page main .prospect-logo img{height:44px}body.home-page main .prospect-logo-dark img{height:44px}}
+
+
+/* Consistent vector logo sizing: preserve aspect ratio and prevent thumbnail scaling. */
+body.home-page main .prospect-brand{gap:9px;min-height:132px;padding:14px 10px}
+body.home-page main .prospect-logo{display:flex;align-items:center;justify-content:center;width:100%;height:76px;padding:5px 10px;background:#fff;border-radius:5px}
+body.home-page main .prospect-logo img{display:block;width:min(100%,170px);height:66px;max-width:100%;object-fit:contain;object-position:center;filter:none;opacity:1}
+body.home-page main .prospect-brand>span{display:block;font-size:12px;font-weight:650;letter-spacing:-.01em;color:#364247;line-height:1.25;text-align:center}
+@media(max-width:760px){body.home-page main .prospect-brand{min-height:116px;padding:11px 7px;gap:8px}body.home-page main .prospect-logo{height:66px;padding:4px 7px}body.home-page main .prospect-logo img{height:58px;width:min(100%,150px)}body.home-page main .prospect-brand>span{font-size:11px}}
+@media(max-width:420px){body.home-page main .prospect-brand{min-height:108px;padding:9px 5px}body.home-page main .prospect-logo{height:60px}body.home-page main .prospect-logo img{height:52px}}
