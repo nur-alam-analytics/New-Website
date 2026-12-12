@@ -42,6 +42,9 @@ class RepeatRevenuePipelineTests(unittest.TestCase):
         self.assertEqual(self.audit["financial_reconciliation"]["order_total_formula_mismatches_over_0_01"], 0)
         self.assertEqual(self.audit["financial_reconciliation"]["refunds_timestamped_before_payment"], 173)
         self.assertEqual(self.audit["financial_reconciliation"]["refunds_linked_to_failed_payment"], 0)
+        self.assertIn("orders_without_order_items", self.audit["financial_reconciliation"])
+        self.assertIn("refund_order_payment_id_mismatches", self.audit["financial_reconciliation"])
+        self.assertIn("payments_where_aggregate_refunds_exceed_payment", self.audit["financial_reconciliation"])
 
     def test_cohort_future_periods_are_unobserved(self):
         cohort = self.results["cohort"]
