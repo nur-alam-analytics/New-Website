@@ -216,8 +216,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   const track=card.querySelector('[data-project-track]');
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const studies=[
-   {name:'CDNOW',topic:'CUSTOMER VALUE',value:69.3,decimals:1,sign:'',caption:'of holdout revenue captured',tag:'TOP 20% OF CUSTOMERS',description:'The top-ranked 20% of customers generated 69.3% of observed holdout revenue.',footer:'39-WEEK HOLDOUT',href:'/case-studies/cdnow/',bar:69.3},
    {name:'REPEAT REVENUE',topic:'CUSTOMER RETENTION',value:35.90,decimals:2,sign:'',caption:'90-day repeat purchase rate',tag:'PAID ORDERS · REFUNDS RECONCILED',description:'35.90% of customers made another successful paid purchase within 90 days.',footer:'2023–2025 DATA',href:'/case-studies/repeat-revenue/',bar:35.9},
+   {name:'CDNOW',topic:'CUSTOMER VALUE',value:69.3,decimals:1,sign:'',caption:'of holdout revenue captured',tag:'TOP 20% OF CUSTOMERS',description:'The top-ranked 20% of customers generated 69.3% of observed holdout revenue.',footer:'39-WEEK HOLDOUT',href:'/case-studies/cdnow/',bar:69.3},
    {name:'STOCKSENSE',topic:'DEMAND FORECASTING',value:9.9,decimals:1,sign:'−',caption:'mean SKU-level WAPE',tag:'9 OF 10 PRODUCTS IMPROVED',description:'Mean SKU-level weighted absolute percentage error improved by 9.9%; 9 of 10 tested products improved in the historical backtest.',footer:'HISTORICAL BACKTEST',href:'/case-studies/stocksense/',bar:9.9},
    {name:'ROSSMANN',topic:'SALES FORECASTING',value:13.2,decimals:1,sign:'',caption:'XGBoost RMSPE',tag:'ABOUT 40% LOWER THAN BASELINE',description:'XGBoost reached 13.2% RMSPE in a rolling evaluation across a 100-store sample.',footer:'ROLLING EVALUATION',href:'/case-studies/rossmann/',bar:13.2}
   ];
