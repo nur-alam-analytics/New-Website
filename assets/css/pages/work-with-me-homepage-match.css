@@ -945,3 +945,70 @@ body.work-with-me-page footer.site-footer .brand-mark span{color:#0f62fe!importa
   body.work-with-me-page main .section h2{font-size:clamp(31px,7.6vw,40px)!important;line-height:1.12!important}
   body.work-with-me-page main .cta h2{font-size:clamp(34px,8vw,44px)!important}
 }
+
+
+/* Final alignment pass: homepage composition, page-specific content preserved. */
+body.work-with-me-page main .cta-grid{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  justify-items:center!important;
+  align-items:center!important;
+  gap:24px!important;
+  width:min(780px,calc(100% - 44px))!important;
+  max-width:780px!important;
+  margin-inline:auto!important;
+  text-align:center!important;
+}
+body.work-with-me-page main .cta-grid > div{
+  width:100%!important;
+  max-width:760px!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+}
+body.work-with-me-page main .cta-grid .eyebrow{
+  justify-content:center!important;
+  text-align:center!important;
+}
+body.work-with-me-page main .cta-grid h2{
+  max-width:740px!important;
+  margin:0 auto!important;
+  text-align:center!important;
+}
+body.work-with-me-page main .cta-grid p{
+  max-width:620px!important;
+  margin:20px auto 0!important;
+  text-align:center!important;
+}
+body.work-with-me-page main .cta-grid > .btn{
+  display:inline-flex!important;
+  width:auto!important;
+  max-width:100%!important;
+  justify-content:center!important;
+  background:#0f62fe!important;
+  border:1px solid #0f62fe!important;
+  border-radius:3px!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  box-shadow:none!important;
+}
+body.work-with-me-page main .cta-grid > .btn:hover{
+  background:#0043ce!important;
+  border-color:#0043ce!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body.work-with-me-page footer.site-footer{
+  background:#0b2426!important;
+  border-top:1px solid rgba(169,201,190,.18)!important;
+}
+@media(max-width:760px){
+  body.work-with-me-page main .cta-grid{
+    width:calc(100% - 44px)!important;
+    gap:22px!important;
+  }
+  body.work-with-me-page main .cta-grid > .btn{
+    width:auto!important;
+    min-width:min(100%,260px)!important;
+  }
+}
