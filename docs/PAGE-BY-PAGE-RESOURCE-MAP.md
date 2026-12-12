@@ -9,7 +9,7 @@
 1. This repository is the only source of truth for the published website.
 2. Each page's HTML stays at its current URL path. Do not move published HTML or active assets just to make the tree look tidier; that can break GitHub Pages routes and relative links.
 3. Page-specific styles belong in `assets/css/pages/`. Site-wide styles belong in `assets/css/`. Page-owned images belong in a descriptive subfolder under `assets/images/`.
-4. Shared assets are changed once and then checked against all 13 pages. Page-specific changes must be limited to the page named in the change.
+4. Shared assets are changed once and then checked against all 14 pages. Page-specific changes must be limited to the page named in the change.
 5. Before editing a page, read its row below and inspect its complete stylesheet stack in the listed order. The last stylesheet can override earlier declarations.
 6. Do not delete files marked **review-only** until all references and history have been checked.
 7. Any resource needed from another repository must be copied into this repository before the published page uses it.
@@ -23,6 +23,7 @@
 | Services | `services/index.html` | `assets/css/pages/services.css` | `assets/css/pages/work-with-me.css`; `assets/css/pages/work-with-me-shell.css`; `assets/css/site-consistency.css` | `assets/js/site-polish.js` | Favicon only |
 | Case Studies overview | `case-studies/index.html` | `assets/css/pages/case-studies.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | Favicon only |
 | CDNOW | `case-studies/cdnow/index.html` | `assets/css/pages/case-study-cdnow.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | Favicon only |
+| Repeat Revenue | `case-studies/repeat-revenue/index.html` | `assets/css/pages/case-study-repeat-revenue.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | Four supporting images under `assets/` |
 | Rossmann | `case-studies/rossmann/index.html` | `assets/css/pages/case-study-rossmann.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | Favicon only |
 | StockSense | `case-studies/stocksense/index.html` | `assets/css/pages/case-study-stocksense.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | `assets/images/case-studies/stocksense/forecast_vs_actual.png`; `assets/images/case-studies/stocksense/business_impact.png` |
 | Zephyr | `case-studies/zephyr/index.html` | `assets/css/pages/case-study-zephyr.css` | `assets/css/site-consistency.css` | `assets/js/site-polish.js` | Favicon only |
@@ -41,6 +42,7 @@ The order matters because later rules can override earlier rules. These stacks w
 - **Services:** `pages/work-with-me.css` → `pages/work-with-me-shell.css` → `pages/services.css` → `site-consistency.css`.
 - **Case Studies overview:** `pages/case-studies.css` → `site-consistency.css`.
 - **CDNOW:** `pages/case-study-cdnow.css` → `site-consistency.css`.
+- **Repeat Revenue:** `pages/case-study-repeat-revenue.css` → `site-consistency.css`.
 - **Rossmann:** `pages/case-study-rossmann.css` → `site-consistency.css`.
 - **StockSense:** `pages/case-study-stocksense.css` → `site-consistency.css`.
 - **Zephyr:** `pages/case-study-zephyr.css` → `site-consistency.css`.
@@ -50,7 +52,7 @@ The order matters because later rules can override earlier rules. These stacks w
 - **Contact:** `pages/contact.css` → `site-consistency.css`.
 - **Privacy:** `pages/privacy.css` → `site-consistency.css`.
 
-All 13 pages load `site-consistency.css`. All 13 pages reference `assets/js/site-polish.js` for shared navigation behaviour. The homepage also uses a separate layout stylesheet, `fresh-home.css`.
+All 14 pages load `site-consistency.css`. All 13 pages reference `assets/js/site-polish.js` for shared navigation behaviour. The homepage also uses a separate layout stylesheet, `fresh-home.css`.
 
 ## Navigation and shared behaviour
 
