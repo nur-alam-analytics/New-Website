@@ -66,3 +66,77 @@ body .site-footer a:hover{color:#fff}
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;
  animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Final shared chrome alignment — homepage standard across all routes. */
+header{
+ background:rgba(255,255,255,.96)!important;
+ border-bottom:1px solid #e5e7eb!important;
+ box-shadow:0 3px 18px rgba(22,22,22,.035)!important;
+}
+header .wrap.nav,header .wrap.nav-shell{
+ width:min(1200px,calc(100% - 48px))!important;
+ min-height:78px!important;margin-inline:auto!important;
+ display:flex!important;align-items:center!important;
+ justify-content:space-between!important;gap:24px!important;
+}
+header .brand{flex:0 0 auto!important;text-decoration:none!important}
+header .navlinks,header nav.links,header nav.primary-nav{
+ display:flex;align-items:center;justify-content:flex-end;
+ gap:clamp(12px,1.5vw,24px);
+}
+header .navlinks a:not(.nav-cta),header nav.links a:not(.nav-cta),
+header nav.primary-nav a:not(.nav-cta){
+ color:#161616!important;font-weight:500!important;
+ text-decoration:none!important;transition:color .18s ease,background .18s ease!important;
+}
+header .navlinks a:not(.nav-cta):hover,header .navlinks a:not(.nav-cta):focus-visible,
+header nav.links a:not(.nav-cta):hover,header nav.links a:not(.nav-cta):focus-visible,
+header nav.primary-nav a:not(.nav-cta):hover,header nav.primary-nav a:not(.nav-cta):focus-visible{
+ color:#0f62fe!important;
+}
+header .navlinks a[aria-current="page"]:not(.nav-cta),
+header nav.links a[aria-current="page"]:not(.nav-cta),
+header nav.primary-nav a[aria-current="page"]:not(.nav-cta){
+ color:#0f62fe!important;background:rgba(15,98,254,.07)!important;
+}
+header .navlinks .nav-cta,header nav .nav-cta{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-height:44px!important;padding:0 18px!important;border-radius:7px!important;
+ background:#0f62fe!important;border:1px solid #0f62fe!important;color:#fff!important;
+ font-weight:600!important;text-decoration:none!important;box-shadow:none!important;
+}
+header .navlinks .nav-cta:hover,header nav .nav-cta:hover{
+ background:#0043ce!important;border-color:#0043ce!important;color:#fff!important;
+ transform:translateY(-1px);
+}
+header button.menu{
+ display:none;align-items:center;justify-content:center;
+ width:42px;height:42px;border:1px solid #e5e7eb;border-radius:8px;
+ background:#fff;color:#161616;font-size:22px;cursor:pointer;
+}
+.site-footer{background:#161616!important;color:#fff!important}
+.site-footer .foot-heading{color:#fff!important}
+.site-footer a{color:#e5e7eb!important}
+.site-footer a:hover{color:#fff!important;text-decoration-color:#0f62fe!important}
+.site-footer .foot-note,.site-footer small,.site-footer .foot-bottom{color:#cbd0d8!important}
+@media(max-width:900px){
+ header .wrap.nav,header .wrap.nav-shell{width:calc(100% - 36px)!important;min-height:72px!important}
+ header button.menu{display:inline-flex!important}
+ header .navlinks,header nav.links,header nav.primary-nav{
+  display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;
+  z-index:100!important;max-height:calc(100svh - 72px)!important;overflow-y:auto!important;
+  flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
+  gap:4px!important;padding:12px 18px 18px!important;background:#fff!important;
+  border:1px solid #e5e7eb!important;border-top:0!important;
+  box-shadow:0 16px 28px rgba(22,22,22,.10)!important;
+ }
+ header .navlinks.open,header .navlinks.is-open,header nav.links.open,header nav.links.is-open,
+ header nav.primary-nav.open,header nav.primary-nav.is-open{display:flex!important}
+ header .navlinks a,header nav.links a,header nav.primary-nav a{
+  width:100%;min-height:44px;justify-content:flex-start!important;padding:8px 12px!important;
+ }
+ header .navlinks .nav-cta,header nav .nav-cta{margin-top:6px}
+}
+@media(prefers-reduced-motion:reduce){
+ header .navlinks a,header nav a,header button.menu{transition:none!important}
+}
