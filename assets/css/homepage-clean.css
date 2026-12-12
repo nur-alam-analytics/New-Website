@@ -199,3 +199,9 @@ body.home-page a:focus-visible,body.home-page button:focus-visible{outline-offse
  body.home-page main .work-card,body.home-page main .service-card{transition:none}
  body.home-page main .work-card:hover{transform:none}
 }
+
+
+/* Applied studies: display complete custom charts without cropping. */
+body.home-page main .work-art.work-image-art{aspect-ratio:16/10!important;min-height:0!important;height:auto!important;padding:12px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;background:#f7f7f1!important;border:1px solid #dce5df!important;}
+body.home-page main .work-card-image{display:block!important;width:100%!important;height:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;background:#f7f7f1!important;}
+@media(max-width:760px){body.home-page main .work-art.work-image-art{aspect-ratio:16/10!important;padding:8px!important;}}
