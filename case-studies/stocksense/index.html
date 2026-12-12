@@ -71,6 +71,34 @@
 </div>
 <div class="ss-note"><strong>How to interpret WAPE:</strong> a lower value means the sum of absolute daily forecast errors is smaller relative to total actual units sold. WAPE does not measure forecast bias on its own, the cost of a stockout, the cost of excess stock, or the quality of a reorder policy. Those require separate operational and financial measures.</div>
 </div></section>
+<section class="section stocksense-detail" aria-labelledby="sku-evidence-title">
+<div class="wrap">
+<div class="section-head"><div><p class="eyebrow">01A / SKU-LEVEL EVIDENCE</p><h2 id="sku-evidence-title">The portfolio average<br>does not tell every SKU story.</h2></div><p>The saved backtest results contain one row per selected product, with each value averaged across its three historical test windows. The table makes the variation visible instead of allowing the portfolio average to hide it.</p></div>
+<div class="ss-table-wrap">
+<table class="ss-results-table">
+<caption>SKU-level WAPE comparison · mean across three 21-day windows per product</caption>
+<thead><tr><th scope="col">Product</th><th scope="col">Baseline WAPE</th><th scope="col">StockSense WAPE</th><th scope="col">Relative change</th></tr></thead>
+<tbody>
+<tr><th scope="row">White Hanging Heart T-Light Holder <small>85123A</small></th><td>82.6%</td><td>77.5%</td><td class="ss-positive">6.2% lower</td></tr>
+<tr><th scope="row">Regency Cakestand 3 Tier <small>22423</small></th><td>68.8%</td><td>52.3%</td><td class="ss-positive">23.5% lower</td></tr>
+<tr><th scope="row">Assorted Colour Bird Ornament <small>84879</small></th><td>81.9%</td><td>75.6%</td><td class="ss-positive">8.0% lower</td></tr>
+<tr><th scope="row">Jumbo Bag Red Retrospot <small>85099B</small></th><td>104.5%</td><td>85.3%</td><td class="ss-positive">17.8% lower</td></tr>
+<tr><th scope="row">Pack of 72 Retrospot Cake Cases <small>21212</small></th><td>83.4%</td><td>74.9%</td><td class="ss-positive">7.4% lower</td></tr>
+<tr><th scope="row">Lunch Bag Red Retrospot <small>20725</small></th><td>72.0%</td><td>65.7%</td><td class="ss-positive">8.8% lower</td></tr>
+<tr><th scope="row">Natural Slate Heart Chalkboard <small>22457</small></th><td>70.4%</td><td>60.5%</td><td class="ss-positive">15.4% lower</td></tr>
+<tr><th scope="row">Jam Making Set with Jars <small>22960</small></th><td>89.3%</td><td>72.8%</td><td class="ss-positive">17.8% lower</td></tr>
+<tr><th scope="row">Party Bunting <small>47566</small></th><td>97.7%</td><td>109.6%</td><td class="ss-negative">10.0% higher</td></tr>
+<tr><th scope="row">Small Popcorn Holder <small>22197</small></th><td>77.0%</td><td>74.3%</td><td class="ss-positive">3.7% lower</td></tr>
+</tbody></table>
+<p class="ss-table-note">Relative change is calculated against each SKU’s baseline WAPE. WAPE above 100% is possible when absolute forecast error exceeds total actual demand. Results are SKU-level averages across three windows, not pooled across all daily observations.</p>
+</div>
+<div class="ss-insight-grid ss-sku-insights">
+<article class="ss-insight"><span>STRONGEST RELATIVE ERROR REDUCTION</span><strong>23.5%</strong><p>Regency Cakestand 3 Tier recorded the largest relative WAPE reduction among the ten selected products, moving from 68.8% to 52.3%.</p></article>
+<article class="ss-insight"><span>MODEST IMPROVEMENT</span><strong>3.7%</strong><p>Small Popcorn Holder improved only modestly. This is a reminder that an improved portfolio mean does not mean every product benefits materially.</p></article>
+<article class="ss-insight"><span>PRODUCT REQUIRING REVIEW</span><strong>47566</strong><p>Party Bunting moved from 97.7% to 109.6% WAPE. Its low-volume, seasonal pattern makes it a poor candidate for an unreviewed automated reorder rule.</p></article>
+</div>
+<div class="ss-note"><strong>What the table changes:</strong> the evidence supports testing Prophet-based forecasting on selected products with repeatable demand history. It does not support deploying one forecasting policy to every SKU. A practical system should retain a baseline fallback, flag products with weak or unstable validation, and route exceptions for human review.</div>
+</div></section>
 <section class="section stocksense-tradeoff" aria-labelledby="accuracy-result-title"><div class="wrap"><div class="section-head"><div><p class="eyebrow">THE MEASURED RESULT</p><h2 id="accuracy-result-title">More accurate forecasts<br>across most tested SKUs.</h2></div><p>Against a last-month-average baseline, the forecasting approach reduced mean SKU-level WAPE by 9.9%. Nine of the ten products recorded lower forecast error.</p></div></div></section>
 <section class="section alt"><div class="wrap"><div class="section-head"><div><p class="eyebrow">THE EVIDENCE</p><h2>Accuracy is only half<br>the inventory story.</h2></div><p>The same backtest also simulates one 21-day inventory cycle. Forecast error improves, but the inventory trade-off is mixed: estimated stockout losses fall while the value of leftover stock rises.</p></div>
 <div class="charts">
