@@ -54,7 +54,7 @@ python src/analysis.py --data-dir data/raw --output-dir outputs
 python -m unittest discover -s tests -v
 ```
 
-The SQL scripts are designed for SQLite. Import the six CSV files as tables with the same names, or use the source SQLite download from the dataset provider.
+The SQL scripts are designed for SQLite. Import the six CSV files as tables with the same names, or use the source SQLite download from the dataset provider. The fixed-window repeat SQL preserves timestamp precision to match the Python elapsed-day definition.
 
 ## Key interpretation
 
