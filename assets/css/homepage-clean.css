@@ -41,8 +41,8 @@ body.home-page main .service-image-visual,
 body.home-page main .work-image-art{background:#f1f5f2;border-color:var(--line)}
 body.home-page main .service-image-visual img{display:block;width:100%;height:auto;object-fit:contain}
 body.home-page main .work-image-art img{display:block;width:100%;height:100%;object-fit:cover}
-body.home-page main .portrait-visual{width:100%;max-width:500px;min-height:0;height:auto;margin:0 auto;padding:0;overflow:hidden;background:#eaf0ed;border:0;border-radius:2px;box-shadow:0 22px 54px rgba(16,47,50,.12)}
-body.home-page main .portrait-visual img{display:block;width:100%;height:auto;min-height:0;max-height:none;object-fit:cover;object-position:center 18%}
+body.home-page main .portrait-visual{width:100%!important;max-width:500px!important;min-height:0!important;height:auto!important;max-height:none!important;margin:0 auto!important;padding:0!important;overflow:hidden!important;background:#eaf0ed!important;border:0!important;border-radius:2px!important;box-shadow:0 22px 54px rgba(16,47,50,.12)!important}
+body.home-page main .portrait-visual img{display:block;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;object-fit:cover!important;object-position:center 18%!important}
 body.home-page main .signature-feature{border-color:var(--line)}
 body.home-page main .signature-feature-points>article{border-color:rgba(255,255,255,.16)}
 body.home-page main .home-pricing-cta{border-color:var(--line)}
