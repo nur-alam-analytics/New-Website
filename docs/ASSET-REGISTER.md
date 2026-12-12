@@ -2,13 +2,13 @@
 
 **Repository:** `nur-alam-analytics/New-Website`  
 **Branch:** `main`  
-**Current inventory:** 13 published HTML pages, checked 12 December 2026.
+**Current inventory:** 14 published HTML pages, checked 12 December 2026.
 
 ## Shared active resources
 
 | Path | Responsibility | Used by |
 |---|---|---|
-| `assets/css/site-consistency.css` | Final site-wide typography, colour, spacing and component overrides | All 13 pages |
+| `assets/css/site-consistency.css` | Final site-wide typography, colour, spacing and component overrides | All 14 pages |
 | `assets/js/site-polish.js` | Shared mobile navigation and page interactions | All 13 pages |
 | `favicon.svg` | Browser/site icon | All 13 pages |
 | `CNAME` | Custom domain declaration | GitHub Pages |
@@ -24,6 +24,7 @@
 | Services | `assets/css/pages/work-with-me.css`; `assets/css/pages/work-with-me-shell.css`; `assets/css/pages/services.css`; `assets/css/site-consistency.css` |
 | Case Studies overview | `assets/css/pages/case-studies.css`; `assets/css/site-consistency.css` |
 | CDNOW | `assets/css/pages/case-study-cdnow.css`; `assets/css/site-consistency.css` |
+| Repeat Revenue | `assets/css/pages/case-study-repeat-revenue.css`; `assets/css/site-consistency.css` |
 | Rossmann | `assets/css/pages/case-study-rossmann.css`; `assets/css/site-consistency.css` |
 | StockSense | `assets/css/pages/case-study-stocksense.css`; `assets/css/site-consistency.css` |
 | Zephyr | `assets/css/pages/case-study-zephyr.css`; `assets/css/site-consistency.css` |
@@ -62,7 +63,7 @@
 
 ## JavaScript
 
-- `assets/js/site-polish.js` — active on all 13 pages. It controls the shared navigation state and additional page interactions.
+- `assets/js/site-polish.js` — active on all 14 pages. It controls the shared navigation state and additional page interactions.
 - No `assets/js/fresh-home.js` file exists in the current repository tree. Older audit notes that describe it as an active or preserved file are outdated.
 
 ## Performance observations
