@@ -13,7 +13,7 @@
 .contact-field label{font-size:12px;font-weight:700;color:#59696b}
 .contact-field input,.contact-field select,.contact-field textarea{width:100%;min-height:46px;border:1px solid #cbd8d2;border-radius:7px;padding:11px 13px;background:#fff;color:var(--contact-ink);font:14px "IBM Plex Sans",sans-serif}
 .contact-field textarea{min-height:145px;resize:vertical;line-height:1.6}
-.contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{outline:3px solid rgba(23,105,224,.14);border-color:var(--contact-blue)}
+.contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{outline:3px solid rgba(23,107,103,.14);border-color:var(--contact-blue)}
 .contact-field small{font-size:11px;line-height:1.5;color:var(--contact-muted)}
 .contact-consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.55;color:var(--contact-muted)}
 .contact-consent input{margin:3px 0 0;accent-color:var(--contact-blue)}

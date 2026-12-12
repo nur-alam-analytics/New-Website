@@ -87,3 +87,58 @@ body.services-page .services-hero .btn.secondary:hover{background:#fff!important
  body.services-page .services-dashboard{padding:19px}
 }
 @media(max-width:420px){body:not(.home-page) .wrap{width:calc(100% - 32px)}}
+
+
+/* Second-pass visual polish: restrained detail, readable service cards, and accessible focus. */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{
+ outline:3px solid rgba(23,107,103,.28)!important;
+ outline-offset:3px!important;
+}
+::selection{background:#dcebe4;color:#102f32}
+main img{max-width:100%;height:auto}
+main figure{margin-inline:0}
+main .card,main .case-card,main .study,main .focus,main .price-card,
+main .signature-deliverables,main .services-dashboard,main .contact-aside,
+main .contact-form-card{
+ box-shadow:0 10px 28px rgba(16,47,50,.045);
+}
+body.services-page .services-dashboard{border-radius:12px!important}
+body.services-page .dashboard-metrics>div{background:#f7f9f6!important;border-color:#e1e9e4!important}
+body.services-page .dashboard-chart{border-color:#e1e9e4!important}
+body.services-page .chart-grid path{stroke:#eaf0ed!important}
+body.services-page .chart-line-a{stroke:#176b67!important}
+body.services-page .chart-line-b{stroke:#7fa99b!important}
+body.services-page .chart-line-c{stroke:#a69a78!important}
+body.services-page .legend-a{background:#176b67!important}
+body.services-page .legend-b{background:#7fa99b!important}
+body.services-page .legend-c{background:#a69a78!important}
+body.services-page .signature-deliverables{background:#f7f9f6!important;border-color:#dce4e2!important}
+body.services-page .focus{border-radius:10px!important}
+body.services-page .focus>p:not(.focus-price){font-size:14px!important;line-height:1.72!important}
+body.services-page .focus li{font-size:13px!important;line-height:1.65!important}
+body.services-page .services-method-grid p,body.services-page .services-value-grid p,
+body.services-page .services-cases p{font-size:13px!important;line-height:1.7!important}
+body.services-page .process-steps article{background:#fff!important;border-color:#dce4e2!important}
+body.services-page .price-card{border-radius:10px!important}
+body.services-page .price-card-featured{box-shadow:0 14px 34px rgba(16,47,50,.075)!important}
+body.services-page .services-final-cta{background:#102f32!important}
+body.services-page .services-final-cta .eyebrow{color:#a9cec3!important}
+body.services-page .services-final-cta p{color:#d5e2dc!important}
+body.services-page .final-cta-secondary{color:#dcebe4!important}
+body.case-studies-index .study{border-radius:10px!important;box-shadow:0 8px 24px rgba(16,47,50,.045)!important}
+body.case-studies-index .study:hover{border-color:#b9d4ce;box-shadow:0 16px 34px rgba(16,47,50,.075)!important;transform:translateY(-2px)}
+body.case-studies-index .study-visual{border-radius:8px!important}
+body.case-studies-index .stats{border-radius:10px!important}
+body.case-studies-index .disclaimer{border-radius:8px!important}
+body .site-header,body header{backdrop-filter:blur(14px)}
+@media(max-width:760px){
+ body.services-page .services-dashboard{padding:17px!important}
+ body.services-page .dashboard-metrics{gap:7px!important}
+ body.services-page .dashboard-metrics>div{padding:10px 8px!important}
+ body.services-page .dashboard-metrics strong{font-size:13px!important}
+ body.services-page .focus-grid-three{gap:12px!important}
+ body.case-studies-index .study{padding:22px!important}
+}
+@media(prefers-reduced-motion:no-preference){
+ body.services-page .focus,body.services-page .price-card,body.case-studies-index .study{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+}
