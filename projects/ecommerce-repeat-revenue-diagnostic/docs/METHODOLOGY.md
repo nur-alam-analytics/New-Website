@@ -43,6 +43,12 @@ RFM snapshot date is 2026-01-01, the day after the final date of source order ac
 
 Acquisition channel is the customer table's first-touch channel. Results are customer-level net collected totals and averages. No cost or campaign data are provided, so the analysis does not estimate CAC, ROAS, channel contribution margin or incremental effect. Customer segments are provided categorical attributes, not model-generated labels.
 
+## Analysis boundary and confidentiality
+
+The available source fields support order, customer, payment and refund analysis, plus descriptive summaries of supplied first-touch channel and customer-segment attributes. There is no advertising spend, campaign-level attribution, experiment assignment or verified Shopify platform data. CAC, ROAS, incremental lift, profit and predictive CLV are outside the evidence boundary and are not claimed. Net collected after refunds must not be interpreted as profit.
+
+This project uses synthetic educational data only. Client data is never displayed in portfolio materials. Client information is treated as confidential under applicable NDA and agreed confidentiality terms; public sharing of any client work requires explicit written permission.
+
 ## Reproducibility
 
 The pipeline is `src/analysis.py`. It writes CSV and JSON outputs plus PNG figures to `outputs/`. SQL equivalents are in `sql/`. Run from the project root after placing the six source CSVs in `data/raw/`.
