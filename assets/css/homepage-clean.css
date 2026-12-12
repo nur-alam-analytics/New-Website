@@ -802,3 +802,99 @@ body.home-page main .hero .portrait-visual img{
 @media(prefers-reduced-motion:reduce){
   body.home-page main .hero .portrait-visual{transform:none}
 }
+
+
+/* Hero signal animation: a quiet visual metaphor for customers returning over time. */
+body.home-page main .hero .portrait-visual{
+  overflow:visible!important;
+}
+body.home-page main .hero .hero-signal{
+  position:absolute;
+  z-index:0;
+  left:-9%;
+  top:3%;
+  width:118%;
+  height:94%;
+  overflow:visible;
+  pointer-events:none;
+  opacity:.82;
+}
+body.home-page main .hero .hero-signal .signal-orbit{
+  fill:none;
+  stroke:#8db8a5;
+  stroke-width:1.2;
+  stroke-dasharray:3 10;
+  opacity:.42;
+  transform-origin:50% 50%;
+  animation:hero-orbit-drift 34s linear infinite;
+}
+body.home-page main .hero .hero-signal .signal-orbit-two{
+  stroke:#4d8c7a;
+  stroke-width:1.5;
+  stroke-dasharray:2 8;
+  opacity:.28;
+  animation-duration:27s;
+  animation-direction:reverse;
+}
+body.home-page main .hero .hero-signal .signal-flow{
+  fill:none;
+  stroke:url(#heroSignalStroke);
+  stroke-width:2.4;
+  stroke-linecap:round;
+  stroke-dasharray:8 12;
+  animation:hero-signal-flow 9s linear infinite;
+}
+body.home-page main .hero .hero-signal .signal-nodes circle{
+  fill:#f7faf6;
+  stroke:#397f70;
+  stroke-width:2;
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:hero-node-breathe 4.5s ease-in-out infinite;
+}
+body.home-page main .hero .hero-signal .signal-nodes circle:nth-child(2){animation-delay:.8s}
+body.home-page main .hero .hero-signal .signal-nodes circle:nth-child(3){animation-delay:1.6s}
+body.home-page main .hero .hero-signal .signal-nodes circle:nth-child(4){animation-delay:2.4s}
+body.home-page main .hero .hero-signal .signal-pulse{
+  fill:none;
+  stroke:#4e9581;
+  stroke-width:1.4;
+  opacity:0;
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:hero-signal-pulse 4.5s ease-out infinite;
+}
+body.home-page main .hero .portrait-visual img{
+  position:relative;
+  z-index:1;
+}
+body.home-page main .hero .hero-copy .eyebrow{display:none}
+@keyframes hero-signal-flow{
+  to{stroke-dashoffset:-160}
+}
+@keyframes hero-orbit-drift{
+  to{transform:rotate(360deg)}
+}
+@keyframes hero-node-breathe{
+  0%,100%{transform:scale(1);opacity:.76}
+  50%{transform:scale(1.35);opacity:1}
+}
+@keyframes hero-signal-pulse{
+  0%{transform:scale(.55);opacity:.55}
+  75%,100%{transform:scale(2.2);opacity:0}
+}
+@media(max-width:760px){
+  body.home-page main .hero .hero-signal{
+    left:-8%;
+    top:0;
+    width:116%;
+    height:88%;
+    opacity:.58;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .hero .hero-signal *,
+  body.home-page main .hero .hero-signal{
+    animation:none!important;
+  }
+}
