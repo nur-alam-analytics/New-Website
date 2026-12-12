@@ -1272,3 +1272,77 @@ body.home-page .insight-icon span:nth-child(3){animation-delay:.44s}
     animation:none!important;
   }
 }
+
+
+/* High-visibility lifecycle strip: clear colour, movement and readable labels. */
+body.home-page .retention-signal-strip{
+  position:relative;z-index:1;margin:0 0 22px;padding:15px 17px 16px;
+  border:1px solid #dce5e0;border-radius:9px;
+  background:linear-gradient(115deg,#fff 0%,#f8fbf8 48%,#fff 100%);
+  box-shadow:0 8px 24px rgba(24,59,45,.055);
+}
+body.home-page .retention-strip-heading{
+  display:flex;justify-content:space-between;gap:12px;margin-bottom:11px;
+  color:#536f64;font:600 9px/1.3 "DM Mono",monospace;letter-spacing:.13em;
+}
+body.home-page .retention-strip-heading span:last-child{color:#8a9c92}
+body.home-page .retention-strip-track{
+  position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:5px;min-height:62px;overflow:hidden;border-radius:6px;
+}
+body.home-page .retention-strip-segment{
+  position:relative;display:flex;flex-direction:column;justify-content:center;gap:3px;
+  min-width:0;padding:10px 12px;color:#fff;overflow:hidden;
+}
+body.home-page .retention-strip-segment:after{
+  content:"";position:absolute;inset:0;opacity:.18;pointer-events:none;
+  background:repeating-linear-gradient(135deg,rgba(255,255,255,.55) 0 1px,transparent 1px 9px);
+}
+body.home-page .retention-strip-segment i{
+  position:absolute;right:12px;top:50%;width:9px;height:9px;border:2px solid rgba(255,255,255,.9);
+  border-radius:50%;transform:translateY(-50%);box-shadow:0 0 0 4px rgba(255,255,255,.15);
+}
+body.home-page .retention-strip-segment b{
+  position:relative;z-index:1;font:700 10px/1.2 "DM Mono",monospace;letter-spacing:.12em;
+}
+body.home-page .retention-strip-segment small{
+  position:relative;z-index:1;color:rgba(255,255,255,.9);font-size:11px;line-height:1.2;
+}
+body.home-page .strip-acquisition{background:linear-gradient(110deg,#247b83,#2999a0)}
+body.home-page .strip-return{background:linear-gradient(110deg,#386db0,#568bd0)}
+body.home-page .strip-repeat{background:linear-gradient(110deg,#7552a7,#9b6bc2)}
+body.home-page .strip-action{background:linear-gradient(110deg,#b36b36,#d28a43)}
+body.home-page .retention-strip-scan{
+  position:absolute;z-index:2;top:0;bottom:0;left:-16%;width:16%;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.62),transparent);
+  filter:blur(1px);animation:retention-strip-scan 4.2s ease-in-out infinite;
+}
+body.home-page .retention-strip-segment i{animation:retention-strip-node 2.4s ease-in-out infinite}
+body.home-page .retention-strip-segment:nth-child(2) i{animation-delay:.35s}
+body.home-page .retention-strip-segment:nth-child(3) i{animation-delay:.7s}
+body.home-page .retention-strip-segment:nth-child(4) i{animation-delay:1.05s}
+@keyframes retention-strip-scan{
+  0%{left:-16%;opacity:0}
+  12%{opacity:1}
+  85%{opacity:1}
+  100%{left:100%;opacity:0}
+}
+@keyframes retention-strip-node{
+  0%,100%{transform:translateY(-50%) scale(.82);box-shadow:0 0 0 3px rgba(255,255,255,.12)}
+  50%{transform:translateY(-50%) scale(1.22);box-shadow:0 0 0 7px rgba(255,255,255,.2)}
+}
+@media(max-width:560px){
+  body.home-page .retention-signal-strip{padding:12px 10px}
+  body.home-page .retention-strip-heading{font-size:8px;letter-spacing:.08em}
+  body.home-page .retention-strip-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+  body.home-page .retention-strip-segment{min-height:58px;padding:9px}
+  body.home-page .retention-strip-segment b{font-size:9px}
+  body.home-page .retention-strip-segment small{font-size:10px}
+  body.home-page .retention-strip-scan{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .retention-strip-scan,
+  body.home-page .retention-strip-segment i{animation:none!important}
+  body.home-page .retention-strip-scan{display:none}
+  body.home-page .retention-strip-track{outline:2px solid rgba(58,111,131,.08)}
+}
