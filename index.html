@@ -116,29 +116,6 @@
     .proof-assets-note{margin:17px 0 0;color:#687586;font-size:.82rem;line-height:1.6}
     @media(max-width:760px){.proof-assets-heading{grid-template-columns:1fr;gap:16px}.proof-assets-grid{grid-template-columns:1fr}.proof-asset-visual,.proof-report-visual{min-height:245px}}
     @media(max-width:420px){.proof-asset-copy{padding:21px}.proof-visual-top,.proof-report-head{font-size:8px}.proof-metric-grid{gap:8px}.proof-metric-grid>div{padding:11px}}
-
-    .credibility-band{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center;padding-top:clamp(54px,7vw,88px);padding-bottom:clamp(54px,7vw,88px);border-bottom:1px solid #e4e9ef}
-    .credibility-intro h2,.field-notes-heading h2{margin:10px 0 13px;color:#101820;font-size:clamp(1.9rem,3.7vw,2.8rem);line-height:1.1;letter-spacing:-.045em}
-    .credibility-intro h2 em,.field-notes-heading h2 em{color:#0f62fe;font-style:normal}
-    .credibility-intro>p:last-child,.field-notes-heading>p{max-width:470px;color:#536171;line-height:1.75}
-    .credibility-points{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .credibility-points article{padding:20px 17px;border:1px solid #dfe6ee;border-radius:14px;background:#fff}
-    .credibility-number,.field-note-card>span{color:#0f62fe;font:500 10px 'DM Mono',monospace;letter-spacing:.08em}
-    .credibility-points h3{margin:14px 0 8px;color:#17212b;font-size:1rem;line-height:1.3}
-    .credibility-points p{margin:0;color:#5b6674;font-size:.88rem;line-height:1.65}
-    .field-notes{padding-top:clamp(64px,8vw,104px);padding-bottom:clamp(64px,8vw,104px)}
-    .field-notes-heading{display:grid;grid-template-columns:1fr .75fr;gap:40px;align-items:end;margin-bottom:28px}
-    .field-notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .field-note-card{display:flex;min-height:260px;flex-direction:column;padding:25px;border:1px solid #dfe6ee;border-radius:16px;background:#fff;color:inherit;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-    .field-note-card:hover{transform:translateY(-3px);border-color:#a9c6f8;box-shadow:0 14px 34px rgba(14,32,58,.07)}
-    .field-note-card h3{margin:18px 0 10px;color:#14202c;font-size:1.22rem;line-height:1.3;letter-spacing:-.025em}
-    .field-note-card p{margin:0 0 22px;color:#596575;font-size:.93rem;line-height:1.7}
-    .field-note-card b{margin-top:auto;color:#0f62fe;font-size:.9rem}
-    .field-note-card b i{font-style:normal;margin-left:5px}
-    .field-notes-disclosure{margin:18px 0 0;color:#687586;font-size:.82rem;line-height:1.6}
-    @media(max-width:850px){.credibility-band{grid-template-columns:1fr;gap:25px}.field-notes-heading{grid-template-columns:1fr;gap:10px}.field-notes-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:560px){.credibility-points{grid-template-columns:1fr}.credibility-points article{padding:18px}.field-notes-grid{grid-template-columns:1fr}.field-note-card{min-height:220px}}
-
   </style>
 
 </head>
@@ -229,19 +206,6 @@
 <li><img src="/assets/images/tool-logos/streamlit.svg" alt="" width="42" height="42" loading="lazy" decoding="async"><span>Streamlit</span></li>
 </ul>
 </div></div></div></section>
-
-    <section class="credibility-band section-shell" aria-labelledby="credibility-title">
-      <div class="credibility-intro">
-        <p class="eyebrow">FINANCIAL DISCIPLINE. ANALYTICAL RIGOUR.</p>
-        <h2 id="credibility-title">Commercial questions deserve <em>defensible answers.</em></h2>
-        <p>Customer analytics grounded in financial analysis, business context and transparent methods.</p>
-      </div>
-      <div class="credibility-points">
-        <article><span class="credibility-number">01</span><h3>Financial perspective</h3><p>Professional experience in financial analysis at BRAC Bank PLC and finance leadership at Fabian Group.</p></article>
-        <article><span class="credibility-number">02</span><h3>Business education</h3><p>MBA in Marketing, with an ACCA background.</p></article>
-        <article><span class="credibility-number">03</span><h3>Hands-on analysis</h3><p>SQL, Python, statistics and applied machine learning, with documented definitions and validation.</p></article>
-      </div>
-    </section>
 
     <section class="services-section section-shell" id="services">
       <div class="section-heading services-heading">
@@ -395,20 +359,6 @@
 </div>
         <div class="work-footer"><span>Open each study to inspect its methods, evaluation and limitations.</span><a class="button button-primary" href="/case-studies/">Explore all case studies <span aria-hidden="true">↗</span></a></div>
       </div>
-    </section>
-
-
-    <section class="field-notes section-shell" aria-labelledby="field-notes-title">
-      <div class="field-notes-heading">
-        <div><p class="eyebrow">FIELD NOTES / PRACTICAL CUSTOMER ANALYTICS</p><h2 id="field-notes-title">Useful questions.<br><em>Evidence you can inspect.</em></h2></div>
-        <p>Short, practical reads drawn from the analytical work: how to measure customer behaviour, interpret model results and understand the limits of the data.</p>
-      </div>
-      <div class="field-notes-grid">
-        <a class="field-note-card" href="/case-studies/repeat-revenue/"><span>01 / REPEAT REVENUE</span><h3>When should a repeat-purchase rate be measured?</h3><p>Why customer maturity and a clearly defined observation window matter when comparing repeat-purchase rates.</p><b>Explore the analysis <i aria-hidden="true">↗</i></b></a>
-        <a class="field-note-card" href="/case-studies/cdnow/"><span>02 / CUSTOMER VALUE</span><h3>Can purchase history help identify future customer value?</h3><p>Compare simple RFM ranking, probabilistic models and machine learning against a future-spend holdout.</p><b>Explore the analysis <i aria-hidden="true">↗</i></b></a>
-        <a class="field-note-card" href="/sample-diagnostic/"><span>03 / ANALYTICAL DELIVERY</span><h3>What should a useful repeat-revenue diagnostic contain?</h3><p>See how reconciliation, cohort measures, customer-value analysis and clear limitations come together in a decision-ready report.</p><b>Inspect the sample report <i aria-hidden="true">↗</i></b></a>
-      </div>
-      <p class="field-notes-disclosure">These are educational portfolio analyses and report examples, not client engagements or claims of realised client outcomes.</p>
     </section>
 
     <section class="process-section">
