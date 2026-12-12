@@ -52,12 +52,12 @@ The order matters because later rules can override earlier rules. These stacks w
 - **Contact:** `pages/contact.css` → `site-consistency.css`.
 - **Privacy:** `pages/privacy.css` → `site-consistency.css`.
 
-All 14 pages load `site-consistency.css`. All 13 pages reference `assets/js/site-polish.js` for shared navigation behaviour. The homepage also uses a separate layout stylesheet, `fresh-home.css`.
+All 14 pages load `site-consistency.css`. All 14 pages reference `assets/js/site-polish.js` for shared navigation behaviour. The homepage also uses a separate layout stylesheet, `fresh-home.css`.
 
 ## Navigation and shared behaviour
 
 - All 13 page headers currently include a menu toggle and the same seven primary destinations: Home, Work With Me, Services, Case Studies, Insights, Free Tools and Contact, plus the external booking CTA.
-- All 13 pages currently reference `assets/js/site-polish.js`; relative prefixes differ according to folder depth.
+- All 14 pages currently reference `assets/js/site-polish.js`; relative prefixes differ according to folder depth.
 - The shared script toggles both `.open` and `.is-open` on the navigation element so the state matches the current CSS selectors. The homepage uses its own header classes, so its markup and CSS must be checked alongside the interior rules.
 - Do not change menu labels, route destinations, or the external booking URL while reorganising resources.
 
@@ -86,7 +86,7 @@ The StockSense page now references these local copies. This keeps the published 
 12. Contact
 13. Privacy
 
-For each page: verify HTML content and links → inspect its exact CSS stack → check JavaScript and image dependencies → make only that page's changes → verify desktop and mobile → verify local paths → then move to the next page. Shared CSS changes require a regression check across all 13 pages.
+For each page: verify HTML content and links → inspect its exact CSS stack → check JavaScript and image dependencies → make only that page's changes → verify desktop and mobile → verify local paths → then move to the next page. Shared CSS changes require a regression check across all 14 pages.
 
 ## Publishing and support files
 
