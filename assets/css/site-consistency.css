@@ -3626,3 +3626,16 @@ body.home-page main > .hero figure.portrait-visual:hover {
     max-width:360px!important;
   }
 }
+
+
+/* Mobile navigation: keep every link reachable on short screens and in landscape. */
+@media(max-width:760px){
+  body header .navlinks,
+  body header nav.links,
+  body header nav.primary-nav{
+    max-height:calc(100svh - 82px)!important;
+    overflow-y:auto!important;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+  }
+}
