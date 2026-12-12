@@ -27,7 +27,7 @@ These 13 HTML entry pages are in the current repository:
 | Zephyr | `case-studies/zephyr/index.html` | Churn analysis case study |
 | Insights / Blog | `blog/index.html` | Articles and insights |
 | Free e-commerce tools | `free-ecom-tools/index.html` | Browser-based calculators |
-| Sample analysis | `sample-analysis/index.html` | Synthetic demonstration report |
+| Sample analysis | `sample-analysis/index.html` | Worked repeat-revenue report |
 | Contact | `contact/index.html` | Email and booking links |
 | Privacy | `privacy/index.html` | Privacy information |
 
