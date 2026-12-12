@@ -9,7 +9,7 @@
 | Path | Responsibility | Used by |
 |---|---|---|
 | `assets/css/site-consistency.css` | Final site-wide typography, colour, spacing and component overrides | All 14 pages |
-| `assets/js/site-polish.js` | Shared mobile navigation and page interactions | All 13 pages |
+| `assets/js/site-polish.js` | Shared mobile navigation and page interactions | All 14 pages |
 | `favicon.svg` | Browser/site icon | All 13 pages |
 | `CNAME` | Custom domain declaration | GitHub Pages |
 | `robots.txt` | Crawler instructions and sitemap pointer | Site-wide |
@@ -75,5 +75,5 @@ The current repository contains several large PNG assets. The homepage portrait 
 - Keep page-specific styles in `assets/css/pages/` and genuinely shared styles in `assets/css/`.
 - Preserve published HTML paths and current local asset references.
 - Do not delete review-only files until all HTML, CSS, JavaScript, metadata and history references have been checked.
-- After changing a shared stylesheet or script, regression-check all 13 pages at desktop and mobile widths.
+- After changing a shared stylesheet or script, regression-check all 14 pages at desktop and mobile widths.
 - Verify the GitHub Pages deployment before describing source changes as live.
