@@ -25,7 +25,7 @@ These 14 HTML entry pages are in the current repository:
 | CDNOW | `case-studies/cdnow/index.html` | Customer value case study |
 | Rossmann | `case-studies/rossmann/index.html` | Retail forecasting case study |
 | StockSense | `case-studies/stocksense/index.html` | Demand planning case study |
-| Zephyr | `case-studies/zephyr/index.html` | Churn analysis case study |
+| Zephyr | `case-studies/zephyr/index.html` | Unlisted exploratory churn exercise; `noindex` pending source verification |
 | Insights / Blog | `blog/index.html` | Articles and insights |
 | Free e-commerce tools | `free-ecom-tools/index.html` | Browser-based calculators |
 | Sample analysis | `sample-analysis/index.html` | Worked repeat-revenue report |
@@ -309,3 +309,25 @@ GitHub source verification is complete. The latest Pages deployment was queued w
 - The shared `site-consistency.css` is approximately 133 KB and contains many accumulated overrides. It is a maintainability and regression risk; consolidate only after computed-style and responsive visual comparisons.
 - The homepage has no explicit Open Graph image metadata. Social previews may therefore use a platform-selected image or text-only preview.
 - Static source checks cannot confirm actual browser rendering, mobile menu operation, hover/focus states, image loading, layout shifts, Core Web Vitals or successful GitHub Pages deployment. These still require a live browser check.
+
+
+## Full-site audit — 12 December 2026
+
+### Portfolio integrity
+
+- Removed the Zephyr churn exercise from the homepage selected-work cards and public Case Studies index because the detail page itself states that dataset provenance and the churn event horizon are undocumented.
+- Kept the original Zephyr route and supporting assets intact for reference, added a visible publication-status notice, set `noindex,follow`, and removed the route from `sitemap.xml`.
+- Updated the Case Studies overview count, ordering, structured data and public descriptions to reflect the four remaining studies.
+- The remaining public portfolio studies document their source data and analysis limitations. No client results or unverified commercial uplift claims were added.
+
+### Site-wide checks
+
+- Checked all 14 HTML entry pages for local stylesheet, script and image references against the repository tree; referenced local resources resolve.
+- Checked local navigation and in-page anchors, image alt attributes, canonical metadata, sitemap coverage and the shared navigation script references.
+- Confirmed the Contact page offers working email and booking links and accurately discloses that it does not currently collect an on-page enquiry form.
+- Updated the privacy notice to describe the current local image hosting and Google Fonts dependency more accurately.
+- Kept public page paths, custom-domain configuration, existing project assets and shared navigation behaviour intact.
+
+### Remaining live verification
+
+- The live domain could not be rendered by the available browser inspection service during this audit. Desktop/mobile visual QA, real-device keyboard checks and an end-to-end booking/email test remain required after GitHub Pages publishes the changes.
