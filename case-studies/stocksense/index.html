@@ -7,27 +7,27 @@
 <link rel="canonical" href="https://nuralamanalytics.com/case-studies/stocksense/">
 <meta name="theme-color" content="#ffffff">
 <title>StockSense — Demand Planning Case Study | Nur A Alam</title>
-<meta name="description" content="A SKU-level demand forecasting backtest: better forecast accuracy, fewer estimated stockout losses, and a visible excess-inventory trade-off.">
+<meta name="description" content="A SKU-level demand forecasting backtest measuring forecast accuracy across ten products and three historical test windows per SKU.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/pages/case-study-stocksense.css?v=20261211-font-audit2">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="StockSense — Demand Planning Case Study | Nur A Alam">
-<meta property="og:description" content="A SKU-level demand forecasting backtest: better forecast accuracy, fewer estimated stockout losses, and a visible excess-inventory trade-off.">
+<meta property="og:description" content="A SKU-level demand forecasting backtest measuring forecast accuracy across ten products and three historical test windows per SKU.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nuralamanalytics.com/case-studies/stocksense/">
 <meta property="og:site_name" content="Nuralam Analytics">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="StockSense — Demand Planning Case Study | Nur A Alam">
-<meta name="twitter:description" content="A SKU-level demand forecasting backtest: better forecast accuracy, fewer estimated stockout losses, and a visible excess-inventory trade-off.">
+<meta name="twitter:description" content="A SKU-level demand forecasting backtest measuring forecast accuracy across ten products and three historical test windows per SKU.">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CreativeWork",
   "name": "StockSense — Demand Planning Case Study",
-  "description": "A SKU-level demand forecasting backtest: better forecast accuracy, fewer estimated stockout losses, and a visible excess-inventory trade-off.",
+  "description": "A SKU-level demand forecasting backtest measuring forecast accuracy across ten products and three historical test windows per SKU.",
   "url": "https://nuralamanalytics.com/case-studies/stocksense/",
   "author": {
     "@type": "Person",
@@ -46,19 +46,19 @@
 <main id="main-content">
 <section class="wrap hero">
 <div><p class="eyebrow">PORTFOLIO CASE STUDY · 04 / DEMAND PLANNING</p><h1>Better forecasts.<br><em>Clearer trade-offs.</em></h1><p class="lead">When a retailer orders too much, cash sits in stock. When it orders too little, sales may be lost. This SKU-level backtest compares Prophet forecasts and a heuristic safety-stock rule with a last-month-average baseline, measuring both sides of the inventory trade-off.</p><div class="meta"><span>PUBLIC UCI DATA</span><span>10 PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div></div>
-<aside class="hero-card"><p class="eyebrow">THE RESULT THAT MATTERS</p><div class="big">−38.5%</div><p>Estimated stockout lost-sales value versus the baseline, across 10 products and three historical test windows per SKU.</p><div class="rule"><p>But excess-stock value rose <strong>18.6%</strong>. Better service came with an inventory trade-off.</p></div></aside>
+<aside class="hero-card"><p class="eyebrow">FORECAST ACCURACY</p><div class="big">−9.9%</div><p>Mean SKU-level WAPE versus the last-month-average baseline, across 10 products and three historical test windows per SKU.</p><div class="rule"><p>Forecast error improved on <strong>9 of 10</strong> tested products.</p></div></aside>
 </section>
 <section class="wrap metrics" aria-label="Backtest results">
 <div class="metric"><strong>−9.9%</strong><span>Mean SKU-level WAPE versus baseline</span></div>
 <div class="metric"><strong>9/10</strong><span>SKUs with improved forecast error</span></div>
-<div class="metric"><strong>+18.6%</strong><span>Excess-stock value proxy</span></div>
+<div class="metric"><strong>30</strong><span>SKU-window evaluations</span></div>
 <div class="metric"><strong>541,909</strong><span>Source transactions in the dataset</span></div>
 </section>
-<section class="section stocksense-tradeoff" aria-labelledby="tradeoff-visual-title"><div class="wrap"><div class="section-head"><div><p class="eyebrow">THE INVENTORY TRADE-OFF</p><h2 id="tradeoff-visual-title">One forecast. Two consequences.</h2></div><p>Compare both outcomes against the same baseline. The indices make the direction and scale of the trade-off easier to read.</p></div><div class="tradeoff-visual"><div class="tradeoff-visual-head"><div><span class="visual-kicker">NORMALISED INDEX</span><strong>Baseline = 100</strong></div><span class="visual-key"><i></i> BASELINE <i class="model-key"></i> STOCKSENSE</span></div><div class="tradeoff-grid"><article class="tradeoff-metric"><div class="tradeoff-metric-head"><div><span class="metric-label">01 / SERVICE RISK</span><h3>Estimated stockout losses</h3></div><strong class="metric-change down">−38.5%</strong></div><div class="tradeoff-bars"><div class="tradeoff-bar-row"><span>Baseline</span><div class="track"><i class="fill baseline-fill" style="width:100%"></i></div><b>100</b></div><div class="tradeoff-bar-row"><span>StockSense</span><div class="track"><i class="fill model-fill" style="width:61.5%"></i></div><b>61.5</b></div></div><p>Lower estimated lost-sales value from stockouts.</p></article><article class="tradeoff-metric"><div class="tradeoff-metric-head"><div><span class="metric-label">02 / CAPITAL TIED UP</span><h3>Excess-stock value proxy</h3></div><strong class="metric-change up">+18.6%</strong></div><div class="tradeoff-bars"><div class="tradeoff-bar-row"><span>Baseline</span><div class="track"><i class="fill baseline-fill" style="width:84.3%"></i></div><b>100</b></div><div class="tradeoff-bar-row"><span>StockSense</span><div class="track"><i class="fill model-fill" style="width:100%"></i></div><b>118.6</b></div></div><p>Higher estimated value of leftover inventory.</p></article></div><div class="tradeoff-visual-foot"><span>READ THE TRADE-OFF</span><strong>Less lost demand — with more inventory left over.</strong></div></div><p class="tradeoff-visual-note">Indexed from reported percentage changes; baseline set to 100 for each measure. These are relative value proxies, not currency amounts, realised savings or profit.</p></div></section>
-<section class="section alt"><div class="wrap"><div class="section-head"><div><p class="eyebrow">THE EVIDENCE</p><h2>Accuracy is only half<br>the inventory story.</h2></div><p>The backtest compares forecast accuracy with the estimated inventory trade-off.</p></div>
+<section class="section stocksense-tradeoff" aria-labelledby="accuracy-result-title"><div class="wrap"><div class="section-head"><div><p class="eyebrow">THE MEASURED RESULT</p><h2 id="accuracy-result-title">More accurate forecasts<br>across most tested SKUs.</h2></div><p>Against a last-month-average baseline, the forecasting approach reduced mean SKU-level WAPE by 9.9%. Nine of the ten products recorded lower forecast error.</p></div></div></section>
+<section class="section alt"><div class="wrap"><div class="section-head"><div><p class="eyebrow">THE EVIDENCE</p><h2>Accuracy is only half<br>the inventory story.</h2></div><p>The backtest focuses on forecast accuracy against a simple historical baseline.</p></div>
 <div class="charts">
 <figure class="chart"><img src="../../assets/images/case-studies/stocksense/forecast_vs_actual.png" width="1650" height="750" alt="StockSense forecast compared with actual demand across tested products" loading="lazy" decoding="async"><figcaption>FORECAST VS ACTUAL · HISTORICAL SKU BACKTEST</figcaption></figure>
-<figure class="chart"><img src="../../assets/images/case-studies/stocksense/business_impact.png" width="1800" height="750" alt="Estimated stockout losses and excess inventory value comparison" loading="lazy" decoding="async"><figcaption>BUSINESS IMPACT · SELLING-PRICE VALUE PROXIES</figcaption></figure>
+
 </div></div></section>
 <section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">HOW IT WAS TESTED</p><h2>Simple baseline.<br>Explicit evaluation.</h2></div><p>The test covers 30 SKU-window evaluations across ten products, using three non-overlapping historical test windows per SKU. The training windows expand over time; the three tests are not statistically independent replications.</p></div>
 <div class="steps">
@@ -66,10 +66,10 @@
 <article class="step"><span>02 / FORECAST</span><h3>Predict and reorder</h3><p>Used Prophet forecasts and a heuristic safety-stock rule based on prediction-interval width and lead time. The uncertainty estimate is not an empirically calibrated demand-error distribution.</p></article>
 <article class="step"><span>03 / COMPARE</span><h3>Backtest against baseline</h3><p>Compared results with a last-month average using WAPE and a single-cycle, 21-day inventory simulation. Each SKU result is averaged across its three test windows.</p></article>
 </div></div></section>
-<section class="section alt"><div class="wrap tradeoff"><div><p class="eyebrow">THE COMMERCIAL TAKEAWAY</p><h2>Less lost demand can mean more stock on hand.</h2></div><div><p>StockSense reduced estimated lost-sales value from stockouts, but increased the estimated value of leftover inventory. That is not a clear-cut win for every retailer.</p><p>The right reorder policy depends on margin, supplier lead time, storage cost, service targets and stockout costs. Forecast accuracy alone cannot decide the trade-off.</p></div></div></section>
+<section class="section alt"><div class="wrap tradeoff"><div><p class="eyebrow">THE COMMERCIAL TAKEAWAY</p><h2>Forecast accuracy is a starting point, not a savings claim.</h2></div><div><p>The backtest shows a measurable improvement in forecast error on most tested products. It does not establish realised revenue gains, cost reductions or profit improvement.</p><p>Any operational benefit would need a live replenishment trial that accounts for supplier lead times, service targets, stock availability, margin and carrying costs.</p></div></div></section>
 <section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">RESULT SCOPE & VALIDATION</p><h2>Measured results.<br>Defined scope.</h2></div><p>This is an independent portfolio backtest using public historical data, not a client deployment.</p></div>
 <div class="limits">
-<article class="limit"><strong>Not realised savings</strong><p>The reported £7,972 to £4,899 stockout-loss estimate and £10,047 to £11,914 excess-stock estimate use median historical selling prices. They are 21-day revenue-value proxies, not acquisition cost, carrying cost, margin, profit or verified cash savings.</p></article>
+<article class="limit"><strong>No savings claim</strong><p>This backtest reports forecast-error results only. It does not claim realised stockout savings, revenue uplift, lower carrying costs or profit improvement. Those outcomes require operational measurement in a live replenishment setting.</p></article>
 <article class="limit"><strong>Not a full inventory simulation</strong><p>The comparison is a single-cycle simulation, not continuous replenishment with rolling reorders. One low-volume, seasonal SKU (47566) had worse forecast accuracy, and one year of source history limits seasonal learning.</p></article>
 <article class="limit"><strong>Service-level calibration</strong><p>Prophet prediction-interval width is used as an approximate uncertainty proxy. The selected 95% setting does not demonstrate a 95% achieved service level. Calibrate with rolling-origin demand residuals and verify achieved service levels before deployment.</p></article>
 </div>
