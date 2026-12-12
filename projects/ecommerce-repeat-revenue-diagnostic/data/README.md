@@ -14,7 +14,7 @@ Extract these six CSV files into this folder's `raw/` subdirectory:
 - `payments.csv`
 - `refunds.csv`
 
-The source dataset is synthetic educational data, generated to model a fictional business. It contains no real people or organizations and does not establish industry benchmarks. Coverage is 2023-01-01 through 2025-12-31. All monetary values are USD.
+The publisher describes this as an educational dataset modelling a fictional business. It contains no real people or organizations and does not establish industry benchmarks. Coverage is 2023-01-01 through 2025-12-31. All monetary values are USD.
 
 **Attribution:** Analytics Engineering, "Ecommerce Sales & Returns Dataset v1.0.1". https://www.analyticsengineering.com/datasets/ecommerce-sales
 
