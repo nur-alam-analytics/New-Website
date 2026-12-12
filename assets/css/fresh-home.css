@@ -914,3 +914,26 @@ body.home-page main .prospect-brand span{display:block;overflow-wrap:anywhere}
 @media(max-width:900px){body.home-page main .prospect-market-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){body.home-page main .client-logos-section{padding:26px 0 30px}body.home-page main .prospect-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}body.home-page main .prospect-brand{min-height:116px;padding:13px 8px;font-size:12px;gap:9px}body.home-page main .prospect-brand img{flex-basis:56px;width:56px;height:56px}}
 @media(max-width:420px){body.home-page main .prospect-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}body.home-page main .prospect-brand{min-height:108px;padding:11px 6px;font-size:11px}body.home-page main .prospect-brand img{flex-basis:50px;width:50px;height:50px}}
+
+
+/* Crisp typographic brand marks: replace low-resolution favicons with sharp wordmarks. */
+body.home-page main .client-logos-section{padding:38px 0 42px}
+body.home-page main .client-logos-label{margin-bottom:25px;color:#69747b;font-size:10px;font-weight:700;letter-spacing:.2em}
+body.home-page main .prospect-market-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;align-items:stretch}
+body.home-page main .prospect-brand{display:flex;align-items:center;justify-content:center;min-height:116px;padding:18px 10px;border:1px solid #e7ecef;border-radius:10px;background:#fff;color:#263238;box-shadow:0 3px 12px rgba(20,35,45,.035);transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease}
+body.home-page main .prospect-brand:hover{transform:translateY(-2px);border-color:#c8d5df;box-shadow:0 8px 22px rgba(20,35,45,.07)}
+body.home-page main .prospect-brand span{display:block;max-width:100%;overflow-wrap:anywhere;text-align:center;font-size:clamp(17px,1.55vw,22px);font-weight:700;line-height:1.08;letter-spacing:-.045em;color:#263238}
+body.home-page main .prospect-brand:nth-child(1) span{font-family:Georgia,serif;font-weight:600;letter-spacing:-.055em;color:#242c31}
+body.home-page main .prospect-brand:nth-child(2) span{font-size:24px;font-weight:800;letter-spacing:-.07em;color:#ef765e}
+body.home-page main .prospect-brand:nth-child(3) span{font-size:28px;font-weight:800;letter-spacing:.13em;color:#243e38}
+body.home-page main .prospect-brand:nth-child(4) span{font-family:Georgia,serif;font-weight:600;letter-spacing:-.04em;color:#283d37}
+body.home-page main .prospect-brand:nth-child(5) span{font-size:28px;font-weight:750;letter-spacing:-.075em;color:#222}
+body.home-page main .prospect-brand:nth-child(6) span{font-size:25px;font-weight:800;letter-spacing:.035em;color:#252525}
+body.home-page main .prospect-brand:nth-child(7) span{font-family:Georgia,serif;font-size:23px;font-weight:700;letter-spacing:.015em;color:#26569e}
+body.home-page main .prospect-brand:nth-child(8) span{font-size:26px;font-weight:800;letter-spacing:-.065em;color:#252525}
+body.home-page main .prospect-brand:nth-child(9) span{font-size:27px;font-weight:800;letter-spacing:-.06em;color:#286b58}
+body.home-page main .prospect-brand:nth-child(10) span{font-size:19px;font-weight:750;letter-spacing:-.045em;color:#243e52}
+@media(max-width:900px){body.home-page main .prospect-market-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){body.home-page main .client-logos-section{padding:27px 0 32px}body.home-page main .prospect-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}body.home-page main .prospect-brand{min-height:100px;padding:14px 8px}body.home-page main .prospect-brand span{font-size:19px}}
+@media(max-width:420px){body.home-page main .client-logos-inner{width:calc(100% - 32px)}body.home-page main .prospect-market-grid{gap:8px}body.home-page main .prospect-brand{min-height:88px;padding:12px 6px}body.home-page main .prospect-brand span{font-size:17px}}
+@media(prefers-reduced-motion:reduce){body.home-page main .prospect-brand{transition:none}body.home-page main .prospect-brand:hover{transform:none}}
