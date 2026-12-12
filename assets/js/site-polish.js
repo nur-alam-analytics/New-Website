@@ -143,3 +143,31 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Homepage-specific entrance choreography (the homepage uses its own section classes). */
+(()=>{
+ const init=()=>{
+  const root=document.querySelector('body.home-page');
+  if(!root||window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  const selectors=[
+   'main > .hero .hero-copy','main > .hero .portrait-visual',
+   'main > .section-heading','main .home-pricing-heading',
+   'main .signature-feature-main','main .signature-feature-points',
+   'main .closing-inner'
+  ];
+  const nodes=[...new Set(document.querySelectorAll(selectors.join(',')))];
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+   });
+  },{threshold:.08,rootMargin:'0px 0px -28px 0px'});
+  nodes.forEach((node,index)=>{
+   if(node.closest('header,footer'))return;
+   node.classList.add('na-reveal');
+   if(node.matches('.portrait-visual,.signature-feature-points'))node.style.setProperty('--na-reveal-delay','110ms');
+   observer.observe(node);
+  });
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
