@@ -406,3 +406,89 @@ body.home-page main .hero .portrait-visual img{
   body.home-page main .hero .portrait-visual{max-width:400px!important}
   body.home-page main .hero .portrait-visual img{filter:drop-shadow(0 12px 18px rgba(16,47,50,.11))!important}
 }
+
+
+/* Readability and graphic clarity pass — December 2026.
+   Keep editorial labels restrained; make all explanatory copy comfortable to read. */
+body.home-page{
+  color:#263b39;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.home-page main p{
+  color:#435651;
+  font-size:15px;
+  line-height:1.72;
+}
+body.home-page main .eyebrow,
+body.home-page main .card-index,
+body.home-page main .work-type,
+body.home-page main .home-price-meta,
+body.home-page main .home-support-kicker{
+  font-size:11px;
+  line-height:1.55;
+  letter-spacing:.11em;
+}
+body.home-page main .hero-lede{font-size:17px;line-height:1.75;color:#354b47}
+body.home-page main .hero-credentials{font-size:12px;line-height:1.7;color:#52645f}
+body.home-page main .service-card p,
+body.home-page main .home-price-card>p,
+body.home-page main .work-card-copy p,
+body.home-page main .signature-feature-copy p,
+body.home-page main .home-pricing-heading>div>p,
+body.home-page main .process-card p,
+body.home-page main .evidence-card p,
+body.home-page main .resource-card p,
+body.home-page main .faq-list p{
+  font-size:15px;
+  line-height:1.7;
+}
+body.home-page main .service-card li,
+body.home-page main .home-price-card li{font-size:13px;line-height:1.65}
+body.home-page main .home-price-card h3{font-size:20px;line-height:1.25}
+body.home-page main .home-price-amount{font-size:26px;line-height:1.2}
+body.home-page main .home-price-extra{font-size:13px;line-height:1.6}
+body.home-page main .home-pricing-footnote,
+body.home-page main .work-caveat,
+body.home-page main .signature-pricing-note,
+body.home-page main .process-card small,
+body.home-page main .hero-credentials{
+  font-size:12px;
+  line-height:1.7;
+  color:#53645f;
+}
+body.home-page main .work-result{font-size:13px;line-height:1.55}
+body.home-page main .work-link,
+body.home-page main .home-price-card>a,
+body.home-page main .home-support-offer a,
+body.home-page main .home-pricing-heading a{font-size:13px;line-height:1.55}
+body.home-page .primary-nav a{font-size:12px;line-height:1.4}
+body.home-page .footer-column nav a{font-size:13px;line-height:1.65}
+body.home-page .foot-brand-block>small,
+body.home-page .foot-note{font-size:13px;line-height:1.7}
+body.home-page main .service-card .service-image-visual{
+  padding:10px;
+  background:#f7f8f4;
+  border:1px solid #dce5df;
+}
+body.home-page main .service-card .service-image-visual img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+body.home-page main .work-art.work-image-art{background:#f7f8f4}
+body.home-page main .work-card-copy .work-caveat{font-size:12px;line-height:1.65;color:#53645f}
+body.home-page main a:not(.button):focus-visible,
+body.home-page main button:focus-visible{outline:3px solid #28766d;outline-offset:4px}
+@media(max-width:760px){
+  body.home-page main p{font-size:15px;line-height:1.7}
+  body.home-page main .hero-lede{font-size:16px}
+  body.home-page main .eyebrow,
+  body.home-page main .card-index,
+  body.home-page main .work-type,
+  body.home-page main .home-price-meta{font-size:10px}
+  body.home-page main .work-caveat,
+  body.home-page main .home-pricing-footnote,
+  body.home-page main .signature-pricing-note{font-size:12px}
+}
