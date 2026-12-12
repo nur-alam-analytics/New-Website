@@ -1,0 +1,89 @@
+/* Nuralam Analytics — premium editorial refresh
+   Shared typography, colour and spacing. Loaded last on every HTML page. */
+:root{
+  --site-font:"IBM Plex Sans",Arial,sans-serif;
+  --site-mono:"DM Mono",ui-monospace,monospace;
+  --site-ink:#17242b;
+  --site-deep:#102f32;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
+  --site-paper:#f7f8f5;
+  --site-surface:#fff;
+  --site-soft:#eaf0ed;
+  --site-muted:#59696b;
+  --site-muted-soft:#71817d;
+  --site-border:#dce4e2;
+  --site-border-strong:#cbd8d2;
+  --site-shadow:0 14px 36px rgba(16,47,50,.07);
+  --sans:"IBM Plex Sans",Arial,sans-serif;
+  --blue:#176b67;
+  --deep:#102f32;
+  --ink:#17242b;
+  --muted:#59696b;
+  --paper:#f7f8f5;
+  --soft:#eaf0ed;
+  --line:#dce4e2;
+  --na-violet:#176b67;
+  --na-electric:#1b8178;
+  --na-sapphire:#176b67;
+}
+html{scroll-behavior:smooth}
+body,button,input,select,textarea{font-family:var(--site-font)!important}
+body{background:var(--site-paper);color:var(--site-ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{font-family:var(--site-font)!important;color:var(--site-ink)}
+main h1{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-weight:650!important;letter-spacing:-.055em!important;line-height:1.04!important;text-wrap:balance}
+main h2{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-weight:650!important;letter-spacing:-.04em!important;line-height:1.12!important;text-wrap:balance}
+main h3,main h4{font-family:var(--site-font)!important;color:var(--site-ink)!important;letter-spacing:-.025em!important}
+main p,main li,main dd,main blockquote{color:inherit}
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,main .panel-label,main .foot-heading,main .tag,main .metric-label,main .chart-label,main .axis-label,main .legend-label,main .visual-kicker,main .visual-key{
+ font-family:var(--site-mono)!important;color:var(--site-primary)!important;letter-spacing:.09em!important
+}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-decoration-color:#b9d4ce}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:var(--site-primary)}
+main input:focus,main select:focus,main textarea:focus{border-color:var(--site-primary)!important;outline:3px solid rgba(23,107,103,.16)!important}
+main a.button,main a.btn,main .button.primary,main .btn.primary,main .contact-submit,main .contact-btn:not(.secondary),header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
+ background:var(--site-deep)!important;border-color:var(--site-deep)!important;color:#fff!important
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,main .contact-submit:hover,main .contact-btn:not(.secondary):hover,header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+ background:#176b67!important;border-color:#176b67!important;color:#fff!important
+}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{font-family:var(--site-font)!important}
+header .brand,footer .brand{font-family:var(--site-font)!important}
+body:not(.home-page) .wrap{width:min(1200px,calc(100% - 64px))}
+body:not(.home-page) .navlinks a[aria-current=page]{color:var(--site-primary)!important}
+body.services-page main .services-hero{
+ background:radial-gradient(ellipse at 86% 18%,rgba(23,107,103,.09),transparent 35%),linear-gradient(120deg,#f1f6f2 0%,#f8faf7 58%,#edf4f0 100%)!important;
+ border-bottom-color:var(--site-border)!important
+}
+body.services-page .services-hero .eyebrow,
+body.services-page .services-hero h1 em,
+body.services-page .dashboard-kicker,
+body.services-page .dashboard-brand,
+body.services-page .dashboard-mark,
+body.services-page .services-trustline i{color:var(--site-primary)!important}
+body.services-page .services-hero .eyebrow{letter-spacing:.13em!important}
+body.services-page .services-hero h1{font-family:var(--site-font)!important;letter-spacing:-.058em!important;line-height:1.035!important}
+body.services-page .services-hero .lead{color:var(--site-muted)!important}
+body.services-page .services-trustline{color:var(--site-muted)!important}
+body.services-page .services-trustline i{background:var(--site-primary)!important}
+body.services-page .services-dashboard{border-color:var(--site-border)!important;box-shadow:0 20px 54px rgba(16,47,50,.085)!important}
+body.services-page .dashboard-brand{color:var(--site-deep)!important}
+body.services-page .dashboard-dot{background:var(--site-primary)!important;box-shadow:0 0 0 4px rgba(23,107,103,.12)!important}
+body.services-page .dashboard-heading h2{color:var(--site-deep)!important}
+body.services-page .dashboard-mark{border-color:var(--site-border)!important}
+body.services-page .dashboard-chart{border-color:var(--site-border)!important}
+body.services-page .focus-number,body.services-page .services-value-grid span,body.services-page .services-cases span,
+body.services-page .services-method-grid b{color:var(--site-primary)!important}
+body.services-page .price-card-featured{border-color:var(--site-deep)!important;background:linear-gradient(155deg,#fff 0%,#f0f6f2 100%)!important}
+body.services-page .price-card:hover{border-color:rgba(23,107,103,.42)!important}
+body.services-page .services-hero .btn.secondary{color:var(--site-deep)!important;border-color:var(--site-border-strong)!important}
+body.services-page .services-hero .btn.secondary:hover{background:#fff!important;border-color:var(--site-primary)!important}
+@media(max-width:900px){body:not(.home-page) .wrap{width:calc(100% - 48px)}}
+@media(max-width:760px){
+ body:not(.home-page) .wrap{width:calc(100% - 40px)}
+ body.services-page main .services-hero{padding:64px 0 56px}
+ body.services-page .services-hero .hero-grid{width:calc(100% - 40px);grid-template-columns:1fr;gap:34px}
+ body.services-page .services-hero h1{font-size:clamp(42px,9vw,58px)!important}
+ body.services-page .services-dashboard{padding:19px}
+}
+@media(max-width:420px){body:not(.home-page) .wrap{width:calc(100% - 32px)}}
