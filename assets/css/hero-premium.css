@@ -723,3 +723,26 @@ body.home-page main .hero h1 em{
   -webkit-text-fill-color:transparent;
   filter:drop-shadow(0 3px 12px rgba(255,157,174,.15));
 }
+
+
+/* Royal-blue typing treatment for the hero question. */
+body.home-page main .hero h1 em{
+  color:#4169e1;
+  background:none;
+  -webkit-text-fill-color:#4169e1;
+  filter:drop-shadow(0 3px 10px rgba(65,105,225,.14));
+}
+body.home-page main .hero h1 em.is-typing::after{
+  content:"";
+  display:inline-block;
+  width:2px;
+  height:.82em;
+  margin-left:.10em;
+  vertical-align:-.04em;
+  background:#4169e1;
+  animation:hero-type-caret .8s steps(1,end) infinite;
+}
+@keyframes hero-type-caret{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .hero h1 em.is-typing::after{animation:none;opacity:0}
+}
