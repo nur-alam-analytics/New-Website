@@ -1,0 +1,89 @@
+/* Homepage refinement — IBM blue and neutral text accents; no layout or copy changes. */
+body.home-page main h1 em,
+body.home-page main h2 em,
+body.home-page main h3 em,
+body.home-page main .hero h1 em,
+body.home-page main .section-heading h2 em,
+body.home-page main .home-pricing-heading h2 em,
+body.home-page main .about-grid h2 em,
+body.home-page main .closing-inner h2 em {
+  color:#0f62fe !important;
+  -webkit-text-fill-color:#0f62fe !important;
+  background:none !important;
+}
+body.home-page main .hero-kicker .eyebrow-line,
+body.home-page main .eyebrow-line {
+  background:#0f62fe !important;
+}
+body.home-page main .service-card-question,
+body.home-page main .signature-pricing-note a,
+body.home-page main .signature-sample-link,
+body.home-page main .work-link,
+body.home-page main .home-pricing-heading a,
+body.home-page main .home-price-card>a,
+body.home-page main .section-link-row a:not(.button),
+body.home-page main .work-footer a:not(.button),
+body.home-page main .about-principles b {
+  color:#0f62fe !important;
+  -webkit-text-fill-color:#0f62fe !important;
+}
+body.home-page main .service-card li:before,
+body.home-page main .process-card>span,
+body.home-page main .card-index,
+body.home-page main .work-type,
+body.home-page main .home-price-meta,
+body.home-page main .home-pricing-footnote,
+body.home-page main .signature-pricing-note,
+body.home-page main .work-result {
+  color:#0f62fe !important;
+  -webkit-text-fill-color:#0f62fe !important;
+}
+/* Readable action labels and evidence notes. */
+body.home-page main .hero-actions .button,
+body.home-page main .section-link-row .button,
+body.home-page main .signature-feature-actions .button,
+body.home-page main .work-footer .button,
+body.home-page main .closing-inner .button,
+body.home-page .primary-nav .nav-cta {
+  font-size:14px !important;
+}
+body.home-page main .eyebrow,
+body.home-page main .card-index,
+body.home-page main .work-type,
+body.home-page main .home-price-meta,
+body.home-page main .process-card>span,
+body.home-page main .hero-credentials,
+body.home-page main .hero-project-kicker,
+body.home-page main .hero-project-index {
+  font-size:12px !important;
+  line-height:1.5 !important;
+}
+body.home-page main small,
+body.home-page main .home-pricing-footnote,
+body.home-page main .signature-pricing-note,
+body.home-page main .process-card small,
+body.home-page main .work-card .work-caveat,
+body.home-page main .evidence-card small,
+body.home-page .foot-brand-block>small,
+body.home-page .foot-bottom {
+  font-size:12px !important;
+  line-height:1.6 !important;
+}
+/* Keep the portfolio result card's established contrast and sweep untouched. */
+/* Keep retention and other data-visualisation colours distinct and unchanged. */
+@media(max-width:760px){
+  body.home-page main .hero-actions .button,
+  body.home-page main .section-link-row .button,
+  body.home-page main .signature-feature-actions .button,
+  body.home-page main .work-footer .button,
+  body.home-page main .closing-inner .button {
+    font-size:14px !important;
+  }
+  body.home-page main .eyebrow,
+  body.home-page main .card-index,
+  body.home-page main .work-type,
+  body.home-page main .home-price-meta,
+  body.home-page main .process-card>span {
+    font-size:12px !important;
+  }
+}
