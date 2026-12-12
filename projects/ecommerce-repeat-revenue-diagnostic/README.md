@@ -1,8 +1,8 @@
 # E-commerce Repeat Revenue & Retention Diagnostic (2023–2025)
 
-**A reproducible Python + SQL portfolio project by Nur A Alam**
+**A Python and SQL portfolio project by Nur A Alam**
 
-This project demonstrates an end-to-end repeat-revenue diagnostic using the *Ecommerce Sales & Returns Dataset v1.0.1* from Analytics Engineering. It covers 100,000 orders and six linked source tables over 1 January 2023–31 December 2025.
+I built this project to examine how an e-commerce business earns repeat revenue, handles refunds and groups customers by historical value. The analysis uses the *Ecommerce Sales & Returns Dataset v1.0.1* from Analytics Engineering, covering 100,000 orders and six linked tables from 1 January 2023 to 31 December 2025.
 
 > **Data disclosure:** The source is explicitly synthetic educational data. It represents a fictional business, not a Shopify merchant, a real client, or industry benchmarks. The results below are analytical outputs from that synthetic dataset. They must not be presented as client outcomes.
 
@@ -22,7 +22,7 @@ This project demonstrates an end-to-end repeat-revenue diagnostic using the *Eco
 | 90-day repeat purchase rate, fully matured customers | **35.90%** |
 | Median time to second paid order | 137.64 days |
 
-The lifetime repeat rate is not a standalone performance benchmark: customers have different observation lengths, and this synthetic dataset has unusual customer-registration timing. The fully observed 30/60/90/180/365-day repeat rates are therefore reported alongside it.
+The lifetime repeat rate is not a standalone performance benchmark. Customers have different observation lengths, and the source has an unusual customer-registration pattern. The fully observed 30/60/90/180/365-day repeat rates are therefore reported alongside it.
 
 ## What is included
 
@@ -67,7 +67,7 @@ The SQL scripts are designed for SQLite. Import the six CSV files as tables with
 
 ## Dataset provenance and licence
 
-Analytics Engineering, *Ecommerce Sales & Returns Dataset v1.0.1*, coverage 2023-01-01 to 2025-12-31, synthetic educational data. The source states version 1.0.1 was updated 22 November 2026 and is licensed under **CC BY 4.0**. Attribution: Analytics Engineering, [Ecommerce Sales & Returns Dataset](https://www.analyticsengineering.com/datasets/ecommerce-sales). See `data/README.md` and `data/LICENSE.txt` for attribution and licence details.
+Analytics Engineering, *Ecommerce Sales & Returns Dataset v1.0.1*, covering 2023-01-01 to 2025-12-31. The publisher describes it as synthetic educational data. The source states version 1.0.1 was updated 22 November 2026 and is licensed under **CC BY 4.0**. Attribution: Analytics Engineering, [Ecommerce Sales & Returns Dataset](https://www.analyticsengineering.com/datasets/ecommerce-sales). See `data/README.md` and `data/LICENSE.txt` for attribution and licence details.
 
 ## Project structure
 
@@ -86,6 +86,6 @@ Analytics Engineering, *Ecommerce Sales & Returns Dataset v1.0.1*, coverage 2023
 
 The data supports analysis of orders, customers, payments and refunds, plus descriptive first-touch channel and customer-segment comparisons where those fields are present. It does not contain advertising spend, campaign-level attribution, experiment assignment or verified Shopify platform fields. CAC, ROAS, incremental lift, profit and predictive CLV are therefore not calculated or claimed. The reported net-collected measure is successful payments less recorded refunds, not profit.
 
-This is a portfolio demonstration using synthetic educational data, not a Shopify export, merchant engagement or client result. **Client confidentiality:** I do not publish or display client data in my portfolio. Client information is treated as confidential and handled in accordance with the applicable NDA and agreed confidentiality terms. Public portfolio examples use synthetic or public data, or are shared only with the client's explicit written permission.
+This is an independent portfolio project, not a Shopify export or client engagement. **Client confidentiality:** I do not publish or display client data. Client information is handled confidentially under the applicable NDA and agreed terms. I share client work publicly only with the client's written permission.
 
 **Author:** Nur A Alam · [Website](https://nuralamanalytics.com/) · [GitHub](https://github.com/nur-alam-analytics)
