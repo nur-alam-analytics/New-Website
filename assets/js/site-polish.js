@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const root=document.querySelector('#portfolio-selector');if(!root)return;
   const studies={
    value:{name:'CDNOW · CUSTOMER VALUE',metric:'69.3%',detail:'Observed holdout revenue captured by the top-ranked 20% of customers.',href:'case-studies/cdnow/'},
-   retention:{name:'ZEPHYR RETAIL · CUSTOMER RETENTION',metric:'45.5%',detail:'Churn labels found within the top 10% of risk scores in a fictionalised portfolio scenario.',href:'case-studies/zephyr/'},
+   retention:{name:'REPEAT REVENUE · CUSTOMER RETENTION',metric:'35.9%',detail:'90-day repeat-purchase rate among customers with a complete observation window in the educational dataset.',href:'case-studies/repeat-revenue/'},
    demand:{name:'STOCKSENSE · DEMAND PLANNING',metric:'−38.5%',detail:'Estimated stockout lost-sales value versus baseline in a public-data simulation.',href:'case-studies/stocksense/'},
    forecast:{name:'ROSSMANN · SALES FORECASTING',metric:'13.2%',detail:'XGBoost forecast error (RMSPE) on public Rossmann data.',href:'case-studies/rossmann/'}
   };

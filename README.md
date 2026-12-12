@@ -6,9 +6,11 @@ Public website for Nuralam Analytics, published with GitHub Pages at https://nur
 
 This repository (`nur-alam-analytics/New-Website`, branch `main`) is the only working and publishing source for the website. Make all website edits here. If a resource is needed from another repository, copy it into this repository first and update the page to use the local copy.
 
-## Published pages
+## Site page routes
 
-The published HTML paths are intentionally kept stable:
+The HTML paths are intentionally kept stable:
+
+The Zephyr exploratory churn exercise remains at its original route for reference, but is unlisted, marked `noindex`, and excluded from the sitemap until its dataset provenance and prediction horizon are documented.
 
 - `index.html` — Home
 - `work-with-me/index.html` — Work With Me
@@ -18,7 +20,7 @@ The published HTML paths are intentionally kept stable:
 - `case-studies/cdnow/index.html` — CDNOW
 - `case-studies/rossmann/index.html` — Rossmann
 - `case-studies/stocksense/index.html` — StockSense
-- `case-studies/zephyr/index.html` — Zephyr
+- `case-studies/zephyr/index.html` — retained exploratory churn exercise (unlisted and `noindex` pending data-provenance verification)
 - `blog/index.html` — Insights / Blog
 - `free-ecom-tools/index.html` — Free Tools
 - `sample-analysis/index.html` — Sample Analysis
