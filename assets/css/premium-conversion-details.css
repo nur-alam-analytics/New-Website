@@ -46,3 +46,101 @@ body.work-with-me-page .sample-analysis-prompt span{
     justify-content:space-between;
   }
 }
+
+
+/* IBM Carbon-inspired colour system: text and button colours only.
+   Layout, spacing, sizing, imagery, card surfaces and animations remain unchanged. */
+body.home-page main{
+  --ibm-blue:#0f62fe;
+  --ibm-blue-hover:#0043ce;
+  --ibm-violet:#8a3ffc;
+  --ibm-text:#161616;
+  --ibm-secondary:#525252;
+  --ibm-muted:#6f6f6f;
+}
+body.home-page main h1,
+body.home-page main h2,
+body.home-page main h3,
+body.home-page main h4{
+  color:var(--ibm-text);
+}
+body.home-page main .hero h1 em,
+body.home-page main h2 em,
+body.home-page main .service-card-question,
+body.home-page main .signature-sample-link,
+body.home-page main .work-link,
+body.home-page main a.text-link{
+  color:var(--ibm-blue);
+}
+body.home-page main p,
+body.home-page main li,
+body.home-page main .hero-lede,
+body.home-page main .section-copy,
+body.home-page main .services-intro,
+body.home-page main .about-copy,
+body.home-page main .work-card-copy p,
+body.home-page main .service-card p{
+  color:var(--ibm-secondary);
+}
+body.home-page main .eyebrow,
+body.home-page main .card-index,
+body.home-page main .work-type,
+body.home-page main small,
+body.home-page main .hero-credentials{
+  color:var(--ibm-muted);
+}
+body.home-page .primary-nav a:not(.nav-cta){
+  color:#525252;
+}
+body.home-page .primary-nav a:not(.nav-cta):hover{
+  color:var(--ibm-blue);
+}
+body.home-page .nav-cta,
+body.home-page main .button-primary,
+body.home-page main .button-light{
+  background:var(--ibm-blue);
+  border-color:var(--ibm-blue);
+  color:#ffffff;
+}
+body.home-page .nav-cta:hover,
+body.home-page main .button-primary:hover,
+body.home-page main .button-light:hover{
+  background:var(--ibm-blue-hover);
+  border-color:var(--ibm-blue-hover);
+  color:#ffffff;
+}
+body.home-page main .button-secondary,
+body.home-page main .button-outline,
+body.home-page main .light-link{
+  color:var(--ibm-blue);
+  border-color:var(--ibm-blue);
+}
+body.home-page main .button-secondary:hover,
+body.home-page main .button-outline:hover,
+body.home-page main .light-link:hover{
+  color:var(--ibm-blue-hover);
+  border-color:var(--ibm-blue-hover);
+}
+/* Keep the dark hero result card legible while using IBM blue and violet accents. */
+body.home-page main .hero-insight-card.hero-project-card .hero-project-kicker,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-caption,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-context p{
+  color:#ffffff;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-index,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-footer{
+  color:#d0d0d0;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-tag{
+  color:#d0bcff;
+  border-color:rgba(190,149,255,.68);
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-footer a{
+  color:#78a9ff;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
+  background:linear-gradient(100deg,#ffffff 0%,#a6c8ff 56%,#d4bbff 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
