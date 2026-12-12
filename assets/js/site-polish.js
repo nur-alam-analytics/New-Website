@@ -179,3 +179,23 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Trigger the customer-lifecycle animation only when the visual is actually seen. */
+(()=>{
+ const init=()=>{
+  const visual=document.querySelector('.retention-lifecycle-visual');
+  if(!visual||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(!('IntersectionObserver' in window)){visual.classList.add('is-in-view');return;}
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){
+     visual.classList.add('is-in-view');
+     observer.disconnect();
+    }
+   });
+  },{threshold:.25,rootMargin:'0px 0px -30px 0px'});
+  observer.observe(visual);
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
