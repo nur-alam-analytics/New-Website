@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 })();
 
 
-/* Type the hero question once, with an accessible full-text label. */
+/* Repeat the hero question's slow typing effect, with an accessible full-text label. */
 (()=>{
  const init=()=>{
   const question=document.querySelector('body.home-page main .hero h1 em');
@@ -273,16 +273,31 @@ document.addEventListener('DOMContentLoaded',()=>{
   question.setAttribute('aria-label',phrase);
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   question.classList.add('is-typing');
-  question.textContent='';
-  let position=0;
+  let position=0,erasing=false;
   const typeNext=()=>{
    if(!question.isConnected)return;
-   position++;
-   question.textContent=phrase.slice(0,position);
-   if(position<phrase.length)window.setTimeout(typeNext,58);
-   else window.setTimeout(()=>question.classList.remove('is-typing'),700);
+   if(!erasing){
+    position=Math.min(position+1,phrase.length);
+    question.textContent=phrase.slice(0,position);
+    if(position===phrase.length){
+     erasing=true;
+     window.setTimeout(typeNext,2400);
+    }else{
+     window.setTimeout(typeNext,115);
+    }
+   }else{
+    position=Math.max(0,position-1);
+    question.textContent=phrase.slice(0,position);
+    if(position===0){
+     erasing=false;
+     window.setTimeout(typeNext,850);
+    }else{
+     window.setTimeout(typeNext,55);
+    }
+   }
   };
-  window.setTimeout(typeNext,350);
+  question.textContent='';
+  window.setTimeout(typeNext,500);
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
