@@ -418,3 +418,42 @@ body.home-page main .retention-story-heading,
 body.home-page main .retention-strip-heading{
   color:#525252 !important;
 }
+
+
+/* Light editorial treatment for the rotating portfolio result card. */
+body.home-page main .hero-insight-card.hero-project-card{
+  background:#f5f7fa;
+  color:#161b22;
+  border:1px solid #dce3ea;
+  box-shadow:0 12px 34px rgba(22,35,48,.09);
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-kicker,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-caption,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-context p{
+  color:#394957;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-index,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-footer{
+  color:#697887;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-tag{
+  color:#34495e;
+  border-color:#c8d4df;
+  background:#eaf0f6;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-footer a{
+  color:#0f62fe;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
+  background:none;
+  color:#161b22;
+  -webkit-background-clip:initial;
+  background-clip:initial;
+  -webkit-text-fill-color:#161b22;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-track{
+  background:#dce3ea;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-track span{
+  background:#0f62fe;
+}
