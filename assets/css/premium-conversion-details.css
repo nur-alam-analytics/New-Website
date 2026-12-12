@@ -508,3 +508,40 @@ body.home-page main .hero-insight-card.hero-project-card .hero-project-track spa
 body.home-page main .hero-insight-card.hero-project-card .hero-project-hand{
   filter:none !important;
 }
+
+
+/* Subtle recurring light sweep on the light portfolio card. */
+body.home-page main .hero-insight-card.hero-project-card{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+body.home-page main .hero-insight-card.hero-project-card::after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  top:-35%;
+  bottom:-35%;
+  left:-65%;
+  width:42%;
+  pointer-events:none;
+  background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,0) 25%,rgba(255,255,255,.78) 50%,rgba(15,98,254,.08) 65%,transparent 100%);
+  transform:skewX(-18deg);
+  animation:portfolio-card-light-sweep 6.8s ease-in-out infinite;
+}
+body.home-page main .hero-insight-card.hero-project-card > *{
+  position:relative;
+  z-index:1;
+}
+@keyframes portfolio-card-light-sweep{
+  0%,18%{left:-65%;opacity:0}
+  28%{opacity:.75}
+  58%{left:125%;opacity:.55}
+  68%,100%{left:125%;opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .hero-insight-card.hero-project-card::after{
+    animation:none;
+    display:none;
+  }
+}
