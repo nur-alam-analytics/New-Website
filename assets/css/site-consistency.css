@@ -3597,3 +3597,32 @@ body.home-page main>.hero .text-link:hover{color:#2456d6!important}
       #f7f8f5!important;
   }
 }
+
+
+/* Homepage portrait: increase its desktop presence without changing the image or crop. */
+body.home-page main > .hero figure.portrait-visual,
+body.home-page main > .hero figure.portrait-visual:hover {
+  width:100%!important;
+  max-width:500px!important;
+}
+@media(max-width:980px){
+  body.home-page main > .hero figure.portrait-visual,
+  body.home-page main > .hero figure.portrait-visual:hover{
+    width:96%!important;
+    max-width:440px!important;
+  }
+}
+@media(max-width:760px){
+  body.home-page main > .hero figure.portrait-visual,
+  body.home-page main > .hero figure.portrait-visual:hover{
+    width:92%!important;
+    max-width:400px!important;
+  }
+}
+@media(max-width:420px){
+  body.home-page main > .hero figure.portrait-visual,
+  body.home-page main > .hero figure.portrait-visual:hover{
+    width:100%!important;
+    max-width:360px!important;
+  }
+}
