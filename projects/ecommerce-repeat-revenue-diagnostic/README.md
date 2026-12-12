@@ -67,7 +67,7 @@ The SQL scripts are designed for SQLite. Import the six CSV files as tables with
 
 ## Dataset provenance and licence
 
-Analytics Engineering, *Ecommerce Sales & Returns Dataset v1.0.1*, covering 2023-01-01 to 2025-12-31. The publisher describes it as synthetic educational data. The source states version 1.0.1 was updated 22 November 2026 and is licensed under **CC BY 4.0**. Attribution: Analytics Engineering, [Ecommerce Sales & Returns Dataset](https://www.analyticsengineering.com/datasets/ecommerce-sales). See `data/README.md` and `data/LICENSE.txt` for attribution and licence details.
+Analytics Engineering, *Ecommerce Sales & Returns Dataset v1.0.1*, covering 2023-01-01 to 2025-12-31. The publisher describes it as an educational dataset modelling a fictional business. The source states version 1.0.1 was updated 22 November 2026 and is licensed under **CC BY 4.0**. Attribution: Analytics Engineering, [Ecommerce Sales & Returns Dataset](https://www.analyticsengineering.com/datasets/ecommerce-sales). See `data/README.md` and `data/LICENSE.txt` for attribution and licence details.
 
 ## Project structure
 
