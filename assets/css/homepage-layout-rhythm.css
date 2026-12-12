@@ -1,0 +1,225 @@
+/* Homepage layout system: consistent content alignment, section rhythm and grid spacing.
+   Deliberately scoped to the homepage; no copy, pricing, component order or interactions changed. */
+body.home-page main{
+  --home-content-width:1240px;
+  --home-gutter:clamp(22px,5vw,64px);
+  --home-section-space:clamp(72px,7.2vw,92px);
+}
+body.home-page main .section-shell{
+  width:min(var(--home-content-width),calc(100% - var(--home-gutter)*2))!important;
+  max-width:var(--home-content-width)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body.home-page main .hero{
+  min-height:0;
+  padding-top:clamp(64px,6.5vw,82px);
+  padding-bottom:clamp(62px,6.2vw,80px);
+  column-gap:clamp(42px,5.2vw,72px);
+}
+body.home-page main .services-section,
+body.home-page main .home-pricing,
+body.home-page main .resource-section,
+body.home-page main .faq-section,
+body.home-page main .process-section{
+  padding-top:var(--home-section-space);
+  padding-bottom:var(--home-section-space);
+}
+body.home-page main .signature-feature{
+  padding-top:clamp(68px,6.5vw,82px);
+  padding-bottom:clamp(68px,6.5vw,82px);
+}
+body.home-page main .work-section{
+  padding-top:var(--home-section-space);
+  padding-bottom:var(--home-section-space);
+}
+body.home-page main .about-strip{
+  padding-top:clamp(64px,6.2vw,80px);
+  padding-bottom:clamp(64px,6.2vw,80px);
+}
+body.home-page main .closing-section{
+  padding-top:clamp(68px,6.5vw,86px);
+  padding-bottom:clamp(68px,6.5vw,86px);
+}
+body.home-page main .section-heading,
+body.home-page main .services-section .services-heading,
+body.home-page main .work-heading{
+  margin-bottom:34px;
+  column-gap:clamp(28px,4vw,58px);
+}
+body.home-page main .home-pricing-heading{
+  column-gap:clamp(28px,4vw,54px);
+  margin-bottom:32px;
+}
+body.home-page main .resource-intro{
+  column-gap:clamp(26px,4vw,48px);
+  margin-bottom:30px;
+}
+body.home-page main .service-grid,
+body.home-page main .home-price-grid,
+body.home-page main .work-grid,
+body.home-page main .resource-grid{
+  gap:18px;
+  align-items:stretch;
+}
+body.home-page main .service-card,
+body.home-page main .home-price-card,
+body.home-page main .work-card,
+body.home-page main .resource-card{
+  min-width:0;
+}
+body.home-page main .service-card,
+body.home-page main .home-price-card{
+  height:100%;
+}
+body.home-page main .signature-feature-main,
+body.home-page main .signature-feature-copy,
+body.home-page main .about-grid>*,
+body.home-page main .closing-inner{
+  min-width:0;
+}
+body.home-page main .signature-feature-copy{
+  max-width:980px;
+}
+body.home-page main .about-grid{
+  width:min(100%,var(--home-content-width));
+  margin-inline:auto;
+  column-gap:clamp(36px,5vw,68px);
+}
+body.home-page main .faq-list{
+  width:min(100%,920px);
+  margin-left:auto;
+}
+body.home-page main .work-section>.section-shell,
+body.home-page main .process-section>.section-shell{
+  width:min(var(--home-content-width),calc(100% - var(--home-gutter)*2))!important;
+}
+body.home-page main .work-footer{
+  margin-top:24px;
+}
+body.home-page main .section-link-row{
+  margin-top:14px;
+}
+body.home-page main .home-pricing-cta{
+  margin-top:24px;
+}
+body.home-page main .process-grid{
+  min-width:0;
+}
+body.home-page main .process-card{
+  min-width:0;
+}
+body.home-page main .resource-card{
+  min-height:230px;
+}
+@media(max-width:900px){
+  body.home-page main{
+    --home-gutter:28px;
+    --home-section-space:66px;
+  }
+  body.home-page main .hero{
+    column-gap:32px;
+    padding-top:56px;
+    padding-bottom:62px;
+  }
+  body.home-page main .section-heading,
+  body.home-page main .services-section .services-heading,
+  body.home-page main .work-heading,
+  body.home-page main .home-pricing-heading{
+    margin-bottom:28px;
+    column-gap:26px;
+  }
+  body.home-page main .about-grid{
+    column-gap:36px;
+  }
+}
+@media(max-width:760px){
+  body.home-page main{
+    --home-gutter:22px;
+    --home-section-space:60px;
+  }
+  body.home-page main .section-shell,
+  body.home-page main .work-section>.section-shell,
+  body.home-page main .process-section>.section-shell{
+    width:calc(100% - 44px)!important;
+  }
+  body.home-page main .hero{
+    padding-top:44px;
+    padding-bottom:54px;
+    gap:30px;
+  }
+  body.home-page main .signature-feature{
+    padding-top:58px;
+    padding-bottom:58px;
+  }
+  body.home-page main .about-strip{
+    padding-top:58px;
+    padding-bottom:58px;
+  }
+  body.home-page main .section-heading,
+  body.home-page main .services-section .services-heading,
+  body.home-page main .work-heading,
+  body.home-page main .home-pricing-heading{
+    margin-bottom:25px;
+  }
+  body.home-page main .service-grid,
+  body.home-page main .home-price-grid,
+  body.home-page main .work-grid,
+  body.home-page main .resource-grid{
+    gap:14px;
+  }
+  body.home-page main .about-grid{
+    width:100%;
+    row-gap:24px;
+  }
+  body.home-page main .resource-intro{
+    margin-bottom:22px;
+    row-gap:12px;
+  }
+  body.home-page main .faq-list{
+    width:100%;
+  }
+  body.home-page main .resource-card{
+    min-height:0;
+  }
+  body.home-page main .work-footer{
+    gap:14px;
+  }
+}
+@media(max-width:520px){
+  body.home-page main{
+    --home-section-space:52px;
+  }
+  body.home-page main .section-shell,
+  body.home-page main .work-section>.section-shell,
+  body.home-page main .process-section>.section-shell{
+    width:calc(100% - 40px)!important;
+  }
+  body.home-page main .hero{
+    padding-top:38px;
+    padding-bottom:48px;
+  }
+  body.home-page main .section-heading,
+  body.home-page main .services-section .services-heading,
+  body.home-page main .work-heading,
+  body.home-page main .home-pricing-heading{
+    margin-bottom:22px;
+  }
+  body.home-page main .signature-feature{
+    padding-top:50px;
+    padding-bottom:50px;
+  }
+  body.home-page main .about-strip{
+    padding-top:50px;
+    padding-bottom:50px;
+  }
+  body.home-page main .closing-section{
+    padding-top:58px;
+    padding-bottom:58px;
+  }
+  body.home-page main .section-link-row,
+  body.home-page main .work-footer{
+    align-items:stretch;
+    flex-direction:column;
+  }
+}
