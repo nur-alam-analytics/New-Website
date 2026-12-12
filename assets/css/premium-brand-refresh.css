@@ -142,3 +142,22 @@ body .site-header,body header{backdrop-filter:blur(14px)}
 @media(prefers-reduced-motion:no-preference){
  body.services-page .focus,body.services-page .price-card,body.case-studies-index .study{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
 }
+
+
+/* Third-pass alignment: keep long-form sections and footers on one content grid. */
+body.services-page .signature-layout{
+ width:min(1200px,calc(100% - 64px))!important;
+}
+body.work-with-me-page .site-footer .footer-main,
+body.work-with-me-page .site-footer .footer-bottom{
+ width:min(1200px,calc(100% - 64px))!important;
+}
+@media(max-width:760px){
+ body.services-page .signature-layout{
+  width:calc(100% - 40px)!important;
+ }
+ body.work-with-me-page .site-footer .footer-main,
+ body.work-with-me-page .site-footer .footer-bottom{
+  width:calc(100% - 40px)!important;
+ }
+}
