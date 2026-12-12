@@ -252,3 +252,40 @@ body.home-page .brand:hover .brand-mark{transform:rotate(-5deg) translateY(-1px)
   body.home-page main .service-image-visual img,body.home-page main .work-card-image,
   body.home-page main .button-primary,body.home-page .brand-mark{transition:none!important}
 }
+
+
+/* Portrait edge refinement: remove the visible rectangular image panel.
+   Keep the cut-out portrait itself crisp, with only a soft natural shadow. */
+body.home-page main .hero .portrait-visual{
+  width:100%!important;
+  max-width:460px!important;
+  min-height:0!important;
+  height:auto!important;
+  max-height:none!important;
+  margin:0 auto!important;
+  padding:0!important;
+  overflow:visible!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+body.home-page main .hero .portrait-visual::before,
+body.home-page main .hero .portrait-visual::after{display:none!important;content:none!important}
+body.home-page main .hero .portrait-visual img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  filter:drop-shadow(0 18px 24px rgba(16,47,50,.13));
+}
+@media(max-width:760px){
+  body.home-page main .hero .portrait-visual{max-width:400px!important}
+  body.home-page main .hero .portrait-visual img{filter:drop-shadow(0 12px 18px rgba(16,47,50,.11))}
+}
