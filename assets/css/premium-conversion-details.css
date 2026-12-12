@@ -1,0 +1,48 @@
+/* Shared conversion details for the homepage and signature engagement page. */
+body.home-page .signature-feature-actions{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px 22px;
+  margin-top:22px;
+}
+body.home-page .signature-feature-actions .signature-feature-link{margin:0}
+body.home-page .signature-sample-link{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  color:#176b67;
+  font-size:13px;
+  font-weight:650;
+  text-decoration-thickness:1px;
+  text-underline-offset:4px;
+}
+body.work-with-me-page .sample-analysis-prompt{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px 16px;
+  margin:20px 0 0;
+}
+body.work-with-me-page .sample-analysis-prompt .btn{
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+}
+body.work-with-me-page .sample-analysis-prompt span{
+  color:#64756f;
+  font-size:11px;
+  line-height:1.6;
+}
+@media(max-width:600px){
+  body.home-page .signature-feature-actions,
+  body.work-with-me-page .sample-analysis-prompt{
+    align-items:stretch;
+    flex-direction:column;
+  }
+  body.home-page .signature-feature-actions .signature-feature-link,
+  body.work-with-me-page .sample-analysis-prompt .btn{
+    width:100%;
+    justify-content:space-between;
+  }
+}
