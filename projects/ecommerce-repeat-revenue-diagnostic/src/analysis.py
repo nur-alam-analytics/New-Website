@@ -55,11 +55,22 @@ def audit_tables(t: dict[str, pd.DataFrame]) -> dict:
         c[["customer_id", "created_at"]], on="customer_id", how="left"
     ).merge(first_purchase.rename("first_purchase"), on="customer_id", how="left")
     registration_gap_days = (registration_gap.first_purchase - registration_gap.created_at).dt.total_seconds() / 86400
-    refund_payment = r.merge(pay[["payment_id", "payment_status", "paid_at", "amount"]].rename(columns={"amount": "payment_amount"}), on="payment_id", how="left")
+    refund_payment = r.merge(
+        pay[["payment_id", "order_id", "payment_status", "paid_at", "amount"]].rename(
+            columns={"order_id": "payment_order_id", "amount": "payment_amount"}
+        ), on="payment_id", how="left"
+    )
     refunds_before_payment = int((refund_payment.refunded_at < refund_payment.paid_at).sum())
     refunds_on_failed_payment = int((refund_payment.payment_status != "succeeded").sum())
     refund_larger_than_payment = int((refund_payment.amount > refund_payment.payment_amount + 0.01).sum())
+    refund_order_payment_mismatches = int((refund_payment.order_id != refund_payment.payment_order_id).sum())
+    refunds_by_payment = r.groupby("payment_id").amount.sum()
+    successful_payment_amounts = successful.groupby("payment_id").amount.sum()
+    refunds_over_payment_total = int(
+        (refunds_by_payment.sub(successful_payment_amounts, fill_value=0) > 0.01).sum()
+    )
     line_totals = i.groupby("order_id").line_total.sum()
+    orders_without_line_items = int((~o.order_id.isin(line_totals.index)).sum())
     subtotal_check = o.set_index("order_id").subtotal.sub(line_totals, fill_value=np.nan)
     total_check = o.order_total - (o.subtotal + o.tax_amount + o.shipping_amount)
     return {
@@ -78,6 +89,7 @@ def audit_tables(t: dict[str, pd.DataFrame]) -> dict:
             "median_days_registration_to_first_paid_order": round(float(registration_gap_days.median()), 2),
         },
         "financial_reconciliation": {
+            "orders_without_order_items": orders_without_line_items,
             "order_subtotal_line_item_mismatches_over_0_01": int((subtotal_check.abs() > 0.01).sum()),
             "order_total_formula_mismatches_over_0_01": int((total_check.abs() > 0.01).sum()),
             "negative_order_item_quantities": int((i.quantity < 0).sum()),
@@ -86,6 +98,8 @@ def audit_tables(t: dict[str, pd.DataFrame]) -> dict:
             "refunds_timestamped_before_payment": refunds_before_payment,
             "refunds_linked_to_failed_payment": refunds_on_failed_payment,
             "refund_events_larger_than_payment_amount": refund_larger_than_payment,
+            "refund_order_payment_id_mismatches": refund_order_payment_mismatches,
+            "payments_where_aggregate_refunds_exceed_payment": refunds_over_payment_total,
         },
     }
 
