@@ -26,8 +26,8 @@ This is a cash-collection proxy based on the supplied payment and refund records
 ## Repeat purchase
 
 - Lifetime repeat buyer: paying customer with at least two distinct successful paid orders during the full observed period.
-- Fixed-window repeat: paying customer with a second distinct successful paid order after their first paid order and within N days.
-- Mature customer for N days: first paid order date is on or before the final dataset order date minus N days.
+- Fixed-window repeat: paying customer with a second distinct successful paid order strictly after the first paid-order timestamp and no more than N × 24 hours later.
+- Mature customer for N days: first paid-order timestamp is at least N × 24 hours before the final successful paid-order timestamp. The SQL implementation preserves timestamp precision to match Python.
 
 The mature-customer denominator ensures each included customer has a complete opportunity to repurchase within the specified window. Repeat rates are not calculated from registration dates.
 
