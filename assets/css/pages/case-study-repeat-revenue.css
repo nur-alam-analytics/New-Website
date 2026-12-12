@@ -28,3 +28,12 @@
 .repeat-revenue-case .rr-final-cta{border-top:1px solid #e3e7ed}
 .repeat-revenue-case .rr-final-cta p:not(.rr-overline){color:#5f6672}
 @media(prefers-reduced-motion:reduce){.repeat-revenue-case *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Editorial figure treatment for original project visuals */
+.repeat-revenue-case .rr-figure{margin:18px 0 22px;padding:14px 14px 0;background:#fff;border:1px solid #e3e7ed;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(17,24,39,.035)}
+.repeat-revenue-case .rr-figure img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;border-radius:7px;background:#fff}
+.repeat-revenue-case .rr-figure figcaption{display:grid;gap:5px;margin:12px -14px 0;padding:15px 18px 17px;border-top:1px solid #e8edf3;background:#fbfcfe}
+.repeat-revenue-case .rr-figure figcaption strong{font-size:14px;line-height:1.35;color:#111827}
+.repeat-revenue-case .rr-figure figcaption span{font-size:12px;line-height:1.6;color:#667085;max-width:900px}
+@media(max-width:480px){.repeat-revenue-case .rr-figure{padding:8px 8px 0;border-radius:10px}.repeat-revenue-case .rr-figure figcaption{margin:9px -8px 0;padding:12px 13px 14px}}
