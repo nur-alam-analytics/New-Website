@@ -1422,3 +1422,9 @@ body.home-page .signature-feature-points-compact{margin-top:19px}
  body.home-page .retention-journey-caption{text-align:left;font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){body.home-page .retention-strip-scan{animation:none!important;display:none!important}}
+
+/* Explicitly re-enable only the travelling signal after the section-wide motion reset. */
+body.home-page .retention-story .retention-strip-scan{animation:retention-strip-scan 5.2s cubic-bezier(.45,0,.35,1) infinite!important}
+@media(prefers-reduced-motion:reduce){
+ body.home-page .retention-story .retention-strip-scan{animation:none!important;display:none!important}
+}
