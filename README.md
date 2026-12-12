@@ -18,7 +18,7 @@ The published HTML paths are intentionally kept stable:
 - `case-studies/cdnow/index.html` — CDNOW
 - `case-studies/rossmann/index.html` — Rossmann
 - `case-studies/stocksense/index.html` — StockSense
-- `case-studies/zephyr/index.html` — Zephyr
+- `case-studies/zephyr/index.html` — retained exploratory churn exercise (unlisted and `noindex` pending data-provenance verification)
 - `blog/index.html` — Insights / Blog
 - `free-ecom-tools/index.html` — Free Tools
 - `sample-analysis/index.html` — Sample Analysis
