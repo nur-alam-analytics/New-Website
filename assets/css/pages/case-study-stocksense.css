@@ -69,3 +69,18 @@ body{background:#fff;color:#111827;font-family:"IBM Plex Sans",sans-serif}
 .ss-deliverables{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
 .ss-deliverables span{padding:11px 13px;background:#f7f9fc;border:1px solid #e3e7ed;border-radius:7px;color:#374151;font-size:12px;line-height:1.5}
 @media(max-width:760px){.ss-insight-grid,.ss-method-grid,.ss-simulation-grid,.ss-data-grid{grid-template-columns:1fr}.ss-decision-list article{grid-template-columns:1fr;gap:7px}.ss-deliverables{grid-template-columns:1fr}.ss-detail-panel{padding:20px}.ss-insight{padding:19px}}
+
+/* SKU-level evidence table and exception diagnostics. */
+.ss-table-wrap{overflow-x:auto;border:1px solid #e3e7ed;border-radius:12px;background:#fff}
+.ss-results-table{width:100%;border-collapse:collapse;min-width:720px;text-align:left}
+.ss-results-table caption{padding:16px 18px;text-align:left;font:10px var(--mono);letter-spacing:.06em;color:#5f6672;background:#f7f9fc}
+.ss-results-table th,.ss-results-table td{padding:13px 16px;border-top:1px solid #e3e7ed;font-size:13px;line-height:1.5}
+.ss-results-table thead th{background:#f7f9fc;color:#4b5563;font:10px var(--mono);letter-spacing:.04em;white-space:nowrap}
+.ss-results-table tbody th{font-weight:600;color:#111827}
+.ss-results-table tbody th small{display:block;margin-top:3px;color:#7b8492;font:10px var(--mono)}
+.ss-results-table td{color:#374151;font-variant-numeric:tabular-nums}
+.ss-results-table .ss-positive{color:#176b57;font-weight:600}
+.ss-results-table .ss-negative{color:#b45309;font-weight:600}
+.ss-table-note{margin:0;padding:14px 17px;background:#f7f9fc;color:#5f6672;font-size:12px;line-height:1.7}
+.ss-sku-insights{margin-top:18px}
+@media(max-width:760px){.ss-table-wrap{margin-right:-2px}.ss-results-table th,.ss-results-table td{padding:12px}.ss-table-note{font-size:12px}}
