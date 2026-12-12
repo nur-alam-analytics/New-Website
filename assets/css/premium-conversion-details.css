@@ -179,3 +179,44 @@ body.home-page main .hero h1 em{
 body.home-page main .hero h1 em.is-typing::after{
   background:var(--ibm-blue);
 }
+
+/* Final homepage typography-colour consistency layer.
+   Colour-only overrides: preserve every section, card surface, layout and animation.
+   The closing CTA and dark hero portfolio card retain their dedicated contrast palettes. */
+body.home-page main > section:not(.closing-section) :is(h1,h2,h3,h4){
+  color:#161616 !important;
+}
+body.home-page main > section:not(.closing-section) :is(p,li){
+  color:#525252 !important;
+}
+body.home-page main > section:not(.closing-section) :is(.eyebrow,.card-index,.work-type,small,.hero-credentials,.home-price-meta,.process-card>span,.process-card small){
+  color:#6f6f6f !important;
+}
+body.home-page main > section:not(.closing-section) :is(h1 em,h2 em,.service-card-question,.signature-sample-link,.work-link,.work-card .work-link,.home-pricing-heading>div:last-child>a,.home-price-card>a,.section-link-row a,.work-footer a,a.text-link){
+  color:#0f62fe !important;
+  -webkit-text-fill-color:#0f62fe;
+}
+body.home-page main > section:not(.closing-section) :is(.hero h1>span){
+  color:#161616 !important;
+  -webkit-text-fill-color:#161616;
+}
+/* Dark portfolio result card: preserve its intentional white, pale-blue and violet text. */
+body.home-page main .hero-insight-card.hero-project-card .hero-project-kicker,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-caption,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-context p{
+  color:#ffffff !important;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-index,
+body.home-page main .hero-insight-card.hero-project-card .hero-project-footer{
+  color:#d0d0d0 !important;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-tag{
+  color:#d0bcff !important;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-project-footer a{
+  color:#a6c8ff !important;
+  -webkit-text-fill-color:#a6c8ff;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
+  -webkit-text-fill-color:transparent;
+}
