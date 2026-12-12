@@ -26,23 +26,24 @@ ORDER BY a.cohort_month,a.cohort_age_month;
 
 -- Fixed-window repeat rate: only customers with a fully observed window are included.
 WITH paid_order AS (
-  SELECT DISTINCT o.customer_id,DATE(o.ordered_at) AS ordered_date
+  -- Keep timestamp precision so this matches Python's elapsed-day definition.
+  SELECT DISTINCT o.customer_id,o.order_id,o.ordered_at
   FROM orders o JOIN payments p ON o.order_id=p.order_id WHERE p.payment_status='succeeded'
 ), first_order AS (
-  SELECT customer_id,MIN(ordered_date) AS first_date FROM paid_order GROUP BY customer_id
-), bounds AS (SELECT MAX(ordered_date) AS final_date FROM paid_order), windows(days) AS (VALUES(30),(60),(90),(180),(365))
+  SELECT customer_id,MIN(ordered_at) AS first_ordered_at FROM paid_order GROUP BY customer_id
+), bounds AS (SELECT MAX(ordered_at) AS final_ordered_at FROM paid_order), windows(days) AS (VALUES(30),(60),(90),(180),(365))
 SELECT w.days,
        COUNT(*) AS mature_customers,
        SUM(CASE WHEN EXISTS (
          SELECT 1 FROM paid_order p WHERE p.customer_id=f.customer_id
-           AND p.ordered_date>f.first_date
-           AND julianday(p.ordered_date)-julianday(f.first_date)<=w.days
+           AND p.ordered_at>f.first_ordered_at
+           AND (julianday(p.ordered_at)-julianday(f.first_ordered_at))*1.0<=w.days
        ) THEN 1 ELSE 0 END) AS repeat_customers,
        ROUND(100.0*SUM(CASE WHEN EXISTS (
          SELECT 1 FROM paid_order p WHERE p.customer_id=f.customer_id
-           AND p.ordered_date>f.first_date
-           AND julianday(p.ordered_date)-julianday(f.first_date)<=w.days
+           AND p.ordered_at>f.first_ordered_at
+           AND (julianday(p.ordered_at)-julianday(f.first_ordered_at))*1.0<=w.days
        ) THEN 1 ELSE 0 END)/COUNT(*),2) AS repeat_rate_pct
 FROM windows w CROSS JOIN first_order f CROSS JOIN bounds b
-WHERE julianday(f.first_date)<=julianday(b.final_date)-w.days
+WHERE (julianday(b.final_ordered_at)-julianday(f.first_ordered_at))>=w.days
 GROUP BY w.days ORDER BY w.days;
