@@ -605,3 +605,15 @@ body.home-page main .hero-project-footer a:hover b{transform:translate(3px,-3px)
 }
 
 
+
+
+/* Two-tone homepage headline: customer value first, action-led question second. */
+body.home-page main .hero h1.hero-headline .hero-headline-primary,
+body.home-page main .hero h1.hero-headline .hero-headline-question{
+  display:block;
+}
+body.home-page main .hero h1.hero-headline .hero-headline-question{
+  margin-top:.12em;
+  color:#176b67;
+  font-style:normal;
+}
