@@ -201,32 +201,31 @@ document.addEventListener('DOMContentLoaded',()=>{
 })();
 
 
-/* Count the three connected analysis lenses when the compact hero panel enters view. */
+/* Count the featured portfolio metric when the hero result card enters view. */
 (()=>{
  const init=()=>{
   const counter=document.querySelector('.hero-insight-counter[data-count-to]');
   if(!counter)return;
   const target=Number(counter.dataset.countTo)||0;
+  const decimals=Math.max(0,Math.min(2,Number(counter.dataset.countDecimals)||0));
+  const format=value=>value.toFixed(decimals)+'%';
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const animate=()=>{
-   if(reduced){counter.textContent=String(target);return;}
-   const duration=1050,start=performance.now();
+   if(reduced){counter.textContent=format(target);return;}
+   const duration=1350,start=performance.now();
    const tick=now=>{
     const progress=Math.min(1,(now-start)/duration);
     const eased=1-Math.pow(1-progress,3);
-    counter.textContent=String(Math.round(target*eased));
+    counter.textContent=format(target*eased);
     if(progress<1)requestAnimationFrame(tick);
    };
    requestAnimationFrame(tick);
   };
   if(!('IntersectionObserver' in window)){animate();return;}
   const observer=new IntersectionObserver(entries=>{
-   if(entries.some(entry=>entry.isIntersecting)){
-    animate();
-    observer.disconnect();
-   }
-  },{threshold:.55});
+   if(entries.some(entry=>entry.isIntersecting)){animate();observer.disconnect();}
+  },{threshold:.35});
   observer.observe(counter);
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
-})();
+})();;
