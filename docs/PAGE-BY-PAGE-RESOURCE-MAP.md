@@ -115,3 +115,8 @@ The dedicated maintenance notes are in `docs/pages/WORK-WITH-ME.md`. The page ha
 ## Case Studies overview audit — completed third
 
 Added `docs/pages/CASE-STUDIES.md`. The overview page has one page-specific stylesheet, four shared stylesheets, and the shared navigation script. It links to the four individual case-study pages and does not load page-owned imagery. The detail pages retain separate HTML and CSS ownership.
+
+
+## Portfolio indexing status — 12 December 2026
+
+The Case Studies overview and homepage feature four studies: Repeat Revenue, CDNOW, StockSense and Rossmann. The Zephyr churn exercise remains in the repository and at its existing route for reference, but is not linked from public portfolio pages, is marked `noindex,follow`, and is excluded from `sitemap.xml` while its dataset provenance and churn event horizon are verified. Do not reintroduce its reported performance metrics into public marketing claims until that verification is complete.
