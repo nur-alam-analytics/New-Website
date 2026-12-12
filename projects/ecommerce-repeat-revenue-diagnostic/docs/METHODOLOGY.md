@@ -47,7 +47,7 @@ Acquisition channel is the customer table's first-touch channel. Results are cus
 
 The available source fields support order, customer, payment and refund analysis, plus descriptive summaries of supplied first-touch channel and customer-segment attributes. There is no advertising spend, campaign-level attribution, experiment assignment or verified Shopify platform data. CAC, ROAS, incremental lift, profit and predictive CLV are outside the evidence boundary and are not claimed. Net collected after refunds must not be interpreted as profit.
 
-This project uses synthetic educational data only. Client data is never displayed in portfolio materials. Client information is treated as confidential under applicable NDA and agreed confidentiality terms; public sharing of any client work requires explicit written permission.
+Dataset provenance and classification are documented in the project README. Client data is never displayed in portfolio materials. Client information is treated as confidential under the applicable NDA and agreed terms; public sharing of client work requires explicit written permission.
 
 ## Reproducibility
 
