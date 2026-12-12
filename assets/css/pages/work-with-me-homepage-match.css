@@ -406,10 +406,10 @@ body.work-with-me-page main .hero h1{font-size:clamp(46px,5.8vw,76px)!important;
 body.work-with-me-page main .section h2,
 body.work-with-me-page main .section-head h2,
 body.work-with-me-page main .cta h2{font-size:clamp(34px,4.1vw,52px)!important;line-height:1.1!important;letter-spacing:-.055em!important;font-weight:600!important}
-body.work-with-me-page main .cta{background:#0b0c0e!important;color:#fff!important;border-top:1px solid #24272b!important}
+body.work-with-me-page main .cta{background:#102f32!important;color:#fff!important;border-top:0!important}
 body.work-with-me-page main .cta h2,body.work-with-me-page main .cta h2 em{color:#fff!important;-webkit-text-fill-color:#fff!important}
-body.work-with-me-page main .cta .eyebrow{color:#a9baff!important}
-body.work-with-me-page main .cta p{color:#d2d5da!important}
+body.work-with-me-page main .cta .eyebrow{color:#a9c9be!important}
+body.work-with-me-page main .cta p{color:#c5d6cf!important}
 body.work-with-me-page main .cta .btn{background:#0f62fe!important;border-color:#0f62fe!important;color:#fff!important}
 body.work-with-me-page main .cta .btn:hover{background:#0043ce!important;border-color:#0043ce!important}
 body.work-with-me-page footer.site-footer,body.work-with-me-page .site-footer{background:#0b0c0e!important;border-top:1px solid #24272b!important;color:#fff!important}
