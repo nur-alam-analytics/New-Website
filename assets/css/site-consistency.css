@@ -31,12 +31,12 @@ body.home-page main .eyebrow{
 }
 body.home-page main .service-card{
   border:1px solid #dedfdd!important;
-  border-top:4px solid #2456d6!important;
+  border-top:4px solid #176b67!important;
   box-shadow:0 5px 18px rgba(10,12,15,.045)!important;
 }
 body.home-page main .service-card-featured{
-  background:#f1f3fa!important;
-  border-top-color:#2456d6!important;
+  background:#edf4f0!important;
+  border-top-color:#176b67!important;
 }
 body.home-page main .service-card h3{
   font-size:clamp(22px,2.1vw,25px)!important;
@@ -93,8 +93,8 @@ body.home-page main .closing-inner h2{
   --site-mono:"DM Mono",ui-monospace,monospace;
   --site-ink:#151719;
   --site-deep:#0b0c0e;
-  --site-primary:#2456d6;
-  --site-accent:#2456d6;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
   --site-paper:#f5f5f3;
   --site-surface:#fff;
   --site-soft:#eeeeec;
@@ -134,15 +134,15 @@ main .service-card p,main .work-card-copy p,main .approach-steps p,main .step p,
 }
 main label{font-size:14px!important;line-height:1.5!important;font-weight:600!important}
 main input,main select,main textarea{font-family:var(--site-font)!important;font-size:15px!important;line-height:1.5!important;border-color:var(--site-border-strong)}
-main input:focus,main select:focus,main textarea:focus{border-color:var(--site-primary);outline:3px solid rgba(36,86,214,.15)}
-main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-underline-offset:4px;text-decoration-color:#b7c6f2}
+main input:focus,main select:focus,main textarea:focus{border-color:var(--site-primary);outline:3px solid rgba(23,107,103,.15)}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-underline-offset:4px;text-decoration-color:#b9d4ce}
 main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:var(--site-deep)}
 main .button,main .btn,main a.button,main .contact-btn,main button:not(.menu){font-family:var(--site-font)!important;font-size:14px!important;font-weight:600!important;line-height:1.35!important}
 main a.button,main a.btn,main .button.primary,main .btn.primary,main .contact-submit,main .contact-btn:not(.secondary),header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
   display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 18px;border:1px solid var(--site-deep);border-radius:4px;background:var(--site-deep);color:#fff;text-decoration:none;
 }
 main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,main .contact-submit:hover,main .contact-btn:not(.secondary):hover,header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
-  background:#1d47b5;border-color:#1d47b5;color:#fff;
+  background:#125b56;border-color:#125b56;color:#fff;
 }
 header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
   font-family:var(--site-font)!important;font-size:14px!important;font-style:normal!important;font-weight:600!important;line-height:1.35!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important;
@@ -165,7 +165,7 @@ body:not(.home-page) main em{color:var(--site-primary)}
 body:not(.home-page) footer,body.home-page footer{background:var(--site-deep);color:#e7eaf2}
 body:not(.home-page) footer a,body.home-page footer a{color:#c8d3f7}
 body:not(.home-page) footer a:hover,body.home-page footer a:hover{color:#fff}
-body:not(.home-page) :focus-visible,body.home-page :focus-visible{outline:3px solid rgba(36,86,214,.45);outline-offset:4px}
+body:not(.home-page) :focus-visible,body.home-page :focus-visible{outline:3px solid rgba(23,107,103,.45);outline-offset:4px}
 ::selection{background:#dce4ff;color:var(--site-deep)}
 @media(max-width:760px){
   body{font-size:16px}
@@ -1826,8 +1826,8 @@ body.home-page main .career-proof-note{
 :root{
   --site-ink:#151719;
   --site-deep:#0b0c0e;
-  --site-primary:#2456d6;
-  --site-accent:#2456d6;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
   --site-paper:#f5f5f3;
   --site-surface:#ffffff;
   --site-soft:#eeeeec;
@@ -1851,20 +1851,20 @@ header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
 }
 header nav a:hover,header .primary-nav a:hover,header .navlinks a:hover,
 header nav a[aria-current="page"],header .navlinks a[aria-current="page"]{
-  color:#2456d6!important;
+  color:#176b67!important;
 }
 header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
   background:#0b0c0e!important;border-color:#0b0c0e!important;color:#fff!important;
 }
 header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
-  background:#2456d6!important;border-color:#2456d6!important;color:#fff!important;
+  background:#176b67!important;border-color:#176b67!important;color:#fff!important;
 }
 main h1,main h2,main h3,main h4{color:#111315!important}
 main h1 em,main h2 em,main h3 em,
 body.home-page .hero h1 em,body.home-page .section-heading h2 em,
 body.home-page .intro-grid h2 em,body.home-page .about-grid h2 em,
 body.home-page .signature-feature-copy h2 em,body.home-page .closing-inner h2 em{
-  color:#2456d6!important;
+  color:#176b67!important;
 }
 main .eyebrow,main .kicker,main .case-label,main .num,main .number,
 main .panel-label,main .tag,main .study-meta,main .study-kicker,
@@ -1873,11 +1873,11 @@ main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){
   text-decoration-color:#9bb0ed!important;
 }
 main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{
-  color:#2456d6!important;
+  color:#176b67!important;
 }
 main .text-link,main .section-link-row a,main .work-footer a,
 main .engagement a,main .fit li:before,main .faq summary:after{
-  color:#2456d6!important;
+  color:#176b67!important;
 }
 main a.button,main a.btn,main .button.primary,main .btn.primary,
 main .contact-submit,main .contact-btn:not(.secondary),
@@ -1887,13 +1887,13 @@ main button:not(.menu),header .nav-cta{
 main a.button:hover,main a.btn:hover,main .button.primary:hover,
 main .btn.primary:hover,main .contact-submit:hover,
 main .contact-btn:not(.secondary):hover,main button:not(.menu):hover{
-  background:#2456d6!important;border-color:#2456d6!important;color:#fff!important;
+  background:#176b67!important;border-color:#176b67!important;color:#fff!important;
 }
 main .button.secondary,main .btn.secondary,main .contact-btn.secondary{
   background:#fff!important;border-color:#c8cac7!important;color:#151719!important;
 }
 main .button.secondary:hover,main .btn.secondary:hover,
-main .contact-btn.secondary:hover{border-color:#2456d6!important;color:#2456d6!important}
+main .contact-btn.secondary:hover{border-color:#176b67!important;color:#176b67!important}
 main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,
 main .study,main .engagement,main .focus,main .deliverable,
 main .contact-form-card,main .contact-aside{
@@ -1905,10 +1905,10 @@ main .soft,main .section.soft,main .disclaimer,main .callout{
   background:#eeeeec!important;
 }
 main .metric strong,main .big-num,main .viz-big,main .case-metric strong{color:#111315!important}
-main .fill,main .viz-fill{background:#2456d6!important}
+main .fill,main .viz-fill{background:#176b67!important}
 main input,main select,main textarea{border-color:#c8cac7!important}
 main input:focus,main select:focus,main textarea:focus{
-  border-color:#2456d6!important;outline:3px solid rgba(36,86,214,.14)!important;
+  border-color:#176b67!important;outline:3px solid rgba(23,107,103,.14)!important;
 }
 body.home-page .intro-band,body.home-page .work-section{
   background:#eeeeec!important;border-color:#dedfdd!important;
@@ -1917,7 +1917,7 @@ body.home-page .service-card,body.home-page .work-card{
   background:#fff!important;border-color:#dedfdd!important;
 }
 body.home-page .service-card-featured{
-  background:#f0f0ee!important;border-top-color:#2456d6!important;
+  background:#f0f0ee!important;border-top-color:#176b67!important;
 }
 body.home-page .hero h1,body.home-page .intro-grid h2,
 body.home-page .section-heading h2,body.home-page .about-grid h2,
@@ -1944,15 +1944,15 @@ body.home-page .closing-section .button-light{
   background:#fff!important;border-color:#fff!important;color:#0b0c0e!important;
 }
 body.home-page .closing-section .button-light:hover{
-  background:#2456d6!important;border-color:#2456d6!important;color:#fff!important;
+  background:#176b67!important;border-color:#176b67!important;color:#fff!important;
 }
 body.home-page .work-result{
-  background:#edf1fc!important;border-left-color:#2456d6!important;color:#172b60!important;
+  background:#edf1fc!important;border-left-color:#176b67!important;color:#172b60!important;
 }
 body.home-page .evidence-result .evidence-kicker{color:#596b9b!important}
-body.home-page .evidence-result small b{color:#2456d6!important}
+body.home-page .evidence-result small b{color:#176b67!important}
 body:not(.home-page) .hero h1 em,body:not(.home-page) .hero h2 em{
-  color:#2456d6!important;
+  color:#176b67!important;
 }
 body:not(.home-page) .hero-card,body:not(.home-page) .cta,
 body:not(.home-page) footer,body:not(.home-page) .closing-section{
@@ -1971,7 +1971,7 @@ body:not(.home-page) .hero-card .btn,body:not(.home-page) .cta .btn{
   background:#fff!important;color:#0b0c0e!important;border-color:#fff!important;
 }
 body:not(.home-page) .hero-card .btn:hover,body:not(.home-page) .cta .btn:hover{
-  background:#2456d6!important;color:#fff!important;border-color:#2456d6!important;
+  background:#176b67!important;color:#fff!important;border-color:#176b67!important;
 }
 body:not(.home-page) footer a{color:#fff!important}
 body:not(.home-page) footer a:hover{color:#a9baff!important}
@@ -1982,12 +1982,12 @@ body:not(.home-page) .panel-label,body:not(.home-page) .case-label{
 body:not(.home-page) .step,body:not(.home-page) .engagement{
   border-color:#dedfdd!important;
 }
-body:not(.home-page) .step{border-top-color:#2456d6!important}
+body:not(.home-page) .step{border-top-color:#176b67!important}
 body:not(.home-page) .engagement:nth-child(2){
-  border-color:#aebce7!important;box-shadow:0 14px 36px rgba(36,86,214,.08)!important;
+  border-color:#aebce7!important;box-shadow:0 14px 36px rgba(23,107,103,.08)!important;
 }
 body:not(.home-page) .engagement:nth-child(2):before{
-  color:#2456d6!important;background:#edf1fc!important;
+  color:#176b67!important;background:#edf1fc!important;
 }
 body:not(.home-page) .analysis-walkthrough .walkthrough-shell,
 body:not(.home-page) .analysis-walkthrough .walkthrough-detail{
@@ -1997,7 +1997,7 @@ body:not(.home-page) .analysis-walkthrough .walkthrough-rail{
   background:#15181d!important;
 }
 body:not(.home-page) .analysis-walkthrough .walkthrough-tab.active{
-  background:rgba(36,86,214,.18)!important;border-color:rgba(155,180,255,.42)!important;
+  background:rgba(23,107,103,.18)!important;border-color:rgba(155,180,255,.42)!important;
 }
 body:not(.home-page) .analysis-walkthrough .walkthrough-tab:focus-visible{
   outline-color:#9bb4ff!important;
@@ -2042,7 +2042,7 @@ body.home-page main .process-card h3{color:#151719!important}
 body.home-page main .process-card p{color:#4b5056!important}
 body.home-page main .process-card small{font-weight:600!important}
 body.home-page main .service-card li:before{
-  background:#2456d6!important;
+  background:#176b67!important;
 }
 body.home-page main .signature-feature-image{
   border-color:#dedfdd!important;
@@ -2065,8 +2065,8 @@ body.home-page main .signature-image-metrics b{
 body.home-page main .signature-image-legend i,
 body.home-page main .signature-image-metrics svg circle,
 body.home-page main .signature-image-metrics svg rect:first-child{
-  background:#2456d6!important;
-  fill:#2456d6!important;
+  background:#176b67!important;
+  fill:#176b67!important;
 }
 body.home-page main .signature-image-metrics svg rect{fill:#9bb0ed!important}
 body.home-page main .signature-image-metrics svg path{stroke:#9bb0ed!important}
@@ -2078,12 +2078,12 @@ body.home-page main .signature-feature-points>article+article{
   border-color:#dedfdd!important;
 }
 body.home-page main .signature-feature-points>article>span{
-  background:#edf1fc!important;color:#2456d6!important;
+  background:#edf1fc!important;color:#176b67!important;
 }
 body.home-page main .signature-feature-points>article strong{color:#151719!important}
 body.home-page main .signature-feature-points>article p{color:#4b5056!important}
 body.home-page main .signature-feature-note{
-  border-left-color:#2456d6!important;
+  border-left-color:#176b67!important;
   background:#eeeeec!important;color:#4b5056!important;
 }
 @media(max-width:760px){
@@ -2120,15 +2120,15 @@ body.home-page main>.intro-band .dark-eyebrow{color:#62676d!important}
 body.home-page main>.intro-band h2 em,
 body.home-page main .section-heading h2 em,
 body.home-page main .intro-grid h2 em,
-body.home-page main .about-grid h2 em{color:#2456d6!important}
+body.home-page main .about-grid h2 em{color:#176b67!important}
 body.home-page main .service-card-featured{
-  background:#f1f3fa!important;
-  border-top:3px solid #2456d6!important;
+  background:#edf4f0!important;
+  border-top:3px solid #176b67!important;
 }
 body.home-page main .service-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
 body.home-page main .service-card:hover{
   transform:translateY(-5px);
-  border-color:#b7c6f2!important;
+  border-color:#b9d4ce!important;
   box-shadow:0 18px 42px rgba(10,12,15,.09)!important;
 }
 body.home-page main .work-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
@@ -2138,7 +2138,7 @@ body.home-page main .work-card:hover{
   box-shadow:0 18px 42px rgba(10,12,15,.09)!important;
 }
 body.home-page main .evidence-card.evidence-result{
-  border-top:3px solid #2456d6!important;
+  border-top:3px solid #176b67!important;
   box-shadow:0 8px 24px rgba(10,12,15,.035)!important;
 }
 body.home-page main .evidence-result strong{color:#111315!important}
@@ -2152,18 +2152,18 @@ body.home-page main .evidence-result .evidence-kicker{color:#53689f!important}
 
 
 /* Final brand alignment: neutral surfaces, black type and cobalt accents. */
-body.home-page main .service-card{border-color:#dedfdd!important;border-top-color:#2456d6!important}
-body.home-page main .service-card-featured{background:#f1f3fa!important;border-top-color:#2456d6!important}
+body.home-page main .service-card{border-color:#dedfdd!important;border-top-color:#176b67!important}
+body.home-page main .service-card-featured{background:#edf4f0!important;border-top-color:#176b67!important}
 body.home-page main .service-card li{color:#30343a!important}
-body.home-page main .work-result{border-left-color:#2456d6!important;background:#eef1fb!important;color:#263d79!important}
+body.home-page main .work-result{border-left-color:#176b67!important;background:#eef1fb!important;color:#263d79!important}
 body.home-page main .process-section{background:#eeeeec!important}
 body.home-page main .process-card>span,body.home-page main .process-card small{color:#53689f!important}
 body.home-page main .process-card h3{color:#151719!important}
 body.home-page main .process-card p{color:#454a51!important}
 body.home-page main .resource-card>b,body.home-page main .resource-card>span{color:#244aa8!important}
 body.home-page main .resource-card:hover{border-color:#9aaee8!important}
-body.home-page main .signature-feature-points>article>span{background:#e9edfb!important;color:#2456d6!important}
-body.home-page main .signature-feature-note{border-left-color:#2456d6!important;background:#f1f3fa!important}
+body.home-page main .signature-feature-points>article>span{background:#e9edfb!important;color:#176b67!important}
+body.home-page main .signature-feature-note{border-left-color:#176b67!important;background:#edf4f0!important}
 @media(max-width:980px){body.home-page main>.hero h1{font-size:clamp(48px,6vw,68px)!important}}
 
 
@@ -2172,7 +2172,7 @@ body.home-page main .evidence-card.evidence-standard{
   min-height:164px!important;
   padding:22px 21px!important;
   border:1px solid #dedfdd!important;
-  border-top:3px solid #2456d6!important;
+  border-top:3px solid #176b67!important;
   background:#fff!important;
   box-shadow:0 5px 18px rgba(10,12,15,.035)!important;
 }
@@ -2245,8 +2245,8 @@ body main .signature-image-card .signature-image-legend{
   --site-mono:"DM Mono",ui-monospace,monospace;
   --site-ink:#151719;
   --site-deep:#0b0c0e;
-  --site-primary:#2456d6;
-  --site-accent:#2456d6;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
   --site-paper:#f5f5f3;
   --site-surface:#fff;
   --site-soft:#eeeeec;
@@ -2276,7 +2276,7 @@ body main .chart-label,body main .visual-kicker{
   color:var(--site-primary)!important;
 }
 body main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){
-  text-decoration-color:#b7c6f2!important;
+  text-decoration-color:#b9d4ce!important;
 }
 body main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{
   color:var(--site-primary)!important;
@@ -2924,15 +2924,15 @@ body.home-page main .about-grid .light-link.button {
   gap: 12px !important;
   min-height: 48px !important;
   padding: 13px 19px !important;
-  border: 1px solid #2456d6 !important;
+  border: 1px solid #176b67 !important;
   border-radius: 4px !important;
-  background: #2456d6 !important;
+  background: #176b67 !important;
   color: #fff !important;
   font-size: 13px !important;
   font-weight: 700 !important;
   line-height: 1.25 !important;
   text-decoration: none !important;
-  box-shadow: 0 5px 14px rgba(36,86,214,.16) !important;
+  box-shadow: 0 5px 14px rgba(23,107,103,.16) !important;
   transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
 }
 body.home-page main .section-link-row .section-link-button:hover,
@@ -2942,12 +2942,12 @@ body.home-page main .about-grid .light-link.button:hover {
   background: #173fae !important;
   border-color: #173fae !important;
   color: #fff !important;
-  box-shadow: 0 9px 22px rgba(36,86,214,.25) !important;
+  box-shadow: 0 9px 22px rgba(23,107,103,.25) !important;
 }
 body.home-page main .section-link-row .section-link-button:focus-visible,
 body.home-page main .signature-feature-link.button:focus-visible,
 body.home-page main .about-grid .light-link.button:focus-visible {
-  outline: 3px solid rgba(36,86,214,.3) !important;
+  outline: 3px solid rgba(23,107,103,.3) !important;
   outline-offset: 3px !important;
 }
 @media (max-width: 650px) {
@@ -3049,16 +3049,16 @@ body.home-page main .about-grid a.button {
   gap: 10px !important;
   min-height: 48px !important;
   padding: 13px 19px !important;
-  border: 1px solid #2456d6 !important;
+  border: 1px solid #176b67 !important;
   border-radius: 4px !important;
-  background: #2456d6 !important;
+  background: #176b67 !important;
   color: #fff !important;
   font-family: inherit !important;
   font-size: 14px !important;
   font-weight:600 !important;
   line-height: 1.25 !important;
   text-decoration: none !important;
-  box-shadow: 0 5px 14px rgba(36,86,214,.16) !important;
+  box-shadow: 0 5px 14px rgba(23,107,103,.16) !important;
   transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
 }
 body.home-page main .hero-actions a.button:hover,
@@ -3070,14 +3070,14 @@ body.home-page main .about-grid a.button:hover {
   border-color: #173fae !important;
   background: #173fae !important;
   color: #fff !important;
-  box-shadow: 0 9px 22px rgba(36,86,214,.25) !important;
+  box-shadow: 0 9px 22px rgba(23,107,103,.25) !important;
 }
 body.home-page main .hero-actions a.button:focus-visible,
 body.home-page main .section-link-row a.button:focus-visible,
 body.home-page main .signature-feature-copy a.button:focus-visible,
 body.home-page main .work-footer a.button:focus-visible,
 body.home-page main .about-grid a.button:focus-visible {
-  outline: 3px solid rgba(36,86,214,.3) !important;
+  outline: 3px solid rgba(23,107,103,.3) !important;
   outline-offset: 3px !important;
 }
 body.home-page main .work-footer {
@@ -3123,8 +3123,8 @@ body.home-page main .work-footer > a.button span[aria-hidden="true"] {
   -webkit-text-fill-color: #ffffff !important;
 }
 body.home-page main .work-footer > a.button {
-  background: #2456d6 !important;
-  border-color: #2456d6 !important;
+  background: #176b67 !important;
+  border-color: #176b67 !important;
 }
 body.home-page main .work-footer > a.button:hover {
   background: #173fae !important;
@@ -3134,7 +3134,7 @@ body.home-page main .work-footer > a.button:hover {
 
 /* 2026-12-11 site-wide CTA system: one consistent, accessible button language on every page. */
 :root {
-  --na-button-primary: #2456d6;
+  --na-button-primary: #176b67;
   --na-button-hover: #173fae;
   --na-button-text: #ffffff;
   --na-button-radius: 5px;
@@ -3170,7 +3170,7 @@ body header .nav-cta {
   text-align: center !important;
   text-decoration: none !important;
   cursor: pointer !important;
-  box-shadow: 0 4px 12px rgba(36,86,214,.16) !important;
+  box-shadow: 0 4px 12px rgba(23,107,103,.16) !important;
   transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease, color .2s ease !important;
 }
 body main a.button:hover,
@@ -3188,7 +3188,7 @@ body header .nav-cta:hover {
   background: var(--na-button-hover) !important;
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
-  box-shadow: 0 8px 20px rgba(36,86,214,.24) !important;
+  box-shadow: 0 8px 20px rgba(23,107,103,.24) !important;
 }
 body main a.button:focus-visible,
 body main a.btn:focus-visible,
@@ -3200,7 +3200,7 @@ body main .sample-preview-link:focus-visible,
 body main button[type="submit"]:focus-visible,
 body main input[type="submit"]:focus-visible,
 body header .nav-cta:focus-visible {
-  outline: 3px solid rgba(36,86,214,.32) !important;
+  outline: 3px solid rgba(23,107,103,.32) !important;
   outline-offset: 3px !important;
 }
 body main a.button:active,
@@ -3214,7 +3214,7 @@ body main button[type="submit"]:active,
 body main input[type="submit"]:active,
 body header .nav-cta:active {
   transform: translateY(0) scale(.985) !important;
-  box-shadow: 0 2px 6px rgba(36,86,214,.16) !important;
+  box-shadow: 0 2px 6px rgba(23,107,103,.16) !important;
 }
 body main a.button:disabled,
 body main .button:disabled,
@@ -3252,7 +3252,7 @@ body main .btn.secondary:hover {
   border-color: var(--na-button-primary) !important;
   color: #173b78 !important;
   -webkit-text-fill-color: #173b78 !important;
-  box-shadow: 0 7px 18px rgba(36,86,214,.12) !important;
+  box-shadow: 0 7px 18px rgba(23,107,103,.12) !important;
 }
 /* Keep the intentional light CTA on the dark closing panel legible. */
 body main a.button-light,
@@ -3514,9 +3514,9 @@ body.home-page main .hero-actions a.button-secondary{
 }
 body.home-page main .hero-actions a.button-secondary:hover{
   background:#edf3ff!important;
-  border-color:#2456d6!important;
+  border-color:#176b67!important;
   color:#173b78!important;
-  box-shadow:0 8px 20px rgba(36,86,214,.12)!important;
+  box-shadow:0 8px 20px rgba(23,107,103,.12)!important;
 }
 body main a.button,body main a.btn,body main button{
   -webkit-tap-highlight-color:transparent;
@@ -3547,31 +3547,31 @@ body main a.button,body main a.btn,body main button{
 
 /* Carbon-inspired light hero and shared cobalt accent alignment. */
 :root{
-  --blue:#2456d6;
-  --contact-blue:#2456d6;
-  --site-primary:#2456d6;
+  --blue:#176b67;
+  --contact-blue:#176b67;
+  --site-primary:#176b67;
 }
 body.home-page main>.hero.section-shell{
   color:#151719!important;
   background:
-    radial-gradient(ellipse at 7% 0%,rgba(36,86,214,.075),transparent 38%),
-    radial-gradient(ellipse at 92% 100%,rgba(36,86,214,.045),transparent 34%),
+    radial-gradient(ellipse at 7% 0%,rgba(23,107,103,.075),transparent 38%),
+    radial-gradient(ellipse at 92% 100%,rgba(23,107,103,.045),transparent 34%),
     #f7f8f5!important;
 }
 body.home-page main>.hero.section-shell:before{
-  border-color:rgba(36,86,214,.12)!important;
-  box-shadow:0 0 0 65px rgba(36,86,214,.025),0 0 0 130px rgba(36,86,214,.015)!important;
+  border-color:rgba(23,107,103,.12)!important;
+  box-shadow:0 0 0 65px rgba(23,107,103,.025),0 0 0 130px rgba(23,107,103,.015)!important;
 }
 body.home-page main>.hero .eyebrow{color:#53689f!important}
-body.home-page main>.hero .eyebrow-line{background:#2456d6!important}
+body.home-page main>.hero .eyebrow-line{background:#176b67!important}
 body.home-page main>.hero h1{color:#151719!important}
-body.home-page main>.hero h1 em{color:#2456d6!important}
+body.home-page main>.hero h1 em{color:#176b67!important}
 body.home-page main>.hero .hero-lede{color:#4b5056!important}
 body.home-page main>.hero .button-primary{
-  background:#2456d6!important;
-  border-color:#2456d6!important;
+  background:#176b67!important;
+  border-color:#176b67!important;
   color:#fff!important;
-  box-shadow:0 8px 22px rgba(36,86,214,.16)!important;
+  box-shadow:0 8px 22px rgba(23,107,103,.16)!important;
 }
 body.home-page main>.hero .button-primary:hover{
   background:#173fae!important;
@@ -3585,15 +3585,15 @@ body.home-page main>.hero .button-secondary{
 }
 body.home-page main>.hero .button-secondary:hover{
   background:#edf3ff!important;
-  border-color:#2456d6!important;
+  border-color:#176b67!important;
   color:#173b78!important;
 }
 body.home-page main>.hero .text-link{color:#173b78!important}
-body.home-page main>.hero .text-link:hover{color:#2456d6!important}
+body.home-page main>.hero .text-link:hover{color:#176b67!important}
 @media(max-width:760px){
   body.home-page main>.hero.section-shell{
     background:
-      radial-gradient(ellipse at 8% 0%,rgba(36,86,214,.07),transparent 42%),
+      radial-gradient(ellipse at 8% 0%,rgba(23,107,103,.07),transparent 42%),
       #f7f8f5!important;
   }
 }
