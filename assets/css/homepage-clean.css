@@ -898,3 +898,107 @@ body.home-page main .hero .hero-copy .eyebrow{display:none}
     animation:none!important;
   }
 }
+
+
+/* Signature project: animated customer journey and cohort-retention story. */
+body.home-page .retention-story{
+  position:relative;
+  margin:30px 0 34px;
+  padding:22px 24px 18px;
+  overflow:hidden;
+  border:1px solid #dce8e1;
+  border-radius:5px;
+  background:linear-gradient(145deg,#fbfdfb 0%,#f1f6f2 100%);
+}
+body.home-page .retention-story:before{
+  content:"";
+  position:absolute;
+  width:320px;height:220px;right:-100px;top:-130px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(91,153,130,.13),transparent 70%);
+  pointer-events:none;
+}
+body.home-page .retention-story-heading{
+  position:relative;z-index:1;
+  display:flex;justify-content:space-between;gap:14px;
+  color:#53736a;font:500 10px/1.5 "DM Mono",monospace;
+  letter-spacing:.1em;
+}
+body.home-page .retention-story-graphic{
+  display:block;position:relative;width:100%;height:auto;margin:8px 0 0;
+  overflow:visible;
+}
+body.home-page .retention-story-graphic text{
+  fill:#244a43;font:600 11px "DM Mono",monospace;letter-spacing:.07em;
+}
+body.home-page .retention-story-graphic .milestone-sub{
+  fill:#71847c;font:400 11px "IBM Plex Sans",sans-serif;letter-spacing:0;
+}
+body.home-page .retention-story-graphic .journey-track{
+  fill:none;stroke:#d4e1d9;stroke-width:2;stroke-dasharray:3 7;
+}
+body.home-page .retention-story-graphic .journey-progress{
+  fill:none;stroke:url(#retentionLine);stroke-width:2.5;stroke-linecap:round;
+  stroke-dasharray:968;stroke-dashoffset:968;
+  animation:retention-journey-draw 12s ease-in-out infinite;
+}
+body.home-page .retention-story-graphic .milestone-halo{
+  fill:#edf5ef;stroke:#8aafa0;stroke-width:1.2;
+  transform-box:fill-box;transform-origin:center;
+  animation:retention-milestone 4s ease-in-out infinite;
+}
+body.home-page .retention-story-graphic .milestone-two .milestone-halo{animation-delay:1s}
+body.home-page .retention-story-graphic .milestone-three .milestone-halo{animation-delay:2s}
+body.home-page .retention-story-graphic .milestone-four .milestone-halo{animation-delay:3s}
+body.home-page .retention-story-graphic .milestone-dot{fill:#176b67;stroke:#fff;stroke-width:2}
+body.home-page .retention-story-graphic .cohort-area{fill:url(#retentionArea)}
+body.home-page .retention-story-graphic .cohort-curve{
+  fill:none;stroke:#4d8b77;stroke-width:2.5;stroke-linecap:round;
+  stroke-dasharray:1100;stroke-dashoffset:1100;
+  animation:retention-curve-draw 12s ease-in-out infinite;
+}
+body.home-page .retention-story-graphic .cohort-marker{
+  fill:#fff;stroke:#397f70;stroke-width:2;
+  transform-box:fill-box;transform-origin:center;
+  animation:retention-marker-pulse 3.8s ease-in-out infinite;
+}
+body.home-page .retention-story-graphic .cohort-marker:nth-of-type(2){animation-delay:1s}
+body.home-page .retention-story-graphic .cohort-marker:nth-of-type(3){animation-delay:2s}
+body.home-page .retention-story-graphic .curve-label,
+body.home-page .retention-story-graphic .curve-note{
+  fill:#688078;font:500 9px "DM Mono",monospace;letter-spacing:.08em;
+}
+body.home-page .retention-story-graphic .curve-note{font-size:8px;letter-spacing:.025em}
+body.home-page .retention-story-graphic .journey-traveller{
+  fill:#fff;stroke:#176b67;stroke-width:3;
+  filter:drop-shadow(0 0 5px rgba(23,107,103,.3));
+}
+body.home-page .retention-story-caption{
+  position:relative;z-index:1;max-width:760px;margin:0 auto;
+  color:#536b62;font-size:13px!important;line-height:1.6!important;text-align:center;
+}
+@keyframes retention-journey-draw{0%,8%{stroke-dashoffset:968}55%,90%,100%{stroke-dashoffset:0}}
+@keyframes retention-curve-draw{0%,12%{stroke-dashoffset:1100}65%,90%,100%{stroke-dashoffset:0}}
+@keyframes retention-milestone{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.16);opacity:1}}
+@keyframes retention-marker-pulse{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.45);opacity:1}}
+@media(max-width:760px){
+  body.home-page .retention-story{margin:24px 0 28px;padding:17px 13px 15px}
+  body.home-page .retention-story-heading{font-size:8px;letter-spacing:.06em}
+  body.home-page .retention-story-graphic{margin-top:13px}
+  body.home-page .retention-story-graphic text{font-size:10px}
+  body.home-page .retention-story-graphic .milestone-sub{font-size:10px}
+  body.home-page .retention-story-caption{font-size:12px!important;text-align:left}
+}
+@media(max-width:480px){
+  body.home-page .retention-story-heading{flex-direction:column;gap:4px}
+  body.home-page .retention-story-graphic{width:100%;min-width:0}
+  body.home-page .retention-story-graphic .curve-note{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .retention-story-graphic *,
+  body.home-page .retention-story-graphic .journey-traveller{
+    animation:none!important;
+  }
+  body.home-page .retention-story-graphic .journey-progress,
+  body.home-page .retention-story-graphic .cohort-curve{stroke-dashoffset:0}
+}
