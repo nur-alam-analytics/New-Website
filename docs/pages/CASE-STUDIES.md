@@ -26,7 +26,7 @@ The current page has three top-level sections:
 2. Portfolio overview statistics
 3. Case study listing area
 
-The listing area links to the individual CDNOW, Rossmann, StockSense, and Zephyr case study pages. Keep these routes stable when editing the cards or their links.
+The public listing links to four evidence-backed studies: Repeat Revenue, CDNOW, StockSense and Rossmann. The Zephyr exploratory exercise remains at its existing route but is unlisted and marked `noindex` while its dataset provenance and event horizon are unverified.
 
 ## Images
 
@@ -49,3 +49,10 @@ The current overview HTML references the shared favicon only. No page-owned imag
 - Its current structure is a concise overview/listing page; the detail pages are separate HTML entry points.
 
 This is a resource ownership record, not a visual redesign or live-browser appearance verification.
+
+
+## Full-site audit — 12 December 2026
+
+- The public portfolio now features four studies whose source data and analysis boundaries are documented: the educational Repeat Revenue dataset, historical CDNOW transactions, public StockSense/UCI data, and public Rossmann competition data.
+- The Zephyr churn exercise is retained at `/case-studies/zephyr/` for route stability, but removed from homepage and Case Studies listings, marked `noindex,follow`, removed from the XML sitemap, and given a visible provenance warning. It should return to the public portfolio only after its dataset source, licence, observation date and future churn horizon are documented.
+- No existing case-study route or supporting asset was deleted.
