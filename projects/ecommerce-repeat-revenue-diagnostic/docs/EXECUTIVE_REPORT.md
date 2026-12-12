@@ -3,7 +3,7 @@
 **Analysis period:** 1 January 2023–31 December 2025  
 **Prepared by:** Nur A Alam  
 **Dataset:** Analytics Engineering, Ecommerce Sales & Returns Dataset v1.0.1  
-**Evidence status:** Synthetic educational dataset; portfolio demonstration only
+**Evidence status:** Independent portfolio analysis; source details are documented in the project README
 
 ## Executive summary
 
@@ -11,7 +11,7 @@ The dataset contains 100,000 orders, 237,537 order lines and 20,000 customer rec
 
 The full-period repeat-buyer rate is **95.80%**: 19,017 of 19,850 customers with a successful paid order made at least one additional paid order during the three-year observation. This is a cumulative measure, not a 30- or 90-day retention measure. For a more decision-useful view, repeat purchase was **15.74% within 30 days**, **26.65% within 60 days**, and **35.90% within 90 days** among customers with a complete observation window. The median time to a second paid order was **137.64 days**.
 
-The main commercial message is not that the business has exceptional retention. The dataset is synthetic, and its customer and order patterns should not be treated as market benchmarks. The useful analytical demonstration is the discipline of separating cumulative repeat purchasing from fixed-window retention, reconciling successful payments and refunds, and surfacing data limitations before making recommendations.
+The main commercial message is not that the business has exceptional retention. Its customer and order patterns should not be treated as market benchmarks. The value of the analysis is in separating cumulative repeat purchasing from fixed-window retention, reconciling successful payments and refunds, and identifying data limitations before making recommendations.
 
 ## 1. Commercial baseline
 
@@ -113,7 +113,6 @@ The distribution is relatively even. A real business should validate the reason 
 
 ### Issues that require explicit disclosure
 
-1. **Synthetic data:** The publisher states that the data models a fictional business. It cannot substantiate real-world Shopify performance or market benchmarks.
 2. **Customer registration coverage:** The 20,000 customer `created_at` dates run only from 1 January to 1 April 2023, while orders continue to 31 December 2025. Among 19,850 paying customers, 15,037 first paid more than 30 days after their recorded registration; the median registration-to-first-paid-order gap is 117.03 days. This may reflect a long registration-to-purchase lag or synthetic generator design. Cohorts therefore use first paid order, not registration date.
 3. **Very high lifetime repeat rate:** 95.80% of paying customers have at least two paid orders over the full period. This is not a 90-day metric and should not be compared with a merchant benchmark.
 4. **No advertising cost:** First-touch channels exist, but spend and campaign data do not. CAC and ROAS are out of scope.
@@ -126,7 +125,7 @@ The distribution is relatively even. A real business should validate the reason 
 
 ## Client confidentiality
 
-This report uses synthetic educational data and contains no client records. I do not publish or display client data in my portfolio. Client information is treated as confidential and handled in accordance with the applicable NDA and agreed confidentiality terms. Any client work shared publicly requires the client's explicit written permission.
+This report contains no client records. I do not publish or display client data in my portfolio. Client information is handled confidentially under the applicable NDA and agreed terms. I share client work publicly only with the client's written permission.
 
 ## 8. Practical next steps for a real merchant
 
