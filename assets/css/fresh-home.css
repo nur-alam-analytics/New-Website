@@ -800,3 +800,30 @@ body.home-page{background:var(--paper);color:var(--ink);font-family:"IBM Plex Sa
 @media(max-width:980px){.home-price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-pricing-heading{gap:25px}}
 @media(max-width:760px){.home-pricing{padding-top:62px;padding-bottom:62px}.home-pricing-heading{grid-template-columns:1fr;gap:14px}.home-price-grid{grid-template-columns:1fr}.home-price-card>p{min-height:0}.home-pricing-cta{align-items:flex-start;flex-direction:column}.home-pricing-cta .button{white-space:normal}}
 @media(prefers-reduced-motion:reduce){.home-price-card{transition:none}.home-price-card:hover{transform:none}}
+
+
+/* December 2026 button-label contrast fix.
+   Keep the existing button surfaces and layout; force both affected labels
+   and their arrow glyphs to remain white in every interaction state. */
+body.home-page main .work-footer > a.button,
+body.home-page main .work-footer > a.button:link,
+body.home-page main .work-footer > a.button:visited,
+body.home-page main .work-footer > a.button:hover,
+body.home-page main .work-footer > a.button:focus,
+body.home-page main .work-footer > a.button:focus-visible,
+body.home-page main .work-footer > a.button:active,
+body.home-page main .about-grid a.light-link.button,
+body.home-page main .about-grid a.light-link.button:link,
+body.home-page main .about-grid a.light-link.button:visited,
+body.home-page main .about-grid a.light-link.button:hover,
+body.home-page main .about-grid a.light-link.button:focus,
+body.home-page main .about-grid a.light-link.button:focus-visible,
+body.home-page main .about-grid a.light-link.button:active {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+body.home-page main .work-footer > a.button *,
+body.home-page main .about-grid a.light-link.button * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
