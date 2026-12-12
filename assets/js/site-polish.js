@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const studies={
    value:{name:'CDNOW · CUSTOMER VALUE',metric:'69.3%',detail:'Observed holdout revenue captured by the top-ranked 20% of customers.',href:'case-studies/cdnow/'},
    retention:{name:'REPEAT REVENUE · CUSTOMER RETENTION',metric:'35.9%',detail:'90-day repeat-purchase rate among customers with a complete observation window in the educational dataset.',href:'case-studies/repeat-revenue/'},
-   demand:{name:'STOCKSENSE · DEMAND PLANNING',metric:'−38.5%',detail:'Estimated stockout lost-sales value versus baseline in a public-data simulation.',href:'case-studies/stocksense/'},
+   demand:{name:'STOCKSENSE · DEMAND PLANNING',metric:'−9.9% WAPE',detail:'Mean SKU-level WAPE improved by 9.9%; 9 of 10 tested products improved in the historical backtest.',href:'case-studies/stocksense/'},
    forecast:{name:'ROSSMANN · SALES FORECASTING',metric:'13.2%',detail:'XGBoost forecast error (RMSPE) on public Rossmann data.',href:'case-studies/rossmann/'}
   };
   const buttons=[...root.querySelectorAll('[data-portfolio]')];
@@ -218,7 +218,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const studies=[
    {name:'CDNOW',topic:'CUSTOMER VALUE',value:69.3,decimals:1,sign:'',caption:'of holdout revenue captured',tag:'TOP 20% OF CUSTOMERS',description:'The top-ranked 20% of customers generated 69.3% of observed holdout revenue.',footer:'39-WEEK HOLDOUT',href:'/case-studies/cdnow/',bar:69.3},
    {name:'REPEAT REVENUE',topic:'CUSTOMER RETENTION',value:35.90,decimals:2,sign:'',caption:'90-day repeat purchase rate',tag:'PAID ORDERS · REFUNDS RECONCILED',description:'35.90% of customers made another successful paid purchase within 90 days.',footer:'2023–2025 DATA',href:'/case-studies/repeat-revenue/',bar:35.9},
-   {name:'STOCKSENSE',topic:'INVENTORY PLANNING',value:38.5,decimals:1,sign:'−',caption:'estimated stockout lost-sales value',tag:'VERSUS BASELINE SIMULATION',description:'The inventory simulation estimated 38.5% lower stockout lost-sales value; this is a proxy, not realised savings.',footer:'PUBLIC-DATA SIMULATION',href:'/case-studies/stocksense/',bar:38.5},
+   {name:'STOCKSENSE',topic:'DEMAND FORECASTING',value:9.9,decimals:1,sign:'−',caption:'mean SKU-level WAPE',tag:'9 OF 10 PRODUCTS IMPROVED',description:'Mean SKU-level weighted absolute percentage error improved by 9.9%; 9 of 10 tested products improved in the historical backtest.',footer:'HISTORICAL BACKTEST',href:'/case-studies/stocksense/',bar:9.9},
    {name:'ROSSMANN',topic:'SALES FORECASTING',value:13.2,decimals:1,sign:'',caption:'XGBoost RMSPE',tag:'ABOUT 40% LOWER THAN BASELINE',description:'XGBoost reached 13.2% RMSPE in a rolling evaluation across a 100-store sample.',footer:'ROLLING EVALUATION',href:'/case-studies/rossmann/',bar:13.2}
   ];
   let active=0,timer=null,paused=false;
