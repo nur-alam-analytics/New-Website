@@ -1218,3 +1218,57 @@ body.home-page .retention-story-caption{
   body.home-page .retention-story *:after{animation:none!important;transition:none!important}
   body.home-page .retention-journey-rail span{transform:scaleX(1)}
 }
+
+
+/* Visible, continuous motion for the retention intelligence visual. */
+body.home-page .retention-journey-rail{
+  position:relative;
+}
+body.home-page .retention-journey-rail:after{
+  content:"";
+  position:absolute;
+  top:-3px;left:0;width:38px;height:7px;border-radius:99px;
+  background:linear-gradient(90deg,transparent,rgba(40,112,87,.22),#2d8068,rgba(40,112,87,.22),transparent);
+  filter:drop-shadow(0 0 4px rgba(45,128,104,.32));
+  animation:retention-signal-travel 4.8s ease-in-out infinite;
+}
+body.home-page .cohort-matrix .heat{
+  animation-name:cohort-cell-appear,cohort-cell-breathe;
+  animation-duration:.55s,5.6s;
+  animation-timing-function:ease-out,ease-in-out;
+  animation-delay:0s,var(--cohort-pulse-delay,0s);
+  animation-iteration-count:1,infinite;
+  animation-fill-mode:both;
+}
+body.home-page .cohort-matrix-row:nth-child(2) .heat{--cohort-pulse-delay:.1s}
+body.home-page .cohort-matrix-row:nth-child(3) .heat{--cohort-pulse-delay:.45s}
+body.home-page .cohort-matrix-row:nth-child(4) .heat{--cohort-pulse-delay:.8s}
+body.home-page .cohort-matrix-row:nth-child(5) .heat{--cohort-pulse-delay:1.15s}
+body.home-page .cohort-matrix-row:nth-child(6) .heat{--cohort-pulse-delay:1.5s}
+body.home-page .insight-icon span{
+  transform-origin:bottom;
+  animation:insight-signal 1.8s ease-in-out infinite;
+}
+body.home-page .insight-icon span:nth-child(2){animation-delay:.22s}
+body.home-page .insight-icon span:nth-child(3){animation-delay:.44s}
+@keyframes retention-signal-travel{
+  0%{transform:translateX(0);opacity:0}
+  12%{opacity:1}
+  82%{opacity:1}
+  100%{transform:translateX(calc(100% + 38px));opacity:0}
+}
+@keyframes cohort-cell-breathe{
+  0%,72%,100%{filter:brightness(1)}
+  84%{filter:brightness(1.16)}
+}
+@keyframes insight-signal{
+  0%,100%{transform:scaleY(.72);opacity:.58}
+  50%{transform:scaleY(1);opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .retention-journey-rail:after,
+  body.home-page .cohort-matrix .heat,
+  body.home-page .insight-icon span{
+    animation:none!important;
+  }
+}
