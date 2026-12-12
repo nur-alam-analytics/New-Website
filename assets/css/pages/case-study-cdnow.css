@@ -76,3 +76,16 @@ body{background:#fff;color:#111827;font-family:"IBM Plex Sans",sans-serif}
 .portfolio-note{max-width:700px;margin:22px 0 0;padding:14px 17px;background:#f5f7fa;border:1px solid #e3e7ed;border-left:3px solid #0f62fe;border-radius:9px;color:#5f6672;font-size:13px;line-height:1.65}
 .portfolio-note strong{color:#111827}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.analysis-walkthrough .walkthrough-tab{transition:none!important}.analysis-walkthrough .walkthrough-detail.is-changing{animation:none!important}}
+
+
+/* Out-of-sample customer segment diagnostics */
+.diagnostic-section .table-wrap{width:100%;overflow-x:auto}
+.diagnostic-section .diagnostic-table{width:100%;border-collapse:collapse;text-align:left;font-size:13px;min-width:700px}
+.diagnostic-section .diagnostic-table th,.diagnostic-section .diagnostic-table td{padding:13px 12px;border-bottom:1px solid #e3e7ed;vertical-align:middle}
+.diagnostic-section .diagnostic-table thead th{font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#5f6672;background:#f5f7fa}
+.diagnostic-section .diagnostic-table tbody th{font-weight:600;color:#111827}
+.diagnostic-section .diagnostic-table td{font-variant-numeric:tabular-nums;color:#263247}
+.diagnostic-section .diagnostic-table small{display:block;color:#687385;font-size:10px;white-space:nowrap}
+.diagnostic-readout{margin-top:18px}
+.diagnostic-readout .mini .big-num{font-size:31px}
+@media(max-width:600px){.diagnostic-section .panel{padding:17px}.diagnostic-section .chart-title{align-items:flex-start;flex-direction:column}.diagnostic-readout .mini .big-num{font-size:28px}}
