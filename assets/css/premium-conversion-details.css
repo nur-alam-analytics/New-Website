@@ -192,7 +192,7 @@ body.home-page main > section:not(.closing-section) :is(p,li){
 body.home-page main > section:not(.closing-section) :is(.eyebrow,.card-index,.work-type,small,.hero-credentials,.home-price-meta,.process-card>span,.process-card small){
   color:#6f6f6f !important;
 }
-body.home-page main > section:not(.closing-section) :is(h1 em,h2 em,.service-card-question,.signature-sample-link,.work-link,.work-card .work-link,.home-pricing-heading>div:last-child>a,.home-price-card>a,.section-link-row a,.work-footer a,a.text-link){
+body.home-page main > section:not(.closing-section) :is(h1 em,h2 em,.service-card-question,.signature-sample-link,.work-link,.work-card .work-link,.home-pricing-heading>div:last-child>a,.home-price-card>a,.section-link-row a:not(.button),.work-footer a,a.text-link){
   color:#0f62fe !important;
   -webkit-text-fill-color:#0f62fe;
 }
