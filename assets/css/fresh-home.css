@@ -856,7 +856,7 @@ body.home-page main .toolkit-marquee{position:relative;overflow:hidden}
 body.home-page main .toolkit-track{display:flex;width:max-content;animation:toolkit-drift 38s linear infinite}
 body.home-page main .toolkit-list{display:flex;flex:0 0 auto;align-items:center;gap:clamp(34px,5vw,72px);margin:0;padding:0 36px;list-style:none}
 body.home-page main .toolkit-list li{display:flex;align-items:center;gap:12px;min-height:64px;white-space:nowrap;color:#3f4b4d;font-size:15px;font-weight:600;letter-spacing:-.01em}
-body.home-page main .toolkit-list img{display:block;width:54px;height:54px;object-fit:contain;flex:0 0 54px}
+body.home-page main .toolkit-list img{display:block;width:64px;height:64px;object-fit:contain;flex:0 0 64px}
 body.home-page main .toolkit-wordmark{display:inline-flex;align-items:center;justify-content:center;min-width:82px;height:46px;padding:0 9px;font-size:17px;font-weight:750;letter-spacing:-.055em;line-height:1}
 body.home-page main .toolkit-wordmark-xgboost{color:#218a58}
 body.home-page main .toolkit-wordmark-powerbi{color:#b88900}
