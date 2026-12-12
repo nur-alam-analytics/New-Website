@@ -398,3 +398,29 @@ body.work-with-me-page main > section:not(.cta) a:not(.btn):not(.nav-cta){
 body.work-with-me-page main > section:not(.cta) :is(.step b,.engagement-detail b,.signature-offer-details b,.signature-data-note b,.signature-data-banner b,.signature-deliverables article>span){
   color:#0f62fe!important;
 }
+
+
+/* Final homepage alignment: typography, closing CTA and footer. */
+body.work-with-me-page main :is(h1,h2,h3,h4){font-weight:600!important}
+body.work-with-me-page main .hero h1{font-size:clamp(46px,5.8vw,76px)!important;line-height:1.04!important;letter-spacing:-.06em!important}
+body.work-with-me-page main .section h2,
+body.work-with-me-page main .section-head h2,
+body.work-with-me-page main .cta h2{font-size:clamp(34px,4.1vw,52px)!important;line-height:1.1!important;letter-spacing:-.055em!important;font-weight:600!important}
+body.work-with-me-page main .cta{background:#0b0c0e!important;color:#fff!important;border-top:1px solid #24272b!important}
+body.work-with-me-page main .cta h2,body.work-with-me-page main .cta h2 em{color:#fff!important;-webkit-text-fill-color:#fff!important}
+body.work-with-me-page main .cta .eyebrow{color:#a9baff!important}
+body.work-with-me-page main .cta p{color:#d2d5da!important}
+body.work-with-me-page main .cta .btn{background:#0f62fe!important;border-color:#0f62fe!important;color:#fff!important}
+body.work-with-me-page main .cta .btn:hover{background:#0043ce!important;border-color:#0043ce!important}
+body.work-with-me-page footer.site-footer,body.work-with-me-page .site-footer{background:#0b0c0e!important;border-top:1px solid #24272b!important;color:#fff!important}
+body.work-with-me-page footer.site-footer :is(.foot-brand-block small,.foot-note,.foot-bottom,.footer-column,.footer-column nav,.footer-column nav a){color:#d2d5da!important}
+body.work-with-me-page footer.site-footer .foot-heading{color:#a9baff!important}
+body.work-with-me-page footer.site-footer .footer-column nav a:hover,body.work-with-me-page footer.site-footer .footer-column nav a:focus-visible{color:#fff!important}
+body.work-with-me-page footer.site-footer .foot-bottom{border-top-color:#24272b!important}
+body.work-with-me-page footer.site-footer .brand-mark{background:#fff!important;color:#0b0c0e!important}
+body.work-with-me-page footer.site-footer .brand-mark span{color:#0f62fe!important}
+body.work-with-me-page footer.site-footer .brand-name,body.work-with-me-page footer.site-footer .brand-name b{color:#fff!important}
+@media(max-width:760px){
+ body.work-with-me-page main .hero h1{font-size:clamp(42px,9.8vw,60px)!important;line-height:1.06!important}
+ body.work-with-me-page main .section h2,body.work-with-me-page main .section-head h2,body.work-with-me-page main .cta h2{font-size:clamp(31px,7.6vw,40px)!important;line-height:1.12!important}
+}
