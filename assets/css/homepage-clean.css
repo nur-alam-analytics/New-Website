@@ -584,3 +584,221 @@ body.home-page main .hero .portrait-visual img{
     outline:3px solid #28766d;outline-offset:3px;
   }
 }
+
+/* December 2026 typography system + signature hero treatment. */
+body.home-page{
+  --type-body:16px;
+  --type-small:13px;
+  --type-label:11px;
+  font-size:var(--type-body);
+}
+body.home-page main p{
+  font-size:16px;
+  line-height:1.75;
+}
+body.home-page main .eyebrow{
+  font-size:11px;
+  line-height:1.55;
+  letter-spacing:.115em;
+}
+body.home-page .primary-nav a,
+body.home-page .nav-cta{
+  font-size:13px;
+  line-height:1.45;
+}
+body.home-page main .section-heading h2,
+body.home-page main .home-pricing-heading h2{
+  font-size:clamp(36px,4.15vw,54px);
+  line-height:1.08;
+}
+body.home-page main .service-card h3,
+body.home-page main .work-card-copy h3,
+body.home-page main .process-card h3,
+body.home-page main .resource-card strong{
+  font-size:clamp(20px,1.7vw,23px);
+  line-height:1.25;
+}
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .process-card p,
+body.home-page main .evidence-card p,
+body.home-page main .resource-card p,
+body.home-page main .faq-list details p,
+body.home-page main .signature-feature-copy p,
+body.home-page main .home-pricing-heading>div:last-child p{
+  font-size:15.5px;
+  line-height:1.72;
+}
+body.home-page main .service-card li,
+body.home-page main .home-price-card li{
+  font-size:14px;
+  line-height:1.65;
+}
+body.home-page main .home-price-card h3{font-size:20px;line-height:1.3}
+body.home-page main .home-price-card>p{font-size:14px;line-height:1.68}
+body.home-page main .home-price-amount{font-size:27px;line-height:1.2}
+body.home-page main .home-price-amount small,
+body.home-page main .home-price-extra{font-size:12.5px;line-height:1.55}
+body.home-page main .home-price-meta{font-size:10.5px;line-height:1.5}
+body.home-page main .home-price-meta b{font-size:9px}
+body.home-page main .home-price-card>a,
+body.home-page main .work-link,
+body.home-page main .home-pricing-heading>div:last-child>a,
+body.home-page main .home-pricing-cta,
+body.home-page main .home-support-offer a{font-size:13.5px;line-height:1.55}
+body.home-page main .work-result{font-size:14px;line-height:1.55}
+body.home-page main .work-caveat,
+body.home-page main .home-pricing-footnote,
+body.home-page main .signature-pricing-note,
+body.home-page main .evidence-disclaimer,
+body.home-page main .process-note,
+body.home-page main .process-card small,
+body.home-page main .evidence-card small{font-size:12.5px;line-height:1.65;letter-spacing:normal}
+body.home-page .foot-brand-block>small,
+body.home-page .foot-note,
+body.home-page .footer-column nav a{font-size:13px;line-height:1.7}
+body.home-page .foot-heading{font-size:11px;line-height:1.5}
+body.home-page .foot-bottom{font-size:11px;line-height:1.65}
+
+/* A more deliberate hero: three clear beats, stronger contrast and a quiet visual halo. */
+body.home-page main .hero{
+  min-height:660px;
+  padding-top:clamp(72px,7vw,98px);
+  padding-bottom:72px;
+  column-gap:clamp(38px,5vw,76px);
+  isolation:isolate;
+}
+body.home-page main .hero::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:min(58vw,720px);
+  aspect-ratio:1;
+  right:-7%;
+  top:4%;
+  pointer-events:none;
+  background:radial-gradient(circle,rgba(119,166,148,.19) 0%,rgba(119,166,148,.09) 34%,rgba(119,166,148,0) 70%);
+}
+body.home-page main .hero-copy{max-width:720px;padding-bottom:8px}
+body.home-page main .hero .eyebrow{
+  display:inline-flex;
+  align-items:center;
+  margin-bottom:27px;
+  padding:9px 12px;
+  border:1px solid #d5e2db;
+  border-radius:2px;
+  background:rgba(255,255,255,.72);
+  color:#315b53;
+  font-size:10.5px;
+}
+body.home-page main .hero h1{
+  max-width:760px;
+  margin:0;
+  font-size:clamp(54px,6.05vw,84px);
+  line-height:1.015;
+  letter-spacing:-.067em;
+  font-weight:550;
+  text-wrap:balance;
+}
+body.home-page main .hero h1>span{display:block}
+body.home-page main .hero h1 em{
+  display:block;
+  margin-top:5px;
+  color:#176b67;
+  background:linear-gradient(105deg,#145b56 0%,#176b67 58%,#397f70 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+body.home-page main .hero-lede{
+  max-width:590px;
+  margin-top:27px;
+  font-size:18px;
+  line-height:1.72;
+  color:#354b47;
+}
+body.home-page main .hero-actions{gap:18px;margin-top:30px}
+body.home-page main .hero-actions .button{
+  min-height:54px;
+  padding:15px 20px;
+  font-size:14px;
+}
+body.home-page main .hero-actions .button-primary{
+  box-shadow:0 8px 20px rgba(16,47,50,.14);
+}
+body.home-page main .hero-actions .button-secondary{
+  font-size:14px;
+}
+body.home-page main .hero-credentials{
+  max-width:600px;
+  margin-top:20px;
+  font-size:13px;
+  line-height:1.7;
+  color:#52645f;
+}
+body.home-page main .hero .portrait-visual{
+  position:relative;
+  z-index:1;
+  max-width:470px!important;
+  transform:translateY(4px);
+}
+body.home-page main .hero .portrait-visual img{
+  filter:drop-shadow(0 24px 28px rgba(16,47,50,.16))!important;
+}
+@media(max-width:980px){
+  body.home-page main .hero{min-height:0;padding-top:68px;padding-bottom:62px}
+  body.home-page main .hero h1{font-size:clamp(48px,6.2vw,66px)}
+  body.home-page main .hero-lede{font-size:17px}
+}
+@media(max-width:760px){
+  body.home-page main p{font-size:15.5px;line-height:1.72}
+  body.home-page main .hero{
+    min-height:0;
+    padding-top:52px;
+    padding-bottom:48px;
+    gap:24px;
+  }
+  body.home-page main .hero::before{
+    width:100vw;right:-24%;top:20%;opacity:.75;
+  }
+  body.home-page main .hero .eyebrow{
+    max-width:100%;
+    margin-bottom:21px;
+    font-size:10px;
+    letter-spacing:.09em;
+  }
+  body.home-page main .hero h1{
+    max-width:640px;
+    font-size:clamp(43px,8.8vw,60px);
+    line-height:1.045;
+    letter-spacing:-.06em;
+  }
+  body.home-page main .hero-lede{font-size:16.5px;line-height:1.72;margin-top:21px}
+  body.home-page main .hero-actions{gap:12px;margin-top:24px}
+  body.home-page main .hero-actions .button{min-height:52px;font-size:13.5px}
+  body.home-page main .hero-credentials{font-size:12.5px;line-height:1.65;margin-top:15px}
+  body.home-page main .hero .portrait-visual{max-width:370px!important;transform:none}
+  body.home-page main .service-card li,
+  body.home-page main .home-price-card li{font-size:14px}
+  body.home-page main .work-caveat,
+  body.home-page main .home-pricing-footnote,
+  body.home-page main .signature-pricing-note{font-size:12.5px}
+}
+@media(max-width:480px){
+  body.home-page main .section-heading h2,
+  body.home-page main .home-pricing-heading h2{font-size:clamp(32px,8.2vw,39px)}
+  body.home-page main .hero{padding-top:42px;padding-bottom:38px}
+  body.home-page main .hero h1{font-size:clamp(40px,10.1vw,48px);line-height:1.055}
+  body.home-page main .hero-lede{font-size:16px}
+  body.home-page main .hero-actions{align-items:stretch;flex-direction:column}
+  body.home-page main .hero-actions .button{width:100%;justify-content:space-between}
+  body.home-page main .hero-credentials{font-size:12px}
+  body.home-page main .service-card h3,
+  body.home-page main .work-card-copy h3{font-size:21px}
+  body.home-page main .home-price-amount{font-size:26px}
+  body.home-page main .evidence-card small{font-size:11.5px}
+  body.home-page .foot-bottom{font-size:10.5px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .hero .portrait-visual{transform:none}
+}
