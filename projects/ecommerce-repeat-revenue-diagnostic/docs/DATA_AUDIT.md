@@ -5,6 +5,8 @@
 **Source type:** Synthetic educational data  
 **Audit script:** `src/analysis.py` (`audit_tables`)
 
+**Audit scope note:** The initial published audit did not separately test whether each refund's `order_id` matches the order attached to its `payment_id`, whether multiple refund events cumulatively exceed a payment, or whether any order has no order-line rows. These checks have now been added to the Python and SQL audit scripts. Their results are intentionally not stated until the source data is rerun.
+
 ## Table profile
 
 | Table | Rows | Null cells | Duplicate full rows |
@@ -31,7 +33,7 @@
 
 - Order subtotal vs. sum of order-line totals: **0** orders differ by more than $0.01.
 - Order total vs. subtotal + tax + shipping: **0** orders differ by more than $0.01.
-- Refund totals do not exceed the related successful payment totals in the order-level check.
+- The audit now separately checks orders without line items, refund-to-payment/order ID consistency, and aggregate refunds per payment. These new checks must be rerun against the source CSVs before their results can be reported.
 
 ## Date and semantic observations
 
