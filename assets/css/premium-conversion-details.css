@@ -301,3 +301,93 @@ body.home-page main .hero-insight-card.hero-project-card:hover{
   border-color:rgba(120,169,255,.42) !important;
   box-shadow:0 18px 38px rgba(15,23,42,.20),inset 0 1px 0 rgba(255,255,255,.06) !important;
 }
+
+/* Final homepage colour and type-size refinement.
+   Scoped to editorial UI labels and controls; preserve chart-series colours,
+   decorative visuals, card dimensions, layout, and all existing animations. */
+body.home-page main > section:not(.closing-section) :is(
+  .eyebrow,
+  .card-index,
+  .work-type,
+  .home-price-meta,
+  .process-card > span,
+  .process-card small,
+  .hero-credentials
+){
+  color:#6f6f6f !important;
+}
+body.home-page main > section:not(.closing-section) :is(
+  .service-card-question,
+  .signature-sample-link,
+  .work-link,
+  .home-pricing-heading > div:last-child > a,
+  .home-price-card > a,
+  .section-link-row a:not(.button),
+  .work-footer a:not(.button),
+  a.text-link
+){
+  color:#0f62fe !important;
+  -webkit-text-fill-color:#0f62fe;
+}
+body.home-page main .service-card li::before{
+  background:#0f62fe;
+}
+body.home-page main .project-chart-heading b{
+  color:#0f62fe;
+}
+
+/* Bring important labels and explanatory evidence above the tiny-caption range. */
+body.home-page main :is(
+  .work-type,
+  .card-index,
+  .home-price-meta,
+  .process-card > span
+){
+  font-size:11px;
+  line-height:1.5;
+}
+body.home-page main :is(
+  .work-caveat,
+  .evidence-card small,
+  .process-card small,
+  .signature-feature-note,
+  .work-result-meta,
+  .project-chart-foot
+){
+  font-size:12px;
+  line-height:1.55;
+}
+body.home-page main .hero-credentials{
+  font-size:11px;
+  line-height:1.6;
+}
+
+/* Consistent, comfortably readable CTA labels without changing button geometry. */
+body.home-page main :is(
+  .hero-actions .button,
+  .section-link-row .button,
+  .signature-feature-actions .button,
+  .work-footer .button,
+  .closing-inner .button
+){
+  font-size:14px;
+}
+body.home-page .site-header .nav-cta{
+  font-size:13px;
+}
+
+/* Keep the rotating dark portfolio card restrained and legible at every breakpoint. */
+body.home-page main .hero-project-kicker,
+body.home-page main .hero-project-index{
+  font-size:10px;
+}
+body.home-page main .hero-project-tag{
+  font-size:9px;
+  line-height:1.35;
+}
+body.home-page main .hero-project-footer{
+  font-size:10px;
+}
+body.home-page main .hero-project-footer a{
+  font-size:10px;
+}
