@@ -152,9 +152,13 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(!root||window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
   const selectors=[
    'main > .hero .hero-copy','main > .hero .portrait-visual',
-   'main > .section-heading','main .home-pricing-heading',
+   'main .services-section > .section-heading',
+   'main .work-heading','main .evidence-section > .section-heading',
+   'main .process-section .section-heading','main .faq-section > .section-heading',
+   'main .home-pricing-heading','main .home-price-card',
    'main .signature-feature-main','main .signature-feature-points',
-   'main .closing-inner'
+   'main .closing-inner','main .resource-intro',
+   'main .about-grid > *'
   ];
   const nodes=[...new Set(document.querySelectorAll(selectors.join(',')))];
   const observer=new IntersectionObserver(entries=>{
@@ -166,6 +170,10 @@ document.addEventListener('DOMContentLoaded',()=>{
    if(node.closest('header,footer'))return;
    node.classList.add('na-reveal');
    if(node.matches('.portrait-visual,.signature-feature-points'))node.style.setProperty('--na-reveal-delay','110ms');
+   if(node.matches('.home-price-card')){
+    const siblings=[...node.parentElement.children].filter(item=>item.matches('.home-price-card'));
+    node.style.setProperty('--na-reveal-delay',Math.max(0,siblings.indexOf(node))*65+'ms');
+   }
    observer.observe(node);
   });
  };
