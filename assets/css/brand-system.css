@@ -1,0 +1,68 @@
+/* Nuralam Analytics — canonical royal-blue brand layer.
+   Loaded last on every page. Preserves page layouts and content. */
+:root{
+ --site-font:"IBM Plex Sans",Arial,sans-serif;
+ --site-mono:"DM Mono",ui-monospace,monospace;
+ --site-ink:#161616;
+ --site-deep:#161616;
+ --site-primary:#0f62fe;
+ --site-accent:#0f62fe;
+ --site-paper:#ffffff;
+ --site-surface:#ffffff;
+ --site-soft:#f5f7fa;
+ --site-muted:#525252;
+ --site-muted-soft:#6f7782;
+ --site-border:#e5e7eb;
+ --site-border-strong:#cbd0d8;
+ --site-radius:10px;
+ --site-shadow:0 12px 32px rgba(22,22,22,.055);
+ --blue:#0f62fe;--deep:#161616;--ink:#161616;--muted:#525252;
+ --paper:#fff;--soft:#f5f7fa;--line:#e5e7eb;
+ --na-violet:#0f62fe;--na-electric:#0f62fe;--na-sapphire:#0f62fe;
+}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body,button,input,select,textarea{font-family:var(--site-font)!important}
+body{background:#fff;color:#161616;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{font-family:var(--site-font)!important;color:#161616}
+main h1,main h2{color:#161616!important}
+main h1 em,main h2 em,main h3 em,
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,
+main .panel-label,main .tag,main .metric-label,main .chart-label,
+main .visual-kicker,main .visual-key,main .dashboard-kicker,
+main .dashboard-mark{color:#0f62fe!important}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-decoration-color:#a9c8ff}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:#0f62fe}
+main input:focus,main select:focus,main textarea:focus{border-color:#0f62fe!important;outline:3px solid rgba(15,98,254,.16)!important}
+main a.button,main a.btn,main .button.primary,main .btn.primary,
+main .button-primary,main .btn-primary,main .contact-submit,
+main .contact-btn:not(.secondary),header .nav-cta,
+header .primary-nav .nav-cta,header .navlinks .nav-cta{
+ background:#0f62fe!important;border-color:#0f62fe!important;color:#fff!important
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,
+main .button-primary:hover,main .btn-primary:hover,main .contact-submit:hover,
+main .contact-btn:not(.secondary):hover,header .nav-cta:hover,
+header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+ background:#0043ce!important;border-color:#0043ce!important;color:#fff!important
+}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
+ font-family:var(--site-font)!important
+}
+header nav a:hover,header .primary-nav a:hover,header .navlinks a:hover,
+body:not(.home-page) .navlinks a[aria-current=page]{color:#0f62fe!important}
+header .nav-cta{box-shadow:0 5px 14px rgba(15,98,254,.15)!important}
+body .site-header,body header{backdrop-filter:blur(14px)}
+body .site-footer,body.home-page .site-footer,body .closing-section,
+body .services-final-cta{background:#161616!important}
+body .site-footer a:hover{color:#fff}
+@media(max-width:760px){
+ body header .navlinks,body header nav.links,body header nav.primary-nav{
+  max-height:calc(100svh - 82px)!important;overflow-y:auto!important;
+  overscroll-behavior:contain;-webkit-overflow-scrolling:touch
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;
+ animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
