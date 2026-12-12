@@ -1,0 +1,4 @@
+customer_segment,customers,repeat_rate,avg_orders,net_revenue,net_revenue_per_customer
+consumer,16297,0.9585,4.8915,49301773.4500,3025.2055
+small_business,2953,0.9560,4.8832,8960791.6500,3034.4706
+enterprise,600,0.9567,4.8133,1808094.9200,3013.4915

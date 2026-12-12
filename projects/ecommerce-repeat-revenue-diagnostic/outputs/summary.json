@@ -1,0 +1,59 @@
+{
+  "dataset": "Ecommerce Sales & Returns Dataset v1.0.1 (synthetic educational data)",
+  "period_start": "2023-01-01",
+  "period_end": "2025-12-31",
+  "customers_in_source": 20000,
+  "customers_with_successful_orders": 19850,
+  "customers_without_successful_orders": 150,
+  "orders_in_source": 100000,
+  "successful_paid_orders": 97024,
+  "cancelled_orders_without_successful_payment": 2976,
+  "order_items": 237537,
+  "products": 1200,
+  "gross_successful_payments_usd": 63458562.67,
+  "refunds_usd": 3387902.65,
+  "net_collected_after_refunds_usd": 60070660.02,
+  "refund_amount_rate": 0.053388,
+  "orders_with_refunds": 7910,
+  "orders_with_refunds_rate": 0.081526,
+  "repeat_buyers_lifetime": 19017,
+  "repeat_buyer_lifetime_rate": 0.958035,
+  "one_time_buyers": 833,
+  "median_orders_per_customer": 5.0,
+  "mean_days_to_second_order": 195.58,
+  "median_days_to_second_order": 137.64,
+  "repeat_rate_by_observation_window": [
+    {
+      "window_days": 30,
+      "mature_customers": 19819,
+      "repeat_customers": 3120,
+      "repeat_rate": 0.15742469347595742
+    },
+    {
+      "window_days": 60,
+      "mature_customers": 19797,
+      "repeat_customers": 5276,
+      "repeat_rate": 0.2665050260140425
+    },
+    {
+      "window_days": 90,
+      "mature_customers": 19770,
+      "repeat_customers": 7098,
+      "repeat_rate": 0.3590288315629742
+    },
+    {
+      "window_days": 180,
+      "mature_customers": 19636,
+      "repeat_customers": 11121,
+      "repeat_rate": 0.566357710327969
+    },
+    {
+      "window_days": 365,
+      "mature_customers": 19164,
+      "repeat_customers": 15448,
+      "repeat_rate": 0.8060947610102275
+    }
+  ],
+  "as_of_date_for_rfm": "2026-01-01",
+  "interpretation_note": "Synthetic portfolio exercise; descriptive associations only. No causal lift, CAC, ROAS, profit or predicted CLV is estimated."
+}

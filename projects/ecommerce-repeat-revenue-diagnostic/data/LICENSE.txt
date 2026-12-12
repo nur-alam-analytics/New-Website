@@ -1,0 +1,7 @@
+Source dataset: Ecommerce Sales & Returns Dataset v1.0.1
+Publisher: Analytics Engineering
+Dataset page: https://www.analyticsengineering.com/datasets/ecommerce-sales
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence URL: https://creativecommons.org/licenses/by/4.0/
+
+The publisher describes this as synthetic educational data generated to model a fictional business. It does not represent a real company, contains no real people or organizations, and does not establish industry benchmarks.
