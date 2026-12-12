@@ -4,7 +4,7 @@
 
 I built this project to examine how an e-commerce business earns repeat revenue, handles refunds and groups customers by historical value. The analysis uses the *Ecommerce Sales & Returns Dataset v1.0.1* from Analytics Engineering, covering 100,000 orders and six linked tables from 1 January 2023 to 31 December 2025.
 
-> **Data disclosure:** The source is explicitly synthetic educational data. It represents a fictional business, not a Shopify merchant, a real client, or industry benchmarks. The results below are analytical outputs from that synthetic dataset. They must not be presented as client outcomes.
+> **Data disclosure:** The source is explicitly synthetic educational data. It represents a fictional business, not a Shopify merchant, a real client, or industry benchmarks. The results below are calculations from that source, not client outcomes.
 
 ## Executive snapshot
 
