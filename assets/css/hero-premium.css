@@ -746,3 +746,59 @@ body.home-page main .hero h1 em.is-typing::after{
 @media(prefers-reduced-motion:reduce){
   body.home-page main .hero h1 em.is-typing::after{animation:none;opacity:0}
 }
+
+
+/* Final hero-card palette: royal blue, clean white and violet only. */
+body.home-page main .hero-insight-card.hero-project-card{
+  border:1px solid rgba(190,181,255,.62);
+  background:
+    radial-gradient(ellipse at 5% 0%,rgba(255,255,255,.13),transparent 38%),
+    radial-gradient(ellipse at 100% 0%,rgba(145,117,255,.28),transparent 46%),
+    radial-gradient(ellipse at 78% 110%,rgba(74,111,255,.22),transparent 48%),
+    linear-gradient(132deg,#101f55 0%,#18377f 52%,#29205f 100%);
+  box-shadow:0 20px 48px rgba(18,31,91,.38),0 0 26px rgba(113,104,255,.16),inset 0 1px 0 rgba(255,255,255,.22);
+}
+body.home-page main .hero-insight-card.hero-project-card::before{
+  background:linear-gradient(110deg,rgba(255,255,255,.12),rgba(151,132,255,.20) 52%,rgba(255,255,255,.08));
+}
+body.home-page main .hero-insight-card.hero-project-card::after{
+  background:linear-gradient(105deg,transparent 8%,rgba(255,255,255,.12) 30%,rgba(255,255,255,.58) 48%,rgba(174,157,255,.42) 62%,rgba(255,255,255,.14) 74%,transparent 90%);
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
+  color:#fff;
+  background:linear-gradient(105deg,#fff 0%,#e9e7ff 48%,#b9aaff 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 3px 12px rgba(190,181,255,.22));
+}
+body.home-page main .hero-project-kicker{color:#fff}
+body.home-page main .hero-project-kicker i{
+  background:#fff;
+  box-shadow:0 0 0 4px rgba(255,255,255,.15),0 0 14px rgba(255,255,255,.48);
+}
+body.home-page main .hero-project-index{color:#d8d2ff}
+body.home-page main .hero-project-caption{color:#fff}
+body.home-page main .hero-project-context{border-left-color:rgba(177,161,255,.72)}
+body.home-page main .hero-project-tag{
+  color:#fff;
+  border:1px solid rgba(190,181,255,.62);
+  background:linear-gradient(105deg,rgba(255,255,255,.10),rgba(151,132,255,.30));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 4px 14px rgba(12,26,83,.18);
+}
+body.home-page main .hero-project-context p{color:#fff}
+body.home-page main .hero-project-footer{
+  border-top:1px solid rgba(215,210,255,.30);
+  color:#e5e2ff;
+}
+body.home-page main .hero-project-footer a{
+  color:#fff;
+  text-shadow:0 0 14px rgba(190,181,255,.28);
+}
+body.home-page main .hero-project-hand{
+  filter:drop-shadow(0 2px 5px rgba(190,181,255,.48));
+}
+body.home-page main .hero-insight-card.hero-project-card:hover{
+  border-color:rgba(224,220,255,.88);
+  box-shadow:0 25px 54px rgba(18,31,91,.44),0 0 30px rgba(133,119,255,.24),inset 0 1px 0 rgba(255,255,255,.24);
+}
