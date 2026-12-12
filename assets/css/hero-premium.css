@@ -549,3 +549,21 @@ body.home-page main .hero-project-footer a:focus-visible .hero-project-hand{
 @media(prefers-reduced-motion:reduce){
   body.home-page main .hero-project-hand{animation:none}
 }
+
+
+/* Slightly larger, more legible pointing-hand cue for the study link. */
+body.home-page main .hero-project-hand{
+  font-size:22px;
+  line-height:1;
+  filter:drop-shadow(0 2px 4px rgba(177,143,255,.32));
+  transform-origin:50% 78%;
+}
+@keyframes hero-study-hand-tap{
+  0%,100%{transform:translateY(0) scale(1)}
+  34%{transform:translateY(-4px) scale(1.08)}
+  48%{transform:translateY(1px) scale(.96)}
+  60%{transform:translateY(0) scale(1)}
+}
+@media(max-width:480px){
+  body.home-page main .hero-project-hand{font-size:21px}
+}
