@@ -108,7 +108,8 @@ The distribution is relatively even. A real business should validate the reason 
 - Every order subtotal reconciles to the sum of its order-line totals within $0.01.
 - Every order total reconciles to subtotal plus tax and shipping within $0.01.
 - Refund totals do not exceed the related successful payment amounts in the tested order-level reconciliation. All refund records link to successful payments and none exceeds its associated payment amount.
-- **173 refund events are timestamped before their associated payment timestamps.** This is a temporal data-quality exception; refund timing should not be used for operational SLA analysis until investigated.
+- **173 refund events are timestamped before their associated payment timestamps** in the initial audit. This is a temporal data-quality exception; refund timing should not be used for operational SLA analysis until investigated.
+- The audit code has since been extended to check refund-to-payment order-ID consistency, cumulative refunds per payment, and orders without line items. Those additional checks have not yet been rerun on the source CSVs, so no results are asserted here.
 
 ### Issues that require explicit disclosure
 
