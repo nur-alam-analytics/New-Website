@@ -45,6 +45,12 @@
 
 The six tables pass the tested completeness, uniqueness, key-integrity and arithmetic checks. Passing structural checks does not establish that the synthetic data reflect real merchant behavior. The narrow registration-date window, high cumulative repeat rate and synthetic source designation remain important limitations.
 
+## Analysis boundary
+
+The available fields support order, customer, payment and refund analysis, together with descriptive summaries of the supplied first-touch channel and customer-segment fields. The source does not include advertising spend, campaign-level attribution, experiment assignment or verified Shopify platform fields. CAC, ROAS, incremental lift, profit and predictive CLV cannot be established from these data and are not claimed. Net collected after refunds is not profit.
+
+This audit uses synthetic educational data, not client data. Client information is not displayed in portfolio materials and is handled confidentially under applicable NDA and agreed confidentiality terms.
+
 ## Refund timestamp exception
 
 A join from refund events to their payment attempts found **173 refund records timestamped before the associated payment timestamp**. All 7,910 refunds link to successful payments, and no refund event exceeds its associated payment amount. The 173 timestamp exceptions should be investigated with the source owner before using refund timing for operational SLA analysis. Refund amount totals remain included in the financial summary because the monetary records reconcile, but refund-date sequence is not treated as reliable for time-to-refund analysis.
