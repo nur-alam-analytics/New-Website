@@ -67,7 +67,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/css/homepage-clean.css?v=20261212-lifecycle-minimal1">
+<link rel="stylesheet" href="/assets/css/homepage-clean.css?v=20261212-neural-flow1">
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -149,14 +149,30 @@
         <div class="retention-story-topline">
           <span class="retention-story-kicker">FROM FIRST ORDER TO REPEAT REVENUE</span>
         </div>
-        <div class="retention-signal-strip">
-          <div class="retention-strip-track" aria-label="Acquire, return, repeat, act">
-            <span class="retention-strip-segment strip-acquisition"><i aria-hidden="true"></i><b>ACQUIRE</b></span>
-            <span class="retention-strip-segment strip-return"><i aria-hidden="true"></i><b>RETURN</b></span>
-            <span class="retention-strip-segment strip-repeat"><i aria-hidden="true"></i><b>REPEAT</b></span>
-            <span class="retention-strip-segment strip-action"><i aria-hidden="true"></i><b>ACT</b></span>
-            <span class="retention-strip-scan" aria-hidden="true"></span>
-          </div>
+        <div class="retention-neural-visual" role="img" aria-label="An illustrative neural network signal moving through four customer lifecycle stages: acquire, return, repeat and act.">
+          <svg class="retention-neural-svg" viewBox="0 0 760 170" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="neural-line" x1="0" x2="1"><stop offset="0" stop-color="#3b9290"/><stop offset=".52" stop-color="#6b83b4"/><stop offset="1" stop-color="#b17c4d"/></linearGradient>
+              <radialGradient id="neural-glow"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#9de1d2"/><stop offset="1" stop-color="#4c9d91" stop-opacity="0"/></radialGradient>
+            </defs>
+            <g class="neural-connections" fill="none" stroke="url(#neural-line)" stroke-width="1.5">
+              <path d="M42 85 L145 35 L250 85 L355 35 L460 85 L565 35 L690 85"/>
+              <path d="M42 85 L145 135 L250 85 L355 135 L460 85 L565 135 L690 85"/>
+              <path d="M145 35 L250 35 L355 35 L460 35 L565 35 L690 35" opacity=".35"/>
+              <path d="M145 135 L250 135 L355 135 L460 135 L565 135 L690 135" opacity=".35"/>
+              <path d="M145 35 L250 135 M145 135 L250 35 M355 35 L460 135 M355 135 L460 35 M565 35 L690 85 M565 135 L690 85" opacity=".55"/>
+            </g>
+            <g class="neural-nodes">
+              <circle cx="42" cy="85" r="8"/><circle cx="145" cy="35" r="6"/><circle cx="145" cy="135" r="6"/>
+              <circle cx="250" cy="35" r="6"/><circle cx="250" cy="85" r="8"/><circle cx="250" cy="135" r="6"/>
+              <circle cx="355" cy="35" r="6"/><circle cx="355" cy="135" r="6"/><circle cx="460" cy="35" r="6"/>
+              <circle cx="460" cy="85" r="8"/><circle cx="460" cy="135" r="6"/><circle cx="565" cy="35" r="6"/>
+              <circle cx="565" cy="135" r="6"/><circle cx="690" cy="85" r="8"/>
+            </g>
+            <circle class="neural-packet" cx="42" cy="85" r="17" fill="url(#neural-glow)"/>
+            <path class="neural-packet-core" d="M0 0" fill="none"/>
+            <g class="neural-stage-labels"><text x="42" y="164">ACQUIRE</text><text x="250" y="164">RETURN</text><text x="460" y="164">REPEAT</text><text x="690" y="164">ACT</text></g>
+          </svg>
         </div>
         <p class="retention-journey-caption">See when customers return, what they’re worth and where to focus.</p>
       </div>      
