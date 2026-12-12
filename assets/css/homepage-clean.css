@@ -1641,3 +1641,52 @@ body.home-page .retention-lifecycle-visual *:after{
 @media(prefers-reduced-motion:reduce){
   body.home-page .retention-lifecycle-visual *{animation:none!important;transition:none!important}
 }
+
+
+/* Restrained lifecycle reveal: a single line draw and sequential stage arrival. */
+body.home-page .retention-lifecycle-visual .lifecycle-track-progress{
+  stroke-dasharray:720;
+  stroke-dashoffset:720;
+  animation:lifecycle-line-draw 1.7s cubic-bezier(.22,.7,.25,1) .15s forwards;
+}
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle{
+  opacity:.22;
+  animation:lifecycle-node-arrive .55s ease-out forwards;
+}
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(1),
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(2){animation-delay:.45s}
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(3),
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(4){animation-delay:.85s}
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(5),
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(6){animation-delay:1.2s}
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(7),
+body.home-page .retention-lifecycle-visual .lifecycle-nodes circle:nth-child(8){animation-delay:1.55s}
+body.home-page .retention-lifecycle-visual .lifecycle-step-number text,
+body.home-page .retention-lifecycle-visual .lifecycle-stage-labels text{
+  opacity:0;
+  animation:lifecycle-label-arrive .5s ease-out forwards;
+}
+body.home-page .retention-lifecycle-visual .lifecycle-step-number text:nth-child(1),
+body.home-page .retention-lifecycle-visual .lifecycle-stage-labels text:nth-child(1){animation-delay:.45s}
+body.home-page .retention-lifecycle-visual .lifecycle-step-number text:nth-child(2),
+body.home-page .retention-lifecycle-visual .lifecycle-stage-labels text:nth-child(2){animation-delay:.85s}
+body.home-page .retention-lifecycle-visual .lifecycle-step-number text:nth-child(3),
+body.home-page .retention-lifecycle-visual .lifecycle-stage-labels text:nth-child(3){animation-delay:1.2s}
+body.home-page .retention-lifecycle-visual .lifecycle-step-number text:nth-child(4),
+body.home-page .retention-lifecycle-visual .lifecycle-stage-labels text:nth-child(4){animation-delay:1.55s}
+@keyframes lifecycle-line-draw{to{stroke-dashoffset:0}}
+@keyframes lifecycle-node-arrive{to{opacity:1}}
+@keyframes lifecycle-label-arrive{to{opacity:1}}
+body.home-page .retention-lifecycle-visual *,
+body.home-page .retention-lifecycle-visual *:before,
+body.home-page .retention-lifecycle-visual *:after{transition:none}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .retention-lifecycle-visual .lifecycle-track-progress{
+    animation:none!important;stroke-dashoffset:0;
+  }
+  body.home-page .retention-lifecycle-visual .lifecycle-nodes circle,
+  body.home-page .retention-lifecycle-visual .lifecycle-step-number text,
+  body.home-page .retention-lifecycle-visual .lifecycle-stage-labels text{
+    animation:none!important;opacity:1;
+  }
+}
