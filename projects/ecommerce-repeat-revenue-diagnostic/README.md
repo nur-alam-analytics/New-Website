@@ -82,8 +82,10 @@ Analytics Engineering, *Ecommerce Sales & Returns Dataset v1.0.1*, coverage 2023
 └── README.md
 ```
 
-## Scope boundaries
+## Analysis boundary and scope
 
-This is a portfolio demonstration of a Shopify-style repeat-revenue diagnostic workflow. The source dataset is not Shopify data and contains no marketing spend, campaign attribution, customer-level gross margin history, or experimental treatment assignment. Accordingly, this project does **not** claim Shopify integration, causal campaign impact, CAC, ROAS, profit, predicted lifetime value, or client results.
+The data supports analysis of orders, customers, payments and refunds, plus descriptive first-touch channel and customer-segment comparisons where those fields are present. It does not contain advertising spend, campaign-level attribution, experiment assignment or verified Shopify platform fields. CAC, ROAS, incremental lift, profit and predictive CLV are therefore not calculated or claimed. The reported net-collected measure is successful payments less recorded refunds, not profit.
+
+This is a portfolio demonstration using synthetic educational data, not a Shopify export, merchant engagement or client result. **Client confidentiality:** I do not publish or display client data in my portfolio. Client information is treated as confidential and handled in accordance with the applicable NDA and agreed confidentiality terms. Public portfolio examples use synthetic or public data, or are shared only with the client's explicit written permission.
 
 **Author:** Nur A Alam · [Website](https://nuralamanalytics.com/) · [GitHub](https://github.com/nur-alam-analytics)
