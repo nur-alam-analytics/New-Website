@@ -1428,3 +1428,81 @@ body.home-page .retention-story .retention-strip-scan{animation:retention-strip-
 @media(prefers-reduced-motion:reduce){
  body.home-page .retention-story .retention-strip-scan{animation:none!important;display:none!important}
 }
+
+
+/* One integrated lifecycle composition: journey, explanation and outputs share one surface. */
+body.home-page .retention-story{
+  margin:26px 0 30px;padding:clamp(20px,3vw,34px);
+  border:1px solid #dce6df;border-radius:13px;
+  background:linear-gradient(145deg,#fff 0%,#f8fbf8 58%,#f1f6f2 100%);
+  box-shadow:0 16px 42px rgba(23,58,43,.075);
+}
+body.home-page .retention-story-topline{
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding-bottom:17px;border-bottom:1px solid #e5ece7;
+}
+body.home-page .retention-signal-strip{
+  margin:18px 0 0;padding:5px 0 0;border:0;border-radius:0;
+  background:transparent;box-shadow:none;
+}
+body.home-page .retention-strip-heading{margin-bottom:13px}
+body.home-page .retention-strip-track{
+  min-height:82px;overflow:hidden;border-radius:8px;
+  background:linear-gradient(90deg,rgba(49,141,145,.055),rgba(82,127,184,.055) 36%,rgba(128,101,169,.055) 68%,rgba(180,122,67,.055));
+}
+body.home-page .retention-strip-track:before{
+  top:18px;left:12.5%;right:12.5%;height:2px;
+}
+body.home-page .retention-strip-segment{min-height:82px}
+body.home-page .retention-strip-segment i{top:8px}
+body.home-page .retention-strip-segment b{margin-top:28px}
+body.home-page .retention-strip-scan{
+  top:12px;left:10%;width:32px;height:14px;
+  background:radial-gradient(ellipse,rgba(255,255,255,1) 0%,rgba(255,255,255,.75) 32%,rgba(255,255,255,0) 76%);
+  filter:drop-shadow(0 0 7px rgba(49,126,119,.65));
+  animation:retention-strip-scan 5.2s cubic-bezier(.45,0,.35,1) infinite!important;
+}
+body.home-page .retention-strip-segment i{animation:none!important}
+body.home-page .retention-journey-caption{
+  max-width:850px;margin:16px 0 0;padding:0 0 19px;
+  color:#526b5f;font-size:14px;line-height:1.7;text-align:left;
+}
+body.home-page .retention-story-outcomes{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  border-top:1px solid #dfe8e1;padding-top:17px;gap:0;
+}
+body.home-page .retention-story-outcomes article{
+  display:flex;gap:11px;align-items:flex-start;padding:2px 18px;
+  border:0;border-radius:0;background:transparent;
+}
+body.home-page .retention-story-outcomes article:first-child{padding-left:0}
+body.home-page .retention-story-outcomes article+article{border-left:1px solid #dfe8e1}
+body.home-page .retention-story-outcomes article>span{
+  flex:none;color:#6e8b7d;font:600 10px/1.6 "DM Mono",monospace;
+}
+body.home-page .retention-story-outcomes strong{
+  display:block;color:#183b33;font-size:14px;font-weight:650;line-height:1.35;
+}
+body.home-page .retention-story-outcomes p{
+  margin:4px 0 0;color:#61766b;font-size:12px;line-height:1.5;
+}
+@media(max-width:760px){
+  body.home-page .retention-story-outcomes{grid-template-columns:1fr;gap:0}
+  body.home-page .retention-story-outcomes article,
+  body.home-page .retention-story-outcomes article:first-child{padding:11px 0}
+  body.home-page .retention-story-outcomes article+article{border-left:0;border-top:1px solid #e3ebe5}
+}
+@media(max-width:560px){
+  body.home-page .retention-story{padding:19px 15px}
+  body.home-page .retention-story-topline{align-items:flex-start;flex-direction:column;gap:6px}
+  body.home-page .retention-strip-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  body.home-page .retention-strip-track:before{display:none}
+  body.home-page .retention-strip-segment{min-height:68px}
+  body.home-page .retention-strip-segment i{top:4px}
+  body.home-page .retention-strip-segment b{margin-top:24px}
+  body.home-page .retention-strip-scan{display:none}
+  body.home-page .retention-journey-caption{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .retention-story .retention-strip-scan{animation:none!important;display:none!important}
+}
