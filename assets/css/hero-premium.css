@@ -705,7 +705,16 @@ body.home-page main .hero-insight-card.hero-project-card:hover{
 }
 
 
-/* Match the hero question to the portfolio card's amber, coral-pink and lavender palette. */
+/* Match the hero question to the portfolio card's vivid blue-violet palette. */
+body.home-page main .hero h1 em{
+  color:#9b8cff;
+  background:linear-gradient(100deg,#48a7ff 0%,#6478f5 48%,#b18aff 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 3px 12px rgba(105,128,255,.18));
+}
+
 body.home-page main .hero h1 em{
   color:#ffb7a0;
   background:linear-gradient(100deg,#ffbd78 0%,#ff9fc0 48%,#c9a7ff 100%);
