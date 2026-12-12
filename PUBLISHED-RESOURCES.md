@@ -13,7 +13,7 @@ This inventory is a classification, not a deletion or migration. No existing fil
 
 ## Website pages currently present
 
-These 13 HTML entry pages are in the current repository:
+These 14 HTML entry pages are in the current repository:
 
 | Page | Repository path | Role |
 |---|---|---|
@@ -21,6 +21,7 @@ These 13 HTML entry pages are in the current repository:
 | Work With Me | `work-with-me/index.html` | Engagement and project process |
 | Services | `services/index.html` | Service overview and pricing |
 | Case studies | `case-studies/index.html` | Portfolio index |
+| Repeat Revenue | `case-studies/repeat-revenue/index.html` | Repeat revenue and retention analysis |
 | CDNOW | `case-studies/cdnow/index.html` | Customer value case study |
 | Rossmann | `case-studies/rossmann/index.html` | Retail forecasting case study |
 | StockSense | `case-studies/stocksense/index.html` | Demand planning case study |
@@ -33,7 +34,7 @@ These 13 HTML entry pages are in the current repository:
 
 ## Shared assets and site support files
 
-- `assets/js/site-polish.js` — active shared navigation and page interactions on all 13 pages.
+- `assets/js/site-polish.js` — active shared navigation and page interactions on all 14 pages.
 - `assets/css/site-consistency.css` — final shared design and typography layer on all 13 pages.
 - `assets/css/fresh-home.css` — homepage layout and visual system.
 - `assets/css/pages/*.css` — page-owned stylesheets; see `docs/ASSET-REGISTER.md` for the current exact stack.
@@ -76,7 +77,7 @@ These are review-only candidates, not approved for deletion. Check CSS, JavaScri
 
 ## Current page-level script references
 
-- `assets/js/site-polish.js` is referenced by all 13 current HTML pages.
+- `assets/js/site-polish.js` is referenced by all 14 current HTML pages.
 - `assets/js/fresh-home.js` is not present in the current repository tree. Earlier inventory notes describing it as an active or preserved file are superseded by this source check.
 
 ## Important boundaries
@@ -295,7 +296,7 @@ GitHub source verification is complete. The latest Pages deployment was queued w
 
 ### Source checks
 
-- All 13 pages have a canonical URL, page title, meta description, viewport declaration, favicon reference and a working skip-link target.
+- All 14 pages have a canonical URL, page title, meta description, viewport declaration, favicon reference and a working skip-link target.
 - JSON-LD blocks parsed successfully where present.
 - Heading levels were checked; the Insights page heading skip was corrected.
 - The sitemap and CNAME match the current custom domain. `robots.txt` points to the sitemap.
