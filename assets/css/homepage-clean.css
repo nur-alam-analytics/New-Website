@@ -1600,3 +1600,12 @@ body.home-page .neural-stage-labels{
   body.home-page .neural-packet{animation:none!important;opacity:1;cx:690;cy:85}
   body.home-page .neural-connections path{stroke-dasharray:none}
 }
+
+
+/* Reliable SVG motion path for the neural signal. */
+body.home-page .neural-packet-glow,
+body.home-page .neural-packet-core{opacity:1}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .neural-packet-glow,
+  body.home-page .neural-packet-core{display:none}
+}
