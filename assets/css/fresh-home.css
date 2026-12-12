@@ -854,9 +854,12 @@ body.home-page main .toolkit-inner{width:min(100% - 48px,1240px);margin:0 auto}
 body.home-page main .toolkit-label{margin:0 0 15px;color:#777f80;text-align:center;font:10px/1.4 "DM Mono",monospace;letter-spacing:.16em}
 body.home-page main .toolkit-marquee{position:relative;overflow:hidden}
 body.home-page main .toolkit-track{display:flex;width:max-content;animation:toolkit-drift 38s linear infinite}
-body.home-page main .toolkit-list{display:flex;flex:0 0 auto;align-items:center;gap:clamp(30px,5vw,72px);margin:0;padding:0 36px;list-style:none}
-body.home-page main .toolkit-list li{display:flex;align-items:center;gap:10px;min-height:38px;white-space:nowrap;color:#3f4b4d;font-size:13px;font-weight:550;letter-spacing:-.01em}
-body.home-page main .toolkit-list img{display:block;width:27px;height:27px;object-fit:contain}
+body.home-page main .toolkit-list{display:flex;flex:0 0 auto;align-items:center;gap:clamp(34px,5vw,72px);margin:0;padding:0 36px;list-style:none}
+body.home-page main .toolkit-list li{display:flex;align-items:center;gap:12px;min-height:52px;white-space:nowrap;color:#3f4b4d;font-size:14px;font-weight:600;letter-spacing:-.01em}
+body.home-page main .toolkit-list img{display:block;width:42px;height:42px;object-fit:contain;flex:0 0 42px}
+body.home-page main .toolkit-wordmark{display:inline-flex;align-items:center;justify-content:center;min-width:70px;height:38px;padding:0 8px;font-size:15px;font-weight:750;letter-spacing:-.055em;line-height:1}
+body.home-page main .toolkit-wordmark-xgboost{color:#218a58}
+body.home-page main .toolkit-wordmark-powerbi{color:#b88900}
 body.home-page main .toolkit-marquee:hover .toolkit-track,
 body.home-page main .toolkit-marquee:focus-within .toolkit-track{animation-play-state:paused}
 @keyframes toolkit-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -864,8 +867,9 @@ body.home-page main .toolkit-marquee:focus-within .toolkit-track{animation-play-
   body.home-page main .toolkit-strip{margin-bottom:42px;padding:16px 0 18px}
   body.home-page main .toolkit-inner{width:calc(100% - 32px)}
   body.home-page main .toolkit-list{gap:30px;padding:0 22px}
-  body.home-page main .toolkit-list li{font-size:12px}
-  body.home-page main .toolkit-list img{width:24px;height:24px}
+  body.home-page main .toolkit-list li{font-size:13px;min-height:46px}
+  body.home-page main .toolkit-list img{width:36px;height:36px;flex-basis:36px}
+  body.home-page main .toolkit-wordmark{min-width:64px;height:34px;font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){
   body.home-page main .toolkit-track{width:100%;animation:none}
