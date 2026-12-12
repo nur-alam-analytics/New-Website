@@ -838,3 +838,11 @@ body.home-page main .about-grid a.light-link.button * {
 .work-evidence .work-evidence-limit{padding-top:7px;border-top:1px solid #e8eeeb;color:#687779;font-size:10px}
 .work-evidence .work-evidence-limit b{color:#687779}
 @media(max-width:760px){.work-evidence{gap:10px}.work-evidence p{font-size:12px}}
+
+
+/* Evidence-led trust points in the homepage About section. */
+.about-principles{display:grid;gap:0;margin:22px 0 18px;padding:0;list-style:none;border-top:1px solid #dfe7e3}
+.about-principles li{display:grid;grid-template-columns:125px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid #dfe7e3;font-size:11px;line-height:1.5}
+.about-principles b{color:#263b3b;font-weight:650}
+.about-principles span{color:#647274}
+@media(max-width:760px){.about-principles li{grid-template-columns:1fr;gap:3px}}
