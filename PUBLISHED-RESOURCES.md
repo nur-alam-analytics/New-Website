@@ -35,7 +35,7 @@ These 14 HTML entry pages are in the current repository:
 ## Shared assets and site support files
 
 - `assets/js/site-polish.js` — active shared navigation and page interactions on all 14 pages.
-- `assets/css/site-consistency.css` — final shared design and typography layer on all 13 pages.
+- `assets/css/site-consistency.css` — final shared design and typography layer on all 14 pages.
 - `assets/css/fresh-home.css` — homepage layout and visual system.
 - `assets/css/pages/*.css` — page-owned stylesheets; see `docs/ASSET-REGISTER.md` for the current exact stack.
 - `favicon.svg` — site icon.
@@ -286,7 +286,7 @@ GitHub source verification is complete. The latest Pages deployment was queued w
 
 ### Confirmed and corrected
 
-- The current source contains 13 published HTML pages, including the Services page. The current sitemap contains exactly those 13 page URLs.
+- The current source contains 14 published HTML pages, including the Services page. The current sitemap contains exactly those 14 page URLs.
 - The repository guide, page resource map and asset register have been updated to include Services and the current stylesheet/script loading order.
 - The Privacy Policy previously described an on-page enquiry form and FormSubmit, but the Contact page currently offers email and an external booking link. The policy now describes the actual email and booking flow.
 - The Sample Analysis footer now includes the Services route and booking link used by the rest of the site.
