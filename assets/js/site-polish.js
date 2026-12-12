@@ -199,3 +199,34 @@ document.addEventListener('DOMContentLoaded',()=>{
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* Count the three connected analysis lenses when the compact hero panel enters view. */
+(()=>{
+ const init=()=>{
+  const counter=document.querySelector('.hero-insight-counter[data-count-to]');
+  if(!counter)return;
+  const target=Number(counter.dataset.countTo)||0;
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const animate=()=>{
+   if(reduced){counter.textContent=String(target);return;}
+   const duration=1050,start=performance.now();
+   const tick=now=>{
+    const progress=Math.min(1,(now-start)/duration);
+    const eased=1-Math.pow(1-progress,3);
+    counter.textContent=String(Math.round(target*eased));
+    if(progress<1)requestAnimationFrame(tick);
+   };
+   requestAnimationFrame(tick);
+  };
+  if(!('IntersectionObserver' in window)){animate();return;}
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){
+    animate();
+    observer.disconnect();
+   }
+  },{threshold:.55});
+  observer.observe(counter);
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
