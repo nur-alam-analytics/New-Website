@@ -892,15 +892,11 @@ body.home-page main .client-logo:hover .client-logo-name,body.home-page main .cl
 @media(prefers-reduced-motion:reduce){body.home-page main .client-logo,body.home-page main .client-logo img{transition:none}}
 
 
-/* Prospective brand markets: five-country target list */
-body.home-page main .prospect-intro{max-width:620px;margin:-10px auto 26px;color:#626b70;text-align:center;font-size:13px;line-height:1.6}
-body.home-page main .prospect-market-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:stretch}
-body.home-page main .prospect-market{min-width:0;padding:16px 13px 13px;border:1px solid #e5e9ec;border-radius:10px;background:#fff}
-body.home-page main .prospect-market-country{margin:0 0 12px;padding-bottom:9px;border-bottom:1px solid #e9edef;color:#66727a;font:10px/1.4 "DM Mono",monospace;letter-spacing:.11em;text-align:center}
-body.home-page main .prospect-brand{display:flex;align-items:center;gap:9px;min-height:43px;padding:5px 0;color:#263238;text-decoration:none;font-size:12px;font-weight:600;line-height:1.3}
-body.home-page main .prospect-brand img{flex:0 0 28px;width:28px;height:28px;object-fit:contain}
-body.home-page main .prospect-brand:hover,body.home-page main .prospect-brand:focus-visible{color:#0f62fe}
-body.home-page main .prospect-disclaimer{margin:17px 0 0;color:#7a8388;text-align:center;font-size:10px;line-height:1.5}
+/* Compact, country-neutral brand strip */
+body.home-page main .prospect-market-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch}
+body.home-page main .prospect-brand{display:flex;align-items:center;justify-content:center;gap:9px;min-width:0;min-height:64px;padding:10px 9px;border:1px solid #e7ebee;border-radius:9px;background:#fff;color:#263238;text-decoration:none;font-size:12px;font-weight:600;line-height:1.3;text-align:left;transition:border-color .2s ease,color .2s ease}
+body.home-page main .prospect-brand img{flex:0 0 32px;width:32px;height:32px;object-fit:contain}
+body.home-page main .prospect-brand:hover,body.home-page main .prospect-brand:focus-visible{border-color:#0f62fe;color:#0f62fe}
 @media(max-width:900px){body.home-page main .prospect-market-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){body.home-page main .prospect-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}body.home-page main .prospect-market{padding:13px 11px 10px}body.home-page main .prospect-brand{font-size:11px;gap:7px}}
-@media(max-width:420px){body.home-page main .prospect-market-grid{grid-template-columns:1fr}body.home-page main .prospect-market{padding:12px 14px}body.home-page main .prospect-market-country{text-align:left}body.home-page main .prospect-brand{min-height:40px}}
+@media(max-width:760px){body.home-page main .prospect-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}body.home-page main .prospect-brand{min-height:58px;padding:8px;font-size:11px;gap:7px}}
+@media(max-width:420px){body.home-page main .prospect-market-grid{grid-template-columns:1fr}body.home-page main .prospect-brand{justify-content:flex-start;min-height:52px;padding:8px 12px}}
