@@ -67,7 +67,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/css/homepage-clean.css?v=20261212-neural-flow2">
+<link rel="stylesheet" href="/assets/css/homepage-clean.css?v=20261212-lifecycle-editorial1">
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -149,33 +149,38 @@
         <div class="retention-story-topline">
           <span class="retention-story-kicker">FROM FIRST ORDER TO REPEAT REVENUE</span>
         </div>
-        <div class="retention-neural-visual" role="img" aria-label="An illustrative neural network signal moving through four customer lifecycle stages: acquire, return, repeat and act.">
-          <svg class="retention-neural-svg" viewBox="0 0 760 170" aria-hidden="true" focusable="false">
+        <div class="retention-lifecycle-visual" role="img" aria-label="Customer lifecycle shown as four connected stages: acquire, return, repeat and act.">
+          <svg class="retention-lifecycle-svg" viewBox="0 0 900 170" aria-hidden="true" focusable="false">
             <defs>
-              <linearGradient id="neural-line" x1="0" x2="1"><stop offset="0" stop-color="#3b9290"/><stop offset=".52" stop-color="#6b83b4"/><stop offset="1" stop-color="#b17c4d"/></linearGradient>
-              <radialGradient id="neural-glow"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#9de1d2"/><stop offset="1" stop-color="#4c9d91" stop-opacity="0"/></radialGradient>
+              <linearGradient id="lifecycle-line" x1="0" x2="1">
+                <stop offset="0" stop-color="#9bb9aa"/>
+                <stop offset=".5" stop-color="#6f9482"/>
+                <stop offset="1" stop-color="#315e4d"/>
+              </linearGradient>
             </defs>
-            <g class="neural-connections" fill="none" stroke="url(#neural-line)" stroke-width="1.5">
-              <path d="M42 85 L145 35 L250 85 L355 35 L460 85 L565 35 L690 85"/>
-              <path d="M42 85 L145 135 L250 85 L355 135 L460 85 L565 135 L690 85"/>
-              <path d="M145 35 L250 35 L355 35 L460 35 L565 35 L690 35" opacity=".35"/>
-              <path d="M145 135 L250 135 L355 135 L460 135 L565 135 L690 135" opacity=".35"/>
-              <path d="M145 35 L250 135 M145 135 L250 35 M355 35 L460 135 M355 135 L460 35 M565 35 L690 85 M565 135 L690 85" opacity=".55"/>
+            <path d="M90 78 H810" fill="none" stroke="#e1e9e3" stroke-width="7" stroke-linecap="round"/>
+            <path d="M90 78 H810" fill="none" stroke="url(#lifecycle-line)" stroke-width="1.5"/>
+            <g fill="none" stroke="#9aafa3" stroke-width="1">
+              <path d="M90 91 V113 M330 91 V113 M570 91 V113 M810 91 V113"/>
             </g>
-            <g class="neural-nodes">
-              <circle cx="42" cy="85" r="8"/><circle cx="145" cy="35" r="6"/><circle cx="145" cy="135" r="6"/>
-              <circle cx="250" cy="35" r="6"/><circle cx="250" cy="85" r="8"/><circle cx="250" cy="135" r="6"/>
-              <circle cx="355" cy="35" r="6"/><circle cx="355" cy="135" r="6"/><circle cx="460" cy="35" r="6"/>
-              <circle cx="460" cy="85" r="8"/><circle cx="460" cy="135" r="6"/><circle cx="565" cy="35" r="6"/>
-              <circle cx="565" cy="135" r="6"/><circle cx="690" cy="85" r="8"/>
+            <g>
+              <circle cx="90" cy="78" r="12" fill="#fff" stroke="#5f8e79" stroke-width="1.5"/>
+              <circle cx="90" cy="78" r="4" fill="#315e4d"/>
+              <circle cx="330" cy="78" r="12" fill="#fff" stroke="#5f8e79" stroke-width="1.5"/>
+              <circle cx="330" cy="78" r="4" fill="#315e4d"/>
+              <circle cx="570" cy="78" r="12" fill="#fff" stroke="#5f8e79" stroke-width="1.5"/>
+              <circle cx="570" cy="78" r="4" fill="#315e4d"/>
+              <circle cx="810" cy="78" r="12" fill="#fff" stroke="#315e4d" stroke-width="1.5"/>
+              <circle cx="810" cy="78" r="4" fill="#315e4d"/>
             </g>
-            <circle class="neural-packet-glow" cx="42" cy="85" r="17" fill="url(#neural-glow)">
-              <animateMotion dur="5.6s" repeatCount="indefinite" path="M42 85 L250 85 L460 85 L565 85 L690 85"/>
-            </circle>
-            <circle class="neural-packet-core" cx="42" cy="85" r="5" fill="#ffffff" stroke="#3d8f83" stroke-width="2">
-              <animateMotion dur="5.6s" repeatCount="indefinite" path="M42 85 L250 85 L460 85 L565 85 L690 85"/>
-            </circle>
-            <g class="neural-stage-labels"><text x="42" y="164">ACQUIRE</text><text x="250" y="164">RETURN</text><text x="460" y="164">REPEAT</text><text x="690" y="164">ACT</text></g>
+            <g class="lifecycle-step-number">
+              <text x="90" y="36">01</text><text x="330" y="36">02</text>
+              <text x="570" y="36">03</text><text x="810" y="36">04</text>
+            </g>
+            <g class="lifecycle-stage-labels">
+              <text x="90" y="143">ACQUIRE</text><text x="330" y="143">RETURN</text>
+              <text x="570" y="143">REPEAT</text><text x="810" y="143">ACT</text>
+            </g>
           </svg>
         </div>
         <p class="retention-journey-caption">See when customers return, what they’re worth and where to focus.</p>
