@@ -715,3 +715,165 @@ body.work-with-me-page footer.site-footer .foot-bottom span{color:#a9bdb5!import
   body.work-with-me-page footer.site-footer .foot-brand-block{grid-column:auto!important}
 }
 
+/* Professional finishing pass — mirror the live homepage's visual language.
+   This layer changes presentation only; all Work With Me copy and structure stay intact. */
+body.work-with-me-page{
+  background:#fff!important;
+  color:#161616!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.work-with-me-page .site-header{
+  background:rgba(255,255,255,.96)!important;
+  border-bottom:1px solid #e8edf3!important;
+  backdrop-filter:blur(16px)!important;
+  -webkit-backdrop-filter:blur(16px)!important;
+}
+body.work-with-me-page .site-header .nav-shell{
+  width:min(1440px,calc(100% - clamp(44px,10vw,128px)))!important;
+  max-width:1440px!important;
+}
+body.work-with-me-page .site-header .brand-mark{
+  width:38px!important;height:38px!important;border-radius:3px!important;
+  background:#102f32!important;color:#fff!important;
+  box-shadow:none!important;
+}
+body.work-with-me-page .site-header .brand-mark span{color:#91c8bd!important}
+body.work-with-me-page .site-header .brand-name{
+  color:#161616!important;font-size:12px!important;letter-spacing:.16em!important;font-weight:650!important;
+}
+body.work-with-me-page .site-header .brand-name b{color:#788780!important;font-weight:450!important}
+body.work-with-me-page .site-header .primary-nav{gap:clamp(16px,2.3vw,32px)!important}
+body.work-with-me-page .site-header .primary-nav a:not(.nav-cta){
+  color:#525252!important;font-size:13px!important;font-weight:600!important;
+}
+body.work-with-me-page .site-header .primary-nav a:not(.nav-cta):hover,
+body.work-with-me-page .site-header .primary-nav a[aria-current="page"]{color:#0f62fe!important}
+body.work-with-me-page .site-header .primary-nav .nav-cta{
+  min-height:46px!important;padding:13px 17px!important;border-radius:2px!important;
+}
+body.work-with-me-page main :is(h1,h2,h3,h4){
+  color:#161616!important;
+  font-weight:600!important;
+  letter-spacing:-.045em!important;
+}
+body.work-with-me-page main :is(h1 em,h2 em,h3 em,h4 em){
+  color:#0f62fe!important;
+  -webkit-text-fill-color:#0f62fe!important;
+}
+body.work-with-me-page main :is(p,li){color:#525252!important}
+body.work-with-me-page main .eyebrow,
+body.work-with-me-page main .panel-label,
+body.work-with-me-page main .number,
+body.work-with-me-page main .engagement-detail b,
+body.work-with-me-page main .step b,
+body.work-with-me-page main .deliverable b,
+body.work-with-me-page main .guardrail-grid b,
+body.work-with-me-page main .dashboard-kicker{
+  color:#6f6f6f!important;
+}
+body.work-with-me-page main .hero{
+  background:#fff!important;
+  border-bottom:1px solid #edf0f4!important;
+}
+body.work-with-me-page main .hero-panel,
+body.work-with-me-page main .signature-offer-details,
+body.work-with-me-page main .signature-data-note,
+body.work-with-me-page main .signature-data-banner,
+body.work-with-me-page main .engagement-detail{
+  background:#f5f7fa!important;
+  border-color:#e5e7eb!important;
+  border-radius:5px!important;
+  box-shadow:none!important;
+}
+body.work-with-me-page main .hero-panel,
+body.work-with-me-page main .signature-offer-panel,
+body.work-with-me-page main .signature-dashboard,
+body.work-with-me-page main .engagement{
+  border-radius:5px!important;
+}
+body.work-with-me-page main .signature-offer-panel,
+body.work-with-me-page main .engagement{
+  border-color:#e5e7eb!important;
+  box-shadow:0 6px 20px rgba(15,23,42,.035)!important;
+}
+body.work-with-me-page main .signature-offer-panel{
+  border-top:2px solid #0f62fe!important;
+}
+body.work-with-me-page main .engagement:nth-child(2){
+  border-color:rgba(15,98,254,.42)!important;
+  box-shadow:0 8px 22px rgba(15,98,254,.055)!important;
+}
+body.work-with-me-page main .signature-deliverables,
+body.work-with-me-page main .signature-deliverables article,
+body.work-with-me-page main .faq details,
+body.work-with-me-page main .fit li{
+  border-color:#e5e7eb!important;
+}
+body.work-with-me-page main .step{border-top-color:#0f62fe!important}
+body.work-with-me-page main .step b,
+body.work-with-me-page main .signature-offer-details b,
+body.work-with-me-page main .signature-data-note b,
+body.work-with-me-page main .signature-data-banner b,
+body.work-with-me-page main .signature-deliverables article>span,
+body.work-with-me-page main .engagement-detail b,
+body.work-with-me-page main .faq summary:after{color:#0f62fe!important}
+body.work-with-me-page main .section,
+body.work-with-me-page main .section.soft{background:#fff!important}
+body.work-with-me-page main .section{padding-top:clamp(68px,7.2vw,96px)!important;padding-bottom:clamp(68px,7.2vw,96px)!important}
+body.work-with-me-page main .section-head{margin-bottom:30px!important}
+body.work-with-me-page main .cta{
+  background:#102f32!important;
+  border:0!important;
+  padding:clamp(76px,8vw,104px) 0!important;
+}
+body.work-with-me-page main .cta .eyebrow{color:#a9d1c5!important}
+body.work-with-me-page main .cta h2{color:#fff!important}
+body.work-with-me-page main .cta h2 em{
+  color:#a6d4c7!important;
+  -webkit-text-fill-color:#a6d4c7!important;
+}
+body.work-with-me-page main .cta p{color:#c5d6cf!important}
+body.work-with-me-page main .cta a.btn,
+body.work-with-me-page main .cta a.btn:not(.secondary){
+  min-height:48px!important;
+  padding:14px 19px!important;
+  background:#f6faf6!important;
+  border:1px solid #f6faf6!important;
+  border-radius:2px!important;
+  color:#123d3a!important;
+  -webkit-text-fill-color:#123d3a!important;
+  box-shadow:none!important;
+}
+body.work-with-me-page main .cta a.btn:hover{
+  background:#dcebe4!important;
+  border-color:#dcebe4!important;
+  color:#123d3a!important;
+  -webkit-text-fill-color:#123d3a!important;
+  transform:translateY(-1px);
+}
+body.work-with-me-page footer.site-footer{background:#0b2426!important;border:0!important}
+body.work-with-me-page footer.site-footer .site-footer-grid{
+  width:min(1240px,calc(100% - clamp(44px,10vw,128px)))!important;
+  max-width:1240px!important;
+}
+body.work-with-me-page footer.site-footer .foot-bottom{
+  width:min(1240px,calc(100% - clamp(44px,10vw,128px)))!important;
+  max-width:1240px!important;
+}
+body.work-with-me-page :focus-visible{
+  outline:3px solid rgba(15,98,254,.28)!important;
+  outline-offset:3px!important;
+}
+@media(max-width:760px){
+  body.work-with-me-page .site-header .nav-shell{width:calc(100% - 36px)!important}
+  body.work-with-me-page .site-header .primary-nav{background:#fff!important;border-color:#e8edf3!important}
+  body.work-with-me-page .site-header .primary-nav.open>a{border-color:#e8edf3!important}
+  body.work-with-me-page main .section{padding-top:60px!important;padding-bottom:60px!important}
+  body.work-with-me-page main .cta{padding:68px 0!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.work-with-me-page *{scroll-behavior:auto!important;transition:none!important}
+}
+
