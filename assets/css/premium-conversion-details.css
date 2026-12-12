@@ -220,3 +220,84 @@ body.home-page main .hero-insight-card.hero-project-card .hero-project-footer a{
 body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
   -webkit-text-fill-color:transparent;
 }
+
+
+/* Restrained enterprise finish for the rotating hero case-study card.
+   Keep its dimensions, placement, content rotation and metric animation intact. */
+body.home-page main .hero-insight-card.hero-project-card{
+  color:#f4f6f8 !important;
+  border:1px solid rgba(15,98,254,.24) !important;
+  border-radius:12px !important;
+  background:linear-gradient(135deg,#151b25 0%,#202a38 100%) !important;
+  box-shadow:0 16px 34px rgba(15,23,42,.18),inset 0 1px 0 rgba(255,255,255,.055) !important;
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+body.home-page main .hero-insight-card.hero-project-card::before{
+  width:2px !important;
+  background:#0f62fe !important;
+  opacity:.9 !important;
+}
+body.home-page main .hero-insight-card.hero-project-card::after{
+  background:linear-gradient(105deg,transparent 25%,rgba(255,255,255,.10) 48%,transparent 70%) !important;
+  opacity:.32 !important;
+}
+body.home-page main .hero-project-kicker,
+body.home-page main .hero-project-caption{
+  color:#f4f6f8 !important;
+  text-shadow:none !important;
+}
+body.home-page main .hero-project-kicker i{
+  background:#78a9ff !important;
+  box-shadow:0 0 0 3px rgba(120,169,255,.12) !important;
+}
+body.home-page main .hero-project-index,
+body.home-page main .hero-project-footer{
+  color:#a7b1c2 !important;
+}
+body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
+  color:#ffffff !important;
+  background:none !important;
+  -webkit-background-clip:border-box !important;
+  background-clip:border-box !important;
+  -webkit-text-fill-color:#ffffff !important;
+  text-shadow:none !important;
+  filter:none !important;
+}
+body.home-page main .hero-project-context{
+  border-left-color:rgba(148,163,184,.28) !important;
+}
+body.home-page main .hero-project-tag{
+  color:#c6d8f5 !important;
+  border:1px solid rgba(120,169,255,.24) !important;
+  border-radius:4px !important;
+  background:rgba(15,98,254,.10) !important;
+  box-shadow:none !important;
+}
+body.home-page main .hero-project-context p{
+  color:#d1d8e2 !important;
+}
+body.home-page main .hero-project-track{
+  background:rgba(255,255,255,.12) !important;
+}
+body.home-page main .hero-project-track span{
+  background:#4589ff !important;
+  box-shadow:none !important;
+}
+body.home-page main .hero-project-footer{
+  border-top-color:rgba(148,163,184,.18) !important;
+}
+body.home-page main .hero-project-footer a{
+  color:#a6c8ff !important;
+  text-shadow:none !important;
+}
+body.home-page main .hero-project-footer a b{
+  color:#a6c8ff !important;
+}
+body.home-page main .hero-project-hand{
+  filter:none !important;
+}
+body.home-page main .hero-insight-card.hero-project-card:hover{
+  border-color:rgba(120,169,255,.42) !important;
+  box-shadow:0 18px 38px rgba(15,23,42,.20),inset 0 1px 0 rgba(255,255,255,.06) !important;
+}
