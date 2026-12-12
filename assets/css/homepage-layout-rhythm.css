@@ -223,3 +223,15 @@ body.home-page main .resource-card{
     flex-direction:column;
   }
 }
+
+/* Closing CTA: force every requested text line to white for clear contrast. */
+body.home-page main .closing-section .closing-inner > .eyebrow,
+body.home-page main .closing-section .closing-inner > h2,
+body.home-page main .closing-section .closing-inner > h2 em,
+body.home-page main .closing-section .closing-inner > p:not(.eyebrow),
+body.home-page main .closing-section .closing-inner .closing-email,
+body.home-page main .closing-section .closing-inner .closing-email a{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  opacity:1!important;
+}
