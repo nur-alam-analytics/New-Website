@@ -10,7 +10,7 @@
 |---|---|---|
 | `assets/css/site-consistency.css` | Final site-wide typography, colour, spacing and component overrides | All 14 pages |
 | `assets/js/site-polish.js` | Shared mobile navigation and page interactions | All 14 pages |
-| `favicon.svg` | Browser/site icon | All 13 pages |
+| `favicon.svg` | Browser/site icon | All 14 pages |
 | `CNAME` | Custom domain declaration | GitHub Pages |
 | `robots.txt` | Crawler instructions and sitemap pointer | Site-wide |
 | `sitemap.xml` | Published URL inventory | Site-wide |
