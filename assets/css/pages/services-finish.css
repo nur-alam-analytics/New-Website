@@ -11,8 +11,10 @@ body.services-page .price-card-featured{border-color:#0f62fe!important;backgroun
 body.services-page .price-tag,body.services-page .price-card li:before{background:#0f62fe!important}
 body.services-page .price-index,body.services-page .price-link,body.services-page .focus-number,body.services-page .services-value-grid span,body.services-page .services-cases span,body.services-page .services-method-grid b,body.services-page .process-steps article>span,body.services-page .signature-text-link{color:#0f62fe!important}
 body.services-page .price-card:hover,body.services-page .focus:hover{border-color:rgba(15,98,254,.34)!important;box-shadow:0 12px 28px rgba(15,98,254,.07)!important}
-body.services-page .services-cases{align-items:stretch}
-body.services-page .services-cases article{min-height:200px}
+body.services-page .services-cases{grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch}
+body.services-page .services-cases article{grid-column:span 2;min-height:200px}
+body.services-page .services-cases article:nth-child(4){grid-column:2/span 2}
+body.services-page .services-cases article:nth-child(5){grid-column:4/span 2}
 body.services-page .services-cases article a{color:#0f62fe!important}
 body.services-page .services-fit{background:#fff}
 body.services-page .services-final-cta{background:#0b2426!important}
@@ -30,6 +32,18 @@ body.services-page .services-dashboard .chart-line-a,body.services-page .service
 body.services-page .services-dashboard .chart-line-b,body.services-page .services-dashboard .legend-b{stroke:#91a9d5!important;background:#91a9d5!important}
 body.services-page .services-dashboard .chart-line-c,body.services-page .services-dashboard .legend-c{stroke:#a6a6a6!important;background:#a6a6a6!important}
 body.services-page .signature-deliverables li>span{color:#0f62fe!important}
+@media(max-width:850px){
+ body.services-page .services-cases{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.services-page .services-cases article,
+ body.services-page .services-cases article:nth-child(4),
+ body.services-page .services-cases article:nth-child(5){grid-column:auto}
+}
 @media(max-width:820px){body.services-page .services-final-cta .cta-grid{gap:24px}}
-@media(max-width:650px){body.services-page .services-cases article{min-height:0}body.services-page .services-final-cta .cta-grid{width:calc(100% - 36px)}}
+@media(max-width:650px){
+ body.services-page .services-cases{grid-template-columns:1fr}
+ body.services-page .services-cases article,
+ body.services-page .services-cases article:nth-child(4),
+ body.services-page .services-cases article:nth-child(5){grid-column:auto;min-height:0}
+ body.services-page .services-final-cta .cta-grid{width:calc(100% - 36px)}
+}
 @media(prefers-reduced-motion:reduce){body.services-page .price-card,body.services-page .focus{transition:none!important}body.services-page .price-card:hover,body.services-page .focus:hover{transform:none!important}}
