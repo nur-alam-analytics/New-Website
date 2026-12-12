@@ -121,6 +121,11 @@ The distribution is relatively even. A real business should validate the reason 
 7. **Net collected is not profit:** The measure subtracts recorded refunds from successful payments but does not deduct product cost, fulfilment, payment fees, marketing spend, operating expense or tax obligations.
 8. **Refund timestamp ordering:** 173 of 7,910 refund events have a timestamp earlier than the linked successful payment. Refund amounts can be included in the net-collected reconciliation, but time-to-refund analysis is not reliable until this is resolved.
 9. **No Shopify-specific schema:** The dataset is generic e-commerce source data, not a Shopify export. Field mapping and platform-specific validation would be needed for a live engagement.
+10. **Analysis boundary:** The source supports order, customer, payment and refund analysis, plus descriptive summaries of supplied first-touch channel and segment fields. It does not contain advertising spend, campaign-level attribution, experiment assignment or verified Shopify platform fields. CAC, ROAS, incremental lift, profit and predictive CLV are not calculated or claimed.
+
+## Client confidentiality
+
+This report uses synthetic educational data and contains no client records. I do not publish or display client data in my portfolio. Client information is treated as confidential and handled in accordance with the applicable NDA and agreed confidentiality terms. Any client work shared publicly requires the client's explicit written permission.
 
 ## 8. Practical next steps for a real merchant
 
