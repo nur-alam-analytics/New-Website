@@ -205,3 +205,50 @@ body.home-page a:focus-visible,body.home-page button:focus-visible{outline-offse
 body.home-page main .work-art.work-image-art{aspect-ratio:16/10!important;min-height:0!important;height:auto!important;padding:12px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;background:#f7f7f1!important;border:1px solid #dce5df!important;}
 body.home-page main .work-card-image{display:block!important;width:100%!important;height:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;background:#f7f7f1!important;}
 @media(max-width:760px){body.home-page main .work-art.work-image-art{aspect-ratio:16/10!important;padding:8px!important;}}
+
+
+/* Premium homepage motion: quiet entrances, responsive hover detail, no layout shifts. */
+body.home-page .na-reveal{
+  opacity:0;
+  transform:translate3d(0,22px,0);
+  transition:opacity .72s cubic-bezier(.2,.7,.2,1),transform .72s cubic-bezier(.2,.7,.2,1);
+  transition-delay:var(--na-reveal-delay,0ms);
+  will-change:opacity,transform;
+}
+body.home-page .na-reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
+body.home-page .hero-copy.na-reveal{transform:translate3d(0,18px,0)}
+body.home-page .portrait-visual.na-reveal{transform:translate3d(0,24px,0) scale(.985)}
+body.home-page .portrait-visual.na-reveal.is-visible{transform:translate3d(0,0,0) scale(1)}
+body.home-page .hero-copy .eyebrow-line{
+  transform-origin:left center;
+  animation:na-line-intro .9s cubic-bezier(.2,.7,.2,1) .25s both;
+}
+@keyframes na-line-intro{from{transform:scaleX(0);opacity:.35}to{transform:scaleX(1);opacity:1}}
+body.home-page main .service-card,
+body.home-page main .home-price-card{
+  transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s ease,border-color .32s ease;
+}
+body.home-page main .service-card:hover,
+body.home-page main .home-price-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 18px 38px rgba(16,47,50,.09);
+  border-color:#b9ccc3;
+}
+body.home-page main .service-image-visual img,
+body.home-page main .work-card-image{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+body.home-page main .service-card:hover .service-image-visual img,
+body.home-page main .work-card:hover .work-card-image{transform:scale(1.025)}
+body.home-page main .button-primary{transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+body.home-page main .button-primary:hover{transform:translateY(-2px);box-shadow:0 9px 20px rgba(16,47,50,.14)}
+body.home-page main .button-primary span,
+body.home-page main .work-link{transition:transform .25s ease}
+body.home-page main .button-primary:hover span{transform:translate(2px,-1px)}
+body.home-page .brand-mark{transition:transform .3s ease,box-shadow .3s ease}
+body.home-page .brand:hover .brand-mark{transform:rotate(-5deg) translateY(-1px);box-shadow:0 8px 18px rgba(16,47,50,.16)}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .na-reveal{opacity:1!important;transform:none!important;transition:none!important;will-change:auto}
+  body.home-page .hero-copy .eyebrow-line{animation:none!important}
+  body.home-page main .service-card,body.home-page main .home-price-card,
+  body.home-page main .service-image-visual img,body.home-page main .work-card-image,
+  body.home-page main .button-primary,body.home-page .brand-mark{transition:none!important}
+}
