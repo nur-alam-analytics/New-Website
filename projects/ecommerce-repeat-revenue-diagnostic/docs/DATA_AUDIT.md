@@ -2,7 +2,7 @@
 
 **Source:** Analytics Engineering, Ecommerce Sales & Returns Dataset v1.0.1  
 **Coverage:** 2023-01-01 to 2025-12-31  
-**Source type:** Synthetic educational data  
+**Source note:** Dataset provenance and classification are recorded in the project README.  
 **Audit script:** `src/analysis.py` (`audit_tables`)
 
 **Audit scope note:** The initial published audit did not separately test whether each refund's `order_id` matches the order attached to its `payment_id`, whether multiple refund events cumulatively exceed a payment, or whether any order has no order-line rows. These checks have now been added to the Python and SQL audit scripts. Their results are intentionally not stated until the source data is rerun.
@@ -45,13 +45,13 @@
 
 ## Audit conclusion
 
-The six tables pass the tested completeness, uniqueness, key-integrity and arithmetic checks. Passing structural checks does not establish that the synthetic data reflect real merchant behavior. The narrow registration-date window, high cumulative repeat rate and synthetic source designation remain important limitations.
+The six tables pass the tested completeness, uniqueness, key-integrity and arithmetic checks. These checks do not establish that the source reflects real merchant behaviour. The narrow registration-date window and high cumulative repeat rate remain important limitations.
 
 ## Analysis boundary
 
 The available fields support order, customer, payment and refund analysis, together with descriptive summaries of the supplied first-touch channel and customer-segment fields. The source does not include advertising spend, campaign-level attribution, experiment assignment or verified Shopify platform fields. CAC, ROAS, incremental lift, profit and predictive CLV cannot be established from these data and are not claimed. Net collected after refunds is not profit.
 
-This audit uses synthetic educational data, not client data. Client information is not displayed in portfolio materials and is handled confidentially under applicable NDA and agreed confidentiality terms.
+This audit contains no client data. Client information is not displayed in portfolio materials and is handled confidentially under applicable NDA and agreed terms.
 
 ## Refund timestamp exception
 
