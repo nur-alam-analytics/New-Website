@@ -74,6 +74,50 @@
   <link rel="stylesheet" href="/assets/css/homepage-layout-rhythm.css?v=20261212-closing-copy-white1">
   <link rel="stylesheet" href="/assets/css/brand-system.css?v=20261212-brand-system1">
   <link rel="stylesheet" href="/assets/css/homepage-brand-refinement.css?v=20261212-home-type-blue1">
+
+  <style>
+    .proof-assets{padding-top:clamp(64px,8vw,112px);padding-bottom:clamp(64px,8vw,112px)}
+    .proof-assets-heading{display:grid;grid-template-columns:1.05fr .75fr;gap:48px;align-items:end;margin-bottom:34px}
+    .proof-assets-heading h2{margin:10px 0 0;font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.045em;color:#101820}
+    .proof-assets-heading h2 em{color:#0f62fe;font-style:normal}
+    .proof-assets-heading>p{max-width:520px;margin:0;color:#34404b;line-height:1.75}
+    .proof-assets-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .proof-asset-card{min-width:0;overflow:hidden;border:1px solid #dce3eb;border-radius:18px;background:#fff;box-shadow:0 12px 36px rgba(14,32,58,.055)}
+    .proof-asset-visual,.proof-report-visual{min-height:260px;padding:25px;background:#f3f7fc}
+    .proof-visual-top,.proof-report-head{display:flex;justify-content:space-between;gap:12px;color:#526273;font:500 10px/1.4 'DM Mono',monospace;letter-spacing:.08em}
+    .proof-metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .proof-metric-grid>div{padding:13px 14px;border:1px solid #e0e7f0;border-radius:10px;background:#fff}
+    .proof-metric-grid small,.proof-report-stats small{display:block;color:#64748b;font:500 9px/1.4 'DM Mono',monospace;letter-spacing:.05em}
+    .proof-metric-grid strong{display:block;margin:5px 0 2px;color:#111827;font-size:clamp(1.35rem,2.2vw,1.9rem);letter-spacing:-.04em}
+    .proof-metric-grid span{color:#697586;font-size:11px}
+    .proof-visual-foot{display:flex;align-items:center;gap:12px;margin-top:17px;color:#64748b;font:500 9px 'DM Mono',monospace}
+    .proof-visual-foot>div{display:flex;flex:1;align-items:end;gap:5px;height:22px}
+    .proof-visual-foot i{display:block;flex:1;height:var(--h,60%);border-radius:3px 3px 0 0;background:#0f62fe}
+    .proof-visual-foot i:nth-child(1){height:16%}.proof-visual-foot i:nth-child(2){height:27%}.proof-visual-foot i:nth-child(3){height:36%}.proof-visual-foot i:nth-child(4){height:57%}.proof-visual-foot i:nth-child(5){height:81%}
+    .proof-report-visual{background:linear-gradient(145deg,#10243b,#173b64);color:#fff}
+    .proof-report-head{color:#c2d4e9}
+    .proof-report-visual h4{margin:25px 0 7px;font-size:clamp(1.65rem,3vw,2.25rem);line-height:1.05;letter-spacing:-.04em}
+    .proof-report-visual h4 em{color:#8db8ff;font-style:normal}
+    .proof-report-visual>p{margin:0;color:#b7cbe2;font:500 9px 'DM Mono',monospace;letter-spacing:.1em}
+    .proof-report-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;padding-top:17px;border-top:1px solid rgba(255,255,255,.2)}
+    .proof-report-stats strong{display:block;margin-bottom:4px;font-size:clamp(1.05rem,2vw,1.45rem);letter-spacing:-.03em}
+    .proof-report-stats small{color:#c2d4e9;font-size:8px}
+    .proof-report-lines{display:grid;gap:6px;margin-top:18px}
+    .proof-report-lines i{display:block;width:100%;height:4px;border-radius:4px;background:rgba(255,255,255,.18)}
+    .proof-report-lines i:nth-child(2){width:86%}.proof-report-lines i:nth-child(3){width:94%}.proof-report-lines i:nth-child(4){width:68%}
+    .proof-report-tag{display:inline-block;margin-top:17px;color:#a9caff;font:500 9px 'DM Mono',monospace;letter-spacing:.07em}
+    .proof-asset-copy{padding:24px 26px 27px}
+    .proof-asset-type{color:#0f62fe;font:500 10px 'DM Mono',monospace;letter-spacing:.08em}
+    .proof-asset-copy h3{margin:10px 0 8px;color:#101820;font-size:1.35rem;letter-spacing:-.025em}
+    .proof-asset-copy p{margin:0 0 17px;color:#475467;line-height:1.65;font-size:.96rem}
+    .proof-asset-copy a{color:#0f62fe;font-weight:700;text-decoration:none}
+    .proof-asset-copy a:hover{text-decoration:underline}
+    .proof-asset-copy a b{margin-left:5px}
+    .proof-assets-note{margin:17px 0 0;color:#687586;font-size:.82rem;line-height:1.6}
+    @media(max-width:760px){.proof-assets-heading{grid-template-columns:1fr;gap:16px}.proof-assets-grid{grid-template-columns:1fr}.proof-asset-visual,.proof-report-visual{min-height:245px}}
+    @media(max-width:420px){.proof-asset-copy{padding:21px}.proof-visual-top,.proof-report-head{font-size:8px}.proof-metric-grid{gap:8px}.proof-metric-grid>div{padding:11px}}
+  </style>
+
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -224,6 +268,50 @@
       </div>
       
 </section>
+
+    <section class="proof-assets section-shell" id="proof-assets" aria-labelledby="proof-assets-title">
+      <div class="proof-assets-heading">
+        <div><p class="eyebrow">INSPECT THE DELIVERABLES</p><h2 id="proof-assets-title">See the analysis.<br><em>See what you receive.</em></h2></div>
+        <p>Explore two practical examples of how customer and order data becomes a clear commercial readout. Both are independent portfolio demonstrations using synthetic educational data, not client engagements.</p>
+      </div>
+      <div class="proof-assets-grid">
+        <article class="proof-asset-card proof-dashboard-card">
+          <div class="proof-asset-visual" aria-label="Dashboard preview showing four customer economics metrics">
+            <div class="proof-visual-top"><span>CUSTOMER ECONOMICS</span><span>EXECUTIVE VIEW</span></div>
+            <div class="proof-metric-grid">
+              <div><small>NET COLLECTED</small><strong>$60.07m</strong><span>After recorded refunds</span></div>
+              <div><small>90-DAY REPEAT</small><strong>35.90%</strong><span>Matured customers</span></div>
+              <div><small>TIME TO 2ND ORDER</small><strong>137.6d</strong><span>Median</span></div>
+              <div><small>REFUND SHARE</small><strong>5.34%</strong><span>Of successful payments</span></div>
+            </div>
+            <div class="proof-visual-foot"><span>REPEAT WINDOWS</span><div><i style="width:16%"></i><i style="width:27%"></i><i style="width:36%"></i><i style="width:57%"></i><i style="width:81%"></i></div><span>30D → 365D</span></div>
+          </div>
+          <div class="proof-asset-copy">
+            <span class="proof-asset-type">01 / INTERACTIVE-STYLE DASHBOARD PREVIEW</span>
+            <h3>Customer Economics Executive Dashboard</h3>
+            <p>A decision-ready view of collected revenue, repeat-purchase windows, customer-value segments and the data needed to assess profitability.</p>
+            <a href="/customer-economics-dashboard/">Explore the dashboard <b aria-hidden="true">↗</b></a>
+          </div>
+        </article>
+        <article class="proof-asset-card">
+          <div class="proof-report-visual" aria-label="Sample diagnostic report preview">
+            <div class="proof-report-head"><span>PORTFOLIO REPORT / 01</span><span>2023–2025</span></div>
+            <h4>Customer economics,<br><em>made decision-ready.</em></h4>
+            <p>REPEAT REVENUE DIAGNOSTIC</p>
+            <div class="proof-report-stats"><div><strong>20,000</strong><small>CUSTOMERS</small></div><div><strong>97,024</strong><small>PAID ORDERS</small></div><div><strong>35.90%</strong><small>90-DAY REPEAT</small></div></div>
+            <div class="proof-report-lines"><i></i><i></i><i></i><i></i></div>
+            <span class="proof-report-tag">SYNTHETIC EDUCATIONAL DATA</span>
+          </div>
+          <div class="proof-asset-copy">
+            <span class="proof-asset-type">02 / SAMPLE ANALYTICAL REPORT</span>
+            <h3>Repeat Revenue Diagnostic</h3>
+            <p>Inspect the revenue reconciliation, repeat-purchase analysis, cohort comparisons, customer-value findings and prioritised next steps.</p>
+            <a href="/sample-diagnostic/">Read the sample report <b aria-hidden="true">↗</b></a>
+          </div>
+        </article>
+      </div>
+      <p class="proof-assets-note">Illustrative figures only. Net collected is not profit; margin and acquisition economics require the relevant cost and spend records.</p>
+    </section>
 
     <section class="home-pricing section-shell" id="service-pricing" aria-labelledby="home-pricing-title">
       <div class="home-pricing-heading">
