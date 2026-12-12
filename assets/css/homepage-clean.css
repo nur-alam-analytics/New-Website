@@ -1346,3 +1346,45 @@ body.home-page .retention-strip-segment:nth-child(4) i{animation-delay:1.05s}
   body.home-page .retention-strip-scan{display:none}
   body.home-page .retention-strip-track{outline:2px solid rgba(58,111,131,.08)}
 }
+
+
+/* Concise lifecycle section: keep one purposeful animation only. */
+body.home-page .retention-story{padding:clamp(18px,2.4vw,30px)}
+body.home-page .retention-story-topline{padding-bottom:13px}
+body.home-page .retention-signal-strip{margin:15px 0 17px;padding:12px 14px}
+body.home-page .retention-strip-heading{margin-bottom:8px}
+body.home-page .retention-dashboard{grid-template-columns:minmax(0,1.5fr) minmax(210px,.75fr);gap:12px}
+body.home-page .cohort-panel{padding:17px 18px 13px}
+body.home-page .cohort-panel-heading{margin-bottom:14px}
+body.home-page .cohort-matrix{gap:5px}
+body.home-page .cohort-matrix .heat{height:19px}
+body.home-page .cohort-axis-note{margin-top:8px}
+body.home-page .cohort-disclaimer{margin-top:8px;padding-top:7px}
+body.home-page .retention-insight{justify-content:center;padding:18px}
+body.home-page .retention-insight h3{font-size:clamp(18px,2vw,23px)}
+body.home-page .retention-insight>p{font-size:13px;line-height:1.6}
+body.home-page .signature-feature-points-compact{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;
+}
+body.home-page .signature-feature-points-compact>article{
+  display:flex;gap:11px;align-items:flex-start;padding:13px 14px;
+  border:1px solid rgba(35,77,60,.13);border-radius:7px;background:#f7f9f6;
+}
+body.home-page .signature-feature-points-compact>article>span{
+  flex:none;color:#729083;font:600 10px/1.5 "DM Mono",monospace;
+}
+body.home-page .signature-feature-points-compact strong{display:block;color:#183b33;font-size:14px}
+body.home-page .signature-feature-points-compact p{margin:3px 0 0;color:#62776c;font-size:12px;line-height:1.5}
+body.home-page .retention-story *,
+body.home-page .retention-story *:before,
+body.home-page .retention-story *:after{animation:none!important;transition:none!important}
+body.home-page .retention-strip-scan{animation:retention-strip-scan 4.2s ease-in-out infinite!important}
+body.home-page .retention-strip-segment i{animation:none!important}
+@media(max-width:760px){
+  body.home-page .retention-dashboard{grid-template-columns:1fr}
+  body.home-page .signature-feature-points-compact{grid-template-columns:1fr;gap:8px}
+  body.home-page .signature-feature-points-compact>article{padding:11px 12px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page .retention-strip-scan{animation:none!important;display:none!important}
+}
