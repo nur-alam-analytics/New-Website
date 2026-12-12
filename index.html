@@ -67,7 +67,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/css/homepage-clean.css?v=20261212-neural-flow1">
+<link rel="stylesheet" href="/assets/css/homepage-clean.css?v=20261212-neural-flow2">
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -169,8 +169,12 @@
               <circle cx="460" cy="85" r="8"/><circle cx="460" cy="135" r="6"/><circle cx="565" cy="35" r="6"/>
               <circle cx="565" cy="135" r="6"/><circle cx="690" cy="85" r="8"/>
             </g>
-            <circle class="neural-packet" cx="42" cy="85" r="17" fill="url(#neural-glow)"/>
-            <path class="neural-packet-core" d="M0 0" fill="none"/>
+            <circle class="neural-packet-glow" cx="42" cy="85" r="17" fill="url(#neural-glow)">
+              <animateMotion dur="5.6s" repeatCount="indefinite" path="M42 85 L250 85 L460 85 L565 85 L690 85"/>
+            </circle>
+            <circle class="neural-packet-core" cx="42" cy="85" r="5" fill="#ffffff" stroke="#3d8f83" stroke-width="2">
+              <animateMotion dur="5.6s" repeatCount="indefinite" path="M42 85 L250 85 L460 85 L565 85 L690 85"/>
+            </circle>
             <g class="neural-stage-labels"><text x="42" y="164">ACQUIRE</text><text x="250" y="164">RETURN</text><text x="460" y="164">REPEAT</text><text x="690" y="164">ACT</text></g>
           </svg>
         </div>
