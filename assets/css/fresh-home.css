@@ -937,3 +937,14 @@ body.home-page main .prospect-brand:nth-child(10) span{font-size:19px;font-weigh
 @media(max-width:760px){body.home-page main .client-logos-section{padding:27px 0 32px}body.home-page main .prospect-market-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}body.home-page main .prospect-brand{min-height:100px;padding:14px 8px}body.home-page main .prospect-brand span{font-size:19px}}
 @media(max-width:420px){body.home-page main .client-logos-inner{width:calc(100% - 32px)}body.home-page main .prospect-market-grid{gap:8px}body.home-page main .prospect-brand{min-height:88px;padding:12px 6px}body.home-page main .prospect-brand span{font-size:17px}}
 @media(prefers-reduced-motion:reduce){body.home-page main .prospect-brand{transition:none}body.home-page main .prospect-brand:hover{transform:none}}
+
+
+/* Visible brand artwork: image logos are the primary visual, names remain as labels. */
+body.home-page main .prospect-brand{gap:10px;min-height:128px;padding:14px 10px}
+body.home-page main .prospect-logo{display:flex;align-items:center;justify-content:center;width:100%;height:66px;padding:5px 10px;border-radius:6px;background:#fff}
+body.home-page main .prospect-logo img{display:block;width:min(100%,150px);height:56px;max-width:100%;object-fit:contain;object-position:center;filter:none;opacity:1}
+body.home-page main .prospect-logo-dark{background:#111}
+body.home-page main .prospect-logo-dark img{width:86px;height:56px}
+body.home-page main .prospect-brand>span{font-size:12px;font-weight:650;letter-spacing:-.01em;color:#364247;line-height:1.25;text-align:center}
+@media(max-width:760px){body.home-page main .prospect-brand{min-height:112px;padding:11px 7px;gap:8px}body.home-page main .prospect-logo{height:58px;padding:4px 7px}body.home-page main .prospect-logo img{height:48px;width:min(100%,130px)}body.home-page main .prospect-logo-dark img{width:76px;height:48px}body.home-page main .prospect-brand>span{font-size:11px}}
+@media(max-width:420px){body.home-page main .prospect-brand{min-height:104px;padding:9px 5px}body.home-page main .prospect-logo{height:54px}body.home-page main .prospect-logo img{height:44px}body.home-page main .prospect-logo-dark img{height:44px}}
