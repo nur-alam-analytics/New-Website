@@ -158,7 +158,20 @@
       body.brand-home .brand-hero{grid-template-columns:minmax(0,1fr)!important;gap:36px!important;padding-top:64px!important;padding-bottom:64px!important}
       body.brand-home .brand-orbit{min-width:0!important}
     }
-  </style>\n</head>
+  
+    /* Final text-legibility pass: cover every text role, not only section titles. */
+    body.brand-home main :is(h1,h2,h3,h4,h5,h6){color:#f8fafc!important;-webkit-text-fill-color:#f8fafc!important;opacity:1!important;visibility:visible!important;text-shadow:none!important}
+    body.brand-home main :is(p,li,blockquote,dt,dd,label){color:#d5dce7!important;opacity:1!important;visibility:visible!important}
+    body.brand-home main :is(small,.journey-kicker,.journey-index,.orbit-caption,.orbit-topline,.orbit-label span,.orbit-label strong,.signal-card span,.signal-card small,.brand-pullquote span,.brand-eyebrow,.brand-hero-note){color:#c4cfdd!important;opacity:1!important;visibility:visible!important}
+    body.brand-home main :is(.brand-hero h1,.brand-section h2,.brand-closing h2){color:#fff!important;-webkit-text-fill-color:#fff!important}
+    body.brand-home main :is(.brand-hero h1 em,.brand-section h2 em,.brand-closing h2 em){color:#35d8f2!important;-webkit-text-fill-color:#35d8f2!important}
+    body.brand-home main :is(.brand-hero-lede,.brand-story-copy .brand-lead,.brand-section-heading>p:not(.brand-eyebrow)){color:#f1f5f9!important;-webkit-text-fill-color:#f1f5f9!important}
+    body.brand-home main :is(.brand-text-link,.explore-links a,.brand-closing-email){color:#54e4f5!important;-webkit-text-fill-color:#54e4f5!important}
+    body.brand-home main :is(.journey-step h3,.signal-card strong,.brand-pullquote strong,.question-list article p,.explore-links strong){color:#fff!important;-webkit-text-fill-color:#fff!important}
+    body.brand-home main :is(.brand-hero-copy,.brand-story-copy,.brand-section-inner,.brand-section-heading,.journey-step,.question-list,.principle-bottom,.brand-closing-inner){opacity:1!important;visibility:visible!important}
+    body.brand-home .site-footer,body.brand-home .site-footer :is(p,small,a,span,.foot-heading){color:#d5dce7!important;opacity:1!important}
+    body.brand-home .site-footer .brand-name{color:#fff!important}
+</style>\n</head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
