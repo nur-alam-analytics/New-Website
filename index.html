@@ -158,7 +158,58 @@
       body.brand-home .brand-hero{grid-template-columns:minmax(0,1fr)!important;gap:36px!important;padding-top:64px!important;padding-bottom:64px!important}
       body.brand-home .brand-orbit{min-width:0!important}
     }
-  </style>\n</head>
+  </style>\n
+  <style id="homepage-complete-text-contrast">
+    /* Final legibility layer. Keep black surfaces; never allow dark text on them. */
+    html,body.brand-home{background:#08090d!important;color:#f7f8fb!important}
+    body.brand-home main{color:#f7f8fb!important;background:#08090d!important}
+    body.brand-home main :is(h1,h2,h3,h4,h5,h6),
+    body.brand-home main :is(.brand-section-intro h2,.brand-section-heading h2,.brand-principle h2,.brand-explore h2,.brand-closing h2){
+      color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;visibility:visible!important
+    }
+    body.brand-home main :is(p,li,blockquote,dt,dd,label,figcaption){
+      color:#e2e8f0!important;-webkit-text-fill-color:#e2e8f0!important;opacity:1!important;visibility:visible!important
+    }
+    body.brand-home main :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label span,.signal-card span,.signal-card small,.brand-pullquote span,.proof-assets-note,.proof-asset-type){
+      color:#cbd5e1!important;-webkit-text-fill-color:#cbd5e1!important;opacity:1!important;visibility:visible!important
+    }
+    body.brand-home main :is(.brand-hero-lede,.brand-story-copy .brand-lead,.brand-section-heading>p,.brand-questions .brand-section-intro>p,.principle-bottom p,.brand-closing-inner>p:not(.brand-eyebrow)){
+      color:#f1f5f9!important;-webkit-text-fill-color:#f1f5f9!important;opacity:1!important
+    }
+    body.brand-home main :is(.brand-hero-support,.brand-story-copy p,.journey-step>p:last-child,.signal-summary,.proof-asset-copy p,.proof-assets-heading>p){
+      color:#e2e8f0!important;-webkit-text-fill-color:#e2e8f0!important;opacity:1!important
+    }
+    body.brand-home main :is(.brand-hero h1 em,.brand-section h2 em,.brand-principle h2 em,.brand-explore h2 em,.brand-closing h2 em){
+      color:#35d8f2!important;-webkit-text-fill-color:#35d8f2!important
+    }
+    body.brand-home main :is(.brand-text-link,.explore-links a,.brand-closing-email,.proof-asset-copy a){
+      color:#54e4f5!important;-webkit-text-fill-color:#54e4f5!important;opacity:1!important
+    }
+    body.brand-home main :is(.journey-step h3,.signal-card strong,.brand-pullquote strong,.question-list article p,.explore-links a strong,.proof-asset-copy h3,.proof-metric-grid strong){
+      color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important
+    }
+    body.brand-home .site-header,body.brand-home .site-header :is(.brand-name,.primary-nav a:not(.nav-cta)){
+      color:#f1f5f9!important;-webkit-text-fill-color:#f1f5f9!important;opacity:1!important
+    }
+    body.brand-home .site-header .nav-cta,
+    body.brand-home main .brand-button-dark,
+    body.brand-home main .brand-button-light{
+      color:#08090d!important;-webkit-text-fill-color:#08090d!important
+    }
+    body.brand-home .site-footer,
+    body.brand-home .site-footer :is(p,small,a,span){
+      color:#cbd5e1!important;-webkit-text-fill-color:#cbd5e1!important;opacity:1!important
+    }
+    body.brand-home .site-footer .brand-name{color:#fff!important;-webkit-text-fill-color:#fff!important}
+    body.brand-home main :is(.brand-hero-copy,.brand-story-copy,.brand-section-inner,.brand-section-heading,.journey-step,.question-list,.principle-bottom,.brand-closing-inner){
+      opacity:1!important;visibility:visible!important
+    }
+    @media(prefers-contrast:more){
+      body.brand-home main :is(h1,h2,h3,h4,h5,h6){text-shadow:0 0 1px #fff!important}
+      body.brand-home main :is(p,li,blockquote){color:#fff!important;-webkit-text-fill-color:#fff!important}
+    }
+  </style>
+</head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
