@@ -329,3 +329,108 @@ body.home-page main .evidence-band-note{
  body.home-page main .evidence-metric+.evidence-metric{border-left:0;border-top:1px solid var(--na-line)}
  body.home-page main .evidence-metric p{min-height:0;margin-bottom:12px}
 }
+
+
+/* Third refinement: clearer service pathways, case-study hierarchy and direct-founder signal. */
+body.home-page main .services-section .service-card{
+  display:flex!important;
+  flex-direction:column!important;
+  min-height:100%;
+}
+body.home-page main .services-section .service-card ul{
+  margin-bottom:22px!important;
+}
+body.home-page main .services-section .service-card-link{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  align-self:flex-start;
+  margin-top:auto;
+  padding-top:15px;
+  border-top:1px solid #e3e9f1;
+  color:var(--na-blue)!important;
+  font-size:12px;
+  font-weight:700;
+  text-decoration:none;
+}
+body.home-page main .services-section .service-card-link span{
+  transition:transform .2s ease;
+}
+body.home-page main .services-section .service-card-link:hover span{
+  transform:translate(3px,-2px);
+}
+body.home-page main .work-card-large{
+  border-top:3px solid #2857d8!important;
+}
+body.home-page main .work-card:not(.work-card-large){
+  border-top:1px solid #cbd6e5!important;
+}
+body.home-page main .work-card .work-type{
+  display:inline-block;
+  max-width:100%;
+  color:#3158a6!important;
+  font:500 9px/1.6 var(--na-mono)!important;
+  letter-spacing:.07em;
+}
+body.home-page main .work-card-large .work-evidence{
+  display:grid;
+  gap:9px;
+}
+body.home-page main .work-card-large .work-evidence p{
+  margin:0!important;
+  padding-bottom:9px;
+  border-bottom:1px solid #edf0f5;
+  font-size:12px!important;
+  line-height:1.6!important;
+}
+body.home-page main .work-card-large .work-evidence p:last-child{
+  padding-bottom:0;
+  border-bottom:0;
+}
+body.home-page main .work-card-large .work-evidence b{
+  display:inline-block;
+  min-width:112px;
+  color:#66758a;
+  font:500 9px/1.5 var(--na-mono);
+  letter-spacing:.045em;
+}
+body.home-page main .work-card .work-evidence-limit,
+body.home-page main .work-card .work-caveat{
+  color:#68778a!important;
+}
+body.home-page main .about-direct{
+  margin:20px 0 24px;
+  padding:14px 17px;
+  border-left:3px solid #9db8ff;
+  background:rgba(255,255,255,.07);
+  color:#f3f6fb!important;
+  font-size:14px;
+  font-weight:600;
+  line-height:1.55;
+}
+body.home-page .site-footer .footer-column nav a{
+  width:fit-content;
+}
+body.home-page .site-footer .footer-column nav a[href*="calendar.app.google"]{
+  margin-top:5px;
+  color:#fff!important;
+  font-weight:650;
+}
+body.home-page .site-footer .footer-column nav a[href*="calendar.app.google"]:hover{
+  color:#a9c2ff!important;
+}
+@media(max-width:760px){
+  body.home-page main .work-card-large .work-evidence b{
+    min-width:0;
+    display:block;
+    margin-bottom:3px;
+  }
+  body.home-page main .services-section .service-card{
+    min-height:0;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .services-section .service-card-link span{
+    transition:none!important;
+  }
+}
