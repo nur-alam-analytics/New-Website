@@ -1,0 +1,92 @@
+/* Final homepage readability and full-bleed correction.
+   Loaded last so it overrides legacy light-theme declarations. */
+html, body.brand-home{
+  min-height:100%;
+  margin:0!important;
+  background:#08090d!important;
+  color:#f7f8fb!important;
+}
+body.brand-home{
+  width:100%;
+  overflow-x:hidden;
+}
+body.brand-home main,
+body.brand-home .brand-hero,
+body.brand-home .brand-section,
+body.brand-home .brand-closing,
+body.brand-home .site-footer{
+  background-color:#08090d!important;
+}
+body.brand-home .brand-hero.section-shell{
+  width:100%!important;
+  max-width:none!important;
+  margin-left:0!important;
+  margin-right:0!important;
+  box-sizing:border-box!important;
+}
+body.brand-home .brand-hero{
+  color:#f7f8fb!important;
+  background:
+    radial-gradient(ellipse at 78% 22%,rgba(255,107,53,.13),transparent 34%),
+    radial-gradient(ellipse at 8% 82%,rgba(53,216,242,.09),transparent 30%),
+    #08090d!important;
+}
+body.brand-home .brand-hero-copy h1,
+body.brand-home .brand-hero h1,
+body.brand-home #brand-hero-title{
+  color:#fff!important;
+  opacity:1!important;
+  text-shadow:0 2px 24px rgba(255,255,255,.10)!important;
+}
+body.brand-home .brand-hero-copy p,
+body.brand-home .brand-hero-lede{
+  color:#e8edf5!important;
+  opacity:1!important;
+}
+body.brand-home .brand-hero-support{
+  color:#c5ceda!important;
+  opacity:1!important;
+}
+body.brand-home .brand-eyebrow,
+body.brand-home .brand-hero-note,
+body.brand-home .brand-hero-note *{
+  color:#d6deea!important;
+  opacity:1!important;
+}
+body.brand-home .primary-nav a,
+body.brand-home .navlinks a:not(.nav-cta){
+  color:#f1f4f8!important;
+  opacity:1!important;
+}
+body.brand-home .primary-nav a:hover,
+body.brand-home .primary-nav a:focus-visible,
+body.brand-home .navlinks a:not(.nav-cta):hover{
+  color:#ffc247!important;
+}
+body.brand-home .site-header{
+  width:100%!important;
+  background:rgba(8,9,13,.97)!important;
+}
+body.brand-home .brand-orbit{
+  background:
+    radial-gradient(ellipse at 50% 48%,rgba(255,107,53,.18),transparent 58%),
+    radial-gradient(circle at 80% 16%,rgba(53,216,242,.12),transparent 28%),
+    linear-gradient(145deg,#111722,#090c13 72%)!important;
+}
+body.brand-home .orbit-topline,
+body.brand-home .orbit-caption,
+body.brand-home .orbit-label strong{
+  color:#f4f7fb!important;
+  opacity:1!important;
+}
+body.brand-home .orbit-label span{color:#35d8f2!important}
+body.brand-home .orbit-core span{color:#35d8f2!important}
+body.brand-home .orbit-core strong{color:#fff!important}
+body.brand-home .orbit-core small{color:#ffd36f!important}
+@media(max-width:820px){
+  body.brand-home .brand-hero.section-shell{
+    width:100%!important;
+    padding-left:22px!important;
+    padding-right:22px!important;
+  }
+}
