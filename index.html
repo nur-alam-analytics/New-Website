@@ -209,6 +209,26 @@
       body.brand-home main :is(p,li,blockquote){color:#fff!important;-webkit-text-fill-color:#fff!important}
     }
   </style>
+
+  <style id="homepage-pure-white-text-contrast">
+    /* On the black homepage, text is pure white or a vivid brand accent — never grey or near-black. */
+    body.brand-home :is(header,main,footer) :is(h1,h2,h3,h4,h5,h6,p,li,blockquote,dt,dd,label,figcaption,small,strong,em,b,i,span,a,time,cite,summary,button){
+      color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;opacity:1!important;visibility:visible!important;
+    }
+    body.brand-home :is(header,main,footer) :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label span,.orbit-core span,.orbit-core small,.signal-card span,.signal-card small,.brand-pullquote span,.proof-assets-note,.proof-asset-type,.proof-visual-top,.proof-visual-foot,.proof-report-head,.proof-report-tag,.hero-project-kicker,.hero-project-index,.hero-project-caption,.hero-project-footer){
+      color:#35d8f2!important;-webkit-text-fill-color:#35d8f2!important;
+    }
+    body.brand-home :is(header,main,footer) a:not(.nav-cta):not(.brand-button-dark):not(.brand-button-light):not(.brand-button):not(.button-primary):not(.button-light),
+    body.brand-home main :is(.brand-hero h1 em,.brand-section h2 em,.brand-principle h2 em,.brand-explore h2 em,.brand-closing h2 em,.orbit-label strong,.orbit-core small){
+      color:#ff9a3d!important;-webkit-text-fill-color:#ff9a3d!important;
+    }
+    body.brand-home :is(header,main,footer) :is(.nav-cta,.brand-button-dark,.brand-button-light,.brand-button,.button-primary,.button-light){
+      color:#08090d!important;-webkit-text-fill-color:#08090d!important;
+    }
+    body.brand-home main svg :is(text,tspan){fill:#ffffff!important}
+    body.brand-home main svg :is(.accent,.accent-text){fill:#35d8f2!important}
+  </style>
+
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
