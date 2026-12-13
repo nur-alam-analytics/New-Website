@@ -1,0 +1,170 @@
+/* Work With Me — final editorial finish aligned with the homepage brand system. */
+body.work-with-me-page{
+  --wm-ink:#161616;
+  --wm-muted:#525252;
+  --wm-blue:#0f62fe;
+  --wm-blue-hover:#0043ce;
+  --wm-line:#e5e7eb;
+  --wm-soft:#f5f7fa;
+}
+body.work-with-me-page main .hero{
+  background:linear-gradient(115deg,#f5f7fa 0%,#fff 68%)!important;
+  border-bottom:1px solid var(--wm-line)!important;
+}
+body.work-with-me-page main .hero h1{
+  color:var(--wm-ink)!important;
+  font-weight:600!important;
+  letter-spacing:-.055em!important;
+}
+body.work-with-me-page main .hero h1 em{
+  color:var(--wm-blue)!important;
+  -webkit-text-fill-color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .hero .lead,
+body.work-with-me-page main .hero-panel p{
+  color:var(--wm-muted)!important;
+}
+body.work-with-me-page main .hero-note{
+  border-left-color:var(--wm-blue)!important;
+  background:rgba(15,98,254,.045)!important;
+  border-radius:0 7px 7px 0;
+  padding:13px 16px!important;
+}
+body.work-with-me-page main .hero-panel{
+  border-color:var(--wm-line)!important;
+  border-radius:10px!important;
+  box-shadow:0 14px 34px rgba(22,22,22,.055)!important;
+}
+body.work-with-me-page main .hero-panel .panel-label,
+body.work-with-me-page main .panel-list li:before{
+  color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .btn{
+  background:var(--wm-blue)!important;
+  border:1px solid var(--wm-blue)!important;
+  border-radius:5px!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease!important;
+}
+body.work-with-me-page main .btn:hover{
+  background:var(--wm-blue-hover)!important;
+  border-color:var(--wm-blue-hover)!important;
+  transform:translateY(-1px);
+}
+body.work-with-me-page main .btn.secondary{
+  background:#fff!important;
+  border-color:#cbd0d8!important;
+  color:var(--wm-blue)!important;
+  -webkit-text-fill-color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .btn.secondary:hover{
+  background:#f5f8ff!important;
+  border-color:var(--wm-blue)!important;
+  color:var(--wm-blue-hover)!important;
+  -webkit-text-fill-color:var(--wm-blue-hover)!important;
+}
+body.work-with-me-page main .signature-offer-panel{
+  border:1px solid var(--wm-line)!important;
+  border-top:3px solid var(--wm-blue)!important;
+  border-radius:10px!important;
+  background:linear-gradient(130deg,#fff 0%,#f7f9fc 100%)!important;
+  box-shadow:0 14px 38px rgba(22,22,22,.055)!important;
+}
+body.work-with-me-page main .signature-offer-copy h2,
+body.work-with-me-page main .signature-section-intro h2{
+  color:var(--wm-ink)!important;
+}
+body.work-with-me-page main .signature-offer-copy h2 em{
+  color:var(--wm-blue)!important;
+  -webkit-text-fill-color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .signature-dashboard{
+  border-color:var(--wm-line)!important;
+  background:linear-gradient(145deg,#f5f8fc,#eef3fa)!important;
+  box-shadow:0 10px 26px rgba(22,22,22,.045)!important;
+}
+body.work-with-me-page main .signature-deliverables article{
+  border-color:var(--wm-line)!important;
+  border-radius:8px!important;
+  box-shadow:0 4px 14px rgba(22,22,22,.025);
+}
+body.work-with-me-page main .signature-deliverables article>span{
+  background:var(--wm-blue)!important;
+  color:#fff!important;
+}
+body.work-with-me-page main .signature-data-note,
+body.work-with-me-page main .signature-data-banner{
+  border-left-color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .about-practice,
+body.work-with-me-page main .section.soft{
+  background:var(--wm-soft)!important;
+  border-color:var(--wm-line)!important;
+}
+body.work-with-me-page main .about-practice-grid h2,
+body.work-with-me-page main .section h2{
+  color:var(--wm-ink)!important;
+}
+body.work-with-me-page main .about-practice-grid h2 em,
+body.work-with-me-page main .section h2 em{
+  color:var(--wm-blue)!important;
+  -webkit-text-fill-color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .engagement{
+  border-color:var(--wm-line)!important;
+  border-radius:9px!important;
+  box-shadow:0 7px 22px rgba(22,22,22,.04)!important;
+}
+body.work-with-me-page main .engagement-featured{
+  border:1px solid rgba(15,98,254,.35)!important;
+  border-top:3px solid var(--wm-blue)!important;
+  background:linear-gradient(145deg,#fff 0%,#f5f8ff 100%)!important;
+  box-shadow:0 12px 30px rgba(15,98,254,.07)!important;
+}
+body.work-with-me-page main .engagement .number,
+body.work-with-me-page main .engagement-detail b,
+body.work-with-me-page main .step b{
+  color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .step{
+  border-top-color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .faq details{
+  border-color:var(--wm-line)!important;
+}
+body.work-with-me-page main .faq summary:after{
+  color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .cta{
+  background:linear-gradient(115deg,#151b25 0%,#202a38 100%)!important;
+  border-top:1px solid #e5e7eb;
+}
+body.work-with-me-page main .cta .eyebrow{color:#a6c8ff!important}
+body.work-with-me-page main .cta h2{color:#fff!important}
+body.work-with-me-page main .cta h2 em{
+  color:#a6c8ff!important;
+  -webkit-text-fill-color:#a6c8ff!important;
+}
+body.work-with-me-page main .cta p{color:#d1d8e2!important}
+body.work-with-me-page main .cta .btn{
+  background:var(--wm-blue)!important;
+  border-color:var(--wm-blue)!important;
+}
+body.work-with-me-page main .cta .btn:hover{
+  background:var(--wm-blue-hover)!important;
+  border-color:var(--wm-blue-hover)!important;
+}
+@media(max-width:850px){
+  body.work-with-me-page main .signature-offer-panel{grid-template-columns:1fr!important}
+}
+@media(max-width:600px){
+  body.work-with-me-page main .hero{padding:54px 0!important}
+  body.work-with-me-page main .hero .actions{display:grid!important;grid-template-columns:1fr!important}
+  body.work-with-me-page main .hero .actions .btn{width:100%!important}
+  body.work-with-me-page main .signature-offer-panel{padding:20px!important}
+  body.work-with-me-page main .signature-deliverables{grid-template-columns:1fr!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.work-with-me-page main .btn{transition:none!important}
+}
