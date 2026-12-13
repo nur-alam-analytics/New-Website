@@ -167,3 +167,20 @@ body.brand-home .brand-closing{
  body.brand-home .orbit-label,
  body.brand-home .journey-track:before{animation:none!important}
 }
+
+
+/* Orange visibility fix: override legacy SVG presentation attributes explicitly. */
+body.brand-home .brand-orbit .orbit-lines defs #orbitStroke stop:first-child{stop-color:#ffc46b!important}
+body.brand-home .brand-orbit .orbit-lines defs #orbitStroke stop:last-child{stop-color:#ff6b2c!important}
+body.brand-home .brand-orbit .orbit-lines defs #orbitGlow stop:first-child{stop-color:#ff8a3d!important;stop-opacity:.62!important}
+body.brand-home .brand-orbit .orbit-lines defs #orbitGlow stop:last-child{stop-color:#ff8a3d!important;stop-opacity:0!important}
+body.brand-home .brand-orbit .orbit-lines ellipse{stroke:rgba(255,177,119,.62)!important}
+body.brand-home .brand-orbit .orbit-lines path:first-of-type{stroke:url(#orbitStroke)!important;filter:drop-shadow(0 0 7px rgba(255,112,49,.9)) drop-shadow(0 0 18px rgba(255,138,61,.52))!important}
+body.brand-home .brand-orbit .orbit-lines path:last-of-type{stroke:#ffc46b!important;filter:drop-shadow(0 0 5px rgba(255,196,107,.7))!important}
+body.brand-home .brand-orbit .orbit-lines circle:not(.orbit-pulse){stroke:#ff8a3d!important}
+body.brand-home .brand-orbit .orbit-lines .orbit-pulse{stroke:#ffc46b!important}
+body.brand-home .signal-connectors path{stroke:rgba(255,138,61,.82)!important;filter:drop-shadow(0 0 4px rgba(255,138,61,.38))}
+body.brand-home .signal-connectors circle{fill:#ff8a3d!important;filter:drop-shadow(0 0 6px rgba(255,138,61,.8))}
+body.brand-home .orbit-lines .orbit-pulse{animation:orangePulseGlow 2.8s ease-out infinite!important}
+@keyframes orangePulseGlow{0%{opacity:.95;transform:scale(.82);transform-origin:center}75%,100%{opacity:0;transform:scale(1.55);transform-origin:center}}
+@media(prefers-reduced-motion:reduce){body.brand-home .orbit-lines .orbit-pulse{animation:none!important}}
