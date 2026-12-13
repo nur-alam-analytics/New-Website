@@ -69,9 +69,9 @@ body.brand-home .brand-pullquote strong{color:#1d4540;font-size:23px;font-weight
 body.brand-home .brand-section-heading{max-width:720px;margin-bottom:58px}
 body.brand-home .brand-section-heading>p:last-child{max-width:520px;margin:18px 0 0;color:#61736d;font-size:15px;line-height:1.75}
 body.brand-home .brand-journey{background:#fbfcf9}
-body.brand-home .journey-track{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+body.brand-home .journey-track{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
 body.brand-home .journey-track:before{content:"";position:absolute;left:2%;right:2%;top:29px;height:1px;background:linear-gradient(90deg,#b9cec2,#6e9d8a,#b9cec2)}
-body.brand-home .journey-step{position:relative;padding:0 25px 0 0}
+body.brand-home .journey-step{position:relative;padding:0 18px 0 0}
 body.brand-home .journey-index{display:block;margin-bottom:12px;color:#81948a;font:500 10px "DM Mono",monospace}
 body.brand-home .journey-node{position:relative;z-index:1;width:58px;height:58px;display:grid;place-items:center;border:1px solid #b8cec2;border-radius:50%;background:#fbfcf9}
 body.brand-home .journey-node i{width:10px;height:10px;border-radius:50%;background:#397d70;box-shadow:0 0 0 7px #e5eee7}
@@ -179,7 +179,7 @@ body.brand-home .site-footer{background:#fbfcf9;border-top:1px solid #e1e9e2}
  body.brand-home .brand-section-inner{width:calc(100% - 38px)}
  body.brand-home .brand-section-intro h2,body.brand-home .brand-section-heading h2{font-size:clamp(34px,9vw,46px)}
  body.brand-home .brand-section-heading{margin-bottom:38px}
- body.brand-home .journey-track{grid-template-columns:1fr 1fr;row-gap:36px}
+ body.brand-home .journey-track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
  body.brand-home .journey-track:before{display:none}
  body.brand-home .journey-step{padding-right:14px}
  body.brand-home .journey-kicker{margin-top:17px;font-size:8px}
