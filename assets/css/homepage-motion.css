@@ -1,0 +1,50 @@
+/* Premium motion layer — homepage only. Keeps the editorial layout intact. */
+body.brand-home{--motion-accent:#4d8f7d;--motion-blue:#789b92}
+body.brand-home .brand-orbit{isolation:isolate;box-shadow:0 24px 70px rgba(25,67,55,.055);background:radial-gradient(ellipse at 50% 48%,#f7faf6 0%,#edf4ee 43%,rgba(237,243,237,0) 76%)}
+body.brand-home .brand-orbit:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(118deg,transparent 20%,rgba(255,255,255,.52) 48%,transparent 72%);transform:translateX(-120%);animation:orbitSheen 11s ease-in-out infinite}
+body.brand-home .orbit-core{animation:coreBreathe 6s ease-in-out infinite;box-shadow:0 18px 54px rgba(35,79,65,.10),0 0 0 12px rgba(255,255,255,.24)}
+body.brand-home .orbit-label{transition:transform .45s cubic-bezier(.2,.75,.25,1),box-shadow .45s,border-color .45s}
+body.brand-home .orbit-label-one{animation:labelFloat 7s ease-in-out infinite}
+body.brand-home .orbit-label-two{animation:labelFloat 8s ease-in-out -2s infinite}
+body.brand-home .orbit-label-three{animation:labelFloat 7.5s ease-in-out -4s infinite}
+body.brand-home .orbit-label-four{animation:labelFloat 8.5s ease-in-out -1s infinite}
+body.brand-home .orbit-lines .orbit-pulse{filter:drop-shadow(0 0 5px rgba(54,125,105,.28))}
+body.brand-home .journey-track:before{background:linear-gradient(90deg,#b9cec2 0%,#6e9d8a 48%,#b9cec2 100%);background-size:220% 100%;animation:journeyFlow 8s linear infinite}
+body.brand-home .journey-node{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s,border-color .4s}
+body.brand-home .journey-step:hover .journey-node{transform:translateY(-4px) scale(1.06);border-color:#6f9d8b;box-shadow:0 10px 24px rgba(36,91,72,.10)}
+body.brand-home .journey-node i{transition:box-shadow .35s,transform .35s}
+body.brand-home .journey-step:hover .journey-node i{transform:scale(1.2);box-shadow:0 0 0 8px #e5eee7,0 0 0 14px rgba(93,145,119,.10)}
+body.brand-home .signal-card{transition:transform .42s cubic-bezier(.2,.8,.2,1),box-shadow .42s,border-color .42s}
+body.brand-home .signal-card:hover{transform:translateY(-6px);border-color:#a9c7b6;box-shadow:0 18px 36px rgba(34,76,59,.10)}
+body.brand-home .signal-center{animation:signalBreath 7s ease-in-out infinite}
+body.brand-home .signal-center:after{content:"";position:absolute;inset:-9px;border:1px solid rgba(63,119,98,.22);border-radius:50%;animation:centerRipple 4.8s ease-out infinite}
+body.brand-home .question-list article{transition:padding .3s ease,background .3s ease}
+body.brand-home .question-list article:hover{padding-left:12px;padding-right:12px;background:rgba(232,241,233,.58)}
+body.brand-home .question-list article b{display:inline-block;transition:transform .25s ease}
+body.brand-home .question-list article:hover b{transform:translate(3px,-3px)}
+body.brand-home .explore-links a{overflow:hidden}
+body.brand-home .explore-links a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:linear-gradient(90deg,#4d8f7d,#8fb5a2);transition:right .4s ease}
+body.brand-home .explore-links a:hover:after{right:0}
+body.brand-home .brand-button{position:relative;overflow:hidden}
+body.brand-home .brand-button:after{content:"";position:absolute;inset:0;transform:translateX(-120%);background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.17) 50%,transparent 70%);transition:transform .7s ease}
+body.brand-home .brand-button:hover:after{transform:translateX(120%)}
+body.brand-home .brand-principle{position:relative;overflow:hidden}
+body.brand-home .brand-principle:before{content:"";position:absolute;width:460px;height:460px;right:-180px;top:-250px;border:1px solid rgba(180,218,198,.12);border-radius:50%;box-shadow:0 0 0 42px rgba(180,218,198,.025),0 0 0 84px rgba(180,218,198,.02);pointer-events:none}
+body.brand-home .brand-principle-inner{position:relative}
+@keyframes orbitSheen{0%,58%{transform:translateX(-120%)}82%,100%{transform:translateX(120%)}}
+@keyframes coreBreathe{0%,100%{box-shadow:0 18px 54px rgba(35,79,65,.10),0 0 0 12px rgba(255,255,255,.24)}50%{box-shadow:0 22px 62px rgba(35,79,65,.14),0 0 0 17px rgba(255,255,255,.17)}}
+@keyframes labelFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes journeyFlow{to{background-position:220% 0}}
+@keyframes signalBreath{0%,100%{box-shadow:0 18px 38px rgba(32,76,63,.16)}50%{box-shadow:0 22px 48px rgba(32,76,63,.23)}}
+@keyframes centerRipple{0%{transform:scale(.96);opacity:.55}75%,100%{transform:scale(1.18);opacity:0}}
+/* Scroll reveals are enabled only when the companion script is available. */
+html.motion-ready body.brand-home [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.25,1);transition-delay:var(--reveal-delay,0ms)}
+html.motion-ready body.brand-home [data-reveal].is-visible{opacity:1;transform:translateY(0)}
+html.motion-ready body.brand-home [data-reveal="hero"]{transform:translateY(16px)}
+html.motion-ready body.brand-home [data-reveal="hero"].is-visible{transform:translateY(0)}
+@media(max-width:820px){body.brand-home .brand-orbit:after{animation-duration:14s}}
+@media(hover:none){body.brand-home .question-list article:hover{padding-left:0;padding-right:0;background:transparent}}
+@media(prefers-reduced-motion:reduce){
+ body.brand-home .brand-orbit:after,body.brand-home .orbit-core,body.brand-home .orbit-label,body.brand-home .journey-track:before,body.brand-home .signal-center,body.brand-home .signal-center:after{animation:none!important}
+ html.motion-ready body.brand-home [data-reveal]{opacity:1!important;transform:none!important;transition:none!important}
+}
