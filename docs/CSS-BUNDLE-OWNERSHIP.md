@@ -10,14 +10,16 @@ Run from the repository root:
 node scripts/build-css-bundles.mjs
 ```
 
-Do not edit the generated bundles directly. Edit the source stylesheets listed in the build script, then regenerate both bundles. Keep each source list in its existing order: later files intentionally override earlier declarations.
+Do not edit the generated bundles directly. Edit the source stylesheets listed in the build script, then regenerate all bundles. Keep each source list in its existing order: later files intentionally override earlier declarations.
 
 ## Page entry points
 
 - `index.html` loads `assets/css/homepage-bundle.css`.
 - `work-with-me/index.html` loads `assets/css/work-with-me-bundle.css`.
 - `services/index.html` loads `assets/css/services-bundle.css`.
-- Case Studies retain their page-owned stylesheets and shared layers.
+- `case-studies/zephyr/`, `contact/`, `blog/`, `free-ecom-tools/`, `privacy/`, and `sample-analysis/` use `assets/css/site-foundation-bundle.css` after their page-specific CSS.
+- `sample-diagnostic/` and `customer-economics-dashboard/` use `assets/css/site-core-bundle.css`.
+- Case Studies overview and story pages retain their page-owned stylesheets and shared layers.
 - Other informational pages retain their page-specific stylesheet stacks until their selectors and responsive dependencies have been audited.
 
 ## Legacy asset cleanup
