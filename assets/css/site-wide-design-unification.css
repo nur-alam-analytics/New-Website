@@ -1,0 +1,147 @@
+/* Shared visual unification pass for Home, Work With Me and Services.
+   Loaded last so page-specific accents and readable type rules win without
+   replacing page layouts, content or animations. */
+:root {
+  --site-ink: #08090d;
+  --site-white: #ffffff;
+  --site-copy: #e2e8f0;
+  --site-muted: #cbd5e1;
+  --site-orange: #ff9a3d;
+  --site-violet: #a78bfa;
+}
+body.home-page,
+body.work-with-me-page,
+body.services-page {
+  font-family: "IBM Plex Sans", Arial, sans-serif !important;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.home-page :is(h1,h2,h3,h4,p,li,a,button),
+body.work-with-me-page :is(h1,h2,h3,h4,p,li,a,button),
+body.services-page :is(h1,h2,h3,h4,p,li,a,button) {
+  font-family: "IBM Plex Sans", Arial, sans-serif;
+}
+body.home-page :is(.eyebrow,.brand-eyebrow,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label,.signal-card span,.proof-asset-type,.proof-visual-top,.proof-report-tag),
+body.work-with-me-page :is(.eyebrow,.profile-eyebrow,.section-kicker,.career-topline,.education-index,.profile-statement-label),
+body.services-page :is(.eyebrow,.card-top,.deliverables-head,.process-grid article>span,.footer-grid>div>b) {
+  font-family: "DM Mono", "IBM Plex Mono", monospace !important;
+}
+/* Home: orange is the primary brand accent; retain distinct data-series colours. */
+body.home-page {
+  --page-accent: #ff9a3d;
+  --page-accent-soft: rgba(255,154,61,.16);
+}
+body.home-page main :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label span,.orbit-core span,.brand-pullquote span,.proof-assets-note,.proof-asset-type,.proof-visual-top,.proof-visual-foot,.proof-report-tag,.hero-project-kicker,.hero-project-index,.hero-project-caption,.hero-project-footer) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.home-page main :is(.brand-text-link,.explore-links a i,.brand-closing-email,.proof-asset-copy a,.question-list article b) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.home-page main :is(.brand-section h2 em,.brand-principle h2 em,.brand-explore h2 em,.brand-closing h2 em,.proof-assets-heading h2 em) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.home-page main :is(.orbit-core,.brand-principle .brand-eyebrow)>span,
+body.home-page main .principle-rule i {
+  background-color: var(--page-accent) !important;
+}
+/* Preserve the previously approved violet treatment for the Shopify hero eyebrow. */
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow,
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow span {
+  color: #B69CFF !important;
+  -webkit-text-fill-color: #B69CFF !important;
+}
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow span {
+  background: #B69CFF !important;
+}
+body.home-page main :focus-visible {
+  outline-color: var(--page-accent) !important;
+}
+/* Dashboard text: improve legibility without changing chart geometry or animation. */
+body.home-page main :is(.gd-storyline,.gd-chart-heading>div>span,.gd-chart-heading>em,.gd-small-head,.gd-small-head b,.gd-legend,.gd-legend .gd-sample,.gd-heatmap span,.gd-heatmap b,.gd-heatmap i,.gd-forecast svg text,.gd-forecast-note,.gd-footer,.gd-footer i) {
+  font-size: max(10px, 1em) !important;
+}
+body.home-page main .gd-axis-labels text,
+body.home-page main .gd-retention-plot .gd-axis-labels text {
+  font-size: 10px !important;
+}
+body.home-page main .gd-kpis article span { font-size: 10px !important; }
+body.home-page main .gd-kpis article small { font-size: 11px !important; }
+/* Work With Me: orange emphasis and bright, readable supporting information. */
+body.work-with-me-page {
+  --page-accent: #ff9a3d;
+}
+body.work-with-me-page main :is(.eyebrow,.profile-eyebrow,.section-kicker,.career-topline>span,.education-index,.profile-statement-label) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.work-with-me-page main .career-topline>span { font-size: 11px !important; }
+body.work-with-me-page main :is(.profile-hero-copy .profile-lead,.career-content p,.education-entry p,.approach-item p,.principles-grid p) {
+  color: #e2e8f0 !important;
+}
+body.work-with-me-page .site-footer .foot-heading { color: var(--page-accent) !important; }
+/* Services: violet is the primary accent; orange/amber remain reserved for price highlights. */
+body.services-page {
+  --page-accent: #a78bfa;
+  --cyan: #a78bfa;
+  --violet: #a78bfa;
+  --brand-violet: #a78bfa;
+}
+body.services-page main :is(.text-link,.visual-heading>span,.signal-value,.deliverables-head,.deliverables-foot,.card-top,.process-grid article>span,.footer-grid>div>b,.eyebrow,.hero-note) {
+  color: var(--page-accent) !important;
+}
+body.services-page main :is(.deliverables,.service-card-partner) {
+  border-color: rgba(167,139,250,.38) !important;
+}
+body.services-page main .data-section {
+  background-image: radial-gradient(ellipse at 5% 50%,rgba(167,139,250,.07),transparent 32%) !important;
+}
+body.services-page main :is(.deliverables li p,.service-card>p,.service-card li,.process-grid p,.data-intro,.data-points p,.pricing-note p,.section-heading>p) {
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+body.services-page main :is(.fine-print,.service-card>small,.footer-brand small,.footer-brand p,.footer-bottom) {
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+}
+body.services-page .site-footer .foot-heading { color: var(--page-accent) !important; }
+/* Shared controls and footer foundation. */
+body.home-page :is(.nav-cta,.brand-button),
+body.work-with-me-page :is(.nav-cta,.profile-cta a),
+body.services-page :is(.nav-cta,.button) {
+  font-family: "IBM Plex Sans", Arial, sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+}
+body.home-page .site-footer,
+body.work-with-me-page .site-footer,
+body.services-page .site-footer {
+  background: #000 !important;
+  color: #e2e8f0 !important;
+}
+body.home-page .site-footer .foot-heading { color: #ff9a3d !important; }
+body.work-with-me-page .site-footer .foot-heading { color: #ff9a3d !important; }
+body.services-page .site-footer .foot-heading { color: #a78bfa !important; }
+@media (max-width: 600px) {
+  body.home-page main .gd-legend,
+  body.home-page main .gd-footer,
+  body.home-page main .gd-forecast-note { font-size: 10px !important; }
+  body.work-with-me-page main .career-topline>span { font-size: 11px !important; }
+  body.services-page main :is(.deliverables li p,.service-card>p,.service-card li,.process-grid p,.data-intro,.data-points p) {
+    font-size: 14px !important;
+  }
+}
+
+/* Final Services accent cleanup: remove the remaining cyan-tinted ambient effects. */
+body.services-page .services-hero {
+  background-image:
+    radial-gradient(ellipse at 82% 18%,rgba(255,107,53,.13),transparent 34%),
+    radial-gradient(ellipse at 12% 82%,rgba(167,139,250,.09),transparent 30%) !important;
+}
+body.services-page .hero-note i {
+  background: #a78bfa !important;
+  box-shadow: 0 0 0 4px rgba(167,139,250,.12) !important;
+}
