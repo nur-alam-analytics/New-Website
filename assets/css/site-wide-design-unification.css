@@ -62,7 +62,7 @@ body.home-page main :focus-visible {
 }
 /* Dashboard text: improve legibility without changing chart geometry or animation. */
 body.home-page main :is(.gd-storyline,.gd-chart-heading>div>span,.gd-chart-heading>em,.gd-small-head,.gd-small-head b,.gd-legend,.gd-legend .gd-sample,.gd-heatmap span,.gd-heatmap b,.gd-heatmap i,.gd-forecast svg text,.gd-forecast-note,.gd-footer,.gd-footer i) {
-  font-size: max(10px, 1em) !important;
+  font-size: 10px !important;
 }
 body.home-page main .gd-axis-labels text,
 body.home-page main .gd-retention-plot .gd-axis-labels text {
