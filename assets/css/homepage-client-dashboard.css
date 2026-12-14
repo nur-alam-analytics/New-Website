@@ -240,3 +240,55 @@ body.brand-home .gd-forecast-note .gd-forecast-key-range{
   body.brand-home .gd-heatmap i{min-height:31px!important;font-size:8px!important}
   body.brand-home .gd-forecast-note{font-size:7px!important;gap:4px!important}
 }
+
+/* Retention plot: stronger analytical hierarchy, visible axes, crisp cohort series. */
+body.brand-home .gd-main-chart .gd-retention-plot{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  overflow:visible!important;
+  margin-top:18px!important;
+}
+body.brand-home .gd-retention-plot .gd-grid path{
+  stroke:rgba(221,230,240,.16)!important;
+  stroke-width:1!important;
+  stroke-dasharray:2 5!important;
+}
+body.brand-home .gd-retention-plot .gd-grid .gd-axis{
+  stroke:rgba(221,230,240,.42)!important;
+  stroke-width:1.2!important;
+  stroke-dasharray:none!important;
+}
+body.brand-home .gd-retention-plot .gd-axis-labels text{
+  fill:#e5e9ef!important;
+  font:10px Arial,sans-serif!important;
+  letter-spacing:.015em!important;
+}
+body.brand-home .gd-retention-plot .gd-area{
+  fill:url(#retention-fill)!important;
+  opacity:1!important;
+}
+body.brand-home .gd-retention-plot .gd-line{
+  stroke-width:3.2!important;
+  stroke-linecap:round!important;
+  stroke-linejoin:round!important;
+  filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))!important;
+}
+body.brand-home .gd-retention-plot .gd-line-a{stroke:#ff9142!important}
+body.brand-home .gd-retention-plot .gd-line-b{stroke:#65c9df!important}
+body.brand-home .gd-retention-plot .gd-line-c{stroke:#e7d49c!important}
+body.brand-home .gd-retention-plot .gd-data-points circle{
+  stroke:#08090d!important;
+  stroke-width:1.8!important;
+}
+body.brand-home .gd-retention-plot .gd-points-a circle{fill:#ff9142!important}
+body.brand-home .gd-retention-plot .gd-points-b circle{fill:#65c9df!important}
+body.brand-home .gd-retention-plot .gd-points-c circle{fill:#e7d49c!important}
+body.brand-home .gd-legend .gd-key-a{background:#ff9142!important}
+body.brand-home .gd-legend .gd-key-b{background:#65c9df!important}
+body.brand-home .gd-legend .gd-key-c{background:#e7d49c!important}
+@media(max-width:600px){
+  body.brand-home .gd-main-chart .gd-retention-plot{margin-top:14px!important}
+  body.brand-home .gd-retention-plot .gd-axis-labels text{font-size:9px!important}
+}
