@@ -1039,3 +1039,12 @@ body.story-case-study .metric-notes p{color:#aeb9c8!important}
 @media(max-width:520px){
   :is(body.repeat-revenue-case,body.story-case-study) :is(.metrics,.rr-metrics,.metric-grid,.story-grid,.study-grid){grid-template-columns:1fr 1fr}
 }
+
+
+/* Shared story-context component, maintained here rather than repeated in page stylesheets. */
+.story-context .story-item{padding:17px 18px;border:1px solid rgba(255,255,255,.12);border-radius:11px;background:rgba(255,255,255,.035)}
+.story-context .story-item b{display:block;margin:0 0 7px;color:#ffb36f;font:500 10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.story-context .story-item p{margin:0;color:#d3dbe6;font-size:13px;line-height:1.65}
+.story-context .story-boundary{margin:18px 0 0;padding-top:15px;border-top:1px solid rgba(255,255,255,.13);color:#c2ccd8;font-size:12px;line-height:1.7}
+.story-context .story-boundary strong{color:#fff}
+@media(max-width:760px){.story-context{padding:23px 20px;margin:24px auto 40px}.story-context .story-grid{grid-template-columns:1fr}.story-context .story-lead{font-size:15px}}
