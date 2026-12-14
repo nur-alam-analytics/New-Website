@@ -1,0 +1,31 @@
+/* Shared footer finish: true black across Home, Work With Me and Services. */
+body .site-footer,
+body footer.site-footer{
+  background:#000!important;
+  background-color:#000!important;
+  background-image:none!important;
+  border-top:1px solid rgba(255,255,255,.14)!important;
+}
+body .site-footer::before,
+body .site-footer::after{background:none!important;opacity:0!important}
+body .site-footer :is(.wrap,.site-footer-grid,.footer-grid,.footer-bottom,.foot-bottom,.footer-column,.foot-brand-block,.footer-brand){
+  background:transparent!important;
+  background-color:transparent!important;
+}
+body .site-footer :is(p,small,li,.foot-note,.foot-bottom){
+  color:#cbd5e1!important;
+  -webkit-text-fill-color:#cbd5e1!important;
+}
+body .site-footer a:not(.brand):not(.footer-brand){
+  color:#e2e8f0!important;
+  -webkit-text-fill-color:#e2e8f0!important;
+}
+body .site-footer a:not(.brand):not(.footer-brand):hover{
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body .site-footer :is(.brand-name,.brand-name b){color:#fff!important;-webkit-text-fill-color:#fff!important}
+body .site-footer :is(.foot-heading,.footer-column>b){
+  color:#a78bfa!important;
+  -webkit-text-fill-color:#a78bfa!important;
+}
