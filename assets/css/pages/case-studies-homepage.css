@@ -345,3 +345,208 @@ body.case-studies-index .site-footer .wrap,
 body.case-studies-index .foot-bottom{
   background:transparent!important;
 }
+
+
+/* 2026-12-14 — comprehensive Case Studies contrast and footer correction.
+   This page loads legacy global CSS before its page skin. These scoped,
+   high-specificity rules neutralise the remaining light-theme declarations. */
+body.case-studies-index main .portfolio-brief,
+body.case-studies-index main .stats,
+body.case-studies-index main .study,
+body.case-studies-index main .study-visual,
+body.case-studies-index main .disclaimer{
+  background:#111722!important;
+  background-image:none!important;
+  color:#e2e8f0!important;
+  border-color:rgba(226,232,240,.16)!important;
+  box-shadow:none!important;
+}
+body.case-studies-index main .portfolio-brief{
+  background:linear-gradient(145deg,#171e2a,#10141d)!important;
+}
+body.case-studies-index main .study{
+  background:linear-gradient(145deg,#151b26,#10141d)!important;
+}
+body.case-studies-index main .study-visual{
+  background:linear-gradient(145deg,#0c111a,#151c28)!important;
+}
+body.case-studies-index main .stats{
+  display:grid!important;
+  background:#10141d!important;
+}
+body.case-studies-index main :is(.portfolio-brief,.stats,.study,.study-visual,.disclaimer) :is(h1,h2,h3,h4,h5,h6,strong,b){
+  color:#f7f8fb!important;
+  -webkit-text-fill-color:#f7f8fb!important;
+}
+body.case-studies-index main :is(.portfolio-brief,.stats,.study,.study-visual,.disclaimer) :is(p,small,span,li,dd,dt,label){
+  color:#d7deea!important;
+  -webkit-text-fill-color:#d7deea!important;
+}
+body.case-studies-index main .portfolio-brief :is(.portfolio-brief-top,.portfolio-live,.portfolio-brief-step>span),
+body.case-studies-index main .study :is(.kicker,.story-label),
+body.case-studies-index main .hero-foot span{
+  color:#ffad63!important;
+  -webkit-text-fill-color:#ffad63!important;
+}
+body.case-studies-index main .portfolio-brief-step,
+body.case-studies-index main .stat,
+body.case-studies-index main .study .metric-row{
+  border-color:rgba(226,232,240,.16)!important;
+}
+body.case-studies-index main .portfolio-brief-step>b,
+body.case-studies-index main .study .metric strong,
+body.case-studies-index main .visual-foot strong{
+  color:#ffad63!important;
+  -webkit-text-fill-color:#ffad63!important;
+}
+body.case-studies-index main .study .visual-line,
+body.case-studies-index main .study .visual-line b,
+body.case-studies-index main .study .metric span,
+body.case-studies-index main .study .note,
+body.case-studies-index main .study .takeaway,
+body.case-studies-index main .stat span,
+body.case-studies-index main .section-head p,
+body.case-studies-index main .hero .lead,
+body.case-studies-index main .hero .note{
+  color:#d7deea!important;
+  -webkit-text-fill-color:#d7deea!important;
+}
+body.case-studies-index main .study .visual-track{
+  background:#303b4c!important;
+}
+body.case-studies-index main .study .visual-track i{
+  background:#ff9a3d!important;
+}
+body.case-studies-index main .study .visual-track i[style*="background:#9aabc1"]{
+  background:#64748b!important;
+}
+body.case-studies-index main .section-head h2,
+body.case-studies-index main .case-hero h1,
+body.case-studies-index main .case-hero h2,
+body.case-studies-index main .study h3{
+  color:#f7f8fb!important;
+  -webkit-text-fill-color:#f7f8fb!important;
+}
+body.case-studies-index main .case-hero h1 em{
+  color:#a78bfa!important;
+  -webkit-text-fill-color:#a78bfa!important;
+}
+body.case-studies-index main .hero .note a,
+body.case-studies-index main .study .actions a,
+body.case-studies-index main .section-head:last-child>a{
+  color:#ffad63!important;
+  -webkit-text-fill-color:#ffad63!important;
+}
+body.case-studies-index main .section-head:last-child>a{
+  background:#ff9a3d!important;
+  color:#08090d!important;
+  -webkit-text-fill-color:#08090d!important;
+}
+
+/* Footer: keep the homepage's exact four-column content and give every
+   element a deliberate, readable dark-footer treatment. */
+body.case-studies-index footer.site-footer{
+  display:block!important;
+  width:100%!important;
+  margin:70px 0 0!important;
+  padding:52px 0 22px!important;
+  background:#050609!important;
+  background-image:none!important;
+  color:#e2e8f0!important;
+  border-top:1px solid rgba(226,232,240,.18)!important;
+}
+body.case-studies-index footer.site-footer .site-footer-grid{
+  display:grid!important;
+  grid-template-columns:minmax(230px,1.5fr) repeat(3,minmax(120px,1fr))!important;
+  align-items:start!important;
+  gap:34px!important;
+  width:min(1180px,calc(100% - 64px))!important;
+  max-width:1180px!important;
+  margin:0 auto!important;
+  padding:0!important;
+  background:transparent!important;
+}
+body.case-studies-index footer.site-footer .foot-brand-block,
+body.case-studies-index footer.site-footer .footer-column,
+body.case-studies-index footer.site-footer nav{
+  background:transparent!important;
+  color:#e2e8f0!important;
+}
+body.case-studies-index footer.site-footer .brand-name,
+body.case-studies-index footer.site-footer .brand-name b{
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body.case-studies-index footer.site-footer .brand-mark{
+  background:#ff9a3d!important;
+  color:#08090d!important;
+}
+body.case-studies-index footer.site-footer .brand-mark span{
+  color:#08090d!important;
+}
+body.case-studies-index footer.site-footer :is(small,.foot-note){
+  display:block!important;
+  margin-top:13px!important;
+  color:#cbd5e1!important;
+  -webkit-text-fill-color:#cbd5e1!important;
+  font-size:13px!important;
+  line-height:1.7!important;
+}
+body.case-studies-index footer.site-footer .foot-heading{
+  margin:2px 0 15px!important;
+  color:#a78bfa!important;
+  -webkit-text-fill-color:#a78bfa!important;
+  font:500 11px "DM Mono",monospace!important;
+  letter-spacing:.12em!important;
+  text-transform:uppercase!important;
+}
+body.case-studies-index footer.site-footer .footer-column nav{
+  display:grid!important;
+  justify-items:start!important;
+  gap:11px!important;
+}
+body.case-studies-index footer.site-footer .footer-column nav a{
+  color:#e2e8f0!important;
+  -webkit-text-fill-color:#e2e8f0!important;
+  font:500 14px "IBM Plex Sans",Arial,sans-serif!important;
+  text-decoration:none!important;
+}
+body.case-studies-index footer.site-footer .footer-column nav a:hover{
+  color:#ff9a3d!important;
+  -webkit-text-fill-color:#ff9a3d!important;
+}
+body.case-studies-index footer.site-footer .foot-bottom{
+  display:flex!important;
+  justify-content:space-between!important;
+  gap:18px!important;
+  width:min(1180px,calc(100% - 64px))!important;
+  max-width:1180px!important;
+  margin:34px auto 0!important;
+  padding:18px 0 0!important;
+  border-top:1px solid rgba(226,232,240,.16)!important;
+  background:transparent!important;
+  color:#aeb9c9!important;
+  -webkit-text-fill-color:#aeb9c9!important;
+  font:10px "DM Mono",monospace!important;
+  line-height:1.7!important;
+}
+@media(max-width:760px){
+  body.case-studies-index footer.site-footer .site-footer-grid{
+    width:calc(100% - 36px)!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:26px 20px!important;
+  }
+  body.case-studies-index footer.site-footer .foot-bottom{
+    width:calc(100% - 36px)!important;
+    flex-direction:column!important;
+    gap:8px!important;
+  }
+}
+@media(max-width:460px){
+  body.case-studies-index footer.site-footer .site-footer-grid{
+    grid-template-columns:1fr 1fr!important;
+  }
+  body.case-studies-index footer.site-footer .foot-brand-block{
+    grid-column:1/-1!important;
+  }
+}
