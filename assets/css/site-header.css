@@ -192,3 +192,30 @@ footer.site-footer a.brand:focus-visible img.brand-logo{
   header.site-header a.brand img.brand-logo,
   footer.site-footer a.brand img.brand-logo{transition:none!important}
 }
+
+
+/* Strong, shared hover treatment for the primary logo on every page. */
+html body header.site-header a.brand img.brand-logo{
+  transform:translate3d(0,0,0) rotate(0deg) scale(1)!important;
+  transform-origin:center center!important;
+  filter:drop-shadow(0 0 0 rgba(167,139,250,0))!important;
+  transition:transform .45s cubic-bezier(.2,.75,.25,1),filter .45s ease!important;
+  will-change:transform,filter;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  html body header.site-header a.brand:hover img.brand-logo,
+  html body header.site-header a.brand:focus-visible img.brand-logo{
+    transform:translate3d(0,-5px,0) rotate(-2deg) scale(1.07)!important;
+    filter:drop-shadow(0 7px 13px rgba(167,139,250,.42)) drop-shadow(0 0 20px rgba(255,154,61,.24))!important;
+  }
+}
+@media (hover:none) and (prefers-reduced-motion:no-preference){
+  html body header.site-header a.brand:active img.brand-logo{
+    transform:scale(1.035)!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body header.site-header a.brand img.brand-logo{
+    transition:none!important;will-change:auto;
+  }
+}
