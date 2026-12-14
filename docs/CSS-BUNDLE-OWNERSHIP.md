@@ -1,0 +1,24 @@
+# CSS bundle ownership
+
+The homepage and Work With Me page use generated, ordered CSS bundles to reduce stylesheet requests without changing the original cascade.
+
+## Build
+
+Run from the repository root:
+
+```sh
+node scripts/build-css-bundles.mjs
+```
+
+Do not edit the generated bundles directly. Edit the source stylesheets listed in the build script, then regenerate both bundles. Keep each source list in its existing order: later files intentionally override earlier declarations.
+
+## Page entry points
+
+- `index.html` loads `assets/css/homepage-bundle.css`.
+- `work-with-me/index.html` loads `assets/css/work-with-me-bundle.css`.
+- Services and Case Studies retain their page-owned stylesheets and shared layers.
+- Other informational pages retain their page-specific stylesheet stacks until their selectors and responsive dependencies have been audited.
+
+## Scope and safeguards
+
+This is a delivery-layer consolidation, not a claim that the underlying CSS has been fully deduplicated. The original source files remain available for controlled refactoring. Preserve page-specific chart geometry, animations, reduced-motion behaviour, responsive rules, and data visualisations when making future changes.
