@@ -4546,15 +4546,15 @@ body.home-page main .closing-section .closing-inner .closing-email a{
 
 
 /* === Preserved source: assets/css/brand-system.css === */
-/* Nuralam Analytics — canonical royal-blue brand layer.
+/* Nuralam Analytics — canonical violet-and-orange brand layer.
    Loaded last on every page. Preserves page layouts and content. */
 :root{
  --site-font:"IBM Plex Sans",Arial,sans-serif;
  --site-mono:"DM Mono",ui-monospace,monospace;
  --site-ink:#161616;
  --site-deep:#161616;
- --site-primary:#0f62fe;
- --site-accent:#0f62fe;
+ --site-primary:#7c3aed;
+ --site-accent:#ff9a3d;
  --site-paper:#ffffff;
  --site-surface:#ffffff;
  --site-soft:#f5f7fa;
@@ -4564,9 +4564,9 @@ body.home-page main .closing-section .closing-inner .closing-email a{
  --site-border-strong:#cbd0d8;
  --site-radius:10px;
  --site-shadow:0 12px 32px rgba(22,22,22,.055);
- --blue:#0f62fe;--deep:#161616;--ink:#161616;--muted:#525252;
+ --blue:#7c3aed;--deep:#161616;--ink:#161616;--muted:#525252;
  --paper:#fff;--soft:#f5f7fa;--line:#e5e7eb;
- --na-violet:#0f62fe;--na-electric:#0f62fe;--na-sapphire:#0f62fe;
+ --na-violet:#7c3aed;--na-electric:#ff9a3d;--na-sapphire:#7c3aed;
 }
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body,button,input,select,textarea{font-family:var(--site-font)!important}
@@ -4577,28 +4577,28 @@ main h1 em,main h2 em,main h3 em,
 main .eyebrow,main .kicker,main .case-label,main .num,main .number,
 main .panel-label,main .tag,main .metric-label,main .chart-label,
 main .visual-kicker,main .visual-key,main .dashboard-kicker,
-main .dashboard-mark{color:#0f62fe!important}
+main .dashboard-mark{color:#7c3aed!important}
 main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-decoration-color:#a9c8ff}
-main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:#0f62fe}
-main input:focus,main select:focus,main textarea:focus{border-color:#0f62fe!important;outline:3px solid rgba(15,98,254,.16)!important}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:#7c3aed}
+main input:focus,main select:focus,main textarea:focus{border-color:#7c3aed!important;outline:3px solid rgba(124,58,237,.16)!important}
 main a.button,main a.btn,main .button.primary,main .btn.primary,
 main .button-primary,main .btn-primary,main .contact-submit,
 main .contact-btn:not(.secondary),header .nav-cta,
 header .primary-nav .nav-cta,header .navlinks .nav-cta{
- background:#0f62fe!important;border-color:#0f62fe!important;color:#fff!important
+ background:#7c3aed!important;border-color:#7c3aed!important;color:#fff!important
 }
 main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,
 main .button-primary:hover,main .btn-primary:hover,main .contact-submit:hover,
 main .contact-btn:not(.secondary):hover,header .nav-cta:hover,
 header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
- background:#0043ce!important;border-color:#0043ce!important;color:#fff!important
+ background:#6d28d9!important;border-color:#6d28d9!important;color:#fff!important
 }
 header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
  font-family:var(--site-font)!important
 }
 header nav a:hover,header .primary-nav a:hover,header .navlinks a:hover,
-body:not(.home-page) .navlinks a[aria-current=page]{color:#0f62fe!important}
-header .nav-cta{box-shadow:0 5px 14px rgba(15,98,254,.15)!important}
+body:not(.home-page) .navlinks a[aria-current=page]{color:#7c3aed!important}
+header .nav-cta{box-shadow:0 5px 14px rgba(124,58,237,.15)!important}
 body .site-header,body header{backdrop-filter:blur(14px)}
 body .site-footer,body.home-page .site-footer,body .closing-section,
 body .services-final-cta{background:#161616!important}
@@ -4640,21 +4640,21 @@ header nav.primary-nav a:not(.nav-cta){
 header .navlinks a:not(.nav-cta):hover,header .navlinks a:not(.nav-cta):focus-visible,
 header nav.links a:not(.nav-cta):hover,header nav.links a:not(.nav-cta):focus-visible,
 header nav.primary-nav a:not(.nav-cta):hover,header nav.primary-nav a:not(.nav-cta):focus-visible{
- color:#0f62fe!important;
+ color:#7c3aed!important;
 }
 header .navlinks a[aria-current="page"]:not(.nav-cta),
 header nav.links a[aria-current="page"]:not(.nav-cta),
 header nav.primary-nav a[aria-current="page"]:not(.nav-cta){
- color:#0f62fe!important;background:rgba(15,98,254,.07)!important;
+ color:#7c3aed!important;background:rgba(124,58,237,.07)!important;
 }
 header .navlinks .nav-cta,header nav .nav-cta{
  display:inline-flex!important;align-items:center!important;justify-content:center!important;
  min-height:44px!important;padding:0 18px!important;border-radius:7px!important;
- background:#0f62fe!important;border:1px solid #0f62fe!important;color:#fff!important;
+ background:#7c3aed!important;border:1px solid #7c3aed!important;color:#fff!important;
  font-weight:600!important;text-decoration:none!important;box-shadow:none!important;
 }
 header .navlinks .nav-cta:hover,header nav .nav-cta:hover{
- background:#0043ce!important;border-color:#0043ce!important;color:#fff!important;
+ background:#6d28d9!important;border-color:#6d28d9!important;color:#fff!important;
  transform:translateY(-1px);
 }
 header button.menu{
@@ -4665,7 +4665,7 @@ header button.menu{
 .site-footer{background:#161616!important;color:#fff!important}
 .site-footer .foot-heading{color:#fff!important}
 .site-footer a{color:#e5e7eb!important}
-.site-footer a:hover{color:#fff!important;text-decoration-color:#0f62fe!important}
+.site-footer a:hover{color:#fff!important;text-decoration-color:#7c3aed!important}
 .site-footer .foot-note,.site-footer small,.site-footer .foot-bottom{color:#cbd0d8!important}
 @media(max-width:900px){
  header .wrap.nav,header .wrap.nav-shell{width:calc(100% - 36px)!important;min-height:72px!important}
@@ -4719,7 +4719,7 @@ header .navlinks>a:not(.nav-cta):hover,
 header .navlinks>a:not(.nav-cta):focus-visible,
 header nav.links>a:not(.nav-cta):hover,
 header nav.links>a:not(.nav-cta):focus-visible{
-  color:#0f62fe!important;
+  color:#7c3aed!important;
   background:transparent!important;
   text-decoration:none!important;
   box-shadow:none!important;
@@ -4727,12 +4727,11 @@ header nav.links>a:not(.nav-cta):focus-visible{
 header .primary-nav>a[aria-current="page"]:not(.nav-cta),
 header .navlinks>a[aria-current="page"]:not(.nav-cta),
 header nav.links>a[aria-current="page"]:not(.nav-cta){
-  color:#0f62fe!important;
+  color:#7c3aed!important;
   background:transparent!important;
   text-decoration:none!important;
   box-shadow:none!important;
 }
-
 
 /* === Preserved source: assets/css/homepage-brand-refinement.css === */
 /* Homepage refinement — IBM blue and neutral text accents; no layout or copy changes. */
