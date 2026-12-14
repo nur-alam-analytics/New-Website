@@ -2535,3 +2535,52 @@ footer .brand-logo{
   footer.site-footer .brand-logo,
   footer .brand-logo{width:88px!important;height:88px!important;flex-basis:88px!important}
 }
+
+
+/* Final logo sizing: 200px desktop, scaled down proportionally for smaller screens. */
+header.site-header .nav,
+header .wrap.nav,
+header .wrap.nav-shell{
+  min-height:216px!important;
+}
+header.site-header a.brand,
+header.site-header .brand{
+  min-height:200px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+}
+header.site-header .brand-logo,
+footer.site-footer .brand-logo,
+footer .brand-logo{
+  display:block!important;
+  width:200px!important;
+  height:200px!important;
+  max-width:100%!important;
+  flex:0 0 200px!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+@media(max-width:1100px){
+  header.site-header .nav,
+  header .wrap.nav,
+  header .wrap.nav-shell{min-height:176px!important}
+  header.site-header a.brand,
+  header.site-header .brand{min-height:160px!important}
+  header.site-header .brand-logo,
+  footer.site-footer .brand-logo,
+  footer .brand-logo{
+    width:160px!important;height:160px!important;flex-basis:160px!important;
+  }
+}
+@media(max-width:760px){
+  header.site-header .nav,
+  header .wrap.nav,
+  header .wrap.nav-shell{min-height:136px!important}
+  header.site-header a.brand,
+  header.site-header .brand{min-height:120px!important}
+  header.site-header .brand-logo,
+  footer.site-footer .brand-logo,
+  footer .brand-logo{
+    width:120px!important;height:120px!important;flex-basis:120px!important;
+  }
+}
