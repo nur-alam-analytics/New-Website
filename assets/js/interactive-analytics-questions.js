@@ -61,7 +61,7 @@
     },
     {
       kicker:'04 / GROWTH OPPORTUNITY',question:'Which customer segments deserve more attention?',label:'CUSTOMER SEGMENT LANDSCAPE',
-      legend:[['#ff9142','HIGH VALUE · HIGH FREQUENCY'],['#65c9df','GROWING VALUE'],['#e7d49c','AT-RISK VALUE']],
+      legend:[['#ff9142','HIGH VALUE · HIGH FREQUENCY'],['#65c9df','MID-VALUE · MODERATE FREQUENCY'],['#e7d49c','AT-RISK VALUE']],
       aria:'Customer segment map comparing purchase frequency and customer value.',
       svg:'<g class="story-grid"><path d="M58 22H600M58 66H600M58 110H600M58 154H600M58 198H600"/><path d="M166 22V198M274 22V198M382 22V198M490 22V198"/></g>'+
       '<path class="story-axis" d="M58 22V198H600"/>'+
