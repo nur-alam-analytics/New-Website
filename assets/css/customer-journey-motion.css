@@ -88,3 +88,86 @@ body.brand-home .journey-step:nth-child(5) .journey-node::before{animation-delay
  body.brand-home .journey-node i{animation:none!important}
  body.brand-home .journey-node{transform:none!important}
 }
+
+
+/* Refined journey system: one geometry, aligned signal, calmer spacing. */
+body.brand-home .brand-journey .brand-section-heading{margin-bottom:42px}
+body.brand-home .journey-track{gap:clamp(18px,2.2vw,30px)}
+body.brand-home .journey-track::before{
+  left:7%;right:7%;top:58px;height:1px;
+  background:linear-gradient(90deg,rgba(53,216,242,.7),rgba(53,216,242,.42) 42%,rgba(255,154,61,.62));
+}
+body.brand-home .journey-track::after{
+  top:55px;width:9%;height:6px;
+  background:#ff9a3d;box-shadow:0 0 14px 3px rgba(255,154,61,.42);
+}
+body.brand-home .journey-step{padding:0;min-width:0}
+body.brand-home .journey-node,
+body.brand-home .journey-step:nth-child(n) .journey-node{
+  width:76px;height:76px;margin:20px 0 20px;
+  border:1px solid rgba(53,216,242,.48);border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(53,216,242,.11),rgba(12,18,27,.92) 68%);
+  transform:none;overflow:visible;
+}
+body.brand-home .journey-node::before,
+body.brand-home .journey-step:nth-child(n) .journey-node::before{
+  inset:-7px;border:1px solid rgba(53,216,242,.28);border-radius:50%;
+  transform:none;animation:journey-ring 5.5s ease-in-out infinite;
+}
+body.brand-home .journey-node::after,
+body.brand-home .journey-step:nth-child(n) .journey-node::after{
+  inset:13px;border:1px solid rgba(255,154,61,.5);border-radius:50%;
+  background:transparent;transform:none;animation:journey-inner 4.2s ease-in-out infinite;
+}
+body.brand-home .journey-node i,
+body.brand-home .journey-step:nth-child(n) .journey-node i{
+  width:13px;height:13px;border-radius:50%;background:#35d8f2;
+  box-shadow:0 0 0 7px rgba(53,216,242,.12),0 0 22px rgba(53,216,242,.55);
+}
+body.brand-home .journey-step:nth-child(3) .journey-node::after{
+  inset:10px;border-color:rgba(255,154,61,.72);
+}
+body.brand-home .journey-step .journey-kicker{
+  min-height:1.4em;margin:0 0 10px;
+  color:#35d8f2!important;font:500 9px/1.4 "DM Mono",monospace;
+  letter-spacing:.12em;text-transform:uppercase;
+}
+body.brand-home .journey-step h3{
+  margin:0 0 10px;color:#fff!important;font-size:21px;
+  line-height:1.2;font-weight:600;letter-spacing:-.035em;
+}
+body.brand-home .journey-step>p:last-child{
+  max-width:230px;margin:0;color:#f1f4f8!important;
+  font-size:13px;line-height:1.68;
+}
+body.brand-home .journey-footnote{
+  margin-top:34px;padding-top:16px;
+  border-top:1px solid rgba(255,255,255,.16);
+  color:#35d8f2!important;font-size:11px;line-height:1.6;
+}
+@media(max-width:760px){
+  body.brand-home .brand-journey .brand-section-heading{margin-bottom:32px}
+  body.brand-home .journey-track{gap:24px;padding-left:0}
+  body.brand-home .journey-track::before{
+    display:block;left:31px;right:auto;top:31px;bottom:31px;
+    width:1px;height:auto;background:linear-gradient(180deg,rgba(53,216,242,.65),rgba(255,154,61,.5));
+  }
+  body.brand-home .journey-track::after{
+    left:28px;top:31px;width:6px;height:12%;
+    animation:journey-signal-mobile 12s cubic-bezier(.65,0,.25,1) infinite;
+  }
+  body.brand-home .journey-step{
+    display:grid;grid-template-columns:64px minmax(0,1fr);
+    grid-template-rows:auto auto auto;column-gap:18px;align-items:center;
+  }
+  body.brand-home .journey-node,
+  body.brand-home .journey-step:nth-child(n) .journey-node{
+    grid-column:1;grid-row:1/4;width:62px;height:62px;margin:0;
+  }
+  body.brand-home .journey-step .journey-kicker{grid-column:2;grid-row:1;margin:0 0 4px}
+  body.brand-home .journey-step h3{grid-column:2;grid-row:2;margin:0 0 5px;font-size:19px}
+  body.brand-home .journey-step>p:last-child{grid-column:2;grid-row:3;max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  body.brand-home .journey-track::after{animation:none!important}
+}
