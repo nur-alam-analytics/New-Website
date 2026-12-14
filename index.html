@@ -159,7 +159,8 @@
       body.brand-home .brand-hero{grid-template-columns:minmax(0,1fr)!important;gap:36px!important;padding-top:64px!important;padding-bottom:64px!important}
       body.brand-home .brand-orbit{min-width:0!important}
     }
-  </style>\n
+  </style>
+
   <style id="homepage-complete-text-contrast">
     /* Final legibility layer. Keep black surfaces; never allow dark text on them. */
     html,body.brand-home{background:#08090d!important;color:#f7f8fb!important}
@@ -276,6 +277,127 @@
   </style>
 
   <link rel="stylesheet" href="/assets/css/interactive-analytics-questions.css?v=20261214-story1">
+
+  <style id="homepage-header-finish">
+    /* Final header refinement: compact wordmark, balanced navigation and restrained interaction. */
+    body.brand-home .site-header{
+      height:82px!important;
+      display:flex!important;
+      align-items:center!important;
+      border-bottom:1px solid rgba(255,255,255,.10)!important;
+      background:rgba(8,9,13,.94)!important;
+      box-shadow:0 8px 26px rgba(0,0,0,.12)!important;
+    }
+    body.brand-home .site-header .nav-shell{
+      width:min(1380px,calc(100% - clamp(32px,6vw,88px)))!important;
+      min-height:0!important;height:100%!important;
+      display:flex!important;align-items:center!important;justify-content:space-between!important;
+      gap:clamp(22px,3vw,44px)!important;
+    }
+    body.brand-home .site-header .brand{
+      display:inline-flex!important;flex:0 0 auto!important;flex-direction:row!important;
+      align-items:center!important;justify-content:flex-start!important;gap:12px!important;
+      min-width:max-content!important;white-space:nowrap!important;
+      text-decoration:none!important;line-height:1!important;
+    }
+    body.brand-home .site-header .brand-mark{
+      display:grid!important;place-items:center!important;flex:0 0 38px!important;
+      width:38px!important;height:38px!important;min-width:38px!important;
+      border:1px solid rgba(255,255,255,.20)!important;border-radius:11px!important;
+      background:linear-gradient(145deg,#ff9a3d,#e96d2e)!important;
+      color:#08090d!important;font-size:20px!important;font-weight:750!important;
+      box-shadow:0 5px 18px rgba(255,137,56,.18)!important;
+    }
+    body.brand-home .site-header .brand-mark span{color:#08090d!important}
+    body.brand-home .site-header .brand-name{
+      display:block!important;white-space:nowrap!important;
+      color:#fff!important;font-size:11px!important;font-weight:650!important;
+      letter-spacing:.15em!important;line-height:1.15!important;
+    }
+    body.brand-home .site-header .brand-name b{
+      color:#fff!important;font-weight:400!important;
+    }
+    body.brand-home .site-header .primary-nav{
+      display:flex!important;flex:1 1 auto!important;align-items:center!important;
+      justify-content:flex-end!important;gap:clamp(15px,2.15vw,30px)!important;
+      margin-left:auto!important;
+    }
+    body.brand-home .site-header .primary-nav>a:not(.nav-cta){
+      position:relative!important;display:inline-flex!important;align-items:center!important;
+      min-height:42px!important;padding:0 1px!important;
+      color:#f5f6fa!important;background:transparent!important;
+      font-size:12px!important;font-weight:500!important;letter-spacing:.01em!important;
+      text-decoration:none!important;transition:color .22s ease,transform .22s ease!important;
+    }
+    body.brand-home .site-header .primary-nav>a:not(.nav-cta)::after{
+      content:""!important;display:block!important;position:absolute!important;
+      left:0!important;right:0!important;bottom:3px!important;height:2px!important;
+      border-radius:2px!important;background:linear-gradient(90deg,#ff9a3d,#35d8f2)!important;
+      transform:scaleX(0)!important;transform-origin:left center!important;
+      transition:transform .24s ease!important;
+    }
+    body.brand-home .site-header .primary-nav>a:not(.nav-cta):hover,
+    body.brand-home .site-header .primary-nav>a:not(.nav-cta):focus-visible{
+      color:#ffb36f!important;background:transparent!important;transform:translateY(-1px)!important;
+      outline:none!important;
+    }
+    body.brand-home .site-header .primary-nav>a:not(.nav-cta):hover::after,
+    body.brand-home .site-header .primary-nav>a:not(.nav-cta):focus-visible::after{
+      transform:scaleX(1)!important;
+    }
+    body.brand-home .site-header .primary-nav>a[aria-current="page"]::after{
+      transform:scaleX(1)!important;
+    }
+    body.brand-home .site-header .primary-nav .nav-cta{
+      display:inline-flex!important;align-items:center!important;justify-content:center!important;
+      gap:12px!important;min-height:43px!important;padding:0 17px!important;
+      border:1px solid #ff9a3d!important;border-radius:6px!important;
+      background:#ff9a3d!important;color:#08090d!important;
+      font-size:11px!important;font-weight:700!important;letter-spacing:.01em!important;
+      box-shadow:0 5px 18px rgba(255,154,61,.14)!important;
+      transition:background .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease!important;
+    }
+    body.brand-home .site-header .primary-nav .nav-cta:hover,
+    body.brand-home .site-header .primary-nav .nav-cta:focus-visible{
+      background:#35d8f2!important;border-color:#35d8f2!important;
+      color:#08090d!important;transform:translateY(-2px)!important;
+      box-shadow:0 8px 22px rgba(53,216,242,.18)!important;
+    }
+    body.brand-home .site-header .menu-toggle{
+      color:#fff!important;background:#151922!important;border:1px solid rgba(255,255,255,.22)!important;
+      border-radius:8px!important;
+    }
+    @media(max-width:900px){
+      body.brand-home .site-header{height:72px!important}
+      body.brand-home .site-header .nav-shell{width:calc(100% - 36px)!important}
+      body.brand-home .site-header .primary-nav{
+        display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;
+        align-items:stretch!important;justify-content:flex-start!important;gap:0!important;
+        padding:12px 20px 20px!important;background:#0d1017!important;
+        border:1px solid rgba(255,255,255,.12)!important;border-top:0!important;
+        box-shadow:0 18px 30px rgba(0,0,0,.28)!important;
+      }
+      body.brand-home .site-header .primary-nav.is-open,
+      body.brand-home .site-header .primary-nav.open{display:flex!important;flex-direction:column!important}
+      body.brand-home .site-header .primary-nav>a:not(.nav-cta){
+        width:100%!important;min-height:46px!important;padding:0 4px!important;
+        border-bottom:1px solid rgba(255,255,255,.08)!important;
+      }
+      body.brand-home .site-header .primary-nav>a:not(.nav-cta)::after{
+        left:4px!important;right:auto!important;width:42px!important;bottom:4px!important;
+      }
+      body.brand-home .site-header .primary-nav .nav-cta{width:100%!important;margin-top:13px!important}
+    }
+    @media(max-width:420px){
+      body.brand-home .site-header .brand{gap:9px!important}
+      body.brand-home .site-header .brand-mark{flex-basis:34px!important;width:34px!important;height:34px!important;min-width:34px!important}
+      body.brand-home .site-header .brand-name{font-size:9px!important;letter-spacing:.11em!important}
+    }
+    @media(prefers-reduced-motion:reduce){
+      body.brand-home .site-header *{transition:none!important}
+    }
+  </style>
+
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
