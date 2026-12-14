@@ -21,7 +21,7 @@ body.contact-page main .contact-option-card:hover{transform:translateY(-4px);bor
 body.contact-page main .contact-email-card{border-top:2px solid var(--contact-violet)}
 body.contact-page main .contact-booking-card{border-top:2px solid var(--contact-orange)}
 body.contact-page main .contact-option-card h2{margin:34px 0 28px!important;font-size:clamp(22px,2.2vw,28px)!important;line-height:1.14!important;letter-spacing:-.04em!important}
-body.contact-page main .contact-email-address{display:inline-flex;align-items:center;gap:9px;max-width:100%;color:#fff!important;font-size:clamp(14px,1.35vw,17px)!important;font-weight:600!important;text-decoration:none!important;overflow-wrap:anywhere}
+body.contact-page main .contact-email-address{display:inline-flex;align-items:center;gap:9px;max-width:100%;color:#fff!important;font-size:clamp(13px,1.15vw,15px)!important;font-weight:600!important;text-decoration:none!important;overflow-wrap:anywhere}
 body.contact-page main .contact-email-address span{color:var(--contact-violet)}
 body.contact-page main .contact-email-address:hover{color:var(--contact-violet)!important}
 body.contact-page main .contact-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;align-self:flex-start;min-height:48px;padding:0 19px;border:1px solid var(--contact-orange)!important;border-radius:3px!important;background:var(--contact-orange)!important;color:#08090d!important;-webkit-text-fill-color:#08090d!important;font:700 14px "IBM Plex Sans",Arial,sans-serif!important;text-decoration:none!important;transition:background .18s ease,border-color .18s ease,transform .18s ease!important}
