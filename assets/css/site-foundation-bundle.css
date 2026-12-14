@@ -1,0 +1,4016 @@
+
+/* === Preserved source: assets/css/site-consistency.css === */
+
+ 
+/* Homepage authority pass: stronger type, clearer hierarchy, same layout and content. */
+body.home-page main .hero h1{
+  font-weight:700!important;
+  letter-spacing:-.068em!important;
+  line-height:1.015!important;
+}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{
+  font-weight:700!important;
+  letter-spacing:-.06em!important;
+  line-height:1.06!important;
+}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{
+  font-weight:700!important;
+  letter-spacing:-.035em!important;
+}
+body.home-page main .card-index,
+body.home-page main .work-type,
+body.home-page main .eyebrow{
+  font-weight:700!important;
+  letter-spacing:.15em!important;
+}
+body.home-page main .service-card{
+  border:1px solid #dedfdd!important;
+  border-top:4px solid #176b67!important;
+  box-shadow:0 5px 18px rgba(10,12,15,.045)!important;
+}
+body.home-page main .service-card-featured{
+  background:#edf4f0!important;
+  border-top-color:#176b67!important;
+}
+body.home-page main .service-card h3{
+  font-size:clamp(22px,2.1vw,25px)!important;
+  line-height:1.16!important;
+}
+body.home-page main .service-card li{
+  color:#30343a!important;
+  font-weight:500!important;
+}
+body.home-page main .signature-feature-copy h2{
+  max-width:700px;
+}
+body.home-page main .signature-feature-link,
+body.home-page main .text-link,
+body.home-page main .work-link,
+body.home-page main .section-link-row a,
+body.home-page main .work-footer a{
+  font-weight:700!important;
+}
+body.home-page main .button,
+body.home-page header .nav-cta{
+  font-weight:700!important;
+  letter-spacing:.005em!important;
+  box-shadow:0 5px 14px rgba(16,47,50,.12)!important;
+}
+body.home-page main #work .work-card{
+  border-color:#dedfdd!important;
+  box-shadow:0 6px 20px rgba(10,12,15,.05)!important;
+}
+body.home-page main #work .work-card-copy h3{
+  font-weight:700!important;
+  line-height:1.16!important;
+}
+body.home-page main #work .work-card-copy .work-link{
+  font-weight:700!important;
+}
+body.home-page main .closing-inner h2{
+  font-weight:700!important;
+}
+@media(max-width:760px){
+  body.home-page main .hero h1{line-height:1.04!important}
+  body.home-page main .intro-grid h2,
+  body.home-page main .section-heading h2,
+  body.home-page main .approach-lead h2,
+  body.home-page main .about-grid h2,
+  body.home-page main .insight-strip h2,
+  body.home-page main .signature-feature-copy h2,
+  body.home-page main .closing-inner h2{line-height:1.1!important}
+}
+/* Nuralam Analytics — canonical site-wide design system.
+   Load after page CSS. Page-specific layout and data visualisations stay local. */
+:root{
+  --site-font:"IBM Plex Sans",Arial,sans-serif;
+  --site-mono:"DM Mono",ui-monospace,monospace;
+  --site-ink:#151719;
+  --site-deep:#0b0c0e;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
+  --site-paper:#f5f5f3;
+  --site-surface:#fff;
+  --site-soft:#eeeeec;
+  --site-muted:#62676d;
+  --site-muted-soft:#7b8086;
+  --site-border:#dedfdd;
+  --site-border-strong:#c8cac7;
+  --site-radius:12px;
+  --site-shadow:0 12px 32px rgba(10,12,15,.055);
+  --site-body:16.5px;
+  --site-body-mobile:16px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body,button,input,select,textarea{font-family:var(--site-font)!important}
+body{background:var(--site-paper);color:var(--site-ink);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body.home-page{background:var(--site-paper);color:var(--site-ink)}
+main{font-family:var(--site-font)!important;color:var(--site-ink)}
+main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
+  font-size:var(--site-body)!important;line-height:1.72!important;
+}
+main .lead,main p.lead,main .hero-lede,main .section-intro{
+  font-size:17.5px!important;line-height:1.72!important;
+}
+main h1{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-size:clamp(40px,5.1vw,66px)!important;line-height:1.06!important;letter-spacing:-.055em!important;font-weight:700!important;text-wrap:balance}
+main h2{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-size:clamp(30px,3.5vw,44px)!important;line-height:1.13!important;letter-spacing:-.04em!important;font-weight:700!important;text-wrap:balance}
+main h3{font-family:var(--site-font)!important;color:var(--site-ink)!important;font-size:clamp(21px,2.1vw,26px)!important;line-height:1.25!important;letter-spacing:-.025em!important;font-weight:600!important}
+main h4{font-family:var(--site-font)!important;color:var(--site-ink)!important;font-size:19px!important;line-height:1.35!important;font-weight:600!important}
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,main .panel-label,main .foot-heading,main .tag,main .metric-label,main .chart-label,main .axis-label,main .legend-label,main .visual-kicker,main .visual-key{
+  font-family:var(--site-mono)!important;font-size:11px!important;line-height:1.5!important;letter-spacing:.08em!important;color:var(--site-primary);
+}
+main small,main figcaption,main .caption,main .fine-print,main .note,main .form-note,main .field-hint,main .tool-meta,main .hero-note,main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
+  font-size:13px!important;line-height:1.6!important;
+}
+main .service-card p,main .work-card-copy p,main .approach-steps p,main .step p,main .mini p,main .limit p,main .hero-card p,main .cta p,main .panel p,main .section-copy,main .about-copy{
+  font-size:15.5px!important;line-height:1.7!important;
+}
+main label{font-size:14px!important;line-height:1.5!important;font-weight:600!important}
+main input,main select,main textarea{font-family:var(--site-font)!important;font-size:15px!important;line-height:1.5!important;border-color:var(--site-border-strong)}
+main input:focus,main select:focus,main textarea:focus{border-color:var(--site-primary);outline:3px solid rgba(23,107,103,.15)}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-underline-offset:4px;text-decoration-color:#b9d4ce}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:var(--site-deep)}
+main .button,main .btn,main a.button,main .contact-btn,main button:not(.menu){font-family:var(--site-font)!important;font-size:14px!important;font-weight:600!important;line-height:1.35!important}
+main a.button,main a.btn,main .button.primary,main .btn.primary,main .contact-submit,main .contact-btn:not(.secondary),header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
+  display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 18px;border:1px solid var(--site-deep);border-radius:4px;background:var(--site-deep);color:#fff;text-decoration:none;
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,main .contact-submit:hover,main .contact-btn:not(.secondary):hover,header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+  background:#125b56;border-color:#125b56;color:#fff;
+}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
+  font-family:var(--site-font)!important;font-size:14px!important;font-style:normal!important;font-weight:600!important;line-height:1.35!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important;
+}
+header .brand,footer .brand{font-family:var(--site-font)!important}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,main .study,main .engagement,main .focus,main .deliverable,main .contact-form-card,main .contact-aside{
+  border-color:var(--site-border)!important;border-radius:var(--site-radius)!important;box-shadow:var(--site-shadow);
+}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,main .study,main .engagement,main .focus,main .deliverable{background:var(--site-surface)}
+main .metric strong,main .big-num,main .viz-big,main .case-metric strong{color:var(--site-deep)}
+main .fill,main .viz-fill{background:var(--site-primary)}
+main .soft,main .section.soft,main .disclaimer{background:var(--site-soft)}
+main .hero,main .contact-hero{border-color:var(--site-border)}
+body:not(.home-page) header{background:rgba(245,245,243,.97);border-bottom:1px solid var(--site-border)}
+body:not(.home-page) header .navlinks a{color:var(--site-muted)}
+body:not(.home-page) header .navlinks a:hover,body:not(.home-page) header .navlinks a[aria-current=page]{color:var(--site-primary)}
+body:not(.home-page) header .navlinks .nav-cta{background:var(--site-deep);border-color:var(--site-deep);border-radius:4px;color:#fff}
+body:not(.home-page) main .hero,body:not(.home-page) main .contact-hero{background:linear-gradient(118deg,#eeeeec 0%,#f5f5f3 58%,#fff 100%)}
+body:not(.home-page) main em{color:var(--site-primary)}
+body:not(.home-page) footer,body.home-page footer{background:var(--site-deep);color:#e7eaf2}
+body:not(.home-page) footer a,body.home-page footer a{color:#c8d3f7}
+body:not(.home-page) footer a:hover,body.home-page footer a:hover{color:#fff}
+body:not(.home-page) :focus-visible,body.home-page :focus-visible{outline:3px solid rgba(23,107,103,.45);outline-offset:4px}
+::selection{background:#dce4ff;color:var(--site-deep)}
+@media(max-width:760px){
+  body{font-size:16px}
+  main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+  main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{font-size:var(--site-body-mobile)!important;line-height:1.72!important}
+  main .lead,main p.lead,main .hero-lede,main .section-intro{font-size:16px!important}
+  main h1{font-size:clamp(37px,8.8vw,51px)!important}
+  main h2{font-size:clamp(29px,7vw,38px)!important}
+  main h3{font-size:22px!important}
+  main .service-card p,main .work-card-copy p,main .approach-steps p,main .step p,main .mini p,main .limit p,main .hero-card p,main .cta p,main .panel p,main .section-copy,main .about-copy{font-size:15.5px!important;line-height:1.68!important}
+  header nav a,header .primary-nav a,header .navlinks a,header nav.links a{font-size:15px!important}
+  header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{font-size:15px!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Final brand lock: neutral reading surfaces and teal accents on every page.
+   Older page-specific art-direction rules remain only where they support layout
+   and data visuals; these shared rules own the visible brand chrome. */
+header .navlinks .nav-cta,
+header nav.primary-nav > a.nav-cta,
+header nav.navlinks > a.nav-cta{
+  background:var(--site-deep)!important;
+  border-color:var(--site-deep)!important;
+  color:#fff!important;
+  box-shadow:none!important;
+}
+header .navlinks .nav-cta:hover,
+header nav.primary-nav > a.nav-cta:hover,
+header nav.navlinks > a.nav-cta:hover{
+  background:var(--site-primary)!important;
+  border-color:var(--site-primary)!important;
+  color:#fff!important;
+}
+main .button:not(.secondary),main .btn:not(.secondary),
+main a.button:not(.secondary),main .contact-btn:not(.secondary),
+main .contact-submit{
+  background:var(--site-deep)!important;
+  border-color:var(--site-deep)!important;
+  color:#fff!important;
+  box-shadow:none!important;
+}
+main .button:not(.secondary):hover,main .btn:not(.secondary):hover,
+main a.button:not(.secondary):hover,main .contact-btn:not(.secondary):hover,
+main .contact-submit:hover{
+  background:var(--site-primary)!important;
+  border-color:var(--site-primary)!important;
+  color:#fff!important;
+}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{
+  color:var(--site-primary)!important;
+}
+body.home-page .home-hero h1 em,
+body.home-page .home-hero .eyebrow,
+body.home-page .home-portfolio .portfolio-heading .eyebrow,
+body.home-page .home-portfolio .portfolio-label,
+body.home-page #services .eyebrow,
+body.home-page #why-work-with-me .eyebrow,
+body.home-page #free-tools .eyebrow,
+body.home-page #services .num,
+body.home-page #why-work-with-me .num,
+body.home-page #free-tools .num,
+body.home-page #services .offer-tag{
+  color:var(--site-primary)!important;
+}
+body.home-page .home-hero:before,
+body.home-page .home-portfolio,
+body.home-page .home-portfolio:after,
+body.home-page .tool-band,
+body.home-page #free-tools,
+body.home-page .final-cta{
+  background-color:var(--site-paper)!important;
+}
+body.home-page .home-portfolio .portfolio-card,
+body.home-page .tool-band .tool-item,
+body.home-page #services .offer,
+body.home-page #why-work-with-me .problem,
+body.home-page #free-tools .problem{
+  border-color:var(--site-border)!important;
+}
+body.home-page .home-portfolio .portfolio-card h3,
+body.home-page #services .offer h3,
+body.home-page #why-work-with-me .problem h3,
+body.home-page #free-tools .problem h3,
+body.home-page .cta-inner h2{
+  color:var(--site-deep)!important;
+}
+body.home-page .home-portfolio .portfolio-result strong,
+body.home-page .home-portfolio .portfolio-card>a,
+body.home-page .home-portfolio .portfolio-footer a,
+body.home-page #services .quiet-link,
+body.home-page #why-work-with-me .quiet-link,
+body.home-page #free-tools .quiet-link,
+body.home-page .home-portfolio .portfolio-card>a span{
+  color:var(--site-primary)!important;
+}
+body.home-page .home-portfolio .portfolio-caveat{
+  border-left-color:var(--site-primary)!important;
+  background:var(--site-soft)!important;
+}
+body.home-page footer,body:not(.home-page) footer{
+  background:var(--site-deep)!important;
+  border-top-color:var(--site-primary)!important;
+}
+body.home-page footer .foot-brand span,body:not(.home-page) footer .foot-brand span{
+  color:#a8cfc2!important;
+}
+body.home-page footer nav a:hover,body.home-page footer a:hover,
+body:not(.home-page) footer nav a:hover,body:not(.home-page) footer a:hover{
+  color:#fff!important;
+}
+/* Neutralise legacy accent gradients on the homepage without touching charts. */
+body.home-page .home-hero:before{
+  background:linear-gradient(112deg,#f7f8f5 0%,#fff 58%,#eaf0ed 100%)!important;
+}
+body.home-page .home-portfolio,
+body.home-page .home-portfolio:after,
+body.home-page .tool-band,
+body.home-page #free-tools{
+  background:var(--site-paper)!important;
+}
+body.home-page .final-cta{
+  background:linear-gradient(112deg,#eaf0ed 0%,#f7f8f5 58%,#fff 100%)!important;
+}
+body.home-page .home-portfolio .portfolio-card>a span:hover{
+  background:var(--site-primary)!important;
+  border-color:var(--site-primary)!important;
+  color:#fff!important;
+}
+/* Shared metadata and compact supporting-copy scale. */
+main .study-meta,main .study-kicker,main .study-method>span,
+main .study-result-label,main .portfolio-label,main .portfolio-card-top,
+main .decision-proof-top,main .diagnostic-console-top,
+main .diagnostic-question>span,main .diagnostic-evidence-label,
+main .diagnostic-output>span{
+  font-family:var(--site-mono)!important;
+  font-size:11px!important;
+  line-height:1.55!important;
+}
+main .offer p,main .problem p,main .step p,main .path-grid p,
+main .case-card>p,main .study-description,main .study-method p,
+main .portfolio-summary,main .portfolio-heading>div:last-child p,
+main .section-head p,main .cta-inner p,main .proof-copy>p,
+main .about-copy p,main .finder-result p,main .tool-description{
+  font-size:15.5px!important;
+  line-height:1.7!important;
+}
+
+/* Readability refinement: slightly strengthen supporting text without enlarging the overall hierarchy. */
+main small,main figcaption,main .caption,main .fine-print,main .note,main .form-note,main .field-hint,main .tool-meta,main .hero-note,main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
+  font-size:13.5px!important;
+  line-height:1.65!important;
+}
+main .study-meta,main .study-kicker,main .study-method>span,
+main .study-result-label,main .portfolio-label,main .portfolio-card-top,
+main .decision-proof-top,main .diagnostic-console-top,
+main .diagnostic-question>span,main .diagnostic-evidence-label,
+main .diagnostic-output>span{
+  font-size:11.5px!important;
+  line-height:1.6!important;
+}
+@media(max-width:760px){
+  main small,main figcaption,main .caption,main .fine-print,main .note,main .form-note,main .field-hint,main .tool-meta,main .hero-note,main .chart-foot,main .source,footer small,footer .foot-note,footer .foot-bottom{
+    font-size:13.5px!important;
+  }
+}
+
+
+/* Targeted readability pass: homepage, service and project cards. */
+main .service-card p,
+main .work-card-copy p,
+main .guardrail-grid p,
+main .sample-preview p,
+main .engagement-detail p,
+main .panel-list li,
+main .study .takeaway,
+main .hero-aside{
+  font-size:14px!important;
+  line-height:1.65!important;
+}
+main .service-card li{font-size:13px!important;line-height:1.6!important}
+main .section-link-row,main .work-footer{font-size:13px!important}
+main .study .metric span{font-size:11px!important;line-height:1.5!important}
+main .study .actions a{font-size:13px!important}
+
+
+/* Homepage final type scale: keep supporting copy comfortably readable. */
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .signature-feature-copy > p:not(.eyebrow),
+body.home-page main .signature-feature-points p,
+body.home-page main .approach-steps p,
+body.home-page main .about-copy,
+body.home-page main .section-copy {
+  font-size:16px!important;
+  line-height:1.72!important;
+}
+body.home-page main .service-card li {
+  font-size:15px!important;
+  line-height:1.65!important;
+}
+body.home-page main .work-caveat,
+body.home-page main .signature-feature-note {
+  font-size:13px!important;
+  line-height:1.6!important;
+}
+@media(max-width:760px){
+  body.home-page main .service-card p,
+  body.home-page main .work-card-copy p,
+  body.home-page main .signature-feature-copy > p:not(.eyebrow),
+  body.home-page main .signature-feature-points p,
+  body.home-page main .approach-steps p,
+  body.home-page main .about-copy,
+  body.home-page main .section-copy {
+    font-size:16px!important;
+    line-height:1.7!important;
+  }
+  body.home-page main .service-card li {font-size:15px!important;}
+}
+
+
+/* Unified Nuralam site shell: one palette and shared components on every page. */
+:root{
+  --na-ink:var(--site-ink);--na-ink-strong:var(--site-deep);--na-muted:var(--site-muted);
+  --na-muted-soft:var(--site-muted-soft);--na-soft:var(--site-soft);--na-paper:var(--site-paper);
+  --na-surface:var(--site-surface);--na-line:var(--site-border);--na-line-strong:var(--site-border-strong);
+  --na-violet:var(--site-primary);--na-violet-dark:var(--site-deep);--na-violet-deep:var(--site-deep);
+  --na-deep:var(--site-deep);--na-electric:var(--site-accent);--na-sapphire:var(--site-primary);
+  --na-sky:#8abbb0;--na-radius:var(--site-radius);--na-content:1160px;
+}
+body:not(.home-page){background:var(--site-paper)!important;color:var(--site-ink)!important;font-family:var(--site-font)!important}
+body:not(.home-page) .wrap{width:min(1160px,calc(100% - 64px));margin-inline:auto}
+body:not(.home-page) header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--site-border);backdrop-filter:blur(12px)}
+body:not(.home-page) header .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+body:not(.home-page) header .brand{color:var(--site-deep);font-size:16px;font-weight:700;text-decoration:none;white-space:nowrap}
+body:not(.home-page) header .brand span{color:var(--site-primary)}
+body:not(.home-page) header nav,body:not(.home-page) header .navlinks,body:not(.home-page) header nav.links{display:flex;align-items:center;gap:clamp(12px,1.8vw,24px)}
+body:not(.home-page) header nav a{color:var(--site-muted);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+body:not(.home-page) header nav a:hover,body:not(.home-page) header nav a[aria-current=page]{color:var(--site-primary)}
+body:not(.home-page) header .menu{display:none;border:0;background:transparent;color:var(--site-deep);font-size:26px;cursor:pointer}
+body:not(.home-page) footer{background:var(--site-deep);color:#fff}
+body:not(.home-page) footer .wrap{padding-top:42px;padding-bottom:34px}
+body:not(.home-page) footer .brand,body:not(.home-page) footer strong{color:#fff}
+body:not(.home-page) footer .foot-heading{color:#a9cec3}
+body:not(.home-page) footer small,body:not(.home-page) footer .foot-note,body:not(.home-page) footer .foot-bottom{color:#c2d4ce}
+main .card,main .study,main .tier,main .tool,main .panel,main .note-card,main .contact-form-card,main .contact-aside{
+  border-color:var(--site-border)!important;box-shadow:var(--site-shadow)!important;
+}
+main .button,main .btn,main .contact-btn,main .nav-cta,main button:not(.menu){
+  border-radius:4px;
+}
+main .button-primary,main .btn-primary,main .contact-btn,main .nav-cta{
+  background:var(--site-deep);color:#fff;
+}
+main .button-primary:hover,main .btn-primary:hover,main .contact-btn:hover,main .nav-cta:hover{background:var(--site-primary);color:#fff}
+main .hero,main .contact-hero,main .privacy-hero{background:linear-gradient(120deg,var(--site-paper),var(--site-surface) 74%)!important;border-color:var(--site-border)!important}
+main h1 em,main h2 em,main .hero h1 em{color:var(--site-primary)!important}
+@media(max-width:900px){body:not(.home-page) header nav,body:not(.home-page) header .navlinks,body:not(.home-page) header nav.links{gap:10px}}
+@media(max-width:760px){
+ body:not(.home-page) .wrap{width:calc(100% - 40px)}
+ body:not(.home-page) header .nav{min-height:70px}
+ body:not(.home-page) header .menu{display:block}
+ body:not(.home-page) header nav,body:not(.home-page) header .navlinks,body:not(.home-page) header nav.links{
+  display:none;position:absolute;top:70px;left:0;right:0;z-index:60;padding:16px 22px 22px;
+  background:var(--site-surface);border-bottom:1px solid var(--site-border);box-shadow:var(--site-shadow);
+  flex-direction:column;align-items:stretch;gap:0
+ }
+ body:not(.home-page) header nav.is-open,body:not(.home-page) header .navlinks.is-open,body:not(.home-page) header nav.links.is-open{display:flex}
+ body:not(.home-page) header nav a{padding:12px 0}
+ body:not(.home-page) header nav .nav-cta{justify-content:center;margin-top:9px;padding:12px 16px}
+ body:not(.home-page) footer .wrap{padding-top:32px;padding-bottom:28px}
+}
+@media(max-width:420px){body:not(.home-page) .wrap{width:calc(100% - 32px)}}
+
+
+/* Homepage audit — restore its editorial hierarchy while retaining the shared brand system. */
+body.home-page main .hero h1{
+  max-width:760px!important;
+  font-size:clamp(50px,6.1vw,82px)!important;
+  line-height:1.02!important;
+  letter-spacing:-.065em!important;
+  font-weight:600!important;
+}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{
+  font-size:clamp(36px,4.2vw,55px)!important;
+  line-height:1.09!important;
+  letter-spacing:-.055em!important;
+  font-weight:600!important;
+}
+body.home-page main h3,
+body.home-page main .service-card h3,
+body.home-page main .work-card-copy h3{
+  font-size:clamp(21px,2vw,24px)!important;
+  line-height:1.25!important;
+  letter-spacing:-.03em!important;
+}
+body.home-page main .hero-lede{
+  max-width:590px!important;
+  font-size:17px!important;
+  line-height:1.78!important;
+  color:#526168!important;
+}
+body.home-page main .section-copy,
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .approach-steps p,
+body.home-page main .about-copy,
+body.home-page main .signature-feature-copy>p:not(.eyebrow),
+body.home-page main .signature-feature-points p,
+body.home-page main .closing-inner>p:not(.eyebrow){
+  font-size:16px!important;
+  line-height:1.72!important;
+  color:#526168;
+}
+body.home-page main .service-card li{
+  font-size:14px!important;
+  line-height:1.65!important;
+  color:#405653!important;
+}
+body.home-page main .eyebrow,
+body.home-page main .card-index,
+body.home-page main .work-type{
+  font-size:11px!important;
+  line-height:1.55!important;
+  letter-spacing:.12em!important;
+}
+body.home-page header .primary-nav>a:not(.nav-cta){font-size:13px!important}
+body.home-page header .primary-nav>a.nav-cta{
+  min-height:46px;padding:12px 17px;border-radius:4px;
+  background:var(--site-deep)!important;border-color:var(--site-deep)!important;color:#fff!important;
+}
+body.home-page header .primary-nav>a.nav-cta:hover{background:var(--site-primary)!important;border-color:var(--site-primary)!important}
+body.home-page main .button-primary{
+  min-height:48px;padding:14px 19px;border-radius:4px;
+  background:var(--site-deep)!important;border-color:var(--site-deep)!important;color:#fff!important;
+}
+body.home-page main .button-primary:hover{background:var(--site-primary)!important;border-color:var(--site-primary)!important}
+body.home-page main .work-card,
+body.home-page main .service-card,
+body.home-page main .signature-feature-points{
+  border-color:var(--site-border)!important;
+}
+body.home-page main .work-card{border-radius:var(--site-radius)!important;overflow:hidden}
+body.home-page main .service-card{border-radius:var(--site-radius)!important}
+body.home-page main .work-caveat,
+body.home-page main .signature-feature-note{
+  color:#52645f!important;font-size:13px!important;line-height:1.62!important;
+}
+body.home-page .hero-bottomline{color:#59696b!important;border-color:var(--site-border)!important}
+body.home-page .intro-band,
+body.home-page .work-section,
+body.home-page .about-strip{
+  background:var(--site-soft)!important;border-color:var(--site-border)!important;
+}
+body.home-page .service-card-featured,
+body.home-page .signature-feature-points{background:#edf3ef!important}
+body.home-page .closing-section,
+body.home-page .site-footer{background:var(--site-deep)!important}
+body.home-page .closing-inner h2 em{color:#a9cec3!important}
+@media(max-width:760px){
+  body.home-page main .hero h1{font-size:clamp(43px,10.8vw,60px)!important;line-height:1.04!important}
+  body.home-page main .intro-grid h2,
+  body.home-page main .section-heading h2,
+  body.home-page main .approach-lead h2,
+  body.home-page main .about-grid h2,
+  body.home-page main .insight-strip h2,
+  body.home-page main .signature-feature-copy h2,
+  body.home-page main .closing-inner h2{font-size:clamp(31px,7.6vw,40px)!important;line-height:1.12!important}
+  body.home-page main .hero-lede{font-size:16px!important;line-height:1.7!important}
+  body.home-page header .primary-nav>a:not(.nav-cta){font-size:15px!important}
+}
+
+
+/* Work With Me page audit — align the service page with the homepage system. */
+body.work-with-me-page main .hero{
+  background:linear-gradient(112deg,#f7f8f5 0%,#fff 58%,#eaf0ed 100%)!important;
+  border-bottom:1px solid var(--site-border)!important;
+}
+body.work-with-me-page main .hero h1{
+  max-width:760px!important;
+  font-size:clamp(46px,5.8vw,76px)!important;
+  line-height:1.04!important;
+  letter-spacing:-.06em!important;
+  font-weight:600!important;
+}
+body.work-with-me-page main .hero .lead{
+  max-width:650px!important;
+  font-size:17px!important;
+  line-height:1.75!important;
+  color:#526168!important;
+}
+body.work-with-me-page main .hero-note{
+  color:#526168!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+  border-left-color:var(--site-primary)!important;
+}
+body.work-with-me-page main .section h2,
+body.work-with-me-page main .section-head h2,
+body.work-with-me-page main .cta h2{
+  font-size:clamp(34px,4.1vw,52px)!important;
+  line-height:1.1!important;
+  letter-spacing:-.05em!important;
+  font-weight:600!important;
+}
+body.work-with-me-page main .hero-panel h2,
+body.work-with-me-page main .engagement h3,
+body.work-with-me-page main .focus h3,
+body.work-with-me-page main .deliverable h3,
+body.work-with-me-page main .step h3,
+body.work-with-me-page main .sample-preview h2{
+  font-size:clamp(19px,2vw,23px)!important;
+  line-height:1.27!important;
+  letter-spacing:-.03em!important;
+  font-weight:600!important;
+}
+body.work-with-me-page main .section-intro,
+body.work-with-me-page main .engagement p,
+body.work-with-me-page main .engagement ul,
+body.work-with-me-page main .engagement-detail p,
+body.work-with-me-page main .panel-list li,
+body.work-with-me-page main .focus p,
+body.work-with-me-page main .step p,
+body.work-with-me-page main .deliverable p,
+body.work-with-me-page main .fit li,
+body.work-with-me-page main .faq p,
+body.work-with-me-page main .guardrail-grid p,
+body.work-with-me-page main .sample-preview p,
+body.work-with-me-page main .signature-offer-details li,
+body.work-with-me-page main .signature-data-note p{
+  font-size:15.5px!important;
+  line-height:1.7!important;
+  color:#526168;
+}
+body.work-with-me-page main .signature-offer-copy .signature-offer-lead{
+  font-size:18px!important;
+  line-height:1.65!important;
+  color:var(--site-deep)!important;
+}
+body.work-with-me-page main .hero-panel,
+body.work-with-me-page main .signature-offer-panel,
+body.work-with-me-page main .signature-offer-details,
+body.work-with-me-page main .engagement,
+body.work-with-me-page main .focus,
+body.work-with-me-page main .deliverable,
+body.work-with-me-page main .sample-preview-inner{
+  border-radius:var(--site-radius)!important;
+  border-color:var(--site-border)!important;
+  box-shadow:var(--site-shadow)!important;
+}
+body.work-with-me-page main .engagement:nth-child(2){
+  border-color:var(--site-border-strong)!important;
+  box-shadow:var(--site-shadow)!important;
+}
+body.work-with-me-page main .engagement:nth-child(2):before{
+  border-radius:3px!important;
+  background:var(--site-soft)!important;
+  color:var(--site-primary)!important;
+}
+body.work-with-me-page main .engagement-detail{
+  border-radius:8px!important;
+  background:var(--site-soft)!important;
+}
+body.work-with-me-page main .btn,
+body.work-with-me-page main .sample-preview-link,
+body.work-with-me-page .site-header .primary-nav .nav-cta,
+body.work-with-me-page main .cta .btn{
+  min-height:46px!important;
+  padding:12px 18px!important;
+  border:1px solid var(--site-deep)!important;
+  border-radius:4px!important;
+  background:var(--site-deep)!important;
+  color:#fff!important;
+  box-shadow:none!important;
+  font-size:14px!important;
+  font-weight:600!important;
+}
+body.work-with-me-page main .btn:hover,
+body.work-with-me-page main .sample-preview-link:hover,
+body.work-with-me-page .site-header .primary-nav .nav-cta:hover,
+body.work-with-me-page main .cta .btn:hover{
+  background:var(--site-primary)!important;
+  border-color:var(--site-primary)!important;
+  color:#fff!important;
+  transform:none!important;
+}
+body.work-with-me-page main .btn.secondary{
+  background:#fff!important;
+  color:var(--site-deep)!important;
+  border-color:var(--site-border-strong)!important;
+}
+body.work-with-me-page main .btn.secondary:hover{
+  background:var(--site-soft)!important;
+  color:var(--site-deep)!important;
+  border-color:var(--site-primary)!important;
+}
+body.work-with-me-page main .section.soft,
+body.work-with-me-page main .sample-preview-inner{
+  background:var(--site-soft)!important;
+}
+body.work-with-me-page main .cta{
+  background:var(--site-deep)!important;
+}
+body.work-with-me-page main .cta .eyebrow{color:#a9cec3!important}
+body.work-with-me-page main .cta p{color:#d0dfd9!important}
+body.work-with-me-page main .number,
+body.work-with-me-page main .panel-label,
+body.work-with-me-page main .engagement-detail b,
+body.work-with-me-page main .signature-offer-details b,
+body.work-with-me-page main .guardrail-grid b,
+body.work-with-me-page main .step b,
+body.work-with-me-page main .deliverable b{
+  color:var(--site-primary)!important;
+}
+@media(max-width:760px){
+  body.work-with-me-page main .hero h1{font-size:clamp(42px,9.8vw,60px)!important;line-height:1.06!important}
+  body.work-with-me-page main .section h2,
+  body.work-with-me-page main .section-head h2,
+  body.work-with-me-page main .cta h2{font-size:clamp(31px,7.6vw,40px)!important;line-height:1.12!important}
+  body.work-with-me-page main .hero .lead{font-size:16px!important;line-height:1.7!important}
+  body.work-with-me-page main .section-intro,
+  body.work-with-me-page main .engagement p,
+  body.work-with-me-page main .engagement ul,
+  body.work-with-me-page main .engagement-detail p,
+  body.work-with-me-page main .panel-list li,
+  body.work-with-me-page main .focus p,
+  body.work-with-me-page main .step p,
+  body.work-with-me-page main .deliverable p,
+  body.work-with-me-page main .fit li,
+  body.work-with-me-page main .faq p,
+  body.work-with-me-page main .guardrail-grid p,
+  body.work-with-me-page main .sample-preview p,
+  body.work-with-me-page main .signature-offer-details li,
+  body.work-with-me-page main .signature-data-note p{font-size:15px!important}
+}
+
+
+/* FINAL SHARED BRAND + FOOTER SYSTEM
+   One consistent wordmark and readable footer across every page. */
+header .brand, footer .brand, header a.brand, footer a.brand{
+  display:inline-flex!important;align-items:center!important;gap:10px!important;
+  min-height:42px;color:var(--site-deep,#102f32)!important;
+  font-family:"IBM Plex Sans",sans-serif!important;font-size:14px!important;
+  font-weight:700!important;letter-spacing:.055em!important;line-height:1!important;
+  text-decoration:none!important;white-space:nowrap!important;
+}
+header .brand .brand-mark,footer .brand .brand-mark{
+  display:inline-flex!important;align-items:baseline!important;
+  color:var(--site-primary,#176b67)!important;font-size:27px!important;
+  font-weight:700!important;letter-spacing:-.08em!important;line-height:1!important;
+}
+header .brand .brand-mark span,footer .brand .brand-mark span{color:#8abbb0!important}
+header .brand .brand-name,footer .brand .brand-name{
+  display:inline-block!important;color:var(--site-deep,#102f32)!important;
+  font-size:13px!important;font-weight:700!important;letter-spacing:.075em!important;line-height:1.15!important;
+}
+header .brand .brand-name b,footer .brand .brand-name b{color:var(--site-primary,#176b67)!important;font-weight:700!important}
+footer.site-footer,body.home-page footer.site-footer,body:not(.home-page) footer.site-footer{
+  display:block!important;width:100%!important;padding:0!important;
+  background:#102f32!important;border-top:3px solid #176b67!important;color:#edf4f0!important;
+}
+footer.site-footer .site-footer-grid{
+  display:grid!important;grid-template-columns:minmax(220px,1.45fr) repeat(3,minmax(130px,1fr))!important;
+  gap:clamp(24px,4vw,58px)!important;align-items:start!important;
+  padding-top:46px!important;padding-bottom:36px!important;
+}
+footer.site-footer .foot-brand-block{
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+  gap:12px!important;min-width:0;
+}
+footer.site-footer .foot-brand-block .brand{margin:0 0 4px!important}
+footer.site-footer .foot-brand-block .brand .brand-name,
+footer.site-footer .foot-brand-block .brand .brand-name b{color:#f4f8f5!important}
+footer.site-footer .foot-brand-block .brand .brand-mark{color:#a8cfc2!important}
+footer.site-footer .foot-brand-block small,
+footer.site-footer .foot-note,
+footer.site-footer .foot-bottom,
+footer.site-footer .footer-column,
+footer.site-footer .footer-column nav,
+footer.site-footer .footer-column nav a,
+footer.site-footer .foot-heading{
+  color:#d4e3dd!important;opacity:1!important;visibility:visible!important;
+}
+footer.site-footer .foot-brand-block small,footer.site-footer .foot-note{
+  display:block!important;margin:0!important;font-size:13px!important;line-height:1.65!important;
+}
+footer.site-footer .foot-note{color:#e7eaf2!important}
+footer.site-footer .foot-heading{
+  margin:4px 0 14px!important;color:#a8cfc2!important;
+  font:600 11px/1.4 "DM Mono",monospace!important;letter-spacing:.12em!important;text-transform:uppercase!important;
+}
+footer.site-footer .footer-column nav{
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:10px!important;
+}
+footer.site-footer .footer-column nav a{
+  display:inline-block!important;padding:0!important;color:#d4e3dd!important;
+  font:500 13px/1.55 "IBM Plex Sans",sans-serif!important;text-decoration:none!important;white-space:normal!important;
+}
+footer.site-footer .footer-column nav a:hover,
+footer.site-footer .footer-column nav a:focus-visible{color:#fff!important;text-decoration:underline!important;text-underline-offset:4px}
+footer.site-footer .foot-bottom{
+  display:flex!important;flex-wrap:wrap!important;justify-content:space-between!important;align-items:center!important;
+  gap:10px 24px!important;padding-top:17px!important;padding-bottom:20px!important;
+  border-top:1px solid rgba(220,237,229,.2)!important;color:#c4d8cf!important;
+  font:12px/1.6 "IBM Plex Sans",sans-serif!important;
+}
+footer.site-footer .foot-bottom span{color:#c4d8cf!important}
+@media(max-width:760px){
+  footer.site-footer .site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 22px!important;padding-top:34px!important;padding-bottom:28px!important}
+  footer.site-footer .foot-brand-block{grid-column:1/-1!important}
+  footer.site-footer .foot-bottom{align-items:flex-start!important;flex-direction:column!important;gap:6px!important}
+}
+@media(max-width:420px){
+  footer.site-footer .site-footer-grid{grid-template-columns:1fr!important;gap:22px!important}
+  footer.site-footer .foot-brand-block{grid-column:auto!important}
+}
+
+
+/* Case Studies overview: align page hierarchy and cards with the shared design system. */
+body.case-studies-index main .case-hero{
+  grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr)!important;
+  align-items:center!important;
+  gap:clamp(30px,4vw,56px)!important;
+  padding-top:76px!important;
+  padding-bottom:58px!important;
+}
+body.case-studies-index main .case-hero h1{
+  max-width:760px!important;
+  font-size:clamp(44px,5.3vw,68px)!important;
+  line-height:1.04!important;
+  letter-spacing:-.058em!important;
+}
+body.case-studies-index main .case-hero .lead{
+  max-width:680px!important;
+  color:#526563!important;
+  font-size:16.5px!important;
+  line-height:1.75!important;
+}
+body.case-studies-index main .hero-foot{
+  gap:10px 18px!important;
+  margin-top:26px!important;
+}
+body.case-studies-index main .hero-foot span{
+  color:#526563!important;
+  font-size:10.5px!important;
+}
+body.case-studies-index main .portfolio-brief{
+  border:1px solid var(--site-border)!important;
+  border-radius:var(--site-radius)!important;
+  background:#fff!important;
+  box-shadow:var(--site-shadow)!important;
+  padding:clamp(22px,2.6vw,30px)!important;
+}
+body.case-studies-index main .portfolio-brief-top,
+body.case-studies-index main .portfolio-brief-step>span{
+  color:var(--site-primary)!important;
+  font-family:var(--site-mono)!important;
+  font-size:10.5px!important;
+  letter-spacing:.08em!important;
+}
+body.case-studies-index main .portfolio-live{color:var(--site-primary)!important}
+body.case-studies-index main .portfolio-brief h2{
+  margin:18px 0 22px!important;
+  font-size:clamp(25px,2.6vw,32px)!important;
+  line-height:1.16!important;
+}
+body.case-studies-index main .portfolio-brief-step{
+  border-top:1px solid var(--site-border)!important;
+  padding:13px 0!important;
+  color:var(--site-ink)!important;
+}
+body.case-studies-index main .portfolio-brief-step>b{
+  color:var(--site-primary)!important;
+  font-family:var(--site-mono)!important;
+}
+body.case-studies-index main .portfolio-brief-step strong{
+  color:var(--site-deep)!important;
+  font-size:14px!important;
+}
+body.case-studies-index main .portfolio-brief-step small{
+  color:#526563!important;
+  font-size:12.5px!important;
+}
+body.case-studies-index main .portfolio-brief-foot{
+  border-top:1px solid var(--site-border)!important;
+  color:#526563!important;
+  padding-top:14px!important;
+}
+body.case-studies-index main .stats{
+  border:1px solid var(--site-border)!important;
+  border-radius:var(--site-radius)!important;
+  background:#fff!important;
+  box-shadow:var(--site-shadow)!important;
+}
+body.case-studies-index main .stat{
+  border-color:var(--site-border)!important;
+  padding:22px!important;
+}
+body.case-studies-index main .stat strong{
+  color:var(--site-deep)!important;
+  font-size:clamp(25px,2.5vw,31px)!important;
+}
+body.case-studies-index main .stat span{
+  color:#526563!important;
+  font-size:12px!important;
+  line-height:1.5!important;
+}
+body.case-studies-index main .section-head{
+  align-items:end!important;
+  margin-bottom:25px!important;
+}
+body.case-studies-index main .section-head h2{
+  font-size:clamp(30px,3.5vw,42px)!important;
+}
+body.case-studies-index main .section-head p{
+  color:#526563!important;
+  font-size:15px!important;
+}
+body.case-studies-index main .study{
+  border:1px solid var(--site-border)!important;
+  border-radius:var(--site-radius)!important;
+  background:#fff!important;
+  box-shadow:var(--site-shadow)!important;
+  padding:clamp(21px,2.4vw,28px)!important;
+}
+body.case-studies-index main .study.featured{
+  border-top:3px solid var(--site-primary)!important;
+  padding-top:calc(clamp(21px,2.4vw,28px) - 2px)!important;
+}
+body.case-studies-index main .study .kicker{
+  color:#526563!important;
+  font-size:10px!important;
+  line-height:1.5!important;
+}
+body.case-studies-index main .study h3{
+  color:var(--site-deep)!important;
+  font-size:clamp(21px,2.1vw,25px)!important;
+  line-height:1.22!important;
+  margin:20px 0 9px!important;
+}
+body.case-studies-index main .study .question{
+  color:#526563!important;
+  font-size:14.5px!important;
+  line-height:1.68!important;
+}
+body.case-studies-index main .study-visual{
+  border-color:#dce7e2!important;
+  border-radius:10px!important;
+  background:linear-gradient(135deg,#fbfcfa 0%,#edf3ef 100%)!important;
+}
+body.case-studies-index main .visual-line,
+body.case-studies-index main .visual-line b{
+  color:#405956!important;
+}
+body.case-studies-index main .visual-foot{color:#526563!important}
+body.case-studies-index main .metric-row{
+  border-color:var(--site-border)!important;
+}
+body.case-studies-index main .metric strong{color:var(--site-deep)!important}
+body.case-studies-index main .metric span{
+  color:#526563!important;
+  font-size:11px!important;
+  line-height:1.5!important;
+}
+body.case-studies-index main .takeaway{
+  color:#344c49!important;
+  font-size:13px!important;
+  line-height:1.68!important;
+}
+body.case-studies-index main .note{
+  color:#596b68!important;
+  font-size:11px!important;
+  line-height:1.6!important;
+}
+body.case-studies-index main .actions a{
+  color:var(--site-primary)!important;
+  font-size:12px!important;
+  font-weight:700!important;
+}
+body.case-studies-index main .disclaimer{
+  border:1px solid var(--site-border)!important;
+  border-left:3px solid var(--site-primary)!important;
+  border-radius:var(--site-radius)!important;
+  background:var(--site-soft)!important;
+  color:#405956!important;
+  font-size:14px!important;
+  line-height:1.75!important;
+}
+body.case-studies-index main .disclaimer strong{color:var(--site-deep)!important}
+body.case-studies-index main .section-head a{
+  color:var(--site-primary)!important;
+  font-size:13px!important;
+  font-weight:700!important;
+}
+@media(max-width:900px){
+  body.case-studies-index main .case-hero{grid-template-columns:1fr!important;gap:26px!important}
+  body.case-studies-index main .portfolio-brief{max-width:none}
+}
+@media(max-width:760px){
+  body.case-studies-index main .case-hero{padding-top:54px!important;padding-bottom:38px!important}
+  body.case-studies-index main .case-hero h1{font-size:clamp(40px,9.2vw,56px)!important}
+  body.case-studies-index main .stats{margin-bottom:42px!important}
+  body.case-studies-index main .stat{padding:17px!important}
+  body.case-studies-index main .study{padding:21px!important}
+  body.case-studies-index main .section-head{display:block!important}
+  body.case-studies-index main .section-head p{margin-top:10px!important}
+}
+@media(max-width:480px){
+  body.case-studies-index main .stats{grid-template-columns:1fr 1fr!important}
+  body.case-studies-index main .stat strong{font-size:25px!important}
+  body.case-studies-index main .hero-foot span{font-size:9.5px!important}
+}
+
+
+/* Keep the homepage closing call-to-action copy legible on its dark background. */
+body.home-page main .closing-inner>p:not(.eyebrow){
+  color:#fff!important;
+}
+
+
+/* Homepage selected work: a balanced, readable four-study portfolio grid. */
+body.home-page main #work .work-heading{
+  align-items:end!important;
+  gap:clamp(24px,4vw,58px)!important;
+  margin-bottom:34px!important;
+}
+body.home-page main #work .work-heading h2{
+  max-width:620px;
+  line-height:1.08;
+}
+body.home-page main #work .work-heading .heading-copy{
+  max-width:480px;
+  margin:0;
+  color:#526563!important;
+  font-size:14px!important;
+  line-height:1.75!important;
+}
+body.home-page main #work .work-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:18px!important;
+  align-items:stretch!important;
+}
+body.home-page main #work .work-card,
+body.home-page main #work .work-card-large{
+  min-width:0;
+  display:grid!important;
+  grid-template-columns:minmax(190px,.82fr) minmax(0,1fr)!important;
+  align-items:stretch!important;
+  border:1px solid #dbe5df!important;
+  border-radius:10px!important;
+  overflow:hidden;
+  background:#fff!important;
+  box-shadow:0 7px 22px rgba(16,47,50,.035)!important;
+}
+body.home-page main #work .work-card:hover{
+  border-color:#9dbdb1!important;
+  box-shadow:0 14px 30px rgba(16,47,50,.075)!important;
+}
+body.home-page main #work .work-art,
+body.home-page main #work .work-card-large .work-art{
+  min-height:245px!important;
+  height:100%;
+  border-radius:0!important;
+}
+body.home-page main #work .work-card-copy{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:22px!important;
+}
+body.home-page main #work .work-card-copy h3{
+  margin:10px 0 8px!important;
+  font-size:clamp(18px,1.7vw,21px)!important;
+  line-height:1.25!important;
+}
+body.home-page main #work .work-card-copy p{
+  min-height:0!important;
+  margin:0!important;
+  color:#526563!important;
+  font-size:12.5px!important;
+  line-height:1.65!important;
+}
+body.home-page main #work .work-link{
+  margin-top:auto!important;
+  padding-top:17px;
+  font-size:11px!important;
+}
+body.home-page main #work .work-caveat{
+  display:block;
+  margin-top:9px;
+  color:#667773!important;
+  font-size:10px!important;
+  line-height:1.55!important;
+}
+body.home-page main #work .work-result-number{
+  font-size:clamp(35px,4vw,49px)!important;
+}
+body.home-page main #work .work-result-description{
+  max-width:240px;
+  font-size:12px!important;
+  line-height:1.6!important;
+}
+body.home-page main #work .work-result-meta{
+  font-size:8px!important;
+  line-height:1.5!important;
+}
+body.home-page main #work .work-project-figures{
+  gap:8px!important;
+}
+body.home-page main #work .work-project-figure{
+  width:100%;
+  min-width:0;
+  height:auto;
+  object-fit:contain;
+}
+body.home-page main #work .work-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  margin-top:20px!important;
+  padding-top:17px;
+  border-top:1px solid #dce6e1;
+  color:#596b67!important;
+  font-size:11px!important;
+}
+body.home-page main #work .work-footer a{
+  white-space:nowrap;
+  color:#176b67!important;
+  font-weight:700;
+}
+@media(max-width:900px){
+  body.home-page main #work .work-grid{grid-template-columns:1fr!important}
+  body.home-page main #work .work-card,
+  body.home-page main #work .work-card-large{grid-template-columns:minmax(200px,.78fr) minmax(0,1fr)!important}
+}
+@media(max-width:600px){
+  body.home-page main #work .work-card,
+  body.home-page main #work .work-card-large{grid-template-columns:1fr!important}
+  body.home-page main #work .work-art,
+  body.home-page main #work .work-card-large .work-art{min-height:205px!important}
+  body.home-page main #work .work-card-copy{padding:20px!important}
+  body.home-page main #work .work-footer{align-items:flex-start;flex-direction:column;gap:9px}
+}
+
+
+/* Homepage selected-work cards: editorial project tiles with a consistent visual hierarchy. */
+body.home-page main #work .work-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:22px!important;
+  align-items:stretch!important;
+}
+body.home-page main #work .work-card,
+body.home-page main #work .work-card-large{
+  position:relative;
+  display:flex!important;
+  flex-direction:column!important;
+  min-width:0;
+  height:100%;
+  border:1px solid #d7e2dc!important;
+  border-radius:13px!important;
+  overflow:hidden;
+  background:#fff!important;
+  box-shadow:0 5px 18px rgba(16,47,50,.045)!important;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+body.home-page main #work .work-card::before{
+  content:"";
+  position:absolute;
+  z-index:2;
+  inset:0 0 auto;
+  height:3px;
+  background:#78a99b;
+}
+body.home-page main #work .work-card:hover{
+  transform:translateY(-3px);
+  border-color:#a9c6ba!important;
+  box-shadow:0 16px 34px rgba(16,47,50,.095)!important;
+}
+body.home-page main #work .work-art,
+body.home-page main #work .work-card-large .work-art{
+  display:flex;
+  flex:0 0 auto;
+  flex-direction:column;
+  justify-content:center;
+  width:100%;
+  min-height:205px!important;
+  height:205px!important;
+  padding:25px 29px!important;
+  border:0!important;
+  border-bottom:1px solid rgba(255,255,255,.12)!important;
+  border-radius:0!important;
+}
+body.home-page main #work .work-result-panel{gap:10px!important}
+body.home-page main #work .work-result-number{
+  font-size:clamp(48px,5vw,62px)!important;
+  letter-spacing:-.07em!important;
+}
+body.home-page main #work .work-result-description{
+  max-width:390px!important;
+  font-size:13px!important;
+  line-height:1.55!important;
+}
+body.home-page main #work .work-result-meta{
+  margin-top:5px!important;
+  font-size:9px!important;
+  letter-spacing:.09em!important;
+}
+body.home-page main #work .work-result-stats{
+  max-width:390px;
+  margin:4px 0!important;
+  padding:10px 0!important;
+}
+body.home-page main #work .work-result-stat strong{
+  font-size:clamp(35px,3.8vw,46px)!important;
+}
+body.home-page main #work .work-card-copy{
+  display:flex!important;
+  flex:1 1 auto;
+  flex-direction:column;
+  align-items:flex-start;
+  min-height:220px;
+  padding:25px 29px 23px!important;
+}
+body.home-page main #work .work-card-copy .work-type{
+  color:#36766d!important;
+  font-size:9px!important;
+  font-weight:700!important;
+  letter-spacing:.13em!important;
+  line-height:1.5!important;
+}
+body.home-page main #work .work-card-copy h3{
+  max-width:460px;
+  margin:12px 0 9px!important;
+  color:#173b39!important;
+  font-size:clamp(21px,2.1vw,26px)!important;
+  line-height:1.2!important;
+  letter-spacing:-.035em!important;
+}
+body.home-page main #work .work-card-copy p{
+  max-width:490px;
+  color:#526563!important;
+  font-size:13px!important;
+  line-height:1.7!important;
+}
+body.home-page main #work .work-card-copy .work-link{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  margin-top:auto!important;
+  padding-top:22px!important;
+  color:#176b67!important;
+  font-size:12px!important;
+  font-weight:700!important;
+}
+body.home-page main #work .work-card-copy .work-link b{
+  transition:transform .2s ease;
+}
+body.home-page main #work .work-card:hover .work-link b{transform:translate(2px,-2px)}
+body.home-page main #work .work-card-copy .work-caveat{
+  max-width:490px;
+  margin-top:11px!important;
+  padding-top:10px;
+  border-top:1px solid #e6ece8;
+  color:#667773!important;
+  font-size:10px!important;
+  line-height:1.6!important;
+}
+body.home-page main #work .work-art.art-stock{
+  justify-content:space-between!important;
+  background:linear-gradient(125deg,#183f40 0%,#2e6665 100%)!important;
+}
+body.home-page main #work .work-project-figures{
+  width:100%;
+  max-width:560px;
+  margin:17px auto 0!important;
+  gap:14px!important;
+}
+body.home-page main #work .work-project-figure{
+  height:112px!important;
+  padding:5px;
+  border:1px solid rgba(255,255,255,.32);
+  border-radius:8px!important;
+  background:#fff;
+}
+body.home-page main #work .work-art.art-stock .art-label{
+  margin-top:14px;
+  color:#e0eee8!important;
+  font-size:9px!important;
+  letter-spacing:.1em!important;
+}
+body.home-page main #work .work-footer{
+  margin-top:25px!important;
+  padding-top:19px!important;
+  font-size:12px!important;
+}
+@media(max-width:900px){
+  body.home-page main #work .work-grid{grid-template-columns:1fr 1fr!important;gap:16px!important}
+  body.home-page main #work .work-art,
+  body.home-page main #work .work-card-large .work-art{height:190px!important;min-height:190px!important;padding:22px!important}
+  body.home-page main #work .work-card-copy{min-height:235px;padding:22px!important}
+}
+@media(max-width:600px){
+  body.home-page main #work .work-grid{grid-template-columns:1fr!important;gap:15px!important}
+  body.home-page main #work .work-art,
+  body.home-page main #work .work-card-large .work-art{height:195px!important;min-height:195px!important;padding:22px!important}
+  body.home-page main #work .work-card-copy{min-height:0;padding:22px!important}
+  body.home-page main #work .work-card-copy .work-link{padding-top:19px!important}
+  body.home-page main #work .work-project-figure{height:105px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.home-page main #work .work-card,
+  body.home-page main #work .work-card-copy .work-link b{transition:none!important}
+  body.home-page main #work .work-card:hover{transform:none}
+}
+
+
+
+
+
+
+
+
+
+
+/* Keep the caption pair together{
+  justify-content:flex-end!important;
+  gap:18px!important;
+}
+
+
+/* Homepage type scale: larger, more readable copy without enlarging utility labels. */
+body.home-page main{
+  font-size:18px!important;
+  line-height:1.75!important;
+}
+body.home-page main .hero h1{
+  font-size:clamp(60px,6.8vw,88px)!important;
+  line-height:1.01!important;
+}
+body.home-page main .hero-lede{
+  font-size:19px!important;
+  line-height:1.75!important;
+}
+body.home-page main .hero-specialties{
+  font-size:16px!important;
+  line-height:1.8!important;
+}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2{
+  font-size:clamp(42px,4.6vw,60px)!important;
+  line-height:1.08!important;
+}
+body.home-page main .signature-feature-copy h2{
+  font-size:clamp(42px,4.8vw,62px)!important;
+  line-height:1.08!important;
+}
+body.home-page main .closing-inner h2{
+  font-size:clamp(44px,5.3vw,66px)!important;
+  line-height:1.08!important;
+}
+body.home-page main .section-copy,
+body.home-page main .about-copy,
+body.home-page main .signature-feature-copy>p:not(.eyebrow),
+body.home-page main .closing-inner>p:not(.eyebrow){
+  font-size:17px!important;
+  line-height:1.8!important;
+}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{
+  font-size:clamp(23px,2.25vw,27px)!important;
+  line-height:1.2!important;
+}
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .approach-steps p,
+body.home-page main .signature-feature-points>article p{
+  font-size:15.5px!important;
+  line-height:1.75!important;
+}
+body.home-page main .service-card li{
+  font-size:15.5px!important;
+  line-height:1.72!important;
+}
+body.home-page main .work-link,
+body.home-page main .signature-feature-link,
+body.home-page main .text-link,
+body.home-page main .section-link-row,
+body.home-page main .work-footer{
+  font-size:14.5px!important;
+}
+body.home-page main .button,
+body.home-page header .nav-cta{
+  font-size:15.5px!important;
+}
+@media(max-width:980px){
+  body.home-page main .hero h1{font-size:clamp(54px,7vw,74px)!important}
+}
+@media(max-width:760px){
+  body.home-page main .hero h1{font-size:clamp(48px,10.5vw,68px)!important}
+  body.home-page main .hero-lede{font-size:17px!important}
+  body.home-page main .intro-grid h2,
+  body.home-page main .section-heading h2,
+  body.home-page main .approach-lead h2,
+  body.home-page main .about-grid h2,
+  body.home-page main .insight-strip h2,
+  body.home-page main .signature-feature-copy h2{
+    font-size:clamp(36px,8vw,48px)!important;
+  }
+  body.home-page main .closing-inner h2{font-size:clamp(38px,8.5vw,50px)!important}
+  body.home-page main .section-copy,
+  body.home-page main .about-copy,
+  body.home-page main .signature-feature-copy>p:not(.eyebrow),
+  body.home-page main .closing-inner>p:not(.eyebrow){
+    font-size:16px!important;
+  }
+  body.home-page main .service-card h3,
+  body.home-page main #work .work-card-copy h3{font-size:24px!important}
+  body.home-page main .service-card p,
+  body.home-page main .work-card-copy p,
+  body.home-page main .approach-steps p,
+  body.home-page main .service-card li{font-size:15.5px!important}
+}
+@media(max-width:420px){
+  body.home-page main .hero h1{font-size:clamp(45px,11.5vw,52px)!important}
+  body.home-page main .hero-lede{font-size:16.5px!important}
+}
+
+
+
+/* Second typography lift: stronger reading sizes and more commanding headlines. */
+body.home-page main{font-size:19px!important;line-height:1.78!important}
+body.home-page main .hero h1{font-size:clamp(64px,7.5vw,100px)!important;line-height:1.0!important}
+body.home-page main .hero-lede{font-size:20px!important;line-height:1.72!important}
+body.home-page main .hero-specialties{font-size:17px!important}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2{font-size:clamp(46px,5vw,68px)!important;line-height:1.04!important}
+body.home-page main .signature-feature-copy h2{font-size:clamp(46px,5.2vw,70px)!important;line-height:1.04!important}
+body.home-page main .closing-inner h2{font-size:clamp(48px,5.7vw,74px)!important;line-height:1.04!important}
+body.home-page main .section-copy,
+body.home-page main .about-copy,
+body.home-page main .signature-feature-copy>p:not(.eyebrow),
+body.home-page main .closing-inner>p:not(.eyebrow){font-size:18px!important;line-height:1.78!important}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{font-size:clamp(25px,2.5vw,30px)!important;line-height:1.15!important}
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .approach-steps p,
+body.home-page main .signature-feature-points>article p,
+body.home-page main .service-card li{font-size:17px!important;line-height:1.7!important}
+body.home-page main .work-link,
+body.home-page main .signature-feature-link,
+body.home-page main .text-link,
+body.home-page main .section-link-row,
+body.home-page main .work-footer{font-size:16px!important}
+body.home-page main .button,
+body.home-page header .nav-cta{font-size:17px!important}
+@media(max-width:980px){
+ body.home-page main .hero h1{font-size:clamp(58px,7.8vw,82px)!important}
+}
+@media(max-width:760px){
+ body.home-page main .hero h1{font-size:clamp(50px,11vw,66px)!important;line-height:1.04!important}
+ body.home-page main .hero-lede{font-size:18px!important}
+ body.home-page main .intro-grid h2,
+ body.home-page main .section-heading h2,
+ body.home-page main .approach-lead h2,
+ body.home-page main .about-grid h2,
+ body.home-page main .insight-strip h2,
+ body.home-page main .signature-feature-copy h2{font-size:clamp(39px,8.7vw,54px)!important;line-height:1.08!important}
+ body.home-page main .closing-inner h2{font-size:clamp(41px,9vw,56px)!important;line-height:1.08!important}
+ body.home-page main .section-copy,
+ body.home-page main .about-copy,
+ body.home-page main .signature-feature-copy>p:not(.eyebrow),
+ body.home-page main .closing-inner>p:not(.eyebrow){font-size:17px!important}
+ body.home-page main .service-card h3,
+ body.home-page main #work .work-card-copy h3{font-size:25px!important}
+ body.home-page main .service-card p,
+ body.home-page main .work-card-copy p,
+ body.home-page main .approach-steps p,
+ body.home-page main .service-card li{font-size:16.5px!important}
+ body.home-page main .work-link,
+ body.home-page main .signature-feature-link,
+ body.home-page main .text-link{font-size:15.5px!important}
+}
+@media(max-width:420px){
+ body.home-page main .hero h1{font-size:clamp(46px,11.8vw,54px)!important}
+ body.home-page main .hero-lede{font-size:17px!important}
+}
+
+
+/* Competitor-scale typography: larger display headings and confident, readable copy. */
+body.home-page main{font-size:20px!important;line-height:1.75!important}
+body.home-page main .hero h1{font-size:clamp(68px,8vw,108px)!important;line-height:.99!important;letter-spacing:-.075em!important}
+body.home-page main .hero-lede{font-size:21px!important;line-height:1.68!important}
+body.home-page main .hero-specialties{font-size:18px!important;line-height:1.75!important}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2{font-size:clamp(50px,5.5vw,74px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+body.home-page main .signature-feature-copy h2{font-size:clamp(50px,5.7vw,76px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+body.home-page main .closing-inner h2{font-size:clamp(52px,6vw,80px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+body.home-page main .section-copy,
+body.home-page main .about-copy,
+body.home-page main .signature-feature-copy>p:not(.eyebrow),
+body.home-page main .closing-inner>p:not(.eyebrow){font-size:19px!important;line-height:1.72!important}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{font-size:clamp(27px,2.7vw,32px)!important;line-height:1.12!important;letter-spacing:-.04em!important}
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .approach-steps p,
+body.home-page main .signature-feature-points>article p,
+body.home-page main .service-card li{font-size:18px!important;line-height:1.68!important}
+body.home-page main .work-link,
+body.home-page main .signature-feature-link,
+body.home-page main .text-link,
+body.home-page main .section-link-row,
+body.home-page main .work-footer{font-size:17px!important}
+body.home-page main .button,
+body.home-page header .nav-cta{font-size:18px!important}
+@media(max-width:980px){
+ body.home-page main .hero h1{font-size:clamp(60px,8.2vw,88px)!important}
+}
+@media(max-width:760px){
+ body.home-page main{font-size:18px!important}
+ body.home-page main .hero h1{font-size:clamp(52px,11.5vw,70px)!important;line-height:1.03!important}
+ body.home-page main .hero-lede{font-size:18.5px!important}
+ body.home-page main .intro-grid h2,
+ body.home-page main .section-heading h2,
+ body.home-page main .approach-lead h2,
+ body.home-page main .about-grid h2,
+ body.home-page main .insight-strip h2,
+ body.home-page main .signature-feature-copy h2{font-size:clamp(42px,9vw,58px)!important;line-height:1.06!important}
+ body.home-page main .closing-inner h2{font-size:clamp(44px,9.5vw,60px)!important;line-height:1.06!important}
+ body.home-page main .section-copy,
+ body.home-page main .about-copy,
+ body.home-page main .signature-feature-copy>p:not(.eyebrow),
+ body.home-page main .closing-inner>p:not(.eyebrow){font-size:17.5px!important}
+ body.home-page main .service-card h3,
+ body.home-page main #work .work-card-copy h3{font-size:26px!important}
+ body.home-page main .service-card p,
+ body.home-page main .work-card-copy p,
+ body.home-page main .approach-steps p,
+ body.home-page main .service-card li{font-size:17px!important}
+}
+@media(max-width:420px){
+ body.home-page main .hero h1{font-size:clamp(47px,12vw,56px)!important}
+ body.home-page main .hero-lede{font-size:17.5px!important}
+}
+
+
+/* Complete homepage typography system: headings, body, cards, lists, metrics and metadata. */
+body.home-page{font-size:18px!important}
+body.home-page header .brand-name{font-size:13px!important;letter-spacing:.1em!important}
+body.home-page header .primary-nav a{font-size:15px!important;font-weight:600!important}
+body.home-page header .nav-cta{font-size:16px!important}
+body.home-page main{font-size:19px!important;line-height:1.75!important}
+body.home-page main p{font-size:18px!important;line-height:1.72!important}
+body.home-page main .hero h1{font-size:clamp(68px,8vw,108px)!important;line-height:.99!important}
+body.home-page main .hero-lede{font-size:21px!important;line-height:1.7!important}
+
+body.home-page main .hero-note{font-size:13px!important;line-height:1.6!important}
+body.home-page main .hero-credentials{font-size:13px!important;line-height:1.7!important}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2{font-size:clamp(50px,5.5vw,74px)!important;line-height:1.02!important}
+body.home-page main .signature-feature-copy h2{font-size:clamp(50px,5.7vw,76px)!important;line-height:1.02!important}
+body.home-page main .closing-inner h2{font-size:clamp(52px,6vw,80px)!important;line-height:1.02!important}
+body.home-page main .section-copy,
+body.home-page main .heading-copy,
+body.home-page main .about-copy,
+body.home-page main .signature-feature-copy>p:not(.eyebrow),
+body.home-page main .closing-inner>p:not(.eyebrow){font-size:19px!important;line-height:1.75!important}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{font-size:clamp(27px,2.7vw,32px)!important;line-height:1.14!important}
+body.home-page main .service-card p,
+body.home-page main .work-card-copy p,
+body.home-page main .approach-steps p,
+body.home-page main .signature-feature-points>article p,
+body.home-page main .signature-feature-note{font-size:17px!important;line-height:1.7!important}
+body.home-page main .service-card li{font-size:17px!important;line-height:1.68!important;margin-bottom:11px!important}
+body.home-page main .signature-feature-points>article strong{font-size:17px!important;line-height:1.35!important}
+body.home-page main .signature-feature-points>article>span{font-size:14px!important}
+body.home-page main .card-index,
+body.home-page main .work-type,
+body.home-page main .eyebrow,
+body.home-page main .dark-eyebrow{font-size:12px!important;line-height:1.5!important;letter-spacing:.13em!important}
+body.home-page main .art-kicker,
+body.home-page main .art-label,
+body.home-page main .chart-caption,
+body.home-page main .visual-labels,
+body.home-page main .visual-note{font-size:12px!important;line-height:1.5!important}
+body.home-page main .work-link,
+body.home-page main .signature-feature-link,
+body.home-page main .text-link,
+body.home-page main .section-link-row,
+body.home-page main .work-footer{font-size:16px!important;line-height:1.5!important}
+body.home-page main .button{font-size:17px!important}
+body.home-page main .work-result-description{font-size:16px!important;line-height:1.6!important}
+body.home-page main .work-result-stat strong{font-size:38px!important;line-height:1.05!important}
+body.home-page main .work-result-stat span{font-size:13px!important;line-height:1.45!important}
+body.home-page main .project-chart-heading b{font-size:12px!important}
+body.home-page main .project-chart-row{font-size:13px!important;line-height:1.4!important}
+body.home-page main .project-chart-row>strong{font-size:13px!important}
+body.home-page main .signature-image-heading b{font-size:15px!important}
+body.home-page main .signature-image-legend{font-size:11px!important;line-height:1.5!important}
+body.home-page main .signature-image-metrics b{font-size:13px!important}
+body.home-page main .signature-image-metrics span{font-size:12px!important}
+body.home-page main .visual-title{font-size:30px!important;line-height:1.25!important}
+body.home-page main .signal-node b{font-size:15px!important}
+body.home-page main .signal-node small{font-size:12px!important}
+body.home-page main .visual-foot{font-size:10px!important;line-height:1.5!important}
+body.home-page footer .footer-main>p{font-size:14px!important;line-height:1.65!important}
+body.home-page footer .footer-links a,
+body.home-page footer .footer-bottom{font-size:13px!important;line-height:1.6!important}
+@media(max-width:980px){
+ body.home-page main .hero h1{font-size:clamp(60px,8.2vw,88px)!important}
+}
+@media(max-width:760px){
+ body.home-page header .primary-nav a{font-size:16px!important}
+ body.home-page header .nav-cta{font-size:15px!important}
+ body.home-page main{font-size:18px!important}
+ body.home-page main p{font-size:17px!important}
+ body.home-page main .hero h1{font-size:clamp(52px,11.5vw,70px)!important;line-height:1.04!important}
+ body.home-page main .hero-lede{font-size:18.5px!important}
+ body.home-page main .hero-specialties{font-size:16.5px!important}
+ body.home-page main .intro-grid h2,
+ body.home-page main .section-heading h2,
+ body.home-page main .approach-lead h2,
+ body.home-page main .about-grid h2,
+ body.home-page main .insight-strip h2,
+ body.home-page main .signature-feature-copy h2{font-size:clamp(42px,9vw,58px)!important;line-height:1.07!important}
+ body.home-page main .closing-inner h2{font-size:clamp(44px,9.5vw,60px)!important;line-height:1.07!important}
+ body.home-page main .section-copy,
+ body.home-page main .heading-copy,
+ body.home-page main .about-copy,
+ body.home-page main .signature-feature-copy>p:not(.eyebrow),
+ body.home-page main .closing-inner>p:not(.eyebrow){font-size:17.5px!important}
+ body.home-page main .service-card h3,
+ body.home-page main #work .work-card-copy h3,
+ body.home-page main .approach-steps h3{font-size:25px!important}
+ body.home-page main .service-card p,
+ body.home-page main .work-card-copy p,
+ body.home-page main .approach-steps p,
+ body.home-page main .signature-feature-points>article p,
+ body.home-page main .service-card li{font-size:16.5px!important}
+ body.home-page main .work-result-stat strong{font-size:32px!important}
+ body.home-page main .project-chart-row,
+ body.home-page main .project-chart-row>strong{font-size:12px!important}
+ body.home-page footer .footer-main>p{font-size:13px!important}
+}
+@media(max-width:420px){
+ body.home-page main .hero h1{font-size:clamp(47px,12vw,56px)!important}
+ body.home-page main .hero-lede{font-size:17.5px!important}
+ body.home-page main .eyebrow,
+ body.home-page main .card-index,
+ body.home-page main .work-type{font-size:11px!important}
+}
+
+
+/* Corporate typography system — IBM Plex Sans across every page.
+   Page layouts and the homepage's established display scale remain intact. */
+:root{
+  --site-font:"IBM Plex Sans",Arial,sans-serif;
+  --site-mono:"DM Mono",ui-monospace,monospace;
+  --site-body:17px;
+  --site-body-mobile:16px;
+}
+html,body,button,input,select,textarea,
+body *,body *::before,body *::after{
+  font-family:var(--site-font);
+}
+body{
+  font-family:var(--site-font)!important;
+  font-size:17px;
+  line-height:1.7;
+  font-weight:400;
+  letter-spacing:0;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+main,main p,main li,main dd,main blockquote,
+header,header a,footer,footer a{
+  font-family:var(--site-font)!important;
+}
+main h1,main h2,main h3,main h4,
+main h5,main h6{
+  font-family:var(--site-font)!important;
+  font-style:normal;
+  font-weight:600!important;
+  letter-spacing:-.035em!important;
+  text-wrap:balance;
+}
+main h1{
+  font-size:clamp(42px,5vw,64px)!important;
+  line-height:1.08!important;
+}
+main h2{
+  font-size:clamp(30px,3.5vw,44px)!important;
+  line-height:1.15!important;
+}
+main h3{
+  font-size:clamp(21px,2.1vw,27px)!important;
+  line-height:1.25!important;
+}
+main h4{font-size:19px!important;line-height:1.35!important}
+main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
+  font-size:17px!important;
+  line-height:1.72!important;
+}
+main .lead,main p.lead,main .hero-lede,main .section-intro{
+  font-size:18px!important;
+  line-height:1.72!important;
+}
+main .service-card p,main .work-card-copy p,main .approach-steps p,
+main .step p,main .mini p,main .limit p,main .hero-card p,
+main .cta p,main .panel p,main .section-copy,main .about-copy,
+main .engagement p,main .engagement ul,main .focus p,
+main .deliverable p,main .fit li,main .faq p,
+main .sample-preview p,main .guardrail-grid p{
+  font-size:16px!important;
+  line-height:1.7!important;
+}
+main .eyebrow,main .kicker,main .case-label,main .num,
+main .number,main .panel-label,main .foot-heading,main .tag,
+main .metric-label,main .chart-label,main .axis-label,
+main .legend-label,main .visual-kicker,main .visual-key,
+main .study-meta,main .study-kicker,main .portfolio-label{
+  font-family:var(--site-mono)!important;
+  font-size:11px!important;
+  line-height:1.55!important;
+  letter-spacing:.08em!important;
+  font-weight:500!important;
+}
+main small,main figcaption,main .caption,main .fine-print,
+main .note,main .form-note,main .field-hint,main .tool-meta,
+main .hero-note,main .chart-foot,main .source,
+footer small,footer .foot-note,footer .foot-bottom{
+  font-family:var(--site-font)!important;
+  font-size:13px!important;
+  line-height:1.6!important;
+}
+header nav a,header .primary-nav a,header .navlinks a,
+header nav.links a{
+  font-family:var(--site-font)!important;
+  font-size:14px!important;
+  font-weight:500!important;
+  letter-spacing:0!important;
+}
+main .button,main .btn,main a.button,main .contact-btn,
+main button:not(.menu),header .nav-cta{
+  font-family:var(--site-font)!important;
+  font-size:15px!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+}
+body.home-page main h1,
+body.home-page main h2,
+body.home-page main h3{
+  font-family:var(--site-font)!important;
+  font-weight:600!important;
+}
+body.home-page main .hero h1{font-weight:600!important}
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{font-weight:600!important}
+@media(max-width:760px){
+  body{font-size:16px}
+  main p:not(.eyebrow):not(.kicker):not(.caption):not(.fine-print):not(.note):not(.hero-note):not(.chart-foot):not(.source):not(.tool-meta):not(.form-note):not(.field-hint):not(.metric-label),
+  main li:not(.eyebrow):not(.kicker):not(.tag),main dd,main blockquote{
+    font-size:16px!important;
+    line-height:1.7!important;
+  }
+  body:not(.home-page) main h1{font-size:clamp(36px,8vw,48px)!important;line-height:1.1!important}
+  body:not(.home-page) main h2{font-size:clamp(28px,7vw,36px)!important;line-height:1.16!important}
+  body:not(.home-page) main h3{font-size:21px!important}
+  main .lead,main p.lead,main .hero-lede,main .section-intro{font-size:17px!important}
+  header nav a,header .primary-nav a,header .navlinks a,header nav.links a{font-size:15px!important}
+}
+
+
+/* Homepage refinement: stronger editorial hierarchy without enlarging every element. */
+body.home-page main .hero h1{
+  max-width:760px;
+  font-size:clamp(50px,5.55vw,74px)!important;
+  line-height:1.025!important;
+  font-weight:700!important;
+  letter-spacing:-.052em!important;
+}
+body.home-page main .section-heading h2,
+body.home-page main .intro-grid h2,
+body.home-page main .about-grid h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{
+  font-weight:600!important;
+  letter-spacing:-.045em!important;
+}
+body.home-page main .section-heading h2,
+body.home-page main .intro-grid h2,
+body.home-page main .about-grid h2{
+  font-size:clamp(34px,4vw,50px)!important;
+  line-height:1.08!important;
+}
+body.home-page main .service-card h3,
+body.home-page main .work-card-copy h3{
+  font-size:25px!important;
+  line-height:1.18!important;
+  font-weight:600!important;
+}
+body.home-page main .hero-lede{
+  max-width:650px;
+  font-size:19px!important;
+  line-height:1.65!important;
+}
+body.home-page main .career-proof-note{
+  max-width:820px;
+  margin:22px 0 0;
+  padding-top:16px;
+  border-top:1px solid rgba(255,255,255,.18);
+  color:rgba(255,255,255,.76);
+  font-size:13px!important;
+  line-height:1.65!important;
+}
+@media(max-width:760px){
+  body.home-page main .hero h1{font-size:clamp(48px,10.8vw,68px)!important;line-height:1.04!important}
+  body.home-page main .section-heading h2,
+  body.home-page main .intro-grid h2,
+  body.home-page main .about-grid h2{font-size:clamp(36px,8.5vw,50px)!important}
+  body.home-page main .hero-lede{font-size:18px!important}
+}
+
+
+/* Nuralam Analytics — black, white and cobalt corporate palette.
+   Applied consistently across the homepage, service pages and case studies. */
+:root{
+  --site-ink:#151719;
+  --site-deep:#0b0c0e;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
+  --site-paper:#f5f5f3;
+  --site-surface:#ffffff;
+  --site-soft:#eeeeec;
+  --site-muted:#62676d;
+  --site-muted-soft:#7b8086;
+  --site-border:#dedfdd;
+  --site-border-strong:#c8cac7;
+  --site-shadow:0 12px 32px rgba(10,12,15,.055);
+}
+html{background:#f5f5f3}
+body,body.home-page{background:#f5f5f3!important;color:#151719!important}
+body:not(.home-page) header,.site-header,header.site-header{
+  background:rgba(255,255,255,.97)!important;
+  border-bottom:1px solid #dedfdd!important;
+}
+header .brand-mark,.brand-mark{background:#0b0c0e!important;color:#fff!important}
+header .brand-mark span,.brand-mark span{color:#8ea9f4!important}
+header .brand-name,header .brand-name b{color:#151719!important}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
+  color:#34383d!important;
+}
+header nav a:hover,header .primary-nav a:hover,header .navlinks a:hover,
+header nav a[aria-current="page"],header .navlinks a[aria-current="page"]{
+  color:#176b67!important;
+}
+header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
+  background:#0b0c0e!important;border-color:#0b0c0e!important;color:#fff!important;
+}
+header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+  background:#176b67!important;border-color:#176b67!important;color:#fff!important;
+}
+main h1,main h2,main h3,main h4{color:#111315!important}
+main h1 em,main h2 em,main h3 em,
+body.home-page .hero h1 em,body.home-page .section-heading h2 em,
+body.home-page .intro-grid h2 em,body.home-page .about-grid h2 em,
+body.home-page .signature-feature-copy h2 em,body.home-page .closing-inner h2 em{
+  color:#176b67!important;
+}
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,
+main .panel-label,main .tag,main .study-meta,main .study-kicker,
+main .portfolio-label{color:#5d6269!important}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){
+  text-decoration-color:#9bb0ed!important;
+}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{
+  color:#176b67!important;
+}
+main .text-link,main .section-link-row a,main .work-footer a,
+main .engagement a,main .fit li:before,main .faq summary:after{
+  color:#176b67!important;
+}
+main a.button,main a.btn,main .button.primary,main .btn.primary,
+main .contact-submit,main .contact-btn:not(.secondary),
+main button:not(.menu),header .nav-cta{
+  background:#0b0c0e!important;border-color:#0b0c0e!important;color:#fff!important;
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,
+main .btn.primary:hover,main .contact-submit:hover,
+main .contact-btn:not(.secondary):hover,main button:not(.menu):hover{
+  background:#176b67!important;border-color:#176b67!important;color:#fff!important;
+}
+main .button.secondary,main .btn.secondary,main .contact-btn.secondary{
+  background:#fff!important;border-color:#c8cac7!important;color:#151719!important;
+}
+main .button.secondary:hover,main .btn.secondary:hover,
+main .contact-btn.secondary:hover{border-color:#176b67!important;color:#176b67!important}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,
+main .study,main .engagement,main .focus,main .deliverable,
+main .contact-form-card,main .contact-aside{
+  border-color:#dedfdd!important;box-shadow:0 10px 28px rgba(10,12,15,.045)!important;
+}
+main .card,main .case-card,main .tool,main .proof-card,main .evidence-card,
+main .study,main .engagement,main .focus,main .deliverable{background:#fff!important}
+main .soft,main .section.soft,main .disclaimer,main .callout{
+  background:#eeeeec!important;
+}
+main .metric strong,main .big-num,main .viz-big,main .case-metric strong{color:#111315!important}
+main .fill,main .viz-fill{background:#176b67!important}
+main input,main select,main textarea{border-color:#c8cac7!important}
+main input:focus,main select:focus,main textarea:focus{
+  border-color:#176b67!important;outline:3px solid rgba(23,107,103,.14)!important;
+}
+body.home-page .intro-band,body.home-page .work-section{
+  background:#eeeeec!important;border-color:#dedfdd!important;
+}
+body.home-page .service-card,body.home-page .work-card{
+  background:#fff!important;border-color:#dedfdd!important;
+}
+body.home-page .service-card-featured{
+  background:#f0f0ee!important;border-top-color:#176b67!important;
+}
+body.home-page .hero h1,body.home-page .intro-grid h2,
+body.home-page .section-heading h2,body.home-page .about-grid h2,
+body.home-page .signature-feature-copy h2{color:#111315!important}
+body.home-page .about-strip,body.home-page .closing-section,
+body.home-page .hero-visual,body.home-page .signature-image-card{
+  background:#0b0c0e!important;
+}
+body.home-page .about-strip,body.home-page .closing-section{color:#fff!important}
+body.home-page .about-strip h2,body.home-page .about-strip p,
+body.home-page .closing-section h2,body.home-page .closing-section p{
+  color:#fff!important;
+}
+body.home-page .about-strip h2 em,body.home-page .closing-section h2 em{
+  color:#9bb4ff!important;
+}
+body.home-page .about-strip .eyebrow,body.home-page .closing-section .eyebrow{
+  color:#b8c0cf!important;
+}
+body.home-page .career-proof{border-color:rgba(255,255,255,.2)!important}
+body.home-page .career-timeline article{border-color:rgba(255,255,255,.2)!important}
+body.home-page .career-proof-note{color:rgba(255,255,255,.76)!important}
+body.home-page .closing-section .button-light{
+  background:#fff!important;border-color:#fff!important;color:#0b0c0e!important;
+}
+body.home-page .closing-section .button-light:hover{
+  background:#176b67!important;border-color:#176b67!important;color:#fff!important;
+}
+body.home-page .work-result{
+  background:#edf1fc!important;border-left-color:#176b67!important;color:#172b60!important;
+}
+body.home-page .evidence-result .evidence-kicker{color:#596b9b!important}
+body.home-page .evidence-result small b{color:#176b67!important}
+body:not(.home-page) .hero h1 em,body:not(.home-page) .hero h2 em{
+  color:#176b67!important;
+}
+body:not(.home-page) .hero-card,body:not(.home-page) .cta,
+body:not(.home-page) footer,body:not(.home-page) .closing-section{
+  background:#0b0c0e!important;color:#fff!important;
+}
+body:not(.home-page) .hero-card h2,body:not(.home-page) .cta h2,
+body:not(.home-page) footer h2{color:#fff!important}
+body:not(.home-page) .hero-card p,body:not(.home-page) .cta p,
+body:not(.home-page) footer p,body:not(.home-page) footer small{
+  color:#c5c8ce!important;
+}
+body:not(.home-page) .hero-card .eyebrow,body:not(.home-page) .cta .eyebrow{
+  color:#a9baff!important;
+}
+body:not(.home-page) .hero-card .btn,body:not(.home-page) .cta .btn{
+  background:#fff!important;color:#0b0c0e!important;border-color:#fff!important;
+}
+body:not(.home-page) .hero-card .btn:hover,body:not(.home-page) .cta .btn:hover{
+  background:#176b67!important;color:#fff!important;border-color:#176b67!important;
+}
+body:not(.home-page) footer a{color:#fff!important}
+body:not(.home-page) footer a:hover{color:#a9baff!important}
+body:not(.home-page) .eyebrow,body:not(.home-page) .number,
+body:not(.home-page) .panel-label,body:not(.home-page) .case-label{
+  color:#4f5b70!important;
+}
+body:not(.home-page) .step,body:not(.home-page) .engagement{
+  border-color:#dedfdd!important;
+}
+body:not(.home-page) .step{border-top-color:#176b67!important}
+body:not(.home-page) .engagement:nth-child(2){
+  border-color:#aebce7!important;box-shadow:0 14px 36px rgba(23,107,103,.08)!important;
+}
+body:not(.home-page) .engagement:nth-child(2):before{
+  color:#176b67!important;background:#edf1fc!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-shell,
+body:not(.home-page) .analysis-walkthrough .walkthrough-detail{
+  background:#0b0c0e!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-rail{
+  background:#15181d!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-tab.active{
+  background:rgba(23,107,103,.18)!important;border-color:rgba(155,180,255,.42)!important;
+}
+body:not(.home-page) .analysis-walkthrough .walkthrough-tab:focus-visible{
+  outline-color:#9bb4ff!important;
+}
+@media(max-width:760px){
+  body.home-page .site-header{background:rgba(255,255,255,.98)!important}
+}
+
+body.home-page .site-footer,body.home-page footer{
+  background:#0b0c0e!important;color:#fff!important;border-color:#24272b!important;
+}
+body.home-page .site-footer p,body.home-page .site-footer small,
+body.home-page .site-footer .foot-note,body.home-page .site-footer .foot-bottom,
+body.home-page .site-footer a{color:#d2d5da!important}
+body.home-page .site-footer a:hover{color:#a9baff!important}
+body.home-page .site-footer .foot-heading{color:#a9baff!important}
+body.home-page .hero-visual{background:#0b0c0e!important}
+body.home-page .signature-image-card{background:#fff!important;color:#151719!important}
+body.home-page .signature-image-card b,
+body.home-page .signature-image-card strong{color:#151719!important}
+body.home-page .career-timeline article strong{color:#fff!important}
+body.home-page .career-timeline article small,
+body.home-page .career-timeline article span{color:#c5c8ce!important}
+
+
+/* Homepage final consistency pass: remove remaining legacy green accents. */
+body.home-page main .process-section{
+  background:#eeeeec!important;
+  border-block:1px solid #dedfdd!important;
+}
+body.home-page main .process-grid,
+body.home-page main .process-card+.process-card,
+body.home-page main .process-card:nth-child(3),
+body.home-page main .process-card:nth-child(4){
+  border-color:#cfd1ce!important;
+}
+body.home-page main .process-card>span,
+body.home-page main .process-card small{
+  color:#62676d!important;
+}
+body.home-page main .process-card h3{color:#151719!important}
+body.home-page main .process-card p{color:#4b5056!important}
+body.home-page main .process-card small{font-weight:600!important}
+body.home-page main .service-card li:before{
+  background:#176b67!important;
+}
+body.home-page main .signature-feature-image{
+  border-color:#dedfdd!important;
+  background:linear-gradient(145deg,#f5f5f3,#eeeeec)!important;
+  box-shadow:0 18px 42px rgba(10,12,15,.07)!important;
+}
+body.home-page main .signature-image-top,
+body.home-page main .signature-image-top span:last-child,
+body.home-page main .signature-image-heading span,
+body.home-page main .signature-image-legend{
+  color:#62676d!important;
+}
+body.home-page main .signature-image-card{
+  border-color:#dedfdd!important;
+}
+body.home-page main .signature-image-heading b,
+body.home-page main .signature-image-metrics b{
+  color:#151719!important;
+}
+body.home-page main .signature-image-legend i,
+body.home-page main .signature-image-metrics svg circle,
+body.home-page main .signature-image-metrics svg rect:first-child{
+  background:#176b67!important;
+  fill:#176b67!important;
+}
+body.home-page main .signature-image-metrics svg rect{fill:#9bb0ed!important}
+body.home-page main .signature-image-metrics svg path{stroke:#9bb0ed!important}
+body.home-page main .signature-image-metrics span{color:#62676d!important}
+body.home-page main .signature-feature-points{
+  border-color:#dedfdd!important;
+}
+body.home-page main .signature-feature-points>article+article{
+  border-color:#dedfdd!important;
+}
+body.home-page main .signature-feature-points>article>span{
+  background:#edf1fc!important;color:#176b67!important;
+}
+body.home-page main .signature-feature-points>article strong{color:#151719!important}
+body.home-page main .signature-feature-points>article p{color:#4b5056!important}
+body.home-page main .signature-feature-note{
+  border-left-color:#176b67!important;
+  background:#eeeeec!important;color:#4b5056!important;
+}
+@media(max-width:760px){
+  body.home-page main .process-section{padding-block:68px!important}
+  body.home-page main .signature-feature-points>article+article{
+    border-top-color:#dedfdd!important;
+  }
+}
+
+
+/* Legacy dark hero styling removed; the light Carbon hero is defined in the final brand layer. */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body.home-page main>.intro-band{
+  background:#f0f0ee!important;
+  border-color:#dedfdd!important;
+}
+body.home-page main>.intro-band .dark-eyebrow{color:#62676d!important}
+body.home-page main>.intro-band h2 em,
+body.home-page main .section-heading h2 em,
+body.home-page main .intro-grid h2 em,
+body.home-page main .about-grid h2 em{color:#176b67!important}
+body.home-page main .service-card-featured{
+  background:#edf4f0!important;
+  border-top:3px solid #176b67!important;
+}
+body.home-page main .service-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+body.home-page main .service-card:hover{
+  transform:translateY(-5px);
+  border-color:#b9d4ce!important;
+  box-shadow:0 18px 42px rgba(10,12,15,.09)!important;
+}
+body.home-page main .work-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+body.home-page main .work-card:hover{
+  transform:translateY(-4px);
+  border-color:#aebce7!important;
+  box-shadow:0 18px 42px rgba(10,12,15,.09)!important;
+}
+body.home-page main .evidence-card.evidence-result{
+  border-top:3px solid #176b67!important;
+  box-shadow:0 8px 24px rgba(10,12,15,.035)!important;
+}
+body.home-page main .evidence-result strong{color:#111315!important}
+body.home-page main .evidence-result .evidence-kicker{color:#53689f!important}
+
+
+
+@media(prefers-reduced-motion:reduce){
+  body.home-page main .service-card,body.home-page main .work-card{transition:none!important}
+}
+
+
+/* Final brand alignment: neutral surfaces, black type and cobalt accents. */
+body.home-page main .service-card{border-color:#dedfdd!important;border-top-color:#176b67!important}
+body.home-page main .service-card-featured{background:#edf4f0!important;border-top-color:#176b67!important}
+body.home-page main .service-card li{color:#30343a!important}
+body.home-page main .work-result{border-left-color:#176b67!important;background:#eef1fb!important;color:#263d79!important}
+body.home-page main .process-section{background:#eeeeec!important}
+body.home-page main .process-card>span,body.home-page main .process-card small{color:#53689f!important}
+body.home-page main .process-card h3{color:#151719!important}
+body.home-page main .process-card p{color:#454a51!important}
+body.home-page main .resource-card>b,body.home-page main .resource-card>span{color:#244aa8!important}
+body.home-page main .resource-card:hover{border-color:#9aaee8!important}
+body.home-page main .signature-feature-points>article>span{background:#e9edfb!important;color:#176b67!important}
+body.home-page main .signature-feature-note{border-left-color:#176b67!important;background:#edf4f0!important}
+@media(max-width:980px){body.home-page main>.hero h1{font-size:clamp(48px,6vw,68px)!important}}
+
+
+/* Evidence standards replace duplicated headline metrics below the work cards. */
+body.home-page main .evidence-card.evidence-standard{
+  min-height:164px!important;
+  padding:22px 21px!important;
+  border:1px solid #dedfdd!important;
+  border-top:3px solid #176b67!important;
+  background:#fff!important;
+  box-shadow:0 5px 18px rgba(10,12,15,.035)!important;
+}
+body.home-page main .evidence-standard .evidence-kicker{
+  color:#53689f!important;
+  font:600 9px/1.5 var(--site-mono,monospace)!important;
+  letter-spacing:.1em!important;
+}
+body.home-page main .evidence-standard strong{
+  margin:13px 0 2px!important;
+  color:#151719!important;
+  font-size:19px!important;
+  line-height:1.2!important;
+  letter-spacing:-.025em!important;
+  font-weight:700!important;
+}
+body.home-page main .evidence-standard>span:last-child{
+  color:#62676d!important;
+  font-size:13px!important;
+  line-height:1.55!important;
+  font-weight:400!important;
+}
+@media(max-width:560px){
+  body.home-page main .evidence-card.evidence-standard{min-height:145px!important;padding:17px 14px!important}
+  body.home-page main .evidence-standard strong{font-size:17px!important}
+  body.home-page main .evidence-standard>span:last-child{font-size:12px!important}
+}
+
+
+/* Neutral image panels: no black frames, overlays or hover surfaces.
+   Keep the surrounding cards and all page section styling unchanged. */
+body main .service-image-visual,
+body main .work-image-art,
+body main .study-visual,
+body main .evidence-visual,
+body main .tradeoff-visual,
+body main figure.chart,
+body main .chart-visual,
+body main .visual-panel{
+  background:#f5f7f5!important;
+  border:1px solid #e1e6e2!important;
+  border-radius:4px!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+}
+body main .service-image-visual img,
+body main .work-image-art img,
+body main .signature-image-card img,
+body main figure.chart img,
+body main .signature-cohort-image{
+  display:block;
+  background:transparent!important;
+}
+body main .study-visual,
+body main .evidence-visual,
+body main .tradeoff-visual,
+body main figure.chart{
+  color:inherit;
+}
+body main .signature-image-card .signature-image-heading,
+body main .signature-image-card .signature-image-legend{
+  color:inherit!important;
+}
+
+
+/* Final cross-page uniformity pass: shared brand chrome and reading surfaces.
+   Page-specific layouts and chart/data colours remain intact. */
+:root{
+  --site-font:"IBM Plex Sans",Arial,sans-serif;
+  --site-mono:"DM Mono",ui-monospace,monospace;
+  --site-ink:#151719;
+  --site-deep:#0b0c0e;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
+  --site-paper:#f5f5f3;
+  --site-surface:#fff;
+  --site-soft:#eeeeec;
+  --site-muted:#62676d;
+  --site-border:#dedfdd;
+}
+body,body button,body input,body select,body textarea,
+body main,body main *:not(code):not(pre):not(svg):not(path){
+  font-family:var(--site-font)!important;
+}
+body code,body pre,body kbd,body samp{
+  font-family:var(--site-mono)!important;
+}
+body{background:var(--site-paper)!important;color:var(--site-ink)!important}
+body main{color:var(--site-ink)!important}
+body main h1,body main h2,body main h3,body main h4{
+  color:var(--site-deep)!important;
+  font-family:var(--site-font)!important;
+}
+body main h1{font-weight:700!important;letter-spacing:-.055em!important}
+body main h2{font-weight:700!important;letter-spacing:-.045em!important}
+body main h3,body main h4{font-weight:700!important}
+body main .eyebrow,body main .kicker,body main .case-label,
+body main .num,body main .number,body main .panel-label,
+body main .foot-heading,body main .tag,body main .metric-label,
+body main .chart-label,body main .visual-kicker{
+  color:var(--site-primary)!important;
+}
+body main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){
+  text-decoration-color:#b9d4ce!important;
+}
+body main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{
+  color:var(--site-primary)!important;
+}
+body main .card,body main .case-card,body main .tool,
+body main .proof-card,body main .evidence-card,body main .study,
+body main .engagement,body main .focus,body main .deliverable,
+body main .contact-form-card,body main .contact-aside{
+  background:var(--site-surface)!important;
+  border-color:var(--site-border)!important;
+  border-radius:10px!important;
+}
+body main .soft,body main .section.soft,body main .disclaimer{
+  background:var(--site-soft)!important;
+}
+body main .button:not(.secondary),body main .btn:not(.secondary),
+body main a.button:not(.secondary),body main .contact-btn:not(.secondary),
+body main .contact-submit,body header .nav-cta{
+  background:var(--site-deep)!important;
+  border-color:var(--site-deep)!important;
+  color:#fff!important;
+  border-radius:4px!important;
+  box-shadow:none!important;
+  font-family:var(--site-font)!important;
+  font-weight:700!important;
+}
+body main .button:not(.secondary):hover,body main .btn:not(.secondary):hover,
+body main a.button:not(.secondary):hover,body main .contact-btn:not(.secondary):hover,
+body main .contact-submit:hover,body header .nav-cta:hover{
+  background:var(--site-primary)!important;
+  border-color:var(--site-primary)!important;
+  color:#fff!important;
+}
+body header{
+  border-bottom:1px solid var(--site-border)!important;
+}
+body header .brand,body header nav a,body header .primary-nav a,
+body header .navlinks a,body header nav.links a{
+  font-family:var(--site-font)!important;
+}
+body footer{
+  background:var(--site-deep)!important;
+  color:#e7eaf2!important;
+  border-top:1px solid var(--site-primary)!important;
+}
+body footer a{color:#c8d3f7!important}
+body footer a:hover{color:#fff!important}
+body footer .foot-brand span{color:#c8d3f7!important}
+
+
+/* Readability upgrade: increase body copy, lists, cards and controls site-wide.
+   Keep compact labels and data annotations secondary, but comfortably legible. */
+body{font-size:18px!important;line-height:1.72!important}
+body main p,
+body main li,
+body main dd,
+body main dt,
+body main blockquote,
+body main .lead,
+body main .intro,
+body main .section-copy,
+body main .card-copy,
+body main .description,
+body main .service-card li,
+body main .work-card-copy p,
+body main .case-card p,
+body main .tool p,
+body main .deliverable p,
+body main .contact-aside p{
+  font-size:18px!important;
+  line-height:1.68!important;
+}
+body main label,
+body main input,
+body main select,
+body main textarea,
+body main button,
+body main .button,
+body main .btn,
+body main .contact-btn,
+body main .contact-submit{
+  font-size:16px!important;
+  line-height:1.5!important;
+}
+body header nav a,
+body header .primary-nav a,
+body header .navlinks a,
+body header nav.links a{
+  font-size:15px!important;
+  line-height:1.4!important;
+}
+body footer p,body footer li,body footer a{
+  font-size:15px!important;
+  line-height:1.6!important;
+}
+body main small,
+body main .fine-print,
+body main .note,
+body main .source,
+body main .chart-foot,
+body main .form-note,
+body main .field-hint,
+body main .tool-meta,
+body main figcaption{
+  font-size:14px!important;
+  line-height:1.55!important;
+}
+body main .eyebrow,
+body main .kicker,
+body main .case-label,
+body main .num,
+body main .number,
+body main .panel-label,
+body main .foot-heading,
+body main .tag,
+body main .metric-label,
+body main .chart-label,
+body main .visual-kicker{
+  font-size:12px!important;
+  line-height:1.5!important;
+}
+@media(max-width:760px){
+  body{font-size:17px!important;line-height:1.68!important}
+  body main p,
+  body main li,
+  body main dd,
+  body main dt,
+  body main blockquote,
+  body main .lead,
+  body main .intro,
+  body main .section-copy,
+  body main .card-copy,
+  body main .description,
+  body main .service-card li,
+  body main .work-card-copy p,
+  body main .case-card p,
+  body main .tool p,
+  body main .deliverable p,
+  body main .contact-aside p{
+    font-size:17px!important;
+    line-height:1.65!important;
+  }
+  body main small,
+  body main .fine-print,
+  body main .note,
+  body main .source,
+  body main .chart-foot,
+  body main .form-note,
+  body main .field-hint,
+  body main .tool-meta,
+  body main figcaption{font-size:13px!important}
+  body header nav a,
+  body header .primary-nav a,
+  body header .navlinks a,
+  body header nav.links a{font-size:14px!important}
+}
+
+/* Unified homepage image-panel treatment; no dependency on a separate stylesheet. */
+body.home-page main .service-card .service-image-visual,
+body.home-page main .service-card .service-image-visual:hover,
+body.home-page main .service-card:hover .service-image-visual,
+body.home-page main .service-card-featured .service-image-visual,
+body.home-page main .service-card-featured:hover .service-image-visual{
+  background:#f5f7f5!important;
+  border:1px solid #e1e6e2!important;
+  border-top:1px solid #e1e6e2!important;
+  border-radius:4px!important;
+  box-shadow:none!important;
+  filter:none!important;
+  opacity:1!important;
+}
+body.home-page main .service-card .service-image-visual img,
+body.home-page main .service-card:hover .service-image-visual img,
+body.home-page main .service-card-featured .service-image-visual img,
+body.home-page main .service-card-featured:hover .service-image-visual img{
+  display:block!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  filter:none!important;
+  opacity:1!important;
+  transform:none!important;
+}
+body.home-page main .service-card .service-image-visual:before,
+body.home-page main .service-card .service-image-visual:after{
+  content:none!important;
+  display:none!important;
+}
+
+/* Site-wide text enlargement: +2px for reading text, controls and navigation.
+   Heading titles (h1-h6) retain their existing sizes. */
+body{font-size:20px!important}
+body main p,
+body main li,
+body main dd,
+body main dt,
+body main blockquote,
+body main .lead,
+body main .intro,
+body main .section-copy,
+body main .card-copy,
+body main .description,
+body main .service-card li,
+body main .work-card-copy p,
+body main .case-card p,
+body main .tool p,
+body main .deliverable p,
+body main .contact-aside p{
+  font-size:20px!important;
+}
+body main label,
+body main input,
+body main select,
+body main textarea,
+body main button,
+body main .button,
+body main .btn,
+body main .contact-btn,
+body main .contact-submit{
+  font-size:18px!important;
+}
+body header nav a,
+body header .primary-nav a,
+body header .navlinks a,
+body header nav.links a{
+  font-size:17px!important;
+}
+body footer p,
+body footer li,
+body footer a{
+  font-size:17px!important;
+}
+body main small,
+body main .fine-print,
+body main .note,
+body main .source,
+body main .chart-foot,
+body main .form-note,
+body main .field-hint,
+body main .tool-meta,
+body main figcaption{
+  font-size:16px!important;
+}
+body main .eyebrow,
+body main .kicker,
+body main .case-label,
+body main .num,
+body main .number,
+body main .panel-label,
+body main .foot-heading,
+body main .tag,
+body main .metric-label,
+body main .chart-label,
+body main .visual-kicker{
+  font-size:14px!important;
+}
+@media(max-width:760px){
+  body{font-size:19px!important}
+  body main p,
+  body main li,
+  body main dd,
+  body main dt,
+  body main blockquote,
+  body main .lead,
+  body main .intro,
+  body main .section-copy,
+  body main .card-copy,
+  body main .description,
+  body main .service-card li,
+  body main .work-card-copy p,
+  body main .case-card p,
+  body main .tool p,
+  body main .deliverable p,
+  body main .contact-aside p{
+    font-size:19px!important;
+  }
+  body main small,
+  body main .fine-print,
+  body main .note,
+  body main .source,
+  body main .chart-foot,
+  body main .form-note,
+  body main .field-hint,
+  body main .tool-meta,
+  body main figcaption{font-size:15px!important}
+  body header nav a,
+  body header .primary-nav a,
+  body header .navlinks a,
+  body header nav.links a{font-size:16px!important}
+  body main label,
+  body main input,
+  body main select,
+  body main textarea,
+  body main button,
+  body main .button,
+  body main .btn,
+  body main .contact-btn,
+  body main .contact-submit{font-size:18px!important}
+  body footer p,body footer li,body footer a{font-size:17px!important}
+  body main .eyebrow,
+  body main .kicker,
+  body main .case-label,
+  body main .num,
+  body main .number,
+  body main .panel-label,
+  body main .foot-heading,
+  body main .tag,
+  body main .metric-label,
+  body main .chart-label,
+  body main .visual-kicker{font-size:14px!important}
+}
+
+/* Heading enlargement: H2-H6 are visibly larger across every page using this shared stylesheet. H1 remains unchanged. */
+body h2,
+body h3,
+body h4,
+body h5,
+body h6{
+  zoom:1.15!important;
+}
+
+/* Homepage hero description: add 2px beyond the current site-wide body text size. */
+
+
+
+/* Typography audit fix: use a direct class selector for the homepage hero copy. */
+body.home-page .hero-lede{
+  font-size:22px!important;
+  line-height:1.65!important;
+}
+@media(max-width:760px){
+  body.home-page .hero-lede{
+    font-size:21px!important;
+  }
+}
+
+
+/* Restrained motion system: reveal useful content as it enters view. */
+@media (prefers-reduced-motion: no-preference) {
+  .na-reveal {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 620ms cubic-bezier(.2,.7,.2,1),
+                transform 620ms cubic-bezier(.2,.7,.2,1);
+    transition-delay: var(--na-reveal-delay, 0ms);
+  }
+  .na-reveal.is-visible {
+    opacity: 1;
+    transform: translate3d(0,0,0);
+  }
+  .na-reveal-left {
+    transform: translate3d(-16px,0,0);
+  }
+  .na-reveal-scale {
+    transform: translate3d(0,12px,0) scale(.985);
+  }
+  main .service-card,
+  main .work-card,
+  main .portfolio-card,
+  main .offer,
+  main .problem,
+  main .tool-item,
+  main .case-card,
+  main .study,
+  main .engagement,
+  main .deliverable,
+  main .focus,
+  main .services-method-grid article,
+  main .services-value-grid article,
+  main .services-cases article {
+    transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+  }
+  main .service-card:hover,
+  main .work-card:hover,
+  main .portfolio-card:hover,
+  main .offer:hover,
+  main .problem:hover,
+  main .tool-item:hover,
+  main .case-card:hover,
+  main .study:hover,
+  main .engagement:hover,
+  main .deliverable:hover,
+  main .focus:hover,
+  main .services-method-grid article:hover,
+  main .services-value-grid article:hover,
+  main .services-cases article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(10,12,15,.09);
+  }
+  main a.button,
+  main a.btn,
+  main .button,
+  main .btn,
+  header .nav-cta {
+    transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  }
+  main a.button:hover,
+  main a.btn:hover,
+  main .button:hover,
+  main .btn:hover,
+  header .nav-cta:hover {
+    transform: translateY(-2px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .na-reveal { opacity: 1 !important; transform: none !important; }
+}
+
+
+/* Premium navigation interaction: crisp underline, clear active state and a smooth mobile panel. */
+@media (prefers-reduced-motion: no-preference) {
+  body header .navlinks a:not(.nav-cta),
+  body header nav a:not(.nav-cta),
+  body header .primary-nav a:not(.nav-cta) {
+    position: relative;
+    isolation: isolate;
+    transition: color 220ms ease, transform 220ms cubic-bezier(.2,.7,.2,1);
+  }
+  body header .navlinks a:not(.nav-cta)::after,
+  body header nav a:not(.nav-cta)::after,
+  body header .primary-nav a:not(.nav-cta)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -7px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--site-primary, #16836f);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 260ms cubic-bezier(.2,.7,.2,1);
+  }
+  body header .navlinks a:not(.nav-cta):hover,
+  body header nav a:not(.nav-cta):hover,
+  body header .primary-nav a:not(.nav-cta):hover {
+    transform: translateY(-2px);
+  }
+  body header .navlinks a:not(.nav-cta):hover::after,
+  body header nav a:not(.nav-cta):hover::after,
+  body header .primary-nav a:not(.nav-cta):hover::after,
+  body header .navlinks a[aria-current="page"]:not(.nav-cta)::after,
+  body header nav a[aria-current="page"]:not(.nav-cta)::after,
+  body header .primary-nav a[aria-current="page"]:not(.nav-cta)::after {
+    transform: scaleX(1);
+  }
+  body header .nav-cta {
+    position: relative;
+    overflow: hidden;
+    transition: transform 220ms ease, background-color 220ms ease,
+                border-color 220ms ease, box-shadow 220ms ease;
+  }
+  body header .nav-cta span {
+    display: inline-block;
+    transition: transform 220ms ease;
+  }
+  body header .nav-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(13, 43, 39, .16);
+  }
+  body header .nav-cta:hover span {
+    transform: translate(3px, -2px);
+  }
+}
+body header .navlinks a:focus-visible,
+body header nav a:focus-visible,
+body header .primary-nav a:focus-visible,
+body header .menu:focus-visible {
+  outline: 3px solid var(--site-primary, #16836f);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+/* The shared script toggles .open. Keep the mobile menu animated and usable on every page. */
+@media (max-width: 760px) {
+  body header .navlinks,
+  body header nav.links,
+  body header nav.primary-nav {
+    display: flex !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 100 !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 12px 22px 20px !important;
+    background: rgba(255,255,255,.985) !important;
+    border-bottom: 1px solid var(--site-border, #dce3e0) !important;
+    box-shadow: 0 18px 34px rgba(15,35,31,.12) !important;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-9px);
+    transform-origin: top center;
+    transition: opacity 220ms ease, transform 260ms cubic-bezier(.2,.7,.2,1),
+                visibility 220ms ease !important;
+  }
+  body header .navlinks.open,
+  body header nav.links.open,
+  body header nav.primary-nav.open {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateY(0);
+  }
+  body header .navlinks a,
+  body header nav.links a,
+  body header nav.primary-nav a {
+    display: flex !important;
+    align-items: center;
+    min-height: 46px;
+    padding: 10px 2px !important;
+    border-bottom: 1px solid rgba(25,48,43,.07);
+    font-size: 16px !important;
+    transform: none !important;
+  }
+  body header .navlinks a:not(.nav-cta)::after,
+  body header nav.links a:not(.nav-cta)::after,
+  body header nav.primary-nav a:not(.nav-cta)::after {
+    left: 0;
+    right: auto;
+    bottom: 5px;
+    width: 32px;
+  }
+  body header .navlinks .nav-cta,
+  body header nav.links .nav-cta,
+  body header nav.primary-nav .nav-cta {
+    justify-content: center;
+    margin-top: 13px;
+    padding: 13px 16px !important;
+    border-bottom: 0;
+  }
+  body header .menu {
+    transition: transform 220ms ease, background-color 220ms ease;
+  }
+  body header .menu[aria-expanded="true"] {
+    transform: rotate(90deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body header .navlinks a,
+  body header nav a,
+  body header .nav-cta,
+  body header .menu {
+    transition: none !important;
+  }
+  body header .navlinks,
+  body header nav {
+    transform: none !important;
+  }
+}
+
+
+@media (min-width: 901px) {
+  body.home-page main > .hero {
+    grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+    align-items: center;
+    gap: clamp(38px, 5vw, 76px);
+  }
+
+
+}
+
+
+
+
+
+
+
+/* Homepage portrait sizing: keep the photo natural, but prevent it from overpowering the hero. */
+body.home-page main > .hero figure.portrait-visual,
+body.home-page main > .hero figure.portrait-visual:hover {
+  display: block !important;
+  width: 88% !important;
+  max-width: 440px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  justify-self: center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  aspect-ratio: auto !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body.home-page main > .hero figure.portrait-visual::before,
+body.home-page main > .hero figure.portrait-visual::after {
+  content: none !important;
+  display: none !important;
+}
+body.home-page main > .hero figure.portrait-visual > img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+@media (max-width: 980px) {
+  body.home-page main > .hero figure.portrait-visual {
+    width: 92% !important;
+    max-width: 400px !important;
+  }
+}
+@media (max-width: 760px) {
+  body.home-page main > .hero figure.portrait-visual {
+    width: 92% !important;
+    max-width: 400px !important;
+  }
+}
+@media (max-width: 420px) {
+  body.home-page main > .hero figure.portrait-visual {
+    width: 100% !important;
+    max-width: 360px !important;
+  }
+}
+
+
+/* CTA buttons: consistent Nuralam cobalt system, clear alignment and polished hover feedback. */
+body.home-page main .section-link-row {
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 16px 24px !important;
+}
+body.home-page main .section-link-row .section-link-button,
+body.home-page main .signature-feature-link.button,
+body.home-page main .about-grid .light-link.button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  min-height: 48px !important;
+  padding: 13px 19px !important;
+  border: 1px solid #176b67 !important;
+  border-radius: 4px !important;
+  background: #176b67 !important;
+  color: #fff !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 14px rgba(23,107,103,.16) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+body.home-page main .section-link-row .section-link-button:hover,
+body.home-page main .signature-feature-link.button:hover,
+body.home-page main .about-grid .light-link.button:hover {
+  transform: translateY(-2px) !important;
+  background: #173fae !important;
+  border-color: #173fae !important;
+  color: #fff !important;
+  box-shadow: 0 9px 22px rgba(23,107,103,.25) !important;
+}
+body.home-page main .section-link-row .section-link-button:focus-visible,
+body.home-page main .signature-feature-link.button:focus-visible,
+body.home-page main .about-grid .light-link.button:focus-visible {
+  outline: 3px solid rgba(23,107,103,.3) !important;
+  outline-offset: 3px !important;
+}
+@media (max-width: 650px) {
+  body.home-page main .section-link-row {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+  }
+  body.home-page main .section-link-row .section-link-button,
+  body.home-page main .signature-feature-link.button,
+  body.home-page main .about-grid .light-link.button {
+    width: fit-content !important;
+    max-width: 100% !important;
+  }
+}
+
+/* Work With Me page: teal buttons match its established deep-green palette. */
+body.work-with-me-page main .btn,
+body.work-with-me-page main .sample-preview-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  min-height: 47px !important;
+  padding: 13px 19px !important;
+  border-radius: 5px !important;
+  background: #102f32 !important;
+  border: 1px solid #102f32 !important;
+  color: #fff !important;
+  font-size: 14px !important;
+  font-weight:600 !important;
+  line-height: 1.3 !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 14px rgba(16,47,50,.12) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+body.work-with-me-page main .btn:hover,
+body.work-with-me-page main .sample-preview-link:hover {
+  transform: translateY(-2px) !important;
+  background: #176b67 !important;
+  border-color: #176b67 !important;
+  color: #fff !important;
+  box-shadow: 0 9px 22px rgba(23,107,103,.22) !important;
+}
+body.work-with-me-page main .btn.secondary {
+  background: #fff !important;
+  border-color: #b9cbc5 !important;
+  color: #102f32 !important;
+  box-shadow: 0 3px 10px rgba(16,47,50,.06) !important;
+}
+body.work-with-me-page main .btn.secondary:hover {
+  background: #edf5f1 !important;
+  border-color: #176b67 !important;
+  color: #125b56 !important;
+}
+body.work-with-me-page main .btn:focus-visible,
+body.work-with-me-page main .sample-preview-link:focus-visible {
+  outline: 3px solid rgba(23,107,103,.28) !important;
+  outline-offset: 3px !important;
+}
+body.work-with-me-page main .engagement a.btn {
+  align-self: flex-start !important;
+  margin-top: auto !important;
+}
+body.work-with-me-page main .signature-offer-actions,
+body.work-with-me-page main .sample-preview-inner {
+  align-items: center !important;
+}
+@media (max-width: 600px) {
+  body.work-with-me-page main .signature-offer-actions,
+  body.work-with-me-page main .sample-preview-inner {
+    align-items: flex-start !important;
+  }
+  body.work-with-me-page main .signature-offer-actions .btn,
+  body.work-with-me-page main .sample-preview-link {
+    max-width: 100% !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.home-page main .section-link-button,
+  body.home-page main .signature-feature-link.button,
+  body.home-page main .light-link.button,
+  body.work-with-me-page main .btn,
+  body.work-with-me-page main .sample-preview-link {
+    transition: none !important;
+  }
+}
+
+
+/* 2026-12-11 homepage CTA consistency: one button size, cobalt treatment and hover response. */
+body.home-page main .hero-actions a.button,
+body.home-page main .section-link-row a.button,
+body.home-page main .signature-feature-copy a.button,
+body.home-page main .work-footer a.button,
+body.home-page main .about-grid a.button {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  min-height: 48px !important;
+  padding: 13px 19px !important;
+  border: 1px solid #176b67 !important;
+  border-radius: 4px !important;
+  background: #176b67 !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight:600 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 14px rgba(23,107,103,.16) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
+}
+body.home-page main .hero-actions a.button:hover,
+body.home-page main .section-link-row a.button:hover,
+body.home-page main .signature-feature-copy a.button:hover,
+body.home-page main .work-footer a.button:hover,
+body.home-page main .about-grid a.button:hover {
+  transform: translateY(-2px) !important;
+  border-color: #173fae !important;
+  background: #173fae !important;
+  color: #fff !important;
+  box-shadow: 0 9px 22px rgba(23,107,103,.25) !important;
+}
+body.home-page main .hero-actions a.button:focus-visible,
+body.home-page main .section-link-row a.button:focus-visible,
+body.home-page main .signature-feature-copy a.button:focus-visible,
+body.home-page main .work-footer a.button:focus-visible,
+body.home-page main .about-grid a.button:focus-visible {
+  outline: 3px solid rgba(23,107,103,.3) !important;
+  outline-offset: 3px !important;
+}
+body.home-page main .work-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 16px 24px !important;
+}
+@media(max-width:650px) {
+  body.home-page main .work-footer {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+  }
+  body.home-page main .hero-actions a.button,
+  body.home-page main .section-link-row a.button,
+  body.home-page main .signature-feature-copy a.button,
+  body.home-page main .work-footer a.button,
+  body.home-page main .about-grid a.button {
+    max-width: 100% !important;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  body.home-page main .hero-actions a.button,
+  body.home-page main .section-link-row a.button,
+  body.home-page main .signature-feature-copy a.button,
+  body.home-page main .work-footer a.button,
+  body.home-page main .about-grid a.button {
+    transition: none !important;
+  }
+}
+
+
+/* Homepage “Explore all case studies” CTA: force white text on the label and arrow in every state. */
+body.home-page main .work-footer > a.button,
+body.home-page main .work-footer > a.button:link,
+body.home-page main .work-footer > a.button:visited,
+body.home-page main .work-footer > a.button:hover,
+body.home-page main .work-footer > a.button:focus-visible,
+body.home-page main .work-footer > a.button span,
+body.home-page main .work-footer > a.button span[aria-hidden="true"] {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+body.home-page main .work-footer > a.button {
+  background: #176b67 !important;
+  border-color: #176b67 !important;
+}
+body.home-page main .work-footer > a.button:hover {
+  background: #173fae !important;
+  border-color: #173fae !important;
+}
+
+
+/* 2026-12-11 site-wide CTA system: one consistent, accessible button language on every page. */
+:root {
+  --na-button-primary: #176b67;
+  --na-button-hover: #173fae;
+  --na-button-text: #ffffff;
+  --na-button-radius: 5px;
+  --na-button-height: 48px;
+}
+body main a.button,
+body main a.btn,
+body main .button,
+body main .btn,
+body main .contact-btn,
+body main .contact-submit,
+body main .sample-preview-link,
+body main button[type="submit"],
+body main input[type="submit"],
+body header .nav-cta {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  min-height: var(--na-button-height) !important;
+  padding: 13px 21px !important;
+  border: 1px solid var(--na-button-primary) !important;
+  border-radius: var(--na-button-radius) !important;
+  background: var(--na-button-primary) !important;
+  color: var(--na-button-text) !important;
+  -webkit-text-fill-color: var(--na-button-text) !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight:600 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .005em !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 12px rgba(23,107,103,.16) !important;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease, color .2s ease !important;
+}
+body main a.button:hover,
+body main a.btn:hover,
+body main .button:hover,
+body main .btn:hover,
+body main .contact-btn:hover,
+body main .contact-submit:hover,
+body main .sample-preview-link:hover,
+body main button[type="submit"]:hover,
+body main input[type="submit"]:hover,
+body header .nav-cta:hover {
+  transform: translateY(-2px) !important;
+  border-color: var(--na-button-hover) !important;
+  background: var(--na-button-hover) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  box-shadow: 0 8px 20px rgba(23,107,103,.24) !important;
+}
+body main a.button:focus-visible,
+body main a.btn:focus-visible,
+body main .button:focus-visible,
+body main .btn:focus-visible,
+body main .contact-btn:focus-visible,
+body main .contact-submit:focus-visible,
+body main .sample-preview-link:focus-visible,
+body main button[type="submit"]:focus-visible,
+body main input[type="submit"]:focus-visible,
+body header .nav-cta:focus-visible {
+  outline: 3px solid rgba(23,107,103,.32) !important;
+  outline-offset: 3px !important;
+}
+body main a.button:active,
+body main a.btn:active,
+body main .button:active,
+body main .btn:active,
+body main .contact-btn:active,
+body main .contact-submit:active,
+body main .sample-preview-link:active,
+body main button[type="submit"]:active,
+body main input[type="submit"]:active,
+body header .nav-cta:active {
+  transform: translateY(0) scale(.985) !important;
+  box-shadow: 0 2px 6px rgba(23,107,103,.16) !important;
+}
+body main a.button:disabled,
+body main .button:disabled,
+body main .btn:disabled,
+body main button:disabled,
+body main input[type="submit"]:disabled {
+  opacity: .55 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+/* Secondary actions remain quieter but share the same geometry and hover language. */
+body main a.button-secondary,
+body main a.btn-secondary,
+body main .button-secondary,
+body main .btn-secondary,
+body main a.button.secondary,
+body main a.btn.secondary,
+body main .button.secondary,
+body main .btn.secondary {
+  background: #ffffff !important;
+  border-color: #b9c9df !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+  box-shadow: 0 2px 8px rgba(16,47,50,.06) !important;
+}
+body main a.button-secondary:hover,
+body main a.btn-secondary:hover,
+body main .button-secondary:hover,
+body main .btn-secondary:hover,
+body main a.button.secondary:hover,
+body main a.btn.secondary:hover,
+body main .button.secondary:hover,
+body main .btn.secondary:hover {
+  background: #edf3ff !important;
+  border-color: var(--na-button-primary) !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+  box-shadow: 0 7px 18px rgba(23,107,103,.12) !important;
+}
+/* Keep the intentional light CTA on the dark closing panel legible. */
+body main a.button-light,
+body main .button-light {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+}
+body main a.button-light:hover,
+body main .button-light:hover {
+  background: #edf3ff !important;
+  border-color: #edf3ff !important;
+  color: #173b78 !important;
+  -webkit-text-fill-color: #173b78 !important;
+}
+/* Ensure nested labels and directional icons inherit the correct contrast. */
+body main a.button span,
+body main a.btn span,
+body main .button span,
+body main .btn span,
+body header .nav-cta span {
+  color: inherit !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+@media (max-width: 650px) {
+  body main a.button,
+  body main a.btn,
+  body main .button,
+  body main .btn,
+  body main .contact-btn,
+  body main .contact-submit,
+  body main .sample-preview-link,
+  body main button[type="submit"],
+  body main input[type="submit"] {
+    min-height: 46px !important;
+    max-width: 100% !important;
+    padding: 12px 17px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body main a.button,
+  body main a.btn,
+  body main .button,
+  body main .btn,
+  body main .contact-btn,
+  body main .contact-submit,
+  body main .sample-preview-link,
+  body main button[type="submit"],
+  body main input[type="submit"],
+  body header .nav-cta {
+    transition: none !important;
+  }
+  body main a.button:hover,
+  body main a.btn:hover,
+  body main .button:hover,
+  body main .btn:hover,
+  body main .contact-btn:hover,
+  body main .contact-submit:hover,
+  body main .sample-preview-link:hover,
+  body main button[type="submit"]:hover,
+  body main input[type="submit"]:hover,
+  body header .nav-cta:hover {
+    transform: none !important;
+  }
+}
+
+/* Work With Me used an older teal override; align it with the shared site-wide system. */
+body.work-with-me-page main .btn:not(.secondary),
+body.work-with-me-page main .sample-preview-link {
+  background: var(--na-button-primary) !important;
+  border-color: var(--na-button-primary) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  border-radius: var(--na-button-radius) !important;
+}
+body.work-with-me-page main .btn:not(.secondary):hover,
+body.work-with-me-page main .sample-preview-link:hover {
+  background: var(--na-button-hover) !important;
+  border-color: var(--na-button-hover) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+
+/* FINAL TYPOGRAPHY STANDARD — one consistent editorial system across the site.
+   IBM Plex Sans carries all reading and interface text; DM Mono is reserved
+   for compact technical metadata. Only type is normalised here. */
+:root{
+  --na-font-sans:"IBM Plex Sans",Arial,sans-serif;
+  --na-font-mono:"DM Mono",ui-monospace,monospace;
+  --na-weight-regular:400;
+  --na-weight-medium:500;
+  --na-weight-semibold:600;
+  --na-weight-bold:700;
+}
+html,body,button,input,select,textarea{
+  font-family:var(--na-font-sans)!important;
+  font-synthesis:weight;
+}
+body{
+  font-weight:var(--na-weight-regular)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+  text-rendering:optimizeLegibility;
+}
+body main h1,
+body main h2{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-bold)!important;
+  letter-spacing:-.045em!important;
+  text-wrap:balance;
+}
+body main h1{
+  line-height:1.08!important;
+}
+body main h2{
+  line-height:1.14!important;
+  letter-spacing:-.035em!important;
+}
+body main h3,
+body main h4,
+body main h5,
+body main h6{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-semibold)!important;
+  letter-spacing:-.02em!important;
+  line-height:1.28!important;
+  text-wrap:balance;
+}
+body main p,
+body main li,
+body main dd,
+body main blockquote{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-regular)!important;
+  font-kerning:normal;
+}
+body main strong,
+body main b,
+body main th,
+body main label,
+body header nav a,
+body header .navlinks a,
+body header .primary-nav a{
+  font-family:var(--na-font-sans)!important;
+  font-weight:var(--na-weight-semibold)!important;
+}
+body main .eyebrow,
+body main .kicker,
+body main .case-label,
+body main .num,
+body main .number,
+body main .panel-label,
+body main .foot-heading,
+body main .tag,
+body main .metric-label,
+body main .chart-label,
+body main .axis-label,
+body main .legend-label,
+body main .visual-kicker,
+body main .visual-key,
+body main .study-meta,
+body main .study-kicker,
+body main .portfolio-label,
+body main .portfolio-card-top,
+body main .decision-proof-top,
+body main .diagnostic-console-top,
+body main .diagnostic-question>span,
+body main .diagnostic-evidence-label,
+body main .diagnostic-output>span{
+  font-family:var(--na-font-mono)!important;
+  font-weight:500!important;
+  letter-spacing:.055em!important;
+}
+body main a.button,
+body main a.btn,
+body main .button,
+body main .btn,
+body main .contact-btn,
+body main .contact-submit,
+body main button,
+body main input[type="submit"],
+body header .nav-cta{
+  font-family:var(--na-font-sans)!important;
+  font-weight:600!important;
+  letter-spacing:0!important;
+}
+body main input,
+body main select,
+body main textarea{
+  font-family:var(--na-font-sans)!important;
+  font-weight:400!important;
+}
+@media(max-width:760px){
+  body main h1{line-height:1.1!important;letter-spacing:-.04em!important}
+  body main h2{line-height:1.16!important;letter-spacing:-.03em!important}
+  body main h3,body main h4{line-height:1.3!important}
+}
+
+
+/* Homepage legacy heading rules used heavier weights; bring them into the
+   same 700/600 scale as every inner page. */
+body.home-page main .hero h1,
+body.home-page main .intro-grid h2,
+body.home-page main .section-heading h2,
+body.home-page main .approach-lead h2,
+body.home-page main .about-grid h2,
+body.home-page main .insight-strip h2,
+body.home-page main .signature-feature-copy h2,
+body.home-page main .closing-inner h2{
+  font-weight:700!important;
+}
+body.home-page main .service-card h3,
+body.home-page main #work .work-card-copy h3,
+body.home-page main .approach-steps h3{
+  font-weight:600!important;
+}
+
+
+
+/* Final shared design-system alignment. Keep this block as the single site-wide override layer. */
+:root{
+  --na-font-sans:"IBM Plex Sans",Arial,sans-serif;
+  --na-font-mono:"DM Mono",monospace;
+}
+html{scroll-behavior:smooth}
+body,button,input,select,textarea{
+  font-family:var(--na-font-sans)!important;
+}
+body{
+  font-size:17px;
+  line-height:1.65;
+}
+body main h1,body main h2,body main h3,body main h4,body main h5,body main h6{
+  font-family:var(--na-font-sans)!important;
+  text-wrap:pretty;
+}
+body .eyebrow,body .card-index,body .work-type,body .evidence-kicker,
+body .process-card>span,body .process-card small{
+  font-family:var(--na-font-mono)!important;
+}
+body header .navlinks,body header nav.primary-nav{
+  align-items:center;
+  gap:clamp(12px,1.65vw,24px)!important;
+}
+body header .navlinks a,body header nav.primary-nav a{
+  font-size:14px!important;
+  font-weight:600!important;
+}
+body header .navlinks .nav-cta,body header nav.primary-nav .nav-cta{
+  white-space:nowrap;
+}
+body.home-page main .hero-actions a.button-secondary{
+  background:transparent!important;
+  border:1px solid #9aa9b8!important;
+  color:#173b78!important;
+  box-shadow:none!important;
+}
+body.home-page main .hero-actions a.button-secondary:hover{
+  background:#edf3ff!important;
+  border-color:#176b67!important;
+  color:#173b78!important;
+  box-shadow:0 8px 20px rgba(23,107,103,.12)!important;
+}
+body main a.button,body main a.btn,body main button{
+  -webkit-tap-highlight-color:transparent;
+}
+@media(max-width:760px){
+  body{font-size:16px;line-height:1.68}
+  body header .navlinks,body header nav.primary-nav{
+    align-items:stretch!important;
+    gap:0!important;
+  }
+  body header .navlinks a,body header nav.primary-nav a{
+    font-size:15px!important;
+  }
+  body.home-page main .hero-actions{
+    align-items:flex-start!important;
+    gap:12px!important;
+  }
+  body.home-page main .hero-actions a.button{
+    width:auto;
+    max-width:100%!important;
+    min-height:48px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+
+
+/* Carbon-inspired light hero and shared cobalt accent alignment. */
+:root{
+  --blue:#176b67;
+  --contact-blue:#176b67;
+  --site-primary:#176b67;
+}
+body.home-page main>.hero.section-shell{
+  color:#151719!important;
+  background:
+    radial-gradient(ellipse at 7% 0%,rgba(23,107,103,.075),transparent 38%),
+    radial-gradient(ellipse at 92% 100%,rgba(23,107,103,.045),transparent 34%),
+    #f7f8f5!important;
+}
+body.home-page main>.hero.section-shell:before{
+  border-color:rgba(23,107,103,.12)!important;
+  box-shadow:0 0 0 65px rgba(23,107,103,.025),0 0 0 130px rgba(23,107,103,.015)!important;
+}
+body.home-page main>.hero .eyebrow{color:#53689f!important}
+body.home-page main>.hero .eyebrow-line{background:#176b67!important}
+body.home-page main>.hero h1{color:#151719!important}
+body.home-page main>.hero h1 em{color:#176b67!important}
+body.home-page main>.hero .hero-lede{color:#4b5056!important}
+body.home-page main>.hero .button-primary{
+  background:#176b67!important;
+  border-color:#176b67!important;
+  color:#fff!important;
+  box-shadow:0 8px 22px rgba(23,107,103,.16)!important;
+}
+body.home-page main>.hero .button-primary:hover{
+  background:#173fae!important;
+  border-color:#173fae!important;
+  color:#fff!important;
+}
+body.home-page main>.hero .button-secondary{
+  background:transparent!important;
+  border:1px solid #9aa9b8!important;
+  color:#173b78!important;
+}
+body.home-page main>.hero .button-secondary:hover{
+  background:#edf3ff!important;
+  border-color:#176b67!important;
+  color:#173b78!important;
+}
+body.home-page main>.hero .text-link{color:#173b78!important}
+body.home-page main>.hero .text-link:hover{color:#176b67!important}
+@media(max-width:760px){
+  body.home-page main>.hero.section-shell{
+    background:
+      radial-gradient(ellipse at 8% 0%,rgba(23,107,103,.07),transparent 42%),
+      #f7f8f5!important;
+  }
+}
+
+
+/* Homepage portrait: increase its desktop presence without changing the image or crop. */
+body.home-page main > .hero figure.portrait-visual,
+body.home-page main > .hero figure.portrait-visual:hover {
+  width:100%!important;
+  max-width:500px!important;
+}
+@media(max-width:980px){
+  body.home-page main > .hero figure.portrait-visual,
+  body.home-page main > .hero figure.portrait-visual:hover{
+    width:96%!important;
+    max-width:440px!important;
+  }
+}
+@media(max-width:760px){
+  body.home-page main > .hero figure.portrait-visual,
+  body.home-page main > .hero figure.portrait-visual:hover{
+    width:92%!important;
+    max-width:400px!important;
+  }
+}
+@media(max-width:420px){
+  body.home-page main > .hero figure.portrait-visual,
+  body.home-page main > .hero figure.portrait-visual:hover{
+    width:100%!important;
+    max-width:360px!important;
+  }
+}
+
+
+/* Mobile navigation: keep every link reachable on short screens and in landscape. */
+@media(max-width:760px){
+  body header .navlinks,
+  body header nav.links,
+  body header nav.primary-nav{
+    max-height:calc(100svh - 82px)!important;
+    overflow-y:auto!important;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+  }
+}
+
+
+/* Homepage mobile headline: retain impact without dominating narrow screens. */
+@media(max-width:760px){
+  body.home-page main > .hero #hero-title{
+    font-size:clamp(46px,9vw,68px)!important;
+    line-height:1.06!important;
+    letter-spacing:-.045em!important;
+    overflow-wrap:normal;
+  }
+}
+@media(max-width:420px){
+  body.home-page main > .hero #hero-title{
+    font-size:clamp(40px,10.8vw,44px)!important;
+    line-height:1.07!important;
+    letter-spacing:-.043em!important;
+  }
+}
+
+
+/* === Preserved source: assets/css/premium-brand-refresh.css === */
+/* Nuralam Analytics — premium editorial refresh
+   Shared typography, colour and spacing. Loaded last on every HTML page. */
+:root{
+  --site-font:"IBM Plex Sans",Arial,sans-serif;
+  --site-mono:"DM Mono",ui-monospace,monospace;
+  --site-ink:#17242b;
+  --site-deep:#102f32;
+  --site-primary:#176b67;
+  --site-accent:#176b67;
+  --site-paper:#f7f8f5;
+  --site-surface:#fff;
+  --site-soft:#eaf0ed;
+  --site-muted:#59696b;
+  --site-muted-soft:#71817d;
+  --site-border:#dce4e2;
+  --site-border-strong:#cbd8d2;
+  --site-shadow:0 14px 36px rgba(16,47,50,.07);
+  --sans:"IBM Plex Sans",Arial,sans-serif;
+  --blue:#176b67;
+  --deep:#102f32;
+  --ink:#17242b;
+  --muted:#59696b;
+  --paper:#f7f8f5;
+  --soft:#eaf0ed;
+  --line:#dce4e2;
+  --na-violet:#176b67;
+  --na-electric:#1b8178;
+  --na-sapphire:#176b67;
+}
+html{scroll-behavior:smooth}
+body,button,input,select,textarea{font-family:var(--site-font)!important}
+body{background:var(--site-paper);color:var(--site-ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{font-family:var(--site-font)!important;color:var(--site-ink)}
+main h1{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-weight:650!important;letter-spacing:-.055em!important;line-height:1.04!important;text-wrap:balance}
+main h2{font-family:var(--site-font)!important;color:var(--site-deep)!important;font-weight:650!important;letter-spacing:-.04em!important;line-height:1.12!important;text-wrap:balance}
+main h3,main h4{font-family:var(--site-font)!important;color:var(--site-ink)!important;letter-spacing:-.025em!important}
+main p,main li,main dd,main blockquote{color:inherit}
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,main .panel-label,main .foot-heading,main .tag,main .metric-label,main .chart-label,main .axis-label,main .legend-label,main .visual-kicker,main .visual-key{
+ font-family:var(--site-mono)!important;color:var(--site-primary)!important;letter-spacing:.09em!important
+}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-decoration-color:#b9d4ce}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:var(--site-primary)}
+main input:focus,main select:focus,main textarea:focus{border-color:var(--site-primary)!important;outline:3px solid rgba(23,107,103,.16)!important}
+main a.button,main a.btn,main .button.primary,main .btn.primary,main .contact-submit,main .contact-btn:not(.secondary),header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta{
+ background:var(--site-deep)!important;border-color:var(--site-deep)!important;color:#fff!important
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,main .contact-submit:hover,main .contact-btn:not(.secondary):hover,header .nav-cta:hover,header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+ background:#176b67!important;border-color:#176b67!important;color:#fff!important
+}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{font-family:var(--site-font)!important}
+header .brand,footer .brand{font-family:var(--site-font)!important}
+body:not(.home-page) .wrap{width:min(1200px,calc(100% - 64px))}
+body:not(.home-page) .navlinks a[aria-current=page]{color:var(--site-primary)!important}
+body.services-page main .services-hero{
+ background:radial-gradient(ellipse at 86% 18%,rgba(23,107,103,.09),transparent 35%),linear-gradient(120deg,#f1f6f2 0%,#f8faf7 58%,#edf4f0 100%)!important;
+ border-bottom-color:var(--site-border)!important
+}
+body.services-page .services-hero .eyebrow,
+body.services-page .services-hero h1 em,
+body.services-page .dashboard-kicker,
+body.services-page .dashboard-brand,
+body.services-page .dashboard-mark,
+body.services-page .services-trustline i{color:var(--site-primary)!important}
+body.services-page .services-hero .eyebrow{letter-spacing:.13em!important}
+body.services-page .services-hero h1{font-family:var(--site-font)!important;letter-spacing:-.058em!important;line-height:1.035!important}
+body.services-page .services-hero .lead{color:var(--site-muted)!important}
+body.services-page .services-trustline{color:var(--site-muted)!important}
+body.services-page .services-trustline i{background:var(--site-primary)!important}
+body.services-page .services-dashboard{border-color:var(--site-border)!important;box-shadow:0 20px 54px rgba(16,47,50,.085)!important}
+body.services-page .dashboard-brand{color:var(--site-deep)!important}
+body.services-page .dashboard-dot{background:var(--site-primary)!important;box-shadow:0 0 0 4px rgba(23,107,103,.12)!important}
+body.services-page .dashboard-heading h2{color:var(--site-deep)!important}
+body.services-page .dashboard-mark{border-color:var(--site-border)!important}
+body.services-page .dashboard-chart{border-color:var(--site-border)!important}
+body.services-page .focus-number,body.services-page .services-value-grid span,body.services-page .services-cases span,
+body.services-page .services-method-grid b{color:var(--site-primary)!important}
+body.services-page .price-card-featured{border-color:var(--site-deep)!important;background:linear-gradient(155deg,#fff 0%,#f0f6f2 100%)!important}
+body.services-page .price-card:hover{border-color:rgba(23,107,103,.42)!important}
+body.services-page .services-hero .btn.secondary{color:var(--site-deep)!important;border-color:var(--site-border-strong)!important}
+body.services-page .services-hero .btn.secondary:hover{background:#fff!important;border-color:var(--site-primary)!important}
+@media(max-width:900px){body:not(.home-page) .wrap{width:calc(100% - 48px)}}
+@media(max-width:760px){
+ body:not(.home-page) .wrap{width:calc(100% - 40px)}
+ body.services-page main .services-hero{padding:64px 0 56px}
+ body.services-page .services-hero .hero-grid{width:calc(100% - 40px);grid-template-columns:1fr;gap:34px}
+ body.services-page .services-hero h1{font-size:clamp(42px,9vw,58px)!important}
+ body.services-page .services-dashboard{padding:19px}
+}
+@media(max-width:420px){body:not(.home-page) .wrap{width:calc(100% - 32px)}}
+
+
+/* Second-pass visual polish: restrained detail, readable service cards, and accessible focus. */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{
+ outline:3px solid rgba(23,107,103,.28)!important;
+ outline-offset:3px!important;
+}
+::selection{background:#dcebe4;color:#102f32}
+main img{max-width:100%;height:auto}
+main figure{margin-inline:0}
+main .card,main .case-card,main .study,main .focus,main .price-card,
+main .signature-deliverables,main .services-dashboard,main .contact-aside,
+main .contact-form-card{
+ box-shadow:0 10px 28px rgba(16,47,50,.045);
+}
+body.services-page .services-dashboard{border-radius:12px!important}
+body.services-page .dashboard-metrics>div{background:#f7f9f6!important;border-color:#e1e9e4!important}
+body.services-page .dashboard-chart{border-color:#e1e9e4!important}
+body.services-page .chart-grid path{stroke:#eaf0ed!important}
+body.services-page .chart-line-a{stroke:#176b67!important}
+body.services-page .chart-line-b{stroke:#7fa99b!important}
+body.services-page .chart-line-c{stroke:#a69a78!important}
+body.services-page .legend-a{background:#176b67!important}
+body.services-page .legend-b{background:#7fa99b!important}
+body.services-page .legend-c{background:#a69a78!important}
+body.services-page .signature-deliverables{background:#f7f9f6!important;border-color:#dce4e2!important}
+body.services-page .focus{border-radius:10px!important}
+body.services-page .focus>p:not(.focus-price){font-size:14px!important;line-height:1.72!important}
+body.services-page .focus li{font-size:13px!important;line-height:1.65!important}
+body.services-page .services-method-grid p,body.services-page .services-value-grid p,
+body.services-page .services-cases p{font-size:13px!important;line-height:1.7!important}
+body.services-page .process-steps article{background:#fff!important;border-color:#dce4e2!important}
+body.services-page .price-card{border-radius:10px!important}
+body.services-page .price-card-featured{box-shadow:0 14px 34px rgba(16,47,50,.075)!important}
+body.services-page .services-final-cta{background:#102f32!important}
+body.services-page .services-final-cta .eyebrow{color:#a9cec3!important}
+body.services-page .services-final-cta p{color:#d5e2dc!important}
+body.services-page .final-cta-secondary{color:#dcebe4!important}
+body.case-studies-index .study{border-radius:10px!important;box-shadow:0 8px 24px rgba(16,47,50,.045)!important}
+body.case-studies-index .study:hover{border-color:#b9d4ce;box-shadow:0 16px 34px rgba(16,47,50,.075)!important;transform:translateY(-2px)}
+body.case-studies-index .study-visual{border-radius:8px!important}
+body.case-studies-index .stats{border-radius:10px!important}
+body.case-studies-index .disclaimer{border-radius:8px!important}
+body .site-header,body header{backdrop-filter:blur(14px)}
+@media(max-width:760px){
+ body.services-page .services-dashboard{padding:17px!important}
+ body.services-page .dashboard-metrics{gap:7px!important}
+ body.services-page .dashboard-metrics>div{padding:10px 8px!important}
+ body.services-page .dashboard-metrics strong{font-size:13px!important}
+ body.services-page .focus-grid-three{gap:12px!important}
+ body.case-studies-index .study{padding:22px!important}
+}
+@media(prefers-reduced-motion:no-preference){
+ body.services-page .focus,body.services-page .price-card,body.case-studies-index .study{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+}
+
+
+/* Third-pass alignment: keep long-form sections and footers on one content grid. */
+body.services-page .signature-layout{
+ width:min(1200px,calc(100% - 64px))!important;
+}
+body.work-with-me-page .site-footer .footer-main,
+body.work-with-me-page .site-footer .footer-bottom{
+ width:min(1200px,calc(100% - 64px))!important;
+}
+@media(max-width:760px){
+ body.services-page .signature-layout{
+  width:calc(100% - 40px)!important;
+ }
+ body.work-with-me-page .site-footer .footer-main,
+ body.work-with-me-page .site-footer .footer-bottom{
+  width:calc(100% - 40px)!important;
+ }
+}
+
+
+/* === Preserved source: assets/css/brand-system.css === */
+/* Nuralam Analytics — canonical royal-blue brand layer.
+   Loaded last on every page. Preserves page layouts and content. */
+:root{
+ --site-font:"IBM Plex Sans",Arial,sans-serif;
+ --site-mono:"DM Mono",ui-monospace,monospace;
+ --site-ink:#161616;
+ --site-deep:#161616;
+ --site-primary:#0f62fe;
+ --site-accent:#0f62fe;
+ --site-paper:#ffffff;
+ --site-surface:#ffffff;
+ --site-soft:#f5f7fa;
+ --site-muted:#525252;
+ --site-muted-soft:#6f7782;
+ --site-border:#e5e7eb;
+ --site-border-strong:#cbd0d8;
+ --site-radius:10px;
+ --site-shadow:0 12px 32px rgba(22,22,22,.055);
+ --blue:#0f62fe;--deep:#161616;--ink:#161616;--muted:#525252;
+ --paper:#fff;--soft:#f5f7fa;--line:#e5e7eb;
+ --na-violet:#0f62fe;--na-electric:#0f62fe;--na-sapphire:#0f62fe;
+}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body,button,input,select,textarea{font-family:var(--site-font)!important}
+body{background:#fff;color:#161616;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{font-family:var(--site-font)!important;color:#161616}
+main h1,main h2{color:#161616!important}
+main h1 em,main h2 em,main h3 em,
+main .eyebrow,main .kicker,main .case-label,main .num,main .number,
+main .panel-label,main .tag,main .metric-label,main .chart-label,
+main .visual-kicker,main .visual-key,main .dashboard-kicker,
+main .dashboard-mark{color:#0f62fe!important}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta){text-decoration-color:#a9c8ff}
+main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{color:#0f62fe}
+main input:focus,main select:focus,main textarea:focus{border-color:#0f62fe!important;outline:3px solid rgba(15,98,254,.16)!important}
+main a.button,main a.btn,main .button.primary,main .btn.primary,
+main .button-primary,main .btn-primary,main .contact-submit,
+main .contact-btn:not(.secondary),header .nav-cta,
+header .primary-nav .nav-cta,header .navlinks .nav-cta{
+ background:#0f62fe!important;border-color:#0f62fe!important;color:#fff!important
+}
+main a.button:hover,main a.btn:hover,main .button.primary:hover,main .btn.primary:hover,
+main .button-primary:hover,main .btn-primary:hover,main .contact-submit:hover,
+main .contact-btn:not(.secondary):hover,header .nav-cta:hover,
+header .primary-nav .nav-cta:hover,header .navlinks .nav-cta:hover{
+ background:#0043ce!important;border-color:#0043ce!important;color:#fff!important
+}
+header nav a,header .primary-nav a,header .navlinks a,header nav.links a{
+ font-family:var(--site-font)!important
+}
+header nav a:hover,header .primary-nav a:hover,header .navlinks a:hover,
+body:not(.home-page) .navlinks a[aria-current=page]{color:#0f62fe!important}
+header .nav-cta{box-shadow:0 5px 14px rgba(15,98,254,.15)!important}
+body .site-header,body header{backdrop-filter:blur(14px)}
+body .site-footer,body.home-page .site-footer,body .closing-section,
+body .services-final-cta{background:#161616!important}
+body .site-footer a:hover{color:#fff}
+@media(max-width:760px){
+ body header .navlinks,body header nav.links,body header nav.primary-nav{
+  max-height:calc(100svh - 82px)!important;overflow-y:auto!important;
+  overscroll-behavior:contain;-webkit-overflow-scrolling:touch
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;
+ animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+/* Final shared chrome alignment — homepage standard across all routes. */
+header{
+ background:rgba(255,255,255,.96)!important;
+ border-bottom:1px solid #e5e7eb!important;
+ box-shadow:0 3px 18px rgba(22,22,22,.035)!important;
+}
+header .wrap.nav,header .wrap.nav-shell{
+ width:min(1200px,calc(100% - 48px))!important;
+ min-height:78px!important;margin-inline:auto!important;
+ display:flex!important;align-items:center!important;
+ justify-content:space-between!important;gap:24px!important;
+}
+header .brand{flex:0 0 auto!important;text-decoration:none!important}
+header .navlinks,header nav.links,header nav.primary-nav{
+ display:flex;align-items:center;justify-content:flex-end;
+ gap:clamp(12px,1.5vw,24px);
+}
+header .navlinks a:not(.nav-cta),header nav.links a:not(.nav-cta),
+header nav.primary-nav a:not(.nav-cta){
+ color:#161616!important;font-weight:500!important;
+ text-decoration:none!important;transition:color .18s ease,background .18s ease!important;
+}
+header .navlinks a:not(.nav-cta):hover,header .navlinks a:not(.nav-cta):focus-visible,
+header nav.links a:not(.nav-cta):hover,header nav.links a:not(.nav-cta):focus-visible,
+header nav.primary-nav a:not(.nav-cta):hover,header nav.primary-nav a:not(.nav-cta):focus-visible{
+ color:#0f62fe!important;
+}
+header .navlinks a[aria-current="page"]:not(.nav-cta),
+header nav.links a[aria-current="page"]:not(.nav-cta),
+header nav.primary-nav a[aria-current="page"]:not(.nav-cta){
+ color:#0f62fe!important;background:rgba(15,98,254,.07)!important;
+}
+header .navlinks .nav-cta,header nav .nav-cta{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-height:44px!important;padding:0 18px!important;border-radius:7px!important;
+ background:#0f62fe!important;border:1px solid #0f62fe!important;color:#fff!important;
+ font-weight:600!important;text-decoration:none!important;box-shadow:none!important;
+}
+header .navlinks .nav-cta:hover,header nav .nav-cta:hover{
+ background:#0043ce!important;border-color:#0043ce!important;color:#fff!important;
+ transform:translateY(-1px);
+}
+header button.menu{
+ display:none;align-items:center;justify-content:center;
+ width:42px;height:42px;border:1px solid #e5e7eb;border-radius:8px;
+ background:#fff;color:#161616;font-size:22px;cursor:pointer;
+}
+.site-footer{background:#161616!important;color:#fff!important}
+.site-footer .foot-heading{color:#fff!important}
+.site-footer a{color:#e5e7eb!important}
+.site-footer a:hover{color:#fff!important;text-decoration-color:#0f62fe!important}
+.site-footer .foot-note,.site-footer small,.site-footer .foot-bottom{color:#cbd0d8!important}
+@media(max-width:900px){
+ header .wrap.nav,header .wrap.nav-shell{width:calc(100% - 36px)!important;min-height:72px!important}
+ header button.menu{display:inline-flex!important}
+ header .navlinks,header nav.links,header nav.primary-nav{
+  display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;
+  z-index:100!important;max-height:calc(100svh - 72px)!important;overflow-y:auto!important;
+  flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
+  gap:4px!important;padding:12px 18px 18px!important;background:#fff!important;
+  border:1px solid #e5e7eb!important;border-top:0!important;
+  box-shadow:0 16px 28px rgba(22,22,22,.10)!important;
+ }
+ header .navlinks.open,header .navlinks.is-open,header nav.links.open,header nav.links.is-open,
+ header nav.primary-nav.open,header nav.primary-nav.is-open{display:flex!important}
+ header .navlinks a,header nav.links a,header nav.primary-nav a{
+  width:100%;min-height:44px;justify-content:flex-start!important;padding:8px 12px!important;
+ }
+ header .navlinks .nav-cta,header nav .nav-cta{margin-top:6px}
+}
+@media(prefers-reduced-motion:reduce){
+ header .navlinks a,header nav a,header button.menu{transition:none!important}
+}
+
+/* Unified navigation hover — match the homepage across every page. */
+header .primary-nav>a:not(.nav-cta),
+header .navlinks>a:not(.nav-cta),
+header nav.links>a:not(.nav-cta){
+  position:relative!important;
+  color:#161616!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  text-decoration:none!important;
+  text-decoration-line:none!important;
+  transition:color .22s ease!important;
+}
+header .primary-nav>a:not(.nav-cta)::before,
+header .primary-nav>a:not(.nav-cta)::after,
+header .navlinks>a:not(.nav-cta)::before,
+header .navlinks>a:not(.nav-cta)::after,
+header nav.links>a:not(.nav-cta)::before,
+header nav.links>a:not(.nav-cta)::after{
+  content:none!important;
+  display:none!important;
+  transform:none!important;
+  border:0!important;
+}
+header .primary-nav>a:not(.nav-cta):hover,
+header .primary-nav>a:not(.nav-cta):focus-visible,
+header .navlinks>a:not(.nav-cta):hover,
+header .navlinks>a:not(.nav-cta):focus-visible,
+header nav.links>a:not(.nav-cta):hover,
+header nav.links>a:not(.nav-cta):focus-visible{
+  color:#0f62fe!important;
+  background:transparent!important;
+  text-decoration:none!important;
+  box-shadow:none!important;
+}
+header .primary-nav>a[aria-current="page"]:not(.nav-cta),
+header .navlinks>a[aria-current="page"]:not(.nav-cta),
+header nav.links>a[aria-current="page"]:not(.nav-cta){
+  color:#0f62fe!important;
+  background:transparent!important;
+  text-decoration:none!important;
+  box-shadow:none!important;
+}
