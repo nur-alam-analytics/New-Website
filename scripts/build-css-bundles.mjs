@@ -33,6 +33,15 @@ const bundles = {
     "assets/css/site-wide-design-unification.css",
     "assets/css/consistent-typography-scale.css",
   ],
+  "assets/css/site-core-bundle.css": [
+    "assets/css/site-consistency.css",
+    "assets/css/brand-system.css",
+  ],
+  "assets/css/site-foundation-bundle.css": [
+    "assets/css/site-consistency.css",
+    "assets/css/premium-brand-refresh.css",
+    "assets/css/brand-system.css",
+  ],
   "assets/css/work-with-me-bundle.css": [
     "assets/css/pages/work-with-me.css",
     "assets/css/pages/work-with-me-refinements.css",
