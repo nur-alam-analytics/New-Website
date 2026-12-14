@@ -50,15 +50,22 @@ Removed 10 confirmed unreferenced legacy stylesheets from the repository:
 - `services-page-shell.css`
 - `services-upgrade.css`
 
-None of these files was linked from the 16 HTML pages or referenced by the resource documents inspected. The active Services and Case Studies stylesheets were not removed. The existing HTML, content, charts, and scripts were not changed in this phase.
+None of these files was linked from the 16 HTML pages or referenced by the resource documents inspected. The active Services and Case Studies stylesheets were not removed. The existing page content, analytical charts, dashboards, and interaction scripts were preserved.
+
+A canonical site shell is now applied to all 16 HTML pages:
+- One shared header structure and navigation order, with the correct active route where applicable.
+- One shared footer structure and link hierarchy.
+- Consistent CTA accessibility text and decorative-arrow handling.
+- One final shared stylesheet, `assets/css/site-shell.css`, controls header/footer layout, contrast, responsive navigation, focus states, and mobile footer layout.
+- Page-specific footer descriptors remain in the bottom line, including synthetic-data disclosures on the educational portfolio pages.
+
+The shared shell is source-validated on all 16 pages. Browser-rendered and device-level validation is still required before treating the visual refactor as complete.
 
 ## Remaining structural work
 
 ### Phase 2 — shared site shell
-- Define one canonical header and footer markup pattern.
-- Preserve route-specific active navigation state and CTA destination.
-- Keep page-specific footer notes and disclosures while standardising structure.
-- Bring older routes onto the shared shell without breaking relative links or mobile navigation.
+- Completed in this branch across all 16 HTML pages.
+- One canonical header/footer structure, shared CSS, route-aware active navigation, and preserved page-specific footer descriptors.
 
 ### Phase 3 — CSS foundations and ownership
 - Establish one authoritative token layer for typography, colour, surfaces, spacing, borders, and focus states.
