@@ -550,3 +550,12 @@ body.case-studies-index footer.site-footer .foot-bottom{
     grid-column:1/-1!important;
   }
 }
+
+
+/* Overview-only refinements moved out of individual story stylesheets. */
+.case-studies-index .study{border-radius:15px}
+.case-studies-index .study h3{letter-spacing:-.035em}
+.case-studies-index .study .story-label{display:inline-block;margin:0 0 9px;color:#ff9a3d;font:500 10px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+.case-studies-index .study .question{line-height:1.7}
+.case-studies-index .study .takeaway{line-height:1.7}
+.case-studies-index .disclaimer{line-height:1.8}
