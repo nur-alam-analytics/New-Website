@@ -134,3 +134,14 @@ body.services-page .site-footer .foot-heading { color: #a78bfa !important; }
     font-size: 14px !important;
   }
 }
+
+/* Final Services accent cleanup: remove the remaining cyan-tinted ambient effects. */
+body.services-page .services-hero {
+  background-image:
+    radial-gradient(ellipse at 82% 18%,rgba(255,107,53,.13),transparent 34%),
+    radial-gradient(ellipse at 12% 82%,rgba(167,139,250,.09),transparent 30%) !important;
+}
+body.services-page .hero-note i {
+  background: #a78bfa !important;
+  box-shadow: 0 0 0 4px rgba(167,139,250,.12) !important;
+}
