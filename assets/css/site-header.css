@@ -255,3 +255,28 @@ html body header.site-header a.brand::before{
 @media(prefers-reduced-motion:reduce){
   html body header.site-header a.brand::before{transition:none!important}
 }
+
+
+/* Standardise desktop header proportions while preserving the 180px brand mark. */
+@media (min-width:1051px){
+  html body header.site-header{
+    height:184px!important;min-height:184px!important;max-height:184px!important;
+    padding:0!important;
+  }
+  html body header.site-header>.nav-shell{
+    height:184px!important;min-height:184px!important;max-height:184px!important;
+    padding:2px 0!important;align-items:center!important;
+  }
+  html body header.site-header nav#site-navigation{
+    min-height:52px!important;padding:5px 12px!important;
+    align-items:center!important;gap:clamp(12px,1.35vw,20px)!important;
+    border-radius:8px!important;
+    box-shadow:0 8px 22px rgba(0,0,0,.28)!important;
+  }
+  html body header.site-header nav#site-navigation>a:not(.nav-cta){
+    min-height:42px!important;padding-bottom:2px!important;
+  }
+  html body header.site-header nav#site-navigation>a.nav-cta{
+    min-height:42px!important;padding:9px 14px!important;border-radius:5px!important;
+  }
+}
