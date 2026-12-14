@@ -403,6 +403,47 @@
   <link rel="stylesheet" href="/assets/css/site-wide-design-unification.css?v=20261214-unify1">
   <link rel="stylesheet" href="/assets/css/consistent-typography-scale.css?v=20261214-type1">
   <link rel="stylesheet" href="/assets/css/home-dashboard-alignment.css?v=20261214-align1">
+  <style id="homepage-customer-journey-type-refinement">
+    /* Clear, readable hierarchy for the five customer-journey stages. */
+    body.home-page main .brand-journey .journey-step .journey-kicker {
+      min-height:0!important;
+      margin:0 0 11px!important;
+      font-size:clamp(10px,.78vw,11px)!important;
+      line-height:1.45!important;
+      letter-spacing:.105em!important;
+      font-weight:500!important;
+    }
+    body.home-page main .brand-journey .journey-step h3 {
+      margin:0 0 11px!important;
+      font-size:clamp(21px,1.65vw,25px)!important;
+      line-height:1.2!important;
+      letter-spacing:-.035em!important;
+      font-weight:600!important;
+    }
+    body.home-page main .brand-journey .journey-step>p:last-child {
+      max-width:250px!important;
+      margin:0!important;
+      font-size:clamp(15px,1.02vw,16px)!important;
+      line-height:1.6!important;
+      font-weight:400!important;
+    }
+    @media(max-width:760px) {
+      body.home-page main .brand-journey .journey-step .journey-kicker {
+        margin:0 0 5px!important;
+        font-size:10px!important;
+      }
+      body.home-page main .brand-journey .journey-step h3 {
+        margin:0 0 6px!important;
+        font-size:21px!important;
+        line-height:1.22!important;
+      }
+      body.home-page main .brand-journey .journey-step>p:last-child {
+        max-width:100%!important;
+        font-size:15px!important;
+        line-height:1.58!important;
+      }
+    }
+  </style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
