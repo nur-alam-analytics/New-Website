@@ -39,3 +39,8 @@ Ten CSS files with no page references, no code-search references, and no documen
 ## Scope and safeguards
 
 Preserve page-specific chart geometry, animations, reduced-motion behaviour, responsive rules, and data visualisations when making future changes. Confirm the generated bundles with `--check` after every source edit.
+
+
+## Homepage-only rule separation (2026-12-14)
+
+The shared `site-consistency.css` layer no longer carries rules scoped exclusively to `body.home-page`. The homepage loads its own dedicated bundle and does not import the shared interior foundation; the other pages that import the shared layer do not use the `home-page` body class. Homepage-only selectors were therefore dead code in this shared source. The cleanup removed those selectors while retaining non-homepage selectors from mixed selector groups, including shared footer and focus states. The generated `site-core`, `site-foundation`, `sample-analysis`, and `work-with-me` bundles were regenerated with the updated source in its original cascade position. Page-specific styling and chart rules were not intentionally changed.
