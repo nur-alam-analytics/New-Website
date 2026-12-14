@@ -1,5 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
+const checkOnly = process.argv.includes("--check");
+
 const bundles = {
   "assets/css/homepage-bundle.css": [
     "assets/css/fresh-home.css",
@@ -68,13 +70,42 @@ const bundles = {
   ],
 };
 
+const staleBundles = [];
+
 for (const [output, sources] of Object.entries(bundles)) {
+  const duplicateSources = sources.filter((source, index) => sources.indexOf(source) !== index);
+  if (duplicateSources.length) {
+    throw new Error(`${output} lists duplicate source(s): ${duplicateSources.join(", ")}`);
+  }
+
   const sections = await Promise.all(
     sources.map(async (source) => {
       const css = await readFile(source, "utf8");
       return `/* === Preserved source: ${source} === */\n${css}`;
     }),
   );
-  await writeFile(output, sections.join("\n"), "utf8");
-  process.stdout.write(`Built ${output} from ${sources.length} ordered stylesheets.\n`);
+  const expected = sections.join("\n");
+
+  if (checkOnly) {
+    let actual;
+    try {
+      actual = await readFile(output, "utf8");
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+
+    if (actual !== expected) {
+      staleBundles.push(output);
+      process.stdout.write(`STALE ${output}\n`);
+    } else {
+      process.stdout.write(`Verified ${output} (${sources.length} ordered sources).\n`);
+    }
+  } else {
+    await writeFile(output, expected, "utf8");
+    process.stdout.write(`Built ${output} from ${sources.length} ordered stylesheets.\n`);
+  }
+}
+
+if (checkOnly && staleBundles.length) {
+  throw new Error(`Generated CSS bundle(s) are missing or stale: ${staleBundles.join(", ")}. Run node scripts/build-css-bundles.mjs to rebuild them.`);
 }
