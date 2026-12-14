@@ -230,6 +230,36 @@
   </style>
 
   <link rel="stylesheet" href="/assets/css/customer-journey-motion.css?v=20261214-journey-motion1">
+
+  <style id="homepage-black-surface-white-type-final">
+    body.brand-home,body.brand-home .site-header,body.brand-home main,body.brand-home main>section,body.brand-home main .brand-section,body.brand-home main .brand-hero,body.brand-home main .brand-closing,body.brand-home .site-footer{background-color:#08090d!important;background-image:none!important}
+    body.brand-home main :is(.brand-hero-copy,.brand-orbit,.brand-section-inner,.brand-section-intro,.brand-story-copy,.brand-section-heading,.journey-step,.signal-composition,.signal-card,.signal-center,.question-list,.question-list article,.brand-principle-inner,.principle-bottom,.explore-links,.explore-links a,.brand-closing-inner,.brand-pullquote){background-color:transparent!important}
+    body.brand-home :is(header,main,footer) :is(h1,h2,h3,h4,h5,h6,p,li,blockquote,dt,dd,label,figcaption,small,strong,em,b,i,span,a,time,cite,summary){color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;visibility:visible!important;text-shadow:none!important}
+    body.brand-home :is(header,main,footer) :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label span,.orbit-core span,.signal-card span,.signal-card small,.brand-pullquote span){color:#35d8f2!important;-webkit-text-fill-color:#35d8f2!important}
+    body.brand-home main :is(h1 em,h2 em,h3 em,.orbit-label strong,.brand-pullquote strong){color:#ff9a3d!important;-webkit-text-fill-color:#ff9a3d!important}
+    body.brand-home .site-header{border-bottom:1px solid #29313a!important;box-shadow:none!important}
+    body.brand-home .site-header :is(.brand-name,.brand-name b,.navlinks a:not(.nav-cta)){color:#fff!important;-webkit-text-fill-color:#fff!important}
+    body.brand-home main :is(.brand-button,.brand-button-dark,.brand-button-light,.button-primary,.button-light,.nav-cta){color:#08090d!important;-webkit-text-fill-color:#08090d!important}
+    body.brand-home main :is(.brand-button-dark,.brand-button-light,.brand-button,.button-primary,.button-light){background:#ff9a3d!important;border-color:#ff9a3d!important}
+    body.brand-home main svg :is(text,tspan){fill:#fff!important}
+    body.brand-home main svg :is(.accent,.accent-text){fill:#35d8f2!important}
+    body.brand-home .site-footer :is(p,small,a,span,.foot-heading,.foot-note,.foot-bottom){color:#fff!important;-webkit-text-fill-color:#fff!important}
+  </style>
+  <style id="homepage-mobile-and-card-surface-fix">
+    body.brand-home .menu-toggle{display:none;align-items:center;justify-content:center;color:#fff!important;-webkit-text-fill-color:#fff!important;background:#111720!important;border:1px solid #35d8f2!important;border-radius:8px!important;box-shadow:0 0 18px rgba(53,216,242,.12)!important}
+    body.brand-home .menu-toggle:focus-visible{outline:2px solid #ff9a3d!important;outline-offset:4px!important}
+    body.brand-home .primary-nav{background:#0d1118!important;border:1px solid #293541!important;box-shadow:0 18px 42px rgba(0,0,0,.45)!important}
+    body.brand-home .primary-nav a:not(.nav-cta){color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:#293541!important}
+    body.brand-home .primary-nav a:not(.nav-cta):hover,body.brand-home .primary-nav a:not(.nav-cta):focus-visible{color:#ff9a3d!important;-webkit-text-fill-color:#ff9a3d!important}
+    body.brand-home .primary-nav .nav-cta{color:#08090d!important;-webkit-text-fill-color:#08090d!important;background:#ff9a3d!important;border:1px solid #ff9a3d!important}
+    body.brand-home .explore-links a{display:block;min-width:0;padding:22px 24px;background:#111720!important;border:1px solid #293541!important;border-radius:12px;transition:border-color .25s ease,transform .25s ease,background .25s ease}
+    body.brand-home .explore-links a:hover,body.brand-home .explore-links a:focus-visible{background:#151d27!important;border-color:#ff9a3d!important;transform:translateY(-3px)}
+    body.brand-home .explore-links a span{display:block;color:#35d8f2!important;-webkit-text-fill-color:#35d8f2!important}
+    body.brand-home .explore-links a strong{color:#fff!important;-webkit-text-fill-color:#fff!important}
+    body.brand-home .explore-links a i{color:#ff9a3d!important}
+    @media(max-width:760px){body.brand-home .menu-toggle{display:flex!important;flex:0 0 42px}body.brand-home .primary-nav{top:71px!important;left:0!important;right:0!important;padding:14px 22px 20px!important}body.brand-home .primary-nav.is-open{display:grid!important}body.brand-home .explore-links{grid-template-columns:1fr!important;gap:12px!important}body.brand-home .explore-links a{padding:19px 20px}}
+  </style>
+
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -317,27 +347,27 @@
         </div>
         <div class="journey-track" aria-label="A five-stage customer journey">
           <article class="journey-step">
-            <span class="journey-index">01</span><div class="journey-node"><i></i></div>
+            <div class="journey-node"><i></i></div>
             <p class="journey-kicker">THE FIRST CHOICE</p><h3>Discovery</h3>
             <p>A customer finds your brand and decides to buy.</p>
           </article>
           <article class="journey-step">
-            <span class="journey-index">02</span><div class="journey-node"><i></i></div>
+            <div class="journey-node"><i></i></div>
             <p class="journey-kicker">WHAT HAPPENS NEXT</p><h3>Experience</h3>
             <p>The product and the experience shape what comes after checkout.</p>
           </article>
           <article class="journey-step">
-            <span class="journey-index">03</span><div class="journey-node"><i></i></div>
+            <div class="journey-node"><i></i></div>
             <p class="journey-kicker">A NEW DECISION</p><h3>Return</h3>
             <p>A later purchase adds another piece to the customer story.</p>
           </article>
           <article class="journey-step">
-            <span class="journey-index">04</span><div class="journey-node"><i></i></div>
+            <div class="journey-node"><i></i></div>
             <p class="journey-kicker">THE PATTERN</p><h3>Relationships</h3>
             <p>Across customers and time, individual decisions become meaningful patterns.</p>
           </article>
           <article class="journey-step">
-            <span class="journey-index">05</span><div class="journey-node"><i></i></div>
+            <div class="journey-node"><i></i></div>
             <p class="journey-kicker">THE BIGGER PICTURE</p><h3>Understanding</h3>
             <p>Those patterns reveal a richer picture of customer relationships and business performance.</p>
           </article>
