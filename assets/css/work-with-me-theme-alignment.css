@@ -1,0 +1,97 @@
+/* Work With Me: final alignment to the current black, white and orange homepage theme.
+   Loaded last to neutralise older blue/cyan profile and legacy theme rules.
+   Preserves the page structure, content, spacing and interactions. */
+body.work-with-me-page.profile-page {
+  --page-accent: #ff9a3d !important;
+  --profile-orange: #ff9a3d !important;
+  --wm-blue: #ff9a3d !important;
+  --wm-blue-hover: #ffb36d !important;
+  --profile-bg: #08090d !important;
+  --profile-surface: #0e1118 !important;
+  --profile-card: #111722 !important;
+  --profile-line: #29313a !important;
+  background: #08090d !important;
+  color: #fff !important;
+}
+body.work-with-me-page.profile-page main,
+body.work-with-me-page.profile-page main > section {
+  background-color: #08090d !important;
+  color: #fff !important;
+}
+body.work-with-me-page.profile-page main .profile-section:nth-of-type(even) {
+  background-color: #0e1118 !important;
+}
+body.work-with-me-page.profile-page main :is(.eyebrow,.career-date,.career-topline>span,.education-year,.education-index,.approach-item>span,.principles-grid article>span,.statement-caption,.profile-cta .eyebrow) {
+  color: #ff9a3d !important;
+  -webkit-text-fill-color: #ff9a3d !important;
+}
+body.work-with-me-page.profile-page main :is(em,.profile-statement strong,.profile-actions .text-link,.profile-actions .text-link:hover) {
+  color: #ff9a3d !important;
+  -webkit-text-fill-color: #ff9a3d !important;
+}
+body.work-with-me-page.profile-page main :is(a:not(.btn):not(.nav-cta):not(.brand),.education-entry a) {
+  color: #ffad63 !important;
+  text-decoration-color: rgba(255,154,61,.45) !important;
+}
+body.work-with-me-page.profile-page main :is(.profile-statement,.principles-grid article,.best-fit) {
+  border-color: #29313a !important;
+}
+body.work-with-me-page.profile-page main .profile-statement,
+body.work-with-me-page.profile-page main .principles-grid article,
+body.work-with-me-page.profile-page main .best-fit {
+  background: linear-gradient(145deg,#111722,#0b0e14) !important;
+}
+body.work-with-me-page.profile-page main :is(.profile-statement,.best-fit) {
+  border-left: 2px solid #ff9a3d !important;
+}
+body.work-with-me-page.profile-page main .career-marker:before {
+  background: #ff9a3d !important;
+  box-shadow: 0 0 16px rgba(255,154,61,.35) !important;
+}
+body.work-with-me-page.profile-page main .profile-hero,
+body.work-with-me-page.profile-page main .profile-cta {
+  background:
+    radial-gradient(ellipse at 82% 20%,rgba(255,154,61,.13),transparent 34%),
+    radial-gradient(ellipse at 8% 82%,rgba(255,154,61,.07),transparent 32%),
+    #08090d !important;
+}
+body.work-with-me-page.profile-page main .btn,
+body.work-with-me-page.profile-page .site-header .primary-nav .nav-cta {
+  background: #ff9a3d !important;
+  border-color: #ff9a3d !important;
+  color: #08090d !important;
+  -webkit-text-fill-color: #08090d !important;
+}
+body.work-with-me-page.profile-page main .btn:hover,
+body.work-with-me-page.profile-page .site-header .primary-nav .nav-cta:hover {
+  background: #ffb36d !important;
+  border-color: #ffb36d !important;
+  color: #08090d !important;
+  -webkit-text-fill-color: #08090d !important;
+}
+body.work-with-me-page.profile-page .site-header {
+  background: rgba(8,9,13,.98) !important;
+  border-bottom: 1px solid #29313a !important;
+}
+body.work-with-me-page.profile-page .site-header .primary-nav a[aria-current="page"],
+body.work-with-me-page.profile-page .site-header .primary-nav a:not(.nav-cta):hover {
+  color: #ff9a3d !important;
+  -webkit-text-fill-color: #ff9a3d !important;
+}
+body.work-with-me-page.profile-page .site-header .primary-nav a:not(.nav-cta) {
+  color: #f1f4f8 !important;
+  -webkit-text-fill-color: #f1f4f8 !important;
+}
+body.work-with-me-page.profile-page .site-footer,
+body.work-with-me-page.profile-page footer.site-footer {
+  background: #000 !important;
+  background-color: #000 !important;
+  color: #e2e8f0 !important;
+}
+body.work-with-me-page.profile-page .site-footer .foot-heading {
+  color: #ff9a3d !important;
+  -webkit-text-fill-color: #ff9a3d !important;
+}
+body.work-with-me-page.profile-page :focus-visible {
+  outline-color: #ff9a3d !important;
+}
