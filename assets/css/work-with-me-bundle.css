@@ -5330,3 +5330,6 @@ body.profile-page main .profile-faq-list summary::after{content:"+";position:abs
 body.profile-page main .profile-faq-list details[open] summary::after{content:"−"}
 body.profile-page main .profile-faq-list p{max-width:790px;margin:12px 0 2px;color:#526078;font-size:15px;line-height:1.75}
 @media(max-width:700px){body.profile-page main .profile-faq-list{margin-top:22px}body.profile-page main .profile-faq-list details{padding:17px 0}body.profile-page main .profile-faq-list summary{font-size:16px}}
+
+/* Keep the footer's Shopify positioning line fully legible on black. */
+body.work-with-me-page footer.site-footer .foot-bottom span:last-child{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
