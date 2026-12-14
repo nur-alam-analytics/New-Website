@@ -718,124 +718,82 @@ body.story-case-study .metric-notes p{color:#aeb9c8!important}
   :is(body.repeat-revenue-case,body.story-case-study) :is(.nav-shell,.wrap.nav,.wrap.nav-shell){min-height:72px}
 }
 
-/* Case Studies overview parity: use the same shared visual foundation as the
-   four story pages, while leaving the overview's own grid and chart layout intact.
-   This is deliberately scoped so it cannot alter Home, Services or other pages. */
-body.case-studies-index{
-  --cs-bg:#08090d;
-  --cs-surface:#10141d;
-  --cs-panel:#141923;
-  --cs-panel-raised:#1a202c;
-  --cs-line:rgba(226,232,240,.14);
-  --cs-text:#f7f8fb;
-  --cs-copy:#e2e8f0;
-  --cs-muted:#cbd5e1;
-  --cs-orange:#ff9a3d;
-  --cs-orange-bright:#ff6b35;
-  --cs-violet:#a78bfa;
-  --cs-width:1180px;
-  background:var(--cs-bg)!important;
-  color:var(--cs-copy)!important;
-  font-family:"IBM Plex Sans",Arial,sans-serif!important;
-  font-size:16px!important;
-  line-height:1.7!important;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
+/* Final visual lock for all four story pages.
+   The story-specific stylesheets retain layout and chart geometry; this shared
+   layer owns the visible palette, surfaces, typography and controls. */
+:is(body.repeat-revenue-case,body.story-case-study){
+  background:#08090d!important;color:#e2e8f0!important;
+  color-scheme:dark;font-family:"IBM Plex Sans",Arial,sans-serif!important;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
-body.case-studies-index :is(h1,h2,h3,h4,h5,h6){
-  color:var(--cs-text)!important;
-  font-family:"IBM Plex Sans",Arial,sans-serif!important;
-  font-weight:600!important;
-  letter-spacing:-.04em!important;
-  text-wrap:balance;
-}
-body.case-studies-index h1{
-  font-size:clamp(2.625rem,4.6vw,4rem)!important;
-  line-height:1.06!important;
-}
-body.case-studies-index h2{
-  font-size:clamp(2rem,3.15vw,2.75rem)!important;
-  line-height:1.12!important;
-}
-body.case-studies-index h3{
-  font-size:clamp(1.125rem,1.45vw,1.375rem)!important;
-  line-height:1.3!important;
-}
-body.case-studies-index :is(p,li,dd,dt){
+:is(body.repeat-revenue-case,body.story-case-study) :is(h1,h2,h3,h4,h5,h6){
+  color:#f7f8fb!important;-webkit-text-fill-color:#f7f8fb!important;
   font-family:"IBM Plex Sans",Arial,sans-serif!important;
 }
-body.case-studies-index :is(.eyebrow,.kicker,.story-label,.portfolio-brief-top,.portfolio-live,.portfolio-brief-step>span,.hero-foot span){
-  font-family:"DM Mono",monospace!important;
+:is(body.repeat-revenue-case,body.story-case-study) :is(p,li,dd,dt,figcaption,small,.lead,.rr-intro,.rr-small-note,.source,.chart-foot,.foot-note){
+  color:#d5dce6;
 }
-body.case-studies-index .wrap{
-  width:min(1180px,calc(100% - clamp(36px,8vw,128px)))!important;
-  max-width:1180px!important;
+:is(body.repeat-revenue-case,body.story-case-study) :is(.eyebrow,.kicker,.rr-kicker,.rr-overline,.step>b,.step>span,.limit>span,.metric-label,.visual-kicker,.detail-kicker,.source a){
+  color:#ffad63!important;
 }
-body.case-studies-index .site-header{
-  background:rgba(8,9,13,.98)!important;
-  border-bottom:1px solid rgba(255,255,255,.14)!important;
-}
-body.case-studies-index .brand-mark{
-  background:#ff9a3d!important;
-  color:#08090d!important;
-  border-radius:8px!important;
-}
-body.case-studies-index .primary-nav>a:not(.nav-cta){
-  color:#fff!important;
-  font-family:"IBM Plex Sans",Arial,sans-serif!important;
-  font-size:13px!important;
-  font-weight:550!important;
-}
-body.case-studies-index .primary-nav>a:not(.nav-cta):hover,
-body.case-studies-index .primary-nav>a[aria-current=page]{
-  color:#a78bfa!important;
-}
-body.case-studies-index .nav-cta{
-  min-height:46px!important;
-  border-radius:4px!important;
-  background:#ff9a3d!important;
-  color:#08090d!important;
-  font-family:"IBM Plex Sans",Arial,sans-serif!important;
-  font-size:13px!important;
-  font-weight:650!important;
-  box-shadow:none!important;
-}
-body.case-studies-index :is(.portfolio-brief,.study){
-  border:1px solid rgba(226,232,240,.14)!important;
-  border-radius:10px!important;
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-disclosure,.rr-callout,.rr-insight,.rr-delivery,.rr-delivery aside,.rr-check-grid>div,.rr-chart,.rr-figure,.rr-table-wrap,.rr-limit-list>div,.metrics,.metric,.panel,.mini,.step,.callout,.limit,.disclosure,.inventory-reading>div,.ss-insight,.ss-method,.ss-simulation-grid article,.portfolio-note,.ss-note,.ss-table-note,.chart,.visual-card,.cdnow-figure,.hero-card,.cta,.tradeoff-visual,.analysis-walkthrough .walkthrough-shell){
+  background-color:#111722!important;
+  border-color:rgba(226,232,240,.14)!important;
+  color:#e2e8f0!important;
   box-shadow:0 14px 36px rgba(0,0,0,.18)!important;
 }
-body.case-studies-index .portfolio-brief{
-  background:linear-gradient(155deg,#171e2a,#10141d)!important;
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-delivery aside,.inventory-reading>p,.rr-disclosure,.rr-insight,.callout,.disclosure,.portfolio-note,.ss-note,.ss-table-note){
+  background:#171e2a!important;border-left-color:#ff9a3d!important;color:#e2e8f0!important;
 }
-body.case-studies-index .study{
-  background:linear-gradient(155deg,#151b26,#10141d)!important;
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-metrics,.metrics,.rr-table-wrap,.evidence-table,.ss-results-table,.diagnostic-table){
+  background:#10141d!important;color:#e2e8f0!important;border-color:rgba(226,232,240,.14)!important;
 }
-body.case-studies-index .site-footer{
-  background:#000!important;
-  border-top:1px solid rgba(255,255,255,.14)!important;
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-table-wrap th,.evidence-table thead th,.ss-results-table thead th,.diagnostic-table thead th){
+  background:#1b2330!important;color:#e2e8f0!important;border-color:rgba(226,232,240,.14)!important;
 }
-body.case-studies-index .site-footer :is(p,small,.foot-note,.foot-bottom){
-  color:#cbd5e1!important;
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-table-wrap td,.evidence-table td,.ss-results-table td,.diagnostic-table td){
+  background:#10141d!important;color:#d5dce6!important;border-color:rgba(226,232,240,.12)!important;
 }
-body.case-studies-index .site-footer a:not(.brand){
+:is(body.repeat-revenue-case,body.story-case-study) :is(.metric strong,.rr-metrics strong,.rr-check-grid strong,.mini .big-num,.inventory-reading strong,.ss-insight strong,.ss-simulation-grid strong){
+  color:#ffad63!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-button,.btn,.button,.cta .button,.cta .btn,.rr-final-cta .rr-button){
+  background:linear-gradient(105deg,#ffc247,#ff9a3d)!important;
+  border:1px solid #ff9a3d!important;color:#08090d!important;
+  border-radius:4px!important;font-weight:700!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-button,.btn,.button,.cta .button,.cta .btn):hover{
+  background:#ffc247!important;color:#08090d!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.fill,.rr-fill,.model-fill,.baseline-fill){
+  background:linear-gradient(90deg,#ff9a3d,#a78bfa)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.track,.rr-track,.bar-track){
+  background:#273244!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(header,.site-header){
+  background:rgba(8,9,13,.98)!important;border-bottom:1px solid rgba(226,232,240,.14)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(header .navlinks a,header nav a,.primary-nav a:not(.nav-cta)){
   color:#e2e8f0!important;
 }
-body.case-studies-index .site-footer :is(.foot-heading,.footer-column>b){
+:is(body.repeat-revenue-case,body.story-case-study) :is(header .navlinks a:hover,header nav a:hover,header .navlinks a[aria-current=page]){
+  color:#a78bfa!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) footer.site-footer{
+  background:#050609!important;color:#e2e8f0!important;border-top:1px solid rgba(226,232,240,.16)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) footer.site-footer :is(p,small,.foot-note,.foot-bottom){
+  color:#cbd5e1!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) footer.site-footer a{
+  color:#e2e8f0!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) footer.site-footer .foot-heading{
   color:#a78bfa!important;
 }
 @media(max-width:760px){
-  body.case-studies-index .wrap{
-    width:calc(100% - 36px)!important;
-  }
-  body.case-studies-index h1{
-    font-size:clamp(2.375rem,9vw,2.75rem)!important;
-  }
-  body.case-studies-index h2{
-    font-size:clamp(1.875rem,7vw,2.125rem)!important;
-  }
-  body.case-studies-index h3{
-    font-size:1.125rem!important;
+  :is(body.repeat-revenue-case,body.story-case-study) :is(header .navlinks,.primary-nav){
+    background:#08090d!important;border-top:1px solid rgba(226,232,240,.14)!important;
   }
 }
-
