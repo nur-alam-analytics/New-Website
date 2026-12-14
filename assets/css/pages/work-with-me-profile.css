@@ -1,5 +1,5 @@
 /* Work With Me profile — visual system matched to the current homepage.
-   Dark surfaces, white typography, cyan section markers and warm orange emphasis. */
+   Dark surfaces, white typography and a consistent warm orange accent system. */
 body.profile-page{
   --profile-bg:#08090d;
   --profile-surface:#0e1118;
@@ -8,7 +8,7 @@ body.profile-page{
   --profile-ink:#ffffff;
   --profile-muted:#e2e8f0;
   --profile-soft:#10151d;
-  --profile-cyan:#35d8f2;
+  --profile-orange:#ff9a3d;
   --profile-orange:#ff9a3d;
   margin:0!important;
   background:var(--profile-bg)!important;
@@ -62,7 +62,7 @@ body.profile-page main .education-index,
 body.profile-page main .approach-item>span,
 body.profile-page main .principles-grid article>span,
 body.profile-page main .statement-caption{
-  color:var(--profile-cyan)!important;
+  color:var(--profile-orange)!important;
   font-family:"DM Mono",ui-monospace,monospace!important;
   font-size:10px!important;
   font-weight:500!important;
@@ -80,7 +80,7 @@ body.profile-page main .profile-hero{
   border-bottom:1px solid var(--profile-line)!important;
   background:
     radial-gradient(ellipse at 82% 20%,rgba(255,154,61,.13),transparent 34%),
-    radial-gradient(ellipse at 8% 82%,rgba(53,216,242,.08),transparent 32%),
+    radial-gradient(ellipse at 8% 82%,rgba(255,154,61,.08),transparent 32%),
     #08090d!important;
 }
 body.profile-page main .profile-hero-grid{
@@ -305,7 +305,7 @@ body.profile-page main .collaboration-copy>p:first-child{margin-top:0}
 body.profile-page main .best-fit{
   margin-top:35px;
   padding:24px 26px;
-  border-left:2px solid var(--profile-cyan);
+  border-left:2px solid var(--profile-orange);
   background:#111722!important;
 }
 body.profile-page main .best-fit h3{
@@ -326,7 +326,7 @@ body.profile-page main .profile-cta-grid{
   align-items:center;
   gap:50px;
 }
-body.profile-page main .profile-cta .eyebrow{color:var(--profile-cyan)!important}
+body.profile-page main .profile-cta .eyebrow{color:var(--profile-orange)!important}
 body.profile-page main .profile-cta h2{color:#fff!important;max-width:720px}
 body.profile-page main .profile-cta p{
   max-width:690px;
@@ -375,8 +375,8 @@ body.profile-page .site-header .primary-nav a[aria-current="page"]{
   -webkit-text-fill-color:var(--profile-orange)!important;
 }
 body.profile-page .site-header .primary-nav a:not(.nav-cta):hover{
-  color:var(--profile-cyan)!important;
-  -webkit-text-fill-color:var(--profile-cyan)!important;
+  color:var(--profile-orange)!important;
+  -webkit-text-fill-color:var(--profile-orange)!important;
 }
 body.profile-page .site-header .menu-toggle{color:#fff!important}
 body.profile-page .site-footer{
@@ -389,7 +389,7 @@ body.profile-page .site-footer :is(p,small,a,span){
 }
 body.profile-page .site-footer .brand-name{color:#fff!important;-webkit-text-fill-color:#fff!important}
 body.profile-page .site-footer a:hover{color:var(--profile-orange)!important;-webkit-text-fill-color:var(--profile-orange)!important}
-body.profile-page .site-footer .foot-heading{color:var(--profile-cyan)!important}
+body.profile-page .site-footer .foot-heading{color:var(--profile-orange)!important}
 @media(max-width:900px){
   body.profile-page main .profile-hero-grid{grid-template-columns:1fr;gap:40px}
   body.profile-page main .profile-statement{max-width:520px}

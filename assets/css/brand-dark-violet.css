@@ -24,3 +24,10 @@ body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54e4f5"],
 body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#35D8F2"],
 body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54E4F5"]{fill:var(--brand-violet)!important}
 body.brand-home .brand-hero{background-image:radial-gradient(ellipse at 78% 22%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 8% 82%,rgba(139,92,246,.09),transparent 30%)!important}
+
+
+/* Complete Services accent audit: remove remaining hard-coded cyan treatments. */
+body.services-page .deliverables{border-color:var(--brand-violet-line)!important}
+body.services-page .service-card-partner{border-color:var(--brand-violet-line)!important}
+body.services-page .data-section{background-image:radial-gradient(ellipse at 5% 50%,rgba(139,92,246,.07),transparent 32%)!important}
+body.services-page .services-hero{background-image:radial-gradient(ellipse at 82% 18%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 12% 82%,rgba(139,92,246,.09),transparent 30%)!important}
