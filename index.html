@@ -315,16 +315,27 @@
         </div>
         <div class="gd-main-chart">
           <div class="gd-chart-heading"><div><span>01 / CUSTOMER RETENTION</span><strong>Which customers keep coming back?</strong></div><em>RETENTION BY COHORT</em></div>
-          <svg viewBox="0 0 620 210" role="img" aria-label="Illustrative customer retention curves over six months">
-            <g class="gd-grid"><path d="M48 24H600M48 65H600M48 106H600M48 147H600M48 188H600"/></g>
-            <g class="gd-axis-labels"><text x="8" y="28">100%</text><text x="16" y="69">75%</text><text x="16" y="110">50%</text><text x="16" y="151">25%</text><text x="33" y="192">0</text><text x="48" y="207">MONTH 0</text><text x="146" y="207">1</text><text x="244" y="207">2</text><text x="342" y="207">3</text><text x="440" y="207">4</text><text x="570" y="207">5</text></g>
-            <path class="gd-area" d="M48 24 C105 34 119 50 158 62 S226 82 266 91 S352 111 386 119 S477 139 502 145 S566 157 600 164 L600 188 L48 188Z"/>
-            <path class="gd-line gd-line-a" d="M48 24 C105 34 119 50 158 62 S226 82 266 91 S352 111 386 119 S477 139 502 145 S566 157 600 164"/>
-            <path class="gd-line gd-line-b" d="M48 24 C103 42 122 62 158 76 S226 102 266 113 S350 132 386 141 S472 158 502 164 S565 174 600 178"/>
-            <path class="gd-line gd-line-c" d="M48 24 C103 29 122 40 158 48 S226 64 266 71 S350 86 386 92 S472 105 502 111 S565 122 600 128"/>
-            <circle class="gd-point" cx="600" cy="164" r="4"/><circle class="gd-point gd-point-2" cx="600" cy="128" r="4"/>
+          <svg class="gd-retention-plot" viewBox="0 0 620 238" role="img" aria-label="Customer retention by cohort across six months">
+            <defs>
+              <linearGradient id="retention-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9142" stop-opacity=".18"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></linearGradient>
+            </defs>
+            <g class="gd-grid">
+              <path d="M58 22H600M58 66H600M58 110H600M58 154H600M58 198H600"/>
+              <path class="gd-axis" d="M58 22V198H600"/>
+            </g>
+            <g class="gd-axis-labels">
+              <text x="8" y="26">100%</text><text x="18" y="70">75%</text><text x="18" y="114">50%</text><text x="18" y="158">25%</text><text x="35" y="202">0%</text>
+              <text x="58" y="222" text-anchor="middle">M0</text><text x="166" y="222" text-anchor="middle">M1</text><text x="274" y="222" text-anchor="middle">M2</text><text x="382" y="222" text-anchor="middle">M3</text><text x="490" y="222" text-anchor="middle">M4</text><text x="598" y="222" text-anchor="middle">M5</text>
+            </g>
+            <path class="gd-area" d="M58 22 C95 31 128 45 166 60 S238 83 274 91 S346 111 382 120 S454 139 490 146 S562 159 598 166 L598 198H58Z"/>
+            <path class="gd-line gd-line-a" d="M58 22 C95 31 128 45 166 60 S238 83 274 91 S346 111 382 120 S454 139 490 146 S562 159 598 166"/>
+            <path class="gd-line gd-line-b" d="M58 22 C96 40 130 59 166 77 S238 101 274 113 S346 132 382 142 S454 159 490 166 S562 180 598 184"/>
+            <path class="gd-line gd-line-c" d="M58 22 C96 27 130 37 166 48 S238 66 274 73 S346 88 382 95 S454 108 490 115 S562 127 598 133"/>
+            <g class="gd-data-points gd-points-a"><circle cx="58" cy="22" r="3.2"/><circle cx="166" cy="60" r="3.2"/><circle cx="274" cy="91" r="3.2"/><circle cx="382" cy="120" r="3.2"/><circle cx="490" cy="146" r="3.2"/><circle cx="598" cy="166" r="4.2"/></g>
+            <g class="gd-data-points gd-points-b"><circle cx="58" cy="22" r="2.7"/><circle cx="166" cy="77" r="2.7"/><circle cx="274" cy="113" r="2.7"/><circle cx="382" cy="142" r="2.7"/><circle cx="490" cy="166" r="2.7"/><circle cx="598" cy="184" r="3.8"/></g>
+            <g class="gd-data-points gd-points-c"><circle cx="58" cy="22" r="2.7"/><circle cx="166" cy="48" r="2.7"/><circle cx="274" cy="73" r="2.7"/><circle cx="382" cy="95" r="2.7"/><circle cx="490" cy="115" r="2.7"/><circle cx="598" cy="133" r="3.8"/></g>
           </svg>
-          <div class="gd-legend"><span><i class="gd-key-a"></i>COHORT A</span><span><i class="gd-key-b"></i>COHORT B</span><span><i class="gd-key-c"></i>COHORT C</span><span class="gd-sample">EXAMPLE DATA</span></div>
+          <div class="gd-legend"><span><i class="gd-key-a"></i>COHORT A</span><span><i class="gd-key-b"></i>COHORT B</span><span><i class="gd-key-c"></i>COHORT C</span></div>
         </div>
         <div class="gd-lower">
           <div class="gd-cohort"><div class="gd-small-head"><span>02 / COHORT ANALYSIS</span><b>MONTHLY RETENTION (%)</b></div>
