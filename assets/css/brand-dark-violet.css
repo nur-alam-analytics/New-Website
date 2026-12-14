@@ -1,0 +1,26 @@
+/* Unified dark-violet accent system: replaces cyan/aqua accents without changing the orange/amber brand. */
+:root{--brand-violet:#8B5CF6;--brand-violet-soft:rgba(139,92,246,.14);--brand-violet-line:rgba(139,92,246,.34)}
+body.services-page{--cyan:var(--brand-violet);--violet:var(--brand-violet)}
+body.services-page .services-hero{background-image:radial-gradient(ellipse at 82% 18%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 12% 82%,rgba(139,92,246,.09),transparent 30%)}
+body.services-page .data-section{background-image:radial-gradient(ellipse at 5% 50%,rgba(139,92,246,.07),transparent 32%)}
+body.services-page :is(.text-link,.visual-heading>span,.signal-value,.deliverables-head,.deliverables-foot,.card-top,.process-grid article>span,.footer-grid>div>b){color:var(--brand-violet)!important}
+body.services-page .hero-note i{background:var(--brand-violet)!important;box-shadow:0 0 0 4px var(--brand-violet-soft)!important}
+body.services-page .eyebrow>span{background:linear-gradient(90deg,var(--orange),var(--amber),var(--brand-violet))!important}
+body.services-page .curve-two{stroke:var(--brand-violet)!important}
+body.services-page .deliverables{border-color:var(--brand-violet-line)!important}
+body.services-page .service-card-partner{border-color:var(--brand-violet-line)!important}
+body.services-page .data-section{background-color:var(--night)!important}
+body.brand-home{--brand-violet:#8B5CF6}
+body.brand-home main :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label span,.orbit-core span,.signal-card span,.signal-card small,.brand-pullquote span,.proof-assets-note,.proof-asset-type,.proof-visual-top,.proof-visual-foot,.proof-report-head,.proof-report-tag,.hero-project-kicker,.hero-project-index,.hero-project-caption,.hero-project-footer){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
+body.brand-home main :is(.brand-text-link,.explore-links a,.brand-closing-email,.proof-asset-copy a){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
+body.brand-home main :is(.brand-section h2 em,.brand-principle h2 em,.brand-explore h2 em,.brand-closing h2 em){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
+body.brand-home main svg :is(.accent,.accent-text){fill:var(--brand-violet)!important}
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#35d8f2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#54e4f5"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#35D8F2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#54E4F5"]{stroke:var(--brand-violet)!important}
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#35d8f2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54e4f5"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#35D8F2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54E4F5"]{fill:var(--brand-violet)!important}
+body.brand-home .brand-hero{background-image:radial-gradient(ellipse at 78% 22%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 8% 82%,rgba(139,92,246,.09),transparent 30%)!important}
