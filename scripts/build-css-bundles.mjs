@@ -26,6 +26,13 @@ const bundles = {
     "assets/css/consistent-typography-scale.css",
     "assets/css/home-dashboard-alignment.css",
   ],
+  "assets/css/services-bundle.css": [
+    "assets/css/pages/services-homepage-aligned.css",
+    "assets/css/brand-dark-violet.css",
+    "assets/css/footer-pure-black.css",
+    "assets/css/site-wide-design-unification.css",
+    "assets/css/consistent-typography-scale.css",
+  ],
   "assets/css/work-with-me-bundle.css": [
     "assets/css/pages/work-with-me.css",
     "assets/css/pages/work-with-me-refinements.css",
