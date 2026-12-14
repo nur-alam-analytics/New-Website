@@ -314,3 +314,34 @@ body.case-studies-index .menu-toggle{color:#fff!important}
     scroll-behavior:auto!important;animation:none!important;transition:none!important;
   }
 }
+
+/* FINAL DARK-SURFACE OVERRIDE
+   site-consistency.css contains older, higher-specificity white backgrounds for
+   these overview components. Match that specificity here so the page skin wins. */
+body.case-studies-index main .portfolio-brief{
+  background:linear-gradient(155deg,#171e2a,#10141d)!important;
+  border-color:var(--cs-line)!important;
+  color:var(--cs-copy)!important;
+}
+body.case-studies-index main .stats{
+  background:#111722!important;
+  border-color:var(--cs-line)!important;
+}
+body.case-studies-index main .study{
+  background:linear-gradient(155deg,#151b26,#10141d)!important;
+  border-color:var(--cs-line)!important;
+  color:var(--cs-copy)!important;
+}
+body.case-studies-index main .portfolio-brief :is(strong,b),
+body.case-studies-index main .study :is(strong,b){color:#fff}
+body.case-studies-index main .portfolio-brief :is(p,small),
+body.case-studies-index main .study :is(p,small){color:var(--cs-copy)}
+body.case-studies-index .site-footer{
+  background:#000!important;
+  color:var(--cs-copy)!important;
+}
+body.case-studies-index .site-footer-grid,
+body.case-studies-index .site-footer .wrap,
+body.case-studies-index .foot-bottom{
+  background:transparent!important;
+}
