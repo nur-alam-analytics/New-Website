@@ -78,3 +78,56 @@ html body header.site-header img.brand-logo{
   html body header.site-header a.brand{flex-basis:96px!important;width:96px!important;min-width:96px!important;height:96px!important;min-height:96px!important}
   html body header.site-header img.brand-logo{flex-basis:96px!important;width:96px!important;height:96px!important;min-width:96px!important;min-height:96px!important;max-width:96px!important;max-height:96px!important}
 }
+
+/* Canonical navigation hover and active state for every page. */
+html body header.site-header nav#site-navigation > a:not(.nav-cta){
+  position:relative!important;
+  text-decoration:none!important;
+  text-decoration-line:none!important;
+  background:transparent!important;
+  transition:color .22s ease!important;
+}
+html body header.site-header nav#site-navigation > a:not(.nav-cta)::before{
+  content:none!important;
+  display:none!important;
+}
+html body header.site-header nav#site-navigation > a:not(.nav-cta)::after{
+  content:""!important;
+  position:absolute!important;
+  left:0!important;
+  right:auto!important;
+  bottom:5px!important;
+  width:100%!important;
+  height:2px!important;
+  display:block!important;
+  border:0!important;
+  border-radius:2px!important;
+  background:linear-gradient(90deg,#a78bfa 0%,#ff9a3d 100%)!important;
+  opacity:1!important;
+  visibility:visible!important;
+  transform:scaleX(0)!important;
+  transform-origin:left center!important;
+  transition:transform .28s cubic-bezier(.2,.7,.2,1)!important;
+  pointer-events:none!important;
+}
+html body header.site-header nav#site-navigation > a:not(.nav-cta):hover,
+html body header.site-header nav#site-navigation > a:not(.nav-cta):focus-visible,
+html body header.site-header nav#site-navigation > a[aria-current="page"]:not(.nav-cta){
+  color:#a78bfa!important;
+  -webkit-text-fill-color:#a78bfa!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  text-decoration:none!important;
+}
+html body header.site-header nav#site-navigation > a:not(.nav-cta):hover::after,
+html body header.site-header nav#site-navigation > a:not(.nav-cta):focus-visible::after,
+html body header.site-header nav#site-navigation > a[aria-current="page"]:not(.nav-cta)::after{
+  content:""!important;
+  display:block!important;
+  transform:scaleX(1)!important;
+}
+html body header.site-header nav#site-navigation > a.nav-cta::before,
+html body header.site-header nav#site-navigation > a.nav-cta::after{
+  content:none!important;
+  display:none!important;
+}
