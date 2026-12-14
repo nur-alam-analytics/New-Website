@@ -48,3 +48,8 @@ The shared `site-consistency.css` layer no longer carries rules scoped exclusive
 ## Shared brand accent and navigation alignment (2026-12-14)
 
 The canonical `brand-system.css` layer now uses violet (`#7c3aed`) for shared accent, active-navigation, hover, and focus states, with orange (`#ff9a3d`) retained as the secondary accent token. The legacy royal-blue values were removed from this canonical layer. The source was propagated to the homepage, Sample Analysis, site-core, site-foundation, and Work With Me generated bundles without changing page-specific chart rules or layout selectors. Cache keys were refreshed on pages using those bundles. Services retains its page-owned violet/orange treatment.
+
+
+## Shared legacy token alignment (2026-12-14)
+
+The legacy `nuralam-tokens.css` and shared `premium-brand-refresh.css` token declarations now use the canonical violet (`#7c3aed`) and orange (`#ff9a3d`) accents. Shared hover, focus, link, and selection treatments in the premium refresh use violet-compatible values. Service chart series colours and page-specific chart geometry are intentionally preserved; this is a token-alignment pass, not a blanket recolouring of data visualisations. The Sample Analysis, Site Foundation, and Work With Me bundles were regenerated in their declared source order.
