@@ -1,0 +1,105 @@
+/* Personal profile page — editorial, restrained and aligned with the Nuralam Analytics site system. */
+body.profile-page main{--profile-ink:#161616;--profile-muted:#525252;--profile-line:#e5e7eb;--profile-soft:#f5f7fa;--profile-accent:#0f62fe;color:var(--profile-ink);background:#fff}
+body.profile-page main .wrap{width:min(1160px,calc(100% - 64px))!important;max-width:1160px!important}
+body.profile-page main p{font-size:16px;line-height:1.78;color:var(--profile-muted)}
+body.profile-page main .eyebrow{font:500 10px "DM Mono",monospace!important;letter-spacing:.14em!important;color:var(--profile-accent)!important}
+body.profile-page main h1,body.profile-page main h2,body.profile-page main h3{color:var(--profile-ink)!important;letter-spacing:-.045em!important}
+body.profile-page main em{font-style:normal!important;color:var(--profile-accent)!important}
+body.profile-page main .profile-hero{padding:clamp(76px,10vw,132px) 0 100px;border-bottom:1px solid var(--profile-line);background:linear-gradient(120deg,#fff 0%,#fff 60%,#f7f9fc 100%)}
+body.profile-page main .profile-hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(270px,.65fr);gap:clamp(48px,8vw,110px);align-items:center}
+body.profile-page main .profile-hero h1{max-width:790px;margin:22px 0 24px;font-size:clamp(46px,6.2vw,78px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+body.profile-page main .profile-hero-copy>p{max-width:700px}
+body.profile-page main .profile-hero-copy .profile-lead{font-size:20px;line-height:1.65;color:#30343b;font-weight:400}
+body.profile-page main .profile-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:34px}
+body.profile-page main .profile-actions .text-link{font-size:14px;font-weight:600;text-decoration:none;color:var(--profile-ink)}
+body.profile-page main .profile-actions .text-link:hover{color:var(--profile-accent)}
+body.profile-page main .profile-statement{position:relative;padding:38px 32px 30px;border-left:2px solid var(--profile-accent);background:#f7f9fc}
+body.profile-page main .statement-mark{display:block;font:400 64px/0.7 Georgia,serif;color:var(--profile-accent)}
+body.profile-page main .profile-statement p{font-size:clamp(23px,2.6vw,31px);line-height:1.35;letter-spacing:-.04em;color:#161616;margin:22px 0 32px}
+body.profile-page main .profile-statement strong{color:var(--profile-accent)}
+body.profile-page main .statement-caption{font:500 9px "DM Mono",monospace;letter-spacing:.12em;color:#6f7782}
+body.profile-page main .profile-section{padding:clamp(72px,8vw,104px) 0;border-bottom:1px solid var(--profile-line)}
+body.profile-page main .profile-section-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.72fr);gap:60px;align-items:end;margin-bottom:54px}
+body.profile-page main .profile-section h2,body.profile-page main .profile-cta h2{font-size:clamp(32px,4.2vw,50px)!important;line-height:1.1!important;margin:15px 0 0;max-width:700px}
+body.profile-page main .profile-section-heading>p{margin:0 0 3px;max-width:520px}
+body.profile-page main .career-timeline{max-width:980px}
+body.profile-page main .career-entry{display:grid;grid-template-columns:170px 22px minmax(0,1fr);gap:20px;position:relative;padding:0 0 42px}
+body.profile-page main .career-entry:last-child{padding-bottom:0}
+body.profile-page main .career-date{padding-top:6px;font:500 11px "DM Mono",monospace;letter-spacing:.04em;color:#6f7782}
+body.profile-page main .career-marker{position:relative;display:flex;justify-content:center}
+body.profile-page main .career-marker:before{content:"";position:absolute;top:8px;width:9px;height:9px;border-radius:50%;background:var(--profile-accent);z-index:1}
+body.profile-page main .career-marker:after{content:"";position:absolute;top:18px;bottom:-43px;width:1px;background:var(--profile-line)}
+body.profile-page main .career-entry:last-child .career-marker:after{display:none}
+body.profile-page main .career-content{padding-bottom:30px;border-bottom:1px solid var(--profile-line)}
+body.profile-page main .career-entry:last-child .career-content{border:0;padding-bottom:0}
+body.profile-page main .career-topline{display:flex;align-items:center;justify-content:space-between;gap:20px}
+body.profile-page main .career-content h3{font-size:25px!important;margin:0}
+body.profile-page main .career-topline>span{font:500 9px "DM Mono",monospace;letter-spacing:.12em;color:#7b8490}
+body.profile-page main .career-content .career-role{font-weight:600;color:#222;margin:7px 0 8px}
+body.profile-page main .career-content>p:not(.career-role){max-width:760px;margin:7px 0 0}
+body.profile-page main .education-section{background:#fafbfc}
+body.profile-page main .education-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+body.profile-page main .education-grid .section-copy{max-width:420px;margin-top:20px}
+body.profile-page main .education-list{border-top:1px solid var(--profile-line)}
+body.profile-page main .education-entry{display:grid;grid-template-columns:70px minmax(0,1fr) 30px;gap:20px;align-items:start;padding:26px 0;border-bottom:1px solid var(--profile-line)}
+body.profile-page main .education-year{font:500 11px "DM Mono",monospace;color:var(--profile-accent);padding-top:5px}
+body.profile-page main .education-entry h3{font-size:19px!important;margin:0 0 6px}
+body.profile-page main .education-entry p{margin:0;font-size:15px}
+body.profile-page main .education-index{font:500 10px "DM Mono",monospace;color:#9aa1aa;text-align:right;padding-top:5px}
+body.profile-page main .approach-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border-top:1px solid var(--profile-line)}
+body.profile-page main .approach-item{padding:25px 10px 28px 0;border-bottom:1px solid var(--profile-line)}
+body.profile-page main .approach-item>span,body.profile-page main .principles-grid article>span{font:500 11px "DM Mono",monospace;color:var(--profile-accent)}
+body.profile-page main .approach-item h3{font-size:19px!important;margin:15px 0 8px}
+body.profile-page main .approach-item p{font-size:14px;line-height:1.72;margin:0}
+body.profile-page main .principles-section{background:#fafbfc}
+body.profile-page main .principles-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+body.profile-page main .principles-grid article{padding:24px 20px 22px;background:#fff;border:1px solid var(--profile-line);min-height:220px}
+body.profile-page main .principles-grid h3{font-size:18px!important;line-height:1.3!important;margin:22px 0 9px}
+body.profile-page main .principles-grid p{font-size:14px;line-height:1.7;margin:0}
+body.profile-page main .collaboration-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px}
+body.profile-page main .collaboration-section h2{max-width:480px}
+body.profile-page main .collaboration-intro{font-size:19px;color:#30343b;line-height:1.6}
+body.profile-page main .collaboration-copy>p{margin-top:0}
+body.profile-page main .best-fit{margin-top:35px;padding:24px 26px;background:#f7f9fc;border-left:2px solid var(--profile-accent)}
+body.profile-page main .best-fit h3{font-size:18px!important;margin:0 0 8px}
+body.profile-page main .best-fit p{font-size:14px;margin:0}
+body.profile-page main .profile-cta{padding:clamp(72px,8vw,100px) 0;background:#161616;color:#fff}
+body.profile-page main .profile-cta-grid{display:flex;justify-content:space-between;align-items:center;gap:50px}
+body.profile-page main .profile-cta .eyebrow{color:#9dbdff!important}
+body.profile-page main .profile-cta h2{color:#fff!important;max-width:720px}
+body.profile-page main .profile-cta p{color:#cbd0d8;max-width:690px}
+body.profile-page main .profile-cta .btn{flex:0 0 auto}
+@media(max-width:900px){
+ body.profile-page main .wrap{width:calc(100% - 48px)!important}
+ body.profile-page main .profile-hero-grid{grid-template-columns:1fr;gap:40px}
+ body.profile-page main .profile-statement{max-width:520px}
+ body.profile-page main .education-grid,body.profile-page main .collaboration-grid{grid-template-columns:1fr;gap:35px}
+ body.profile-page main .principles-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.profile-page main .profile-section-heading{grid-template-columns:1fr;gap:15px;margin-bottom:35px}
+}
+@media(max-width:620px){
+ body.profile-page main .wrap{width:calc(100% - 38px)!important}
+ body.profile-page main .profile-hero{padding:64px 0 68px}
+ body.profile-page main .profile-hero h1{font-size:clamp(42px,11vw,58px)!important}
+ body.profile-page main .profile-hero-copy .profile-lead{font-size:18px}
+ body.profile-page main .profile-statement{padding:28px 24px}
+ body.profile-page main .profile-section{padding:62px 0}
+ body.profile-page main .career-entry{grid-template-columns:1fr 18px;gap:12px}
+ body.profile-page main .career-date{grid-column:1;grid-row:1;padding:0 0 4px}
+ body.profile-page main .career-marker{grid-column:2;grid-row:1 / span 2}
+ body.profile-page main .career-content{grid-column:1;grid-row:2;padding-bottom:24px}
+ body.profile-page main .career-marker:before{top:3px}
+ body.profile-page main .career-marker:after{top:13px;bottom:-37px}
+ body.profile-page main .career-topline{align-items:flex-start}
+ body.profile-page main .career-content h3{font-size:22px!important}
+ body.profile-page main .career-topline>span{font-size:8px;white-space:nowrap}
+ body.profile-page main .education-entry{grid-template-columns:48px minmax(0,1fr) 22px;gap:12px}
+ body.profile-page main .education-entry h3{font-size:17px!important}
+ body.profile-page main .approach-grid{grid-template-columns:1fr}
+ body.profile-page main .approach-item{padding:22px 0}
+ body.profile-page main .principles-grid{grid-template-columns:1fr}
+ body.profile-page main .principles-grid article{min-height:0;padding:22px}
+ body.profile-page main .profile-cta-grid{display:block}
+ body.profile-page main .profile-cta .btn{margin-top:22px}
+}
+@media(prefers-reduced-motion:reduce){body.profile-page main *{scroll-behavior:auto!important}}
