@@ -17,15 +17,15 @@ The audit covered all 16 HTML pages in the repository, their linked local styles
 
 | Page | Stylesheets |
 |---|---:|
-| Home | 23 |
-| Work With Me | 13 |
-| Sample Analysis | 7 |
-| Services | 5 |
-| Blog, Contact, Free E-commerce Tools, Privacy, Case Studies Zephyr | 4 each |
-| Case Studies overview and four current story pages | 2 each |
-| Sample Diagnostic and Customer Economics Dashboard | 2 each |
+| Home | 24 |
+| Work With Me | 14 |
+| Sample Analysis | 8 |
+| Services | 6 |
+| Blog, Contact, Free E-commerce Tools, Privacy, Case Studies Zephyr | 5 each |
+| Case Studies overview and four current story pages | 3 each |
+| Sample Diagnostic and Customer Economics Dashboard | 3 each |
 
-The homepage and Work With Me page have accumulated the largest stylesheet stacks. These are the highest-priority candidates for a controlled cascade refactor, but their active rules must be consolidated without changing order or breaking motion, charts, responsive layouts, or page-specific sections.
+Counts above include the new shared shell stylesheet. Before that addition, the homepage and Work With Me page had 23 and 13 stylesheets respectively. They remain the largest stacks. These are the highest-priority candidates for a controlled cascade refactor, but their active rules must be consolidated without changing order or breaking motion, charts, responsive layouts, or page-specific sections.
 
 ## Structural inconsistencies found
 
