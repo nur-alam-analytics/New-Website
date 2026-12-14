@@ -33,6 +33,15 @@ const bundles = {
     "assets/css/site-wide-design-unification.css",
     "assets/css/consistent-typography-scale.css",
   ],
+  "assets/css/sample-analysis-bundle.css": [
+    "assets/css/pages/sample-analysis.css",
+    "assets/css/nuralam-tokens.css",
+    "assets/css/site-polish.css",
+    "assets/css/nuralam-interior.css",
+    "assets/css/site-consistency.css",
+    "assets/css/premium-brand-refresh.css",
+    "assets/css/brand-system.css",
+  ],
   "assets/css/site-core-bundle.css": [
     "assets/css/site-consistency.css",
     "assets/css/brand-system.css",
