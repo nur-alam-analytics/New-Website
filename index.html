@@ -543,6 +543,79 @@
       }
     }
   </style>
+
+  <style id="homepage-connected-signals-professional-motion">
+    /* A restrained, diagram-led data flow: precise lines, quiet movement, no pulsing effects. */
+    body.brand-home .brand-signals .signal-composition{
+      position:relative!important;isolation:isolate!important;
+      min-height:390px!important;
+    }
+    body.brand-home .brand-signals .signal-card{
+      position:relative!important;z-index:2!important;
+      border:1px solid #354252!important;border-left:2px solid #ff9a3d!important;
+      border-radius:8px!important;
+      box-shadow:0 8px 24px rgba(0,0,0,.16)!important;
+      animation:signals-card-enter .65s cubic-bezier(.2,.7,.2,1) both!important;
+      transition:border-color .25s ease,background .25s ease,transform .25s ease!important;
+    }
+    body.brand-home .brand-signals .signal-card:nth-child(2){animation-delay:.08s!important}
+    body.brand-home .brand-signals .signal-card:nth-child(3){animation-delay:.16s!important}
+    body.brand-home .brand-signals .signal-card:nth-child(4){animation-delay:.24s!important}
+    body.brand-home .brand-signals .signal-card:hover{
+      transform:translateY(-3px)!important;border-color:#65758a!important;
+      background:linear-gradient(145deg,#1a2430,#111821)!important;
+    }
+    body.brand-home .brand-signals .signal-center{
+      position:relative!important;z-index:3!important;
+      animation:none!important;
+      width:184px!important;height:184px!important;
+      border:1px solid #8d76c8!important;
+      background:linear-gradient(145deg,#29213d,#171326 76%)!important;
+      box-shadow:0 0 0 7px rgba(146,114,216,.07),0 14px 36px rgba(0,0,0,.28)!important;
+    }
+    body.brand-home .brand-signals .signal-center:before{animation:none!important}
+    body.brand-home .brand-signals .signal-connectors{
+      position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+      z-index:1!important;pointer-events:none!important;overflow:visible!important;
+    }
+    body.brand-home .brand-signals .signal-flow-line{
+      stroke:#647386!important;stroke-width:1.35!important;
+      stroke-dasharray:none!important;opacity:.72!important;animation:none!important;
+    }
+    body.brand-home .brand-signals .signal-particle{
+      fill:#ffad68!important;filter:drop-shadow(0 0 3px rgba(255,154,61,.35));
+    }
+    body.brand-home .brand-signals .signal-hub-dot{
+      fill:#ffad68!important;filter:none!important;
+    }
+    body.brand-home .brand-signals .signal-outcomes{
+      border:1px solid #354252!important;border-radius:8px!important;
+      background:#10151e!important;box-shadow:none!important;
+    }
+    body.brand-home .brand-signals .signal-outcome-tags b{
+      border-color:#51436f!important;background:#1b1728!important;
+      transition:border-color .2s ease,background .2s ease!important;
+    }
+    body.brand-home .brand-signals .signal-outcome-tags b:hover{
+      border-color:#9b83d4!important;background:#26203a!important;
+    }
+    @keyframes signals-card-enter{
+      from{opacity:0;transform:translateY(8px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    @media(max-width:760px){
+      body.brand-home .brand-signals .signal-center{
+        width:165px!important;height:165px!important;
+      }
+      body.brand-home .brand-signals .signal-connectors{display:none!important}
+      body.brand-home .brand-signals .signal-card:hover{transform:none!important}
+    }
+    @media(prefers-reduced-motion:reduce){
+      body.brand-home .brand-signals .signal-card{animation:none!important;transition:none!important}
+      body.brand-home .brand-signals .signal-particle animateMotion{display:none!important}
+    }
+  </style>
+
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -718,8 +791,12 @@
             <i aria-hidden="true">✳</i>
           </div>
           <svg class="signal-connectors" viewBox="0 0 900 420" preserveAspectRatio="none" aria-hidden="true">
-            <path class="signal-flow-line" d="M160 100 L450 210 L740 100 M160 320 L450 210 L740 320" fill="none" stroke="#ff9a3d" stroke-width="2" stroke-dasharray="7 9"/>
-            <circle cx="450" cy="210" r="7" class="signal-hub-dot"/>
+            <path class="signal-flow-line" d="M160 100 L450 210 M740 100 L450 210 M160 320 L450 210 M740 320 L450 210" fill="none"/>
+            <circle class="signal-particle" r="3"><animateMotion dur="4.8s" repeatCount="indefinite" path="M160 100 L450 210"/></circle>
+            <circle class="signal-particle" r="3"><animateMotion dur="5.4s" begin="-1.3s" repeatCount="indefinite" path="M740 100 L450 210"/></circle>
+            <circle class="signal-particle" r="3"><animateMotion dur="5.1s" begin="-2.1s" repeatCount="indefinite" path="M160 320 L450 210"/></circle>
+            <circle class="signal-particle" r="3"><animateMotion dur="5.7s" begin="-3.2s" repeatCount="indefinite" path="M740 320 L450 210"/></circle>
+            <circle cx="450" cy="210" r="5" class="signal-hub-dot"/>
           </svg>
         </div>
         <div class="signal-outcomes">
