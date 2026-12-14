@@ -1,5 +1,5 @@
 /* Unified Case Studies collection theme — aligned with the Northstar case study and Nuralam homepage. */
-:root{--cs-bg:#08090d;--cs-surface:#10141d;--cs-panel:#151b26;--cs-line:rgba(230,236,245,.14);--cs-text:#f7f8fb;--cs-muted:#d1d9e4;--cs-soft:#aeb9c8;--cs-orange:#ff9a3d;--cs-cyan:#35d8f2;--cs-width:1240px}
+:root{--cs-bg:#08090d;--cs-surface:#10141d;--cs-panel:#151b26;--cs-line:rgba(230,236,245,.14);--cs-text:#f7f8fb;--cs-muted:#d1d9e4;--cs-soft:#aeb9c8;--cs-orange:#ff9a3d;--cs-violet:#a78bfa;--cs-width:1240px}
 .story-case-study,.case-studies-index{background:var(--cs-bg)!important;color:var(--cs-text)!important;font-family:"IBM Plex Sans",Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .story-case-study *,.story-case-study *:before,.story-case-study *:after,.case-studies-index *,.case-studies-index *:before,.case-studies-index *:after{box-sizing:border-box}
 .story-case-study .wrap,.case-studies-index .wrap{width:min(var(--cs-width),calc(100% - clamp(36px,8vw,120px)));margin-inline:auto}
