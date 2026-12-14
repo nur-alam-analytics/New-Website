@@ -2535,6 +2535,7 @@ body main a.button,body main a.btn,body main button{
 /* Homepage mobile headline: retain impact without dominating narrow screens. */
 
 
+
 /* === Preserved source: assets/css/premium-brand-refresh.css === */
 /* Nuralam Analytics — premium editorial refresh
    Shared typography, colour and spacing. Loaded last on every HTML page. */
@@ -2699,6 +2700,7 @@ body.work-with-me-page .site-footer .footer-bottom{
   width:calc(100% - 40px)!important;
  }
 }
+
 /* === Preserved source: assets/css/premium-conversion-details.css === */
 /* Shared conversion details for the homepage and signature engagement page. */
 body.home-page .signature-feature-actions{
