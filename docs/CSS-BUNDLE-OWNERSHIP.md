@@ -44,3 +44,7 @@ Preserve page-specific chart geometry, animations, reduced-motion behaviour, res
 ## Homepage-only rule separation (2026-12-14)
 
 The shared `site-consistency.css` layer no longer carries rules scoped exclusively to `body.home-page`. The homepage loads its own dedicated bundle and does not import the shared interior foundation; the other pages that import the shared layer do not use the `home-page` body class. Homepage-only selectors were therefore dead code in this shared source. The cleanup removed those selectors while retaining non-homepage selectors from mixed selector groups, including shared footer and focus states. The generated `site-core`, `site-foundation`, `sample-analysis`, and `work-with-me` bundles were regenerated with the updated source in its original cascade position. Page-specific styling and chart rules were not intentionally changed.
+
+## Shared brand accent and navigation alignment (2026-12-14)
+
+The canonical `brand-system.css` layer now uses violet (`#7c3aed`) for shared accent, active-navigation, hover, and focus states, with orange (`#ff9a3d`) retained as the secondary accent token. The legacy royal-blue values were removed from this canonical layer. The source was propagated to the homepage, Sample Analysis, site-core, site-foundation, and Work With Me generated bundles without changing page-specific chart rules or layout selectors. Cache keys were refreshed on pages using those bundles. Services retains its page-owned violet/orange treatment.
