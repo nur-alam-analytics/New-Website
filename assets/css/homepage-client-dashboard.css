@@ -57,3 +57,39 @@ body.brand-home .gd-footer b{color:#ff9142!important}.gd-footer i{margin-left:au
 @media(max-width:1050px){body.brand-home .brand-hero{grid-template-columns:1fr!important}body.brand-home .growth-dashboard{max-width:850px;width:100%;margin:10px auto 0;border-left:0;border-top:1px solid rgba(255,255,255,.19);padding:24px 0 0}}
 @media(max-width:600px){body.brand-home .gd-kpis{gap:0}body.brand-home .gd-kpis article{padding:0 7px}body.brand-home .gd-kpis article span{font-size:8px}body.brand-home .gd-kpis article small{font-size:9px}body.brand-home .gd-lower{grid-template-columns:1fr;gap:18px}body.brand-home .gd-footer i{margin-left:0;width:100%}}
 @media(prefers-reduced-motion:reduce){body.brand-home .gd-live-dot,body.brand-home .gd-line,body.brand-home .gd-point,body.brand-home .gd-projection{animation:none!important}}
+
+/* One-pass analytical story: restrained movement that explains the work. */
+body.brand-home .gd-storyline{position:relative;display:flex;align-items:center;gap:clamp(7px,1.1vw,14px);padding:15px 0 18px;margin:0 0 2px;border-bottom:1px solid rgba(255,255,255,.13);overflow:hidden;color:#d6dbe2;font:500 8px/1 Arial,sans-serif;letter-spacing:.12em}
+body.brand-home .gd-storyline span{position:relative;z-index:1;white-space:nowrap;animation:gdStage 12s ease-in-out 1 both}
+body.brand-home .gd-storyline span:nth-of-type(1){animation-delay:0s}
+body.brand-home .gd-storyline span:nth-of-type(2){animation-delay:2.4s}
+body.brand-home .gd-storyline span:nth-of-type(3){animation-delay:5.2s}
+body.brand-home .gd-storyline span:nth-of-type(4){animation-delay:8s}
+body.brand-home .gd-storyline i{height:1px;min-width:9px;flex:1;background:#46505b}
+body.brand-home .gd-storyline b{position:absolute;bottom:-1px;left:0;width:18%;height:2px;background:#ff9142;animation:gdStoryProgress 12s cubic-bezier(.6,0,.3,1) 1 both}
+body.brand-home .gd-line{stroke-dasharray:900;stroke-dashoffset:900;animation:gdPathDraw 2.6s cubic-bezier(.55,.05,.25,1) .7s 1 forwards}
+body.brand-home .gd-line-b{animation-delay:1.15s}
+body.brand-home .gd-line-c{animation-delay:1.55s}
+body.brand-home .gd-area{opacity:0;animation:gdAreaIn 1.1s ease 2.2s 1 forwards}
+body.brand-home .gd-point{opacity:0;animation:gdPointIn .45s ease 3.1s 1 forwards}
+body.brand-home .gd-point-2{animation-delay:3.45s}
+body.brand-home .gd-heatmap i{opacity:0;transform:translateY(5px);animation:gdCellIn .42s ease 1 both}
+body.brand-home .gd-heatmap i:nth-of-type(1){animation-delay:4.2s}
+body.brand-home .gd-heatmap i:nth-of-type(2){animation-delay:4.35s}
+body.brand-home .gd-heatmap i:nth-of-type(3){animation-delay:4.5s}
+body.brand-home .gd-heatmap i:nth-of-type(4){animation-delay:4.65s}
+body.brand-home .gd-heatmap i:nth-of-type(5){animation-delay:4.8s}
+body.brand-home .gd-heatmap b{opacity:0;animation:gdPointIn .35s ease 4s 1 forwards}
+body.brand-home .gd-history{stroke-dasharray:420;stroke-dashoffset:420;animation:gdPathDraw 1.8s ease 6.1s 1 forwards}
+body.brand-home .gd-projection{stroke-dasharray:180;stroke-dashoffset:180;animation:gdPathDraw 1.35s ease 7.7s 1 forwards}
+body.brand-home .gd-forecast-band{opacity:0;animation:gdAreaIn .8s ease 8.5s 1 forwards}
+body.brand-home .gd-forecast-note{opacity:0;animation:gdPointIn .5s ease 9s 1 forwards}
+@keyframes gdPathDraw{to{stroke-dashoffset:0}}
+@keyframes gdAreaIn{to{opacity:1}}
+@keyframes gdPointIn{to{opacity:1;transform:translateY(0)}}
+@keyframes gdCellIn{to{opacity:1;transform:translateY(0)}}
+@keyframes gdStage{0%,100%{color:#9ca6b2}12%,22%{color:#ffad70}}
+@keyframes gdStoryProgress{0%{left:0;width:13%}25%{left:28%;width:13%}50%{left:57%;width:17%}75%,100%{left:86%;width:14%}}
+@media(prefers-reduced-motion:reduce){
+ body.brand-home .gd-storyline span,body.brand-home .gd-storyline b,body.brand-home .gd-line,body.brand-home .gd-area,body.brand-home .gd-point,body.brand-home .gd-heatmap i,body.brand-home .gd-heatmap b,body.brand-home .gd-history,body.brand-home .gd-projection,body.brand-home .gd-forecast-band,body.brand-home .gd-forecast-note{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+}
