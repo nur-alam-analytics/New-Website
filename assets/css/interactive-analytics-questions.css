@@ -12,6 +12,8 @@ body.brand-home .gd-question-story .gd-retention-plot .story-area{fill:url(#rete
 body.brand-home .gd-question-story .gd-retention-plot .bubble-a{fill:rgba(255,145,66,.78);stroke:#ff9142;stroke-width:1.5}
 body.brand-home .gd-question-story .gd-retention-plot .bubble-b{fill:rgba(101,201,223,.68);stroke:#65c9df;stroke-width:1.5}
 body.brand-home .gd-question-story .gd-retention-plot .bubble-c{fill:rgba(231,212,156,.68);stroke:#e7d49c;stroke-width:1.5}
+body.brand-home .gd-question-story .gd-lower{display:none!important}
+body.brand-home .gd-question-story .gd-legend i{background:var(--story-key)!important}
 body.brand-home .gd-question-story .gd-story-controls{display:flex;align-items:center;gap:13px;margin:12px 0 2px;padding-top:10px;border-top:1px solid rgba(221,230,240,.12)}
 body.brand-home .gd-question-story .gd-story-arrow{display:grid;place-items:center;width:28px;height:28px;border:1px solid rgba(221,230,240,.2);border-radius:50%;background:transparent;color:#f4f5f8;font-size:15px;cursor:pointer;transition:background .2s,border-color .2s}
 body.brand-home .gd-question-story .gd-story-arrow:hover{background:rgba(182,156,255,.16);border-color:#b69cff}
