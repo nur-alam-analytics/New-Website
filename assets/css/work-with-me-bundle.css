@@ -5318,3 +5318,15 @@ body.work-with-me-page.profile-page .primary-nav a.nav-cta[href*="calendar.app.g
   color: #08090d !important;
   -webkit-text-fill-color: #08090d !important;
 }
+
+
+/* Work With Me FAQ: match the profile page's editorial section system. */
+body.profile-page main .profile-faq-section{background:#f5f7fa;border-top:1px solid #e1e5ec;border-bottom:1px solid #e1e5ec}
+body.profile-page main .profile-faq-list{max-width:900px;margin:30px auto 0;border-top:1px solid #d9deea}
+body.profile-page main .profile-faq-list details{padding:20px 2px;border-bottom:1px solid #d9deea}
+body.profile-page main .profile-faq-list summary{position:relative;display:block;padding-right:42px;cursor:pointer;list-style:none;color:#18243a;font-size:17px;font-weight:650;line-height:1.5}
+body.profile-page main .profile-faq-list summary::-webkit-details-marker{display:none}
+body.profile-page main .profile-faq-list summary::after{content:"+";position:absolute;right:5px;top:0;color:#7254d8;font-size:23px;font-weight:400;line-height:1.2}
+body.profile-page main .profile-faq-list details[open] summary::after{content:"−"}
+body.profile-page main .profile-faq-list p{max-width:790px;margin:12px 0 2px;color:#526078;font-size:15px;line-height:1.75}
+@media(max-width:700px){body.profile-page main .profile-faq-list{margin-top:22px}body.profile-page main .profile-faq-list details{padding:17px 0}body.profile-page main .profile-faq-list summary{font-size:16px}}
