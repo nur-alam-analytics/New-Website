@@ -122,6 +122,7 @@
   <link rel="stylesheet" href="/assets/css/homepage-editorial.css?v=20261214-preview1">
   <link rel="stylesheet" href="/assets/css/homepage-motion.css?v=20261214-motion1">
   <link rel="stylesheet" href="/assets/css/homepage-premium-motion-v2.css?v=20261214-orange-fix1">
+  <link rel="stylesheet" href="/assets/css/homepage-client-dashboard.css?v=20261214-client-dashboard1">
   <link rel="stylesheet" href="/assets/css/homepage-black-neon.css?v=20261214-black-neon1">
   <link rel="stylesheet" href="/assets/css/orbit-core-contrast.css?v=20261214-orbit-contrast1">
   <link rel="stylesheet" href="/assets/css/homepage-final-contrast.css?v=20261214-final-contrast1">
@@ -285,41 +286,60 @@
   <main id="main">
     <section class="brand-hero section-shell" aria-labelledby="brand-hero-title">
       <div class="brand-hero-copy">
-        <p class="brand-eyebrow"><span></span> A CUSTOMER-LED VIEW OF BUSINESS GROWTH</p>
-        <h1 id="brand-hero-title">Your customers are more than transactions. They're the story behind your growth.</h1>
-        <p class="brand-hero-lede">Every purchase leaves a signal. Every returning customer reveals a pattern. Together, they tell a bigger story about how your business grows.</p>
-        <p class="brand-hero-support">Nuralam Analytics connects customer behaviour with commercial insight, helping Shopify businesses see beyond sales figures and understand what drives lasting customer value.</p>
+        <p class="brand-eyebrow"><span></span> CUSTOMER RETENTION &amp; REVENUE ANALYTICS FOR SHOPIFY</p>
+        <h1 id="brand-hero-title">Find the revenue hiding in your <em>customer data.</em></h1>
+        <p class="brand-hero-lede">Understand customer behaviour. Improve retention. Find opportunities for repeat revenue.</p>
         <div class="brand-hero-actions">
-          <a class="brand-button brand-button-dark" href="#customer-story">Discover our perspective <span aria-hidden="true">↓</span></a>
-          <a class="brand-text-link" href="/contact/">Talk about your business <span aria-hidden="true">↗</span></a>
+          <a class="brand-button brand-button-dark" href="/contact/">Find your growth opportunities <span aria-hidden="true">↗</span></a>
+          <a class="brand-text-link" href="/services/">Explore analytics services <span aria-hidden="true">→</span></a>
         </div>
-        <p class="brand-hero-note">CUSTOMER ECONOMICS <i></i> COMMERCIAL PERSPECTIVE <i></i> SHOPIFY BUSINESSES</p>
       </div>
-      <div class="brand-orbit" role="img" aria-label="An animated visual connecting a first purchase, customer experience, a returning purchase and a longer customer relationship.">
-        <div class="orbit-topline"><span>THE CUSTOMER STORY</span><span>01 — 04</span></div>
-        <svg class="orbit-lines" viewBox="0 0 620 560" aria-hidden="true">
-          <defs>
-            <linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc46b"/><stop offset="1" stop-color="#ff6b2c"/></linearGradient>
-            <radialGradient id="orbitGlow"><stop offset="0" stop-color="#ffc46b" stop-opacity=".28"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient>
-          </defs>
-          <circle cx="310" cy="275" r="205" fill="url(#orbitGlow)"/>
-          <ellipse cx="310" cy="275" rx="225" ry="142" transform="rotate(-28 310 275)" fill="none" stroke="#ffb477" stroke-width="1.2" stroke-dasharray="4 8"/>
-          <ellipse cx="310" cy="275" rx="165" ry="218" transform="rotate(35 310 275)" fill="none" stroke="#ffc46b" stroke-width="1"/>
-          <path d="M125 365 C160 155 420 90 500 250 S360 440 180 400" fill="none" stroke="url(#orbitStroke)" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M180 400 C245 470 390 440 500 250" fill="none" stroke="#ff9b52" stroke-width="1" stroke-dasharray="3 7"/>
-          <circle cx="125" cy="365" r="7" fill="#fff" stroke="#ff8a3d" stroke-width="2"/>
-          <circle cx="245" cy="145" r="7" fill="#fff" stroke="#ff8a3d" stroke-width="2"/>
-          <circle cx="500" cy="250" r="7" fill="#fff" stroke="#ff8a3d" stroke-width="2"/>
-          <circle cx="180" cy="400" r="7" fill="#fff" stroke="#ff8a3d" stroke-width="2"/>
-          <circle class="orbit-pulse" cx="125" cy="365" r="17" fill="none" stroke="#ff8a3d" stroke-width="1.2"/>
-          <circle class="orbit-pulse orbit-pulse-two" cx="500" cy="250" r="17" fill="none" stroke="#ff8a3d" stroke-width="1.2"/>
-        </svg>
-        <div class="orbit-core"><span>BEYOND THE</span><strong>TRANSACTION</strong><small>SEE THE RELATIONSHIP</small></div>
-        <div class="orbit-label orbit-label-one"><span>01 / BEGIN</span><strong>First purchase</strong></div>
-        <div class="orbit-label orbit-label-two"><span>02 / EXPERIENCE</span><strong>The moment after</strong></div>
-        <div class="orbit-label orbit-label-three"><span>03 / RETURN</span><strong>Another choice</strong></div>
-        <div class="orbit-label orbit-label-four"><span>04 / UNDERSTAND</span><strong>A wider pattern</strong></div>
-        <div class="orbit-caption">Individual moments. A connected story.</div>
+      <div class="growth-dashboard" aria-label="Analytics dashboard showing customer retention, customer cohorts and demand forecasting">
+        <div class="gd-topbar"><div><span class="gd-live-dot"></span><span>CUSTOMER BEHAVIOUR / REVENUE OPPORTUNITY</span></div><span class="gd-period">A CLOSER LOOK AT CUSTOMER VALUE</span></div>
+        <div class="gd-storyline" aria-label="Analytics process: orders, cohorts, retention, forecast">
+          <span>ORDERS</span><i></i><span>COHORTS</span><i></i><span>RETENTION</span><i></i><span>FORECAST</span>
+          <b aria-hidden="true"></b>
+        </div>
+        <div class="gd-kpis">
+          <article><span>REPEAT PURCHASE</span><strong>Retention</strong></article>
+          <article><span>CUSTOMER VALUE</span><strong>Lifetime value</strong></article>
+          <article><span>FUTURE DEMAND</span><strong>Forecasting</strong></article>
+        </div>
+        <div class="gd-main-chart">
+          <div class="gd-chart-heading"><div><span>01 / CUSTOMER RETENTION</span><strong>Which customers keep coming back?</strong></div><em>RETENTION BY COHORT</em></div>
+          <svg viewBox="0 0 620 210" role="img" aria-label="Illustrative customer retention curves over six months">
+            <g class="gd-grid"><path d="M48 24H600M48 65H600M48 106H600M48 147H600M48 188H600"/></g>
+            <g class="gd-axis-labels"><text x="8" y="28">100%</text><text x="16" y="69">75%</text><text x="16" y="110">50%</text><text x="16" y="151">25%</text><text x="33" y="192">0</text><text x="48" y="207">MONTH 0</text><text x="146" y="207">1</text><text x="244" y="207">2</text><text x="342" y="207">3</text><text x="440" y="207">4</text><text x="570" y="207">5</text></g>
+            <path class="gd-area" d="M48 24 C105 34 119 50 158 62 S226 82 266 91 S352 111 386 119 S477 139 502 145 S566 157 600 164 L600 188 L48 188Z"/>
+            <path class="gd-line gd-line-a" d="M48 24 C105 34 119 50 158 62 S226 82 266 91 S352 111 386 119 S477 139 502 145 S566 157 600 164"/>
+            <path class="gd-line gd-line-b" d="M48 24 C103 42 122 62 158 76 S226 102 266 113 S350 132 386 141 S472 158 502 164 S565 174 600 178"/>
+            <path class="gd-line gd-line-c" d="M48 24 C103 29 122 40 158 48 S226 64 266 71 S350 86 386 92 S472 105 502 111 S565 122 600 128"/>
+            <circle class="gd-point" cx="600" cy="164" r="4"/><circle class="gd-point gd-point-2" cx="600" cy="128" r="4"/>
+          </svg>
+          <div class="gd-legend"><span><i class="gd-key-a"></i>COHORT A</span><span><i class="gd-key-b"></i>COHORT B</span><span><i class="gd-key-c"></i>COHORT C</span><span class="gd-sample">EXAMPLE DATA</span></div>
+        </div>
+        <div class="gd-lower">
+          <div class="gd-cohort"><div class="gd-small-head"><span>02 / COHORT ANALYSIS</span><b>RETENTION MATRIX</b></div>
+            <div class="gd-heatmap" role="img" aria-label="Illustrative cohort retention heatmap">
+              <span></span><span>M0</span><span>M1</span><span>M2</span><span>M3</span><span>M4</span>
+              <b>JAN</b><i class="h100">100</i><i class="h78">78</i><i class="h60">60</i><i class="h48">48</i><i class="h35">35</i>
+              <b>FEB</b><i class="h100">100</i><i class="h82">82</i><i class="h64">64</i><i class="h50">50</i><i class="h40">40</i>
+              <b>MAR</b><i class="h100">100</i><i class="h72">72</i><i class="h56">56</i><i class="h42">42</i><i class="h30">30</i>
+              <b>APR</b><i class="h100">100</i><i class="h86">86</i><i class="h68">68</i><i class="h54">54</i><i class="h44">44</i>
+            </div>
+          </div>
+          <div class="gd-forecast"><div class="gd-small-head"><span>03 / DEMAND FORECAST</span><b>FORWARD VIEW</b></div>
+            <svg viewBox="0 0 300 122" role="img" aria-label="Illustrative demand forecast with historical and projected trend">
+              <g class="gd-grid"><path d="M8 20H292M8 55H292M8 90H292"/></g>
+              <path class="gd-history" d="M8 86 C31 78 43 91 65 69 S99 74 119 55 S151 67 171 45"/>
+              <path class="gd-projection" d="M171 45 C197 38 208 51 230 30 S267 22 292 9"/>
+              <path class="gd-forecast-band" d="M171 45 C197 23 208 36 230 15 S267 7 292 0 L292 28 C267 38 250 42 230 47 S197 56 171 45Z"/>
+              <text x="8" y="115">PAST</text><text x="244" y="115">FUTURE →</text>
+            </svg>
+            <div class="gd-forecast-note"><span></span>Trend + forecast range</div>
+          </div>
+        </div>
+        <div class="gd-footer"><span>FROM CUSTOMER SIGNALS</span><b>→</b><span>TO COMMERCIAL DECISIONS</span><i>PYTHON · SQL · STATISTICS · ML</i></div>
       </div>
     </section>
 
