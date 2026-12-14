@@ -403,6 +403,105 @@
   <link rel="stylesheet" href="/assets/css/site-wide-design-unification.css?v=20261214-unify1">
   <link rel="stylesheet" href="/assets/css/consistent-typography-scale.css?v=20261214-type1">
   <link rel="stylesheet" href="/assets/css/home-dashboard-alignment.css?v=20261214-align1">
+  <style id="shopify-service-signal-animation">
+    /* A client-facing Shopify analytics workflow: store data feeds customer economics. */
+    body.brand-home .brand-signals{background:#08090d!important;color:#fff!important}
+    body.brand-home .brand-signals .brand-section-heading h2{color:#fff!important}
+    body.brand-home .brand-signals .brand-section-heading>p:last-child{color:#e7eaf0!important}
+    body.brand-home .brand-signals .signal-composition{
+      min-height:390px!important;grid-template-columns:minmax(0,1fr) 190px minmax(0,1fr)!important;
+      grid-template-rows:1fr 1fr!important;gap:20px 24px!important;align-items:stretch!important;
+    }
+    body.brand-home .brand-signals .signal-card{
+      width:100%!important;min-height:142px!important;padding:22px 24px!important;
+      gap:9px!important;background:linear-gradient(145deg,#151b25,#0e131b)!important;
+      border:1px solid #303a49!important;border-left:3px solid #ff9a3d!important;
+      border-radius:10px!important;box-shadow:0 12px 30px rgba(0,0,0,.2)!important;
+      animation:shopify-card-arrive .8s both;
+    }
+    body.brand-home .brand-signals .signal-card span{
+      color:#ffb36d!important;font:500 10px/1.45 "DM Mono",monospace!important;letter-spacing:.075em!important;
+    }
+    body.brand-home .brand-signals .signal-card strong{
+      color:#fff!important;font-size:21px!important;line-height:1.2!important;font-weight:600!important;
+    }
+    body.brand-home .brand-signals .signal-card small{
+      color:#d2d9e3!important;font-size:13px!important;line-height:1.55!important;
+    }
+    body.brand-home .brand-signals .signal-customer{grid-column:1;grid-row:1}
+    body.brand-home .brand-signals .signal-product{grid-column:3;grid-row:1}
+    body.brand-home .brand-signals .signal-experience{grid-column:1;grid-row:2}
+    body.brand-home .brand-signals .signal-context{grid-column:3;grid-row:2}
+    body.brand-home .brand-signals .signal-center{
+      grid-column:2!important;grid-row:1/3!important;align-self:center!important;justify-self:center!important;
+      width:190px!important;height:190px!important;border-radius:50%!important;
+      background:radial-gradient(circle at 35% 28%,#382c57,#171326 72%)!important;
+      border:1px solid #9272d8!important;box-shadow:0 0 0 10px rgba(146,114,216,.08),0 0 38px rgba(146,114,216,.2)!important;
+      color:#fff!important;animation:shopify-hub-pulse 4.8s ease-in-out infinite!important;
+    }
+    body.brand-home .brand-signals .signal-center:before{border-color:rgba(255,255,255,.2)!important}
+    body.brand-home .brand-signals .signal-center span{
+      color:#d9caff!important;font:500 8px/1.4 "DM Mono",monospace!important;letter-spacing:.09em!important;
+    }
+    body.brand-home .brand-signals .signal-center strong{
+      margin-top:9px!important;color:#fff!important;font-size:22px!important;line-height:1.08!important;
+    }
+    body.brand-home .brand-signals .signal-center small{
+      max-width:135px!important;margin-top:10px!important;color:#e1d8f7!important;
+      font:500 8px/1.45 "DM Mono",monospace!important;letter-spacing:.04em!important;
+    }
+    body.brand-home .brand-signals .signal-center i{color:#ff9a3d!important}
+    body.brand-home .brand-signals .signal-connectors{z-index:0!important}
+    body.brand-home .brand-signals .signal-flow-line{
+      stroke:#ff9a3d!important;stroke-width:2!important;stroke-dasharray:7 10!important;
+      animation:shopify-data-flow 8s linear infinite!important;
+    }
+    body.brand-home .brand-signals .signal-hub-dot{fill:#ffb36d!important;filter:drop-shadow(0 0 6px #ff9a3d)}
+    body.brand-home .brand-signals .signal-outcomes{
+      margin:28px auto 0;padding:19px 22px;max-width:940px;text-align:center;
+      border:1px solid #303a49;border-radius:9px;background:#10151e;
+    }
+    body.brand-home .brand-signals .signal-outcomes>span{
+      display:block;margin-bottom:13px;color:#bda8ee!important;
+      font:500 9px/1.4 "DM Mono",monospace;letter-spacing:.12em;
+    }
+    body.brand-home .brand-signals .signal-outcome-tags{
+      display:flex;flex-wrap:wrap;justify-content:center;gap:9px;
+    }
+    body.brand-home .brand-signals .signal-outcome-tags b{
+      padding:8px 12px;border:1px solid #594783;border-radius:5px;
+      color:#f3edff!important;background:#211a31;font-size:12px;font-weight:500;
+    }
+    body.brand-home .brand-signals .signal-summary{
+      max-width:760px;margin:20px auto 0!important;color:#e2e8f0!important;
+      font-size:15px!important;line-height:1.65!important;text-align:center!important;
+    }
+    @keyframes shopify-data-flow{to{stroke-dashoffset:-136}}
+    @keyframes shopify-hub-pulse{0%,100%{box-shadow:0 0 0 10px rgba(146,114,216,.07),0 0 32px rgba(146,114,216,.14)}50%{box-shadow:0 0 0 15px rgba(146,114,216,.11),0 0 46px rgba(146,114,216,.25)}}
+    @keyframes shopify-card-arrive{from{opacity:.45;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:760px){
+      body.brand-home .brand-signals .signal-composition{
+        min-height:0!important;grid-template-columns:1fr 1fr!important;grid-template-rows:auto auto auto!important;gap:12px!important;
+      }
+      body.brand-home .brand-signals .signal-card{min-height:138px!important;padding:15px 13px!important}
+      body.brand-home .brand-signals .signal-card span{font-size:9px!important}
+      body.brand-home .brand-signals .signal-card strong{font-size:17px!important}
+      body.brand-home .brand-signals .signal-card small{font-size:12px!important}
+      body.brand-home .brand-signals .signal-customer{grid-column:1!important;grid-row:1!important}
+      body.brand-home .brand-signals .signal-product{grid-column:2!important;grid-row:1!important}
+      body.brand-home .brand-signals .signal-center{grid-column:1/3!important;grid-row:2!important;width:165px!important;height:165px!important}
+      body.brand-home .brand-signals .signal-experience{grid-column:1!important;grid-row:3!important}
+      body.brand-home .brand-signals .signal-context{grid-column:2!important;grid-row:3!important}
+      body.brand-home .brand-signals .signal-connectors{display:none!important}
+      body.brand-home .brand-signals .signal-outcomes{padding:17px 13px}
+      body.brand-home .brand-signals .signal-outcome-tags b{font-size:11px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      body.brand-home .brand-signals .signal-flow-line,
+      body.brand-home .brand-signals .signal-center,
+      body.brand-home .brand-signals .signal-card{animation:none!important}
+    }
+  </style>
   <style id="homepage-customer-journey-type-refinement">
     /* Clear, readable hierarchy for the five customer-journey stages. */
     body.home-page main .brand-journey .journey-step .journey-kicker {
@@ -591,18 +690,45 @@
           <h2 id="signals-title">Your business is more connected<br><em>than your dashboards suggest.</em></h2>
           <p>Customer behaviour does not happen in isolation. Products, experiences, marketing and commercial conditions all add context to what happens next.</p>
         </div>
-        <div class="signal-composition">
-          <div class="signal-card signal-customer"><span>THE WHO</span><strong>Customer</strong><small>Needs, choices and behaviour</small></div>
-          <div class="signal-card signal-product"><span>THE WHAT</span><strong>Product</strong><small>Preferences and purchase mix</small></div>
-          <div class="signal-card signal-experience"><span>THE HOW</span><strong>Experience</strong><small>Moments that shape the relationship</small></div>
-          <div class="signal-card signal-context"><span>THE WHY AROUND IT</span><strong>Commercial context</strong><small>Channels, timing and business conditions</small></div>
-          <div class="signal-center"><span>CONNECTED</span><strong>Customer<br>understanding</strong><i aria-hidden="true">✳</i></div>
+        <div class="signal-composition signal-shopify-workflow" aria-label="How Shopify store data is connected to customer analytics">
+          <div class="signal-card signal-customer">
+            <span>01 / SHOPIFY CUSTOMER + ORDER DATA</span>
+            <strong>Customer behaviour</strong>
+            <small>First orders · repeat orders · purchase frequency</small>
+          </div>
+          <div class="signal-card signal-product">
+            <span>02 / PRODUCT + COST DATA</span>
+            <strong>Product economics</strong>
+            <small>Product mix · order value · cost of goods · margin</small>
+          </div>
+          <div class="signal-card signal-experience">
+            <span>03 / RETENTION SIGNALS</span>
+            <strong>Purchase experience</strong>
+            <small>Time to second order · returns · repeat intervals</small>
+          </div>
+          <div class="signal-card signal-context">
+            <span>04 / ACQUISITION + CHANNEL DATA</span>
+            <strong>Commercial context</strong>
+            <small>Marketing source · acquisition cost · channel performance</small>
+          </div>
+          <div class="signal-center">
+            <span> NURALAM ANALYTICS / SHOPIFY </span>
+            <strong>Customer<br>economics</strong>
+            <small>CONNECTED DATA → CLEARER DECISIONS</small>
+            <i aria-hidden="true">✳</i>
+          </div>
           <svg class="signal-connectors" viewBox="0 0 900 420" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M160 100 L450 210 L740 100 M160 320 L450 210 L740 320" fill="none" stroke="#a8c2b5" stroke-width="1.5" stroke-dasharray="5 7"/>
-            <circle cx="450" cy="210" r="5" fill="#2d746a"/>
+            <path class="signal-flow-line" d="M160 100 L450 210 L740 100 M160 320 L450 210 L740 320" fill="none" stroke="#ff9a3d" stroke-width="2" stroke-dasharray="7 9"/>
+            <circle cx="450" cy="210" r="7" class="signal-hub-dot"/>
           </svg>
         </div>
-        <p class="signal-summary">Understanding these connections creates a more complete view of business performance.</p>
+        <div class="signal-outcomes">
+          <span>WHAT YOUR STORE CAN UNDERSTAND</span>
+          <div class="signal-outcome-tags">
+            <b>Repeat purchase</b><b>Customer lifetime value</b><b>Cohort retention</b><b>Customer segments</b><b>Revenue opportunity</b>
+          </div>
+        </div>
+        <p class="signal-summary">Shopify customer, order, product and acquisition data become a connected view of repeat revenue, customer value and where to focus next.</p>
       </div>
     </section>
 
