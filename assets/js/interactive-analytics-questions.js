@@ -92,7 +92,7 @@
     title.textContent=scene.question;
     label.textContent=scene.label;
     plot.setAttribute('aria-label',scene.aria);
-    plot.innerHTML=scene.svg;
+    plot.innerHTML='<defs><linearGradient id="retention-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9142" stop-opacity=".18"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></linearGradient></defs>'+scene.svg;
     legend.innerHTML=scene.legend.map(item=>'<span><i style="--story-key:'+item[0]+'"></i>'+item[1]+'</span>').join('');
     controls.querySelectorAll('.gd-story-step').forEach((button,i)=>{
       button.classList.toggle('is-active',i===current);
