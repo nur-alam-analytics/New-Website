@@ -16,15 +16,15 @@
 @media(max-width:420px){body.services-page .wrap,.nav-shell{width:calc(100% - 36px)}.visual-foot{font-size:8px}.data-points{grid-template-columns:1fr}.footer-grid{gap:25px 18px}.brand-name{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.curve{animation:none;stroke-dasharray:none;stroke-dashoffset:0}.button,.service-card{transition:none}}
 
-/* Repeat-purchase cohort bars: restrained, staggered reveal */
+/* Repeat-purchase cohort bars: gentle, continuous live-data movement */
 .cohort-bars{display:block;width:100%;height:auto;margin-top:8px;overflow:visible}
 .cohort-bars .bar-axis{fill:none;stroke:rgba(210,222,239,.24);stroke-width:1}
 .cohort-bars .gridline{fill:none;stroke:rgba(210,222,239,.13);stroke-width:1}
 .cohort-bars .bar-periods{fill:#aeb8c7;font:9px var(--mono);text-anchor:middle}
-.cohort-bar{transform-box:fill-box;transform-origin:center bottom;transform:scaleY(0);animation:cohort-bar-rise .85s cubic-bezier(.2,.75,.25,1) forwards}
+.cohort-bar{transform-box:fill-box;transform-origin:center bottom;animation:cohort-bar-breathe 2.8s ease-in-out infinite alternate}
 .cohort-a{fill:#8B5CF6}.cohort-b{fill:var(--orange)}.cohort-c{fill:#C4B5FD}
-.group-1 .cohort-bar{animation-delay:.08s}.group-2 .cohort-bar{animation-delay:.18s}.group-3 .cohort-bar{animation-delay:.28s}.group-4 .cohort-bar{animation-delay:.38s}.group-5 .cohort-bar{animation-delay:.48s}
+.group-1 .cohort-bar{animation-delay:-.2s}.group-2 .cohort-bar{animation-delay:-.75s}.group-3 .cohort-bar{animation-delay:-1.3s}.group-4 .cohort-bar{animation-delay:-1.85s}.group-5 .cohort-bar{animation-delay:-2.4s}
 .chart-legend i{height:8px;width:8px;border-radius:2px;background:#8B5CF6}
 .chart-legend span:nth-child(2) i{background:var(--orange)}.chart-legend span:nth-child(3) i{background:#C4B5FD}
-@keyframes cohort-bar-rise{to{transform:scaleY(1)}}
+@keyframes cohort-bar-breathe{0%{transform:scaleY(.82)}100%{transform:scaleY(1.06)}}
 @media(prefers-reduced-motion:reduce){.cohort-bar{animation:none;transform:scaleY(1)}}
