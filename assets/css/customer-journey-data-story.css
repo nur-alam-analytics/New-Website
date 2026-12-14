@@ -1,0 +1,79 @@
+/* Practical customer-journey story: transactions become customer intelligence. */
+body.brand-home .brand-journey{overflow:hidden}
+body.brand-home .brand-journey .journey-track{gap:clamp(12px,1.65vw,22px)}
+body.brand-home .brand-journey .journey-track::before{
+  top:69px;left:8%;right:8%;height:1px;
+  background:linear-gradient(90deg,rgba(53,216,242,.6),rgba(53,216,242,.28) 48%,rgba(255,154,61,.58));
+}
+body.brand-home .brand-journey .journey-track::after{
+  top:66px;width:7%;height:6px;border-radius:6px;
+  background:#ff9a3d;box-shadow:0 0 10px rgba(255,154,61,.38);
+  animation:journey-data-flow 16s ease-in-out infinite;
+}
+body.brand-home .brand-journey .journey-data-visual{
+  display:grid;place-items:center;width:100%;height:138px;margin:0 0 22px;
+  border:1px solid rgba(255,255,255,.13);border-radius:5px;
+  background:linear-gradient(145deg,#111821,#0b0f15);
+  box-shadow:inset 0 1px rgba(255,255,255,.035);
+  transform:none!important;overflow:hidden;
+}
+body.brand-home .brand-journey .journey-data-visual::before,
+body.brand-home .brand-journey .journey-data-visual::after{display:none!important;content:none!important}
+body.brand-home .brand-journey .journey-data-visual svg{display:block;width:100%;height:100%;overflow:visible}
+body.brand-home .brand-journey .journey-data-visual .jv-panel{fill:#121b26;stroke:#33414f;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-rule{stroke:#35414d;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-mono{fill:#65c9df;font:500 8px 'DM Mono',monospace;letter-spacing:1px}
+body.brand-home .brand-journey .journey-data-visual .jv-main{fill:#fff;font:500 12px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-muted{fill:#c2ccd6;font:9px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-value{fill:#ff9a3d;font:600 11px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-orange{fill:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-cyan{fill:#35d8f2}
+body.brand-home .brand-journey .journey-data-visual .jv-avatar{fill:rgba(53,216,242,.16);stroke:#35d8f2;stroke-width:1.2}
+body.brand-home .brand-journey .journey-data-visual .jv-avatar-line{fill:none;stroke:#35d8f2;stroke-width:1.5;stroke-linecap:round}
+body.brand-home .brand-journey .journey-data-visual .jv-connector{fill:none;stroke:#ff9a3d;stroke-width:1.2}
+body.brand-home .brand-journey .journey-data-visual .jv-product{fill:rgba(255,154,61,.12);stroke:#ff9a3d;stroke-width:1.2}
+body.brand-home .brand-journey .journey-data-visual .jv-product-line{fill:none;stroke:#ff9a3d;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-timeline{stroke:#586573;stroke-width:1.3}
+body.brand-home .brand-journey .journey-data-visual .jv-tick{stroke:#586573;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-dot-first{fill:#35d8f2}
+body.brand-home .brand-journey .journey-data-visual .jv-dot-next{fill:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-axis{fill:none;stroke:#7b8794;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-grid{fill:none;stroke:rgba(255,255,255,.12);stroke-width:.8}
+body.brand-home .brand-journey .journey-data-visual .jv-curve{fill:none;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+body.brand-home .brand-journey .journey-data-visual .jv-curve-a{stroke:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-curve-b{stroke:#65c9df}
+body.brand-home .brand-journey .journey-data-visual .jv-curve-c{stroke:#e7d49c}
+body.brand-home .brand-journey .journey-data-visual .jv-metric{fill:#fff;font:600 17px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-spark{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+body.brand-home .brand-journey .journey-data-visual .jv-orange-stroke{stroke:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-cyan-stroke{stroke:#35d8f2}
+body.brand-home .brand-journey .journey-step:nth-child(1) .journey-data-visual svg{animation:journey-record 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(2) .journey-data-visual svg{animation:journey-connect 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(3) .journey-data-visual svg{animation:journey-repeat 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(4) .jv-curve{stroke-dasharray:220;stroke-dashoffset:220;animation:journey-curve-draw 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(5) .journey-data-visual svg{animation:journey-insight 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step .journey-kicker{margin-bottom:9px}
+body.brand-home .brand-journey .journey-step h3{font-size:20px}
+body.brand-home .brand-journey .journey-step>p:last-child{max-width:250px}
+@keyframes journey-data-flow{0%,5%{transform:translateX(0);opacity:0}12%,84%{opacity:1}96%,100%{transform:translateX(1200%);opacity:0}}
+@keyframes journey-record{0%,8%,100%{transform:translateY(0);opacity:.78}14%,24%{transform:translateY(-2px);opacity:1}30%,100%{opacity:.9}}
+@keyframes journey-connect{0%,22%,100%{opacity:.65}30%,42%{opacity:1;filter:brightness(1.2)}}
+@keyframes journey-repeat{0%,38%,100%{opacity:.68}46%,60%{opacity:1;filter:brightness(1.18)}}
+@keyframes journey-curve-draw{0%,52%{stroke-dashoffset:220;opacity:.35}68%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:.75}}
+@keyframes journey-insight{0%,72%,100%{opacity:.7}82%,94%{opacity:1;filter:brightness(1.18)}}
+@media(max-width:760px){
+ body.brand-home .brand-journey .journey-track{gap:22px}
+ body.brand-home .brand-journey .journey-track::before{top:20px;left:18px;bottom:20px;width:1px;height:auto}
+ body.brand-home .brand-journey .journey-track::after{left:15px;top:20px;width:6px;height:8px;animation:journey-data-flow-mobile 16s ease-in-out infinite}
+ body.brand-home .brand-journey .journey-step{grid-template-columns:42px minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:12px}
+ body.brand-home .brand-journey .journey-data-visual{grid-column:2;grid-row:1;width:100%;max-width:320px;height:118px;margin:0 0 12px}
+ body.brand-home .brand-journey .journey-step .journey-kicker{grid-column:2;grid-row:2}
+ body.brand-home .brand-journey .journey-step h3{grid-column:2;grid-row:3}
+ body.brand-home .brand-journey .journey-step>p:last-child{grid-column:2;grid-row:4}
+}
+@keyframes journey-data-flow-mobile{0%,5%{transform:translateY(0);opacity:0}12%,84%{opacity:1}96%,100%{transform:translateY(1000%);opacity:0}}
+@media(prefers-reduced-motion:reduce){
+ body.brand-home .brand-journey .journey-track::after,
+ body.brand-home .brand-journey .journey-data-visual svg,
+ body.brand-home .brand-journey .jv-curve{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;filter:none!important}
+}
