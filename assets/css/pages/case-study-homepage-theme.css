@@ -344,3 +344,135 @@
   .repeat-revenue-case .rr-check-grid>div,.repeat-revenue-case .rr-limit-list>div,
   .repeat-revenue-case .footer-column nav a{transition:none!important}
 }
+
+
+/* Full-width evidence presentation: let the analysis visuals lead. */
+.repeat-revenue-case .rr-chart,
+.repeat-revenue-case .rr-figure{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:clamp(30px,4vw,48px) auto clamp(34px,4vw,52px)!important;
+  padding:0!important;
+  overflow:visible!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.repeat-revenue-case .rr-chart img,
+.repeat-revenue-case .rr-figure img{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  margin:0 auto!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:#fff!important;
+  box-shadow:0 18px 48px rgba(0,0,0,.22)!important;
+}
+.repeat-revenue-case .rr-chart-wide,
+.repeat-revenue-case .rr-chart-wide.rr-figure{
+  width:100%!important;
+  max-width:none!important;
+}
+.repeat-revenue-case .rr-figure figcaption{
+  position:relative!important;
+  display:grid!important;
+  gap:7px!important;
+  margin:19px 0 0!important;
+  padding:15px 0 0 18px!important;
+  background:transparent!important;
+  border:0!important;
+  border-left:2px solid var(--rr-accent)!important;
+  border-radius:0!important;
+}
+.repeat-revenue-case .rr-figure figcaption::before{
+  content:"ANALYTICAL EVIDENCE";
+  display:block;
+  margin-bottom:2px;
+  color:var(--rr-accent)!important;
+  font:500 9px/1.5 "DM Mono",monospace!important;
+  letter-spacing:.15em!important;
+}
+.repeat-revenue-case .rr-figure figcaption strong{
+  color:#fff!important;
+  font-size:16px!important;
+  line-height:1.4!important;
+  letter-spacing:-.015em;
+}
+.repeat-revenue-case .rr-figure figcaption span{
+  max-width:920px!important;
+  color:#cbd5e1!important;
+  font-size:13px!important;
+  line-height:1.75!important;
+}
+.repeat-revenue-case .rr-two-col .rr-chart,
+.repeat-revenue-case .rr-two-col .rr-figure{
+  width:100%!important;
+  margin:22px 0 28px!important;
+}
+.repeat-revenue-case .rr-two-col .rr-figure img{
+  width:100%!important;
+}
+.repeat-revenue-case .rr-section-heading{
+  margin-bottom:clamp(30px,4vw,44px)!important;
+}
+.repeat-revenue-case .rr-section-heading .rr-overline{
+  display:flex;align-items:center;gap:12px;
+}
+.repeat-revenue-case .rr-section-heading .rr-overline::after{
+  content:"";display:block;width:42px;height:1px;background:var(--rr-accent);opacity:.8;
+}
+.repeat-revenue-case .rr-section{
+  position:relative;
+}
+.repeat-revenue-case .rr-section:not(.rr-delivery)::after{
+  content:"";display:block;width:min(1240px,calc(100% - clamp(40px,8vw,128px)));
+  height:1px;margin:clamp(48px,6vw,76px) auto 0;
+  background:linear-gradient(90deg,rgba(255,255,255,.16),rgba(255,255,255,.025));
+}
+.repeat-revenue-case .rr-section-heading h2{
+  max-width:850px!important;
+  font-size:clamp(32px,4vw,52px)!important;
+  line-height:1.06!important;
+}
+.repeat-revenue-case .rr-section-heading>p:last-child{
+  max-width:820px!important;
+  font-size:16px!important;
+}
+.repeat-revenue-case .rr-table-wrap{
+  margin:26px 0 30px!important;
+  border-radius:8px!important;
+}
+.repeat-revenue-case .rr-insight{
+  margin-top:30px!important;
+  padding:24px 26px!important;
+  border-radius:8px!important;
+}
+.repeat-revenue-case .rr-insight b{font-size:15px!important}
+.repeat-revenue-case .rr-insight p{font-size:14px!important;line-height:1.78!important}
+.repeat-revenue-case .rr-check-grid{gap:14px!important;margin:26px 0!important}
+.repeat-revenue-case .rr-check-grid>div{padding:22px!important;border-radius:8px!important}
+.repeat-revenue-case .rr-metrics{border-radius:8px!important}
+@media(max-width:760px){
+  .repeat-revenue-case .rr-chart,
+  .repeat-revenue-case .rr-figure{
+    margin:25px auto 30px!important;
+  }
+  .repeat-revenue-case .rr-figure figcaption{margin-top:14px!important;padding-left:13px!important}
+  .repeat-revenue-case .rr-figure figcaption strong{font-size:14px!important}
+  .repeat-revenue-case .rr-figure figcaption span{font-size:12px!important}
+  .repeat-revenue-case .rr-section:not(.rr-delivery)::after{
+    width:calc(100% - 40px);margin-top:42px;
+  }
+  .repeat-revenue-case .rr-insight{padding:19px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .repeat-revenue-case .rr-figure img{box-shadow:none!important}
+}
