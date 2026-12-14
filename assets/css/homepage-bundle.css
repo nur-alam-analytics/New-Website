@@ -6875,3 +6875,13 @@ body.brand-home .gd-footer > i {
     margin-left: 0 !important;
   }
 }
+
+
+/* Match the homepage navigation frame on every viewport where the desktop menu is shown. */
+@media (min-width: 901px) {
+  body.brand-home .site-header .primary-nav {
+    background: #0d1118 !important;
+    border: 1px solid #293541 !important;
+    box-shadow: 0 18px 42px rgba(0,0,0,.45) !important;
+  }
+}
