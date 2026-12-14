@@ -156,3 +156,87 @@ body.brand-home .gd-footer b{color:#ff9142!important}
 body.brand-home .gd-footer i{font-size:8px!important;color:#ffb27c!important;letter-spacing:.08em!important}
 @media(max-width:1050px){body.brand-home .growth-dashboard{border-left:0!important;border-top:1px solid rgba(255,255,255,.2)!important;padding:26px 0 0!important}body.brand-home .growth-dashboard:before{left:0;top:-1px;width:74px;height:1px}}
 @media(max-width:600px){body.brand-home .gd-storyline{font-size:7px!important;letter-spacing:.08em!important}body.brand-home .gd-topbar{align-items:flex-start!important}body.brand-home .gd-period{max-width:115px;text-align:right;line-height:1.5!important}body.brand-home .gd-chart-heading>em{display:none!important}body.brand-home .gd-kpis article{padding:0 7px!important}body.brand-home .gd-kpis article span{font-size:7px!important}body.brand-home .gd-kpis article strong{font-size:12px!important}body.brand-home .gd-kpis article small{font-size:9px!important}body.brand-home .gd-legend{gap:10px!important}body.brand-home .gd-legend .gd-sample{margin-left:0!important;width:100%}body.brand-home .gd-footer{line-height:1.7!important}body.brand-home .gd-footer i{width:100%;margin-left:0!important}}
+
+
+/* Conversion-focused refinements: fewer labels, clearer analytical evidence. */
+body.brand-home .brand-hero-copy h1{
+  font-size:clamp(3.05rem,5.05vw,5.05rem)!important;
+  line-height:.975!important;
+}
+body.brand-home .gd-topbar{
+  min-height:30px!important;
+  padding-bottom:13px!important;
+  font-size:9px!important;
+  letter-spacing:.15em!important;
+}
+body.brand-home .gd-topbar>span:first-child{
+  color:#fff!important;
+  font-weight:600!important;
+}
+body.brand-home .gd-period{
+  color:#ffb27c!important;
+  font-weight:600!important;
+}
+body.brand-home .gd-live-dot{display:none!important}
+body.brand-home .gd-main-chart{padding-top:25px!important;padding-bottom:22px!important}
+body.brand-home .gd-main-chart svg{margin-top:19px!important}
+body.brand-home .gd-legend .gd-key-a{background:#ff9142!important}
+body.brand-home .gd-legend .gd-key-b{background:#77b9c7!important}
+body.brand-home .gd-legend .gd-key-c{background:#d4c49d!important}
+body.brand-home .gd-heatmap{
+  grid-template-columns:34px repeat(5,minmax(0,1fr))!important;
+  gap:4px!important;
+  margin-top:16px!important;
+}
+body.brand-home .gd-heatmap i{
+  min-height:34px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:8px 1px!important;
+  font-size:clamp(8px,.72vw,10px)!important;
+  font-weight:600!important;
+  letter-spacing:-.025em!important;
+  white-space:nowrap!important;
+}
+body.brand-home .gd-heatmap span,body.brand-home .gd-heatmap b{
+  font-size:9px!important;
+  font-weight:600!important;
+}
+body.brand-home .gd-forecast-divider{
+  fill:none!important;
+  stroke:rgba(255,255,255,.36)!important;
+  stroke-width:1!important;
+  stroke-dasharray:3 4!important;
+}
+body.brand-home .gd-forecast-note{
+  display:flex!important;
+  align-items:center!important;
+  flex-wrap:wrap!important;
+  gap:6px!important;
+  margin-top:9px!important;
+  color:#fff!important;
+  font-size:7px!important;
+  font-weight:600!important;
+  letter-spacing:.08em!important;
+}
+body.brand-home .gd-forecast-note span{
+  display:inline-block!important;
+  flex:0 0 13px!important;
+  width:13px!important;
+  height:2px!important;
+  margin-left:5px!important;
+  border-radius:0!important;
+}
+body.brand-home .gd-forecast-note .gd-forecast-key-history{background:#edf0f3!important}
+body.brand-home .gd-forecast-note .gd-forecast-key-projection{background:#ff9142!important}
+body.brand-home .gd-forecast-note .gd-forecast-key-range{
+  height:7px!important;
+  background:rgba(255,145,66,.28)!important;
+  border:1px solid rgba(255,145,66,.65)!important;
+}
+@media(max-width:600px){
+  body.brand-home .gd-heatmap{grid-template-columns:28px repeat(5,minmax(0,1fr))!important;gap:3px!important}
+  body.brand-home .gd-heatmap i{min-height:31px!important;font-size:8px!important}
+  body.brand-home .gd-forecast-note{font-size:7px!important;gap:4px!important}
+}
