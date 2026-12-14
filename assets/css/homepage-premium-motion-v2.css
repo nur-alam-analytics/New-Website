@@ -244,3 +244,49 @@ body.brand-home .orbit-core small{display:none!important}
  body.brand-home .orbit-core,body.brand-home .orbit-core::before,
  body.brand-home .orbit-lines > circle:nth-of-type(2){animation:none!important}
 }
+
+/* Attraction pass: polished 3D pearl, orbital light trail and quiet signal nodes. */
+body.brand-home .brand-orbit{
+  min-height:clamp(390px,48vw,560px)!important;
+  display:grid!important;place-items:center!important;
+  background:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.075),rgba(255,255,255,.018) 30%,transparent 66%),#08090d!important;
+}
+body.brand-home .orbit-lines{width:100%!important;height:100%!important;inset:0!important}
+body.brand-home .orbit-lines > ellipse:first-of-type{
+  stroke:rgba(255,157,91,.56)!important;stroke-width:1.1!important;
+  stroke-dasharray:2 7!important;opacity:.82!important;
+  animation:clean-orbit-drift 34s linear infinite!important;
+}
+body.brand-home .orbit-lines > circle:nth-of-type(2){
+  r:6!important;
+  transform-origin:310px 275px!important;
+  animation:clean-orbit-signal 11s linear infinite!important;
+}
+body.brand-home .orbit-lines > circle:nth-of-type(3){
+  display:block!important;r:3.2!important;fill:#fff!important;stroke:#ffb477!important;stroke-width:1.5!important;
+  transform-origin:310px 275px!important;animation:clean-orbit-signal 11s linear -5.5s infinite!important;
+  filter:drop-shadow(0 0 5px rgba(255,255,255,.95)) drop-shadow(0 0 9px rgba(255,138,61,.8))!important;
+}
+body.brand-home .orbit-core{
+  width:clamp(178px,30%,226px)!important;
+  background:
+    radial-gradient(ellipse at 32% 23%,rgba(255,255,255,.98) 0%,rgba(255,255,255,.9) 7%,rgba(241,246,252,.88) 18%,transparent 37%),
+    radial-gradient(circle at 36% 32%,#fff 0%,#f2f5fa 28%,#c7d2e0 52%,#77899f 76%,#29394d 100%)!important;
+  box-shadow:inset -20px -24px 42px rgba(16,28,45,.34),inset 10px 12px 22px rgba(255,255,255,.96),0 0 26px rgba(255,255,255,.36),0 0 78px rgba(255,255,255,.17),0 0 145px rgba(255,139,69,.09)!important;
+  animation:clean-sphere-breathe 7.5s ease-in-out infinite!important;
+}
+body.brand-home .orbit-core:after{
+  content:"";position:absolute;inset:9% 13% 55% 12%;border-radius:50%;
+  background:linear-gradient(120deg,rgba(255,255,255,.55),rgba(255,255,255,0));
+  filter:blur(10px);transform:rotate(-24deg);pointer-events:none;
+}
+body.brand-home .orbit-core:before{
+  inset:-18px!important;border-color:rgba(255,255,255,.22)!important;
+  box-shadow:0 0 0 10px rgba(255,255,255,.025),0 0 36px rgba(255,255,255,.12)!important;
+}
+body.brand-home .orbit-lines .orbit-pulse{display:none!important}
+@keyframes clean-orbit-drift{to{stroke-dashoffset:-360}}
+@media(max-width:600px){
+ body.brand-home .brand-orbit{min-height:340px!important}
+ body.brand-home .orbit-core{width:clamp(150px,43%,180px)!important}
+}
