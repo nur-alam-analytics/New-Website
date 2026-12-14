@@ -18,11 +18,8 @@
     xLabels.forEach((v,i) => { out += '<text x="'+xs[i]+'" y="222" text-anchor="middle">'+v+'</text>'; });
     return out + '</g>';
   };
-  const dots = (points,color,radius) => {
-    let out = '<g fill="'+color+'" stroke="#090b12" stroke-width="1.5">';
-    points.forEach(p => { out += '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+(radius||3)+'"/>'; });
-    return out + '</g>';
-  };
+  // Line charts stay clean and continuous: do not add circular point markers.
+  const dots = () => '';
   const scenes = [
     {
       kicker:'01 / CUSTOMER RETENTION',question:'Which customers keep coming back?',label:'RETENTION BY COHORT',
