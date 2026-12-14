@@ -44,3 +44,125 @@
 /* Every bar falls fully to its baseline, then rises to its own full height. */
 @keyframes cohort-bar-organic{0%,100%{transform:scaleY(1)}50%{transform:scaleY(0)}}
 @media(prefers-reduced-motion:reduce){.cohort-bar{animation:none;transform:scaleY(1);will-change:auto}}
+
+
+/* Typography alignment: match the homepage's IBM Plex Sans editorial system. */
+body.services-page{
+  font-family:"IBM Plex Sans",Arial,sans-serif;
+  font-size:16px;
+  font-weight:400;
+  letter-spacing:0;
+}
+body.services-page :is(h1,h2,h3,h4,p,li,a,small,strong,span){
+  font-family:"IBM Plex Sans",Arial,sans-serif;
+}
+body.services-page .hero-copy h1{
+  font-size:clamp(52px,6.1vw,78px);
+  font-weight:550;
+  line-height:.99;
+  letter-spacing:-.068em;
+}
+body.services-page .hero-lede{
+  max-width:610px;
+  font-size:18px;
+  line-height:1.72;
+}
+body.services-page .signature-copy h2,
+body.services-page .section-heading h2,
+body.services-page .data-grid h2,
+body.services-page .closing-grid h2{
+  font-size:clamp(38px,4.4vw,58px);
+  font-weight:520;
+  line-height:1.06;
+  letter-spacing:-.058em;
+}
+body.services-page .signature-copy>p:not(.eyebrow):not(.fine-print),
+body.services-page .section-heading>p,
+body.services-page .data-intro,
+body.services-page .closing-grid>div>p:last-child{
+  font-size:16px;
+  line-height:1.78;
+}
+body.services-page .service-card h3{
+  font-size:clamp(22px,1.9vw,25px);
+  font-weight:600;
+  line-height:1.2;
+  letter-spacing:-.035em;
+}
+body.services-page .service-card>p,
+body.services-page .deliverables li p,
+body.services-page .process-grid p,
+body.services-page .data-points p,
+body.services-page .pricing-note p{
+  font-size:15px;
+  line-height:1.72;
+}
+body.services-page .service-card li,
+body.services-page .deliverables li strong,
+body.services-page .data-points b{
+  font-size:15px;
+  line-height:1.6;
+}
+body.services-page .deliverables li strong{font-weight:600}
+body.services-page .card-price{font-size:13px}
+body.services-page .card-price strong{font-size:24px}
+body.services-page .price-line strong{font-size:38px}
+body.services-page .price-line span,
+body.services-page .fine-print,
+body.services-page .service-card>small,
+body.services-page .footer-brand small,
+body.services-page .footer-brand p,
+body.services-page .footer-grid>div>a:not(.brand),
+body.services-page .footer-bottom{
+  font-size:12px;
+  line-height:1.65;
+}
+body.services-page .eyebrow,
+body.services-page .card-top,
+body.services-page .deliverables-head,
+body.services-page .process-grid article>span,
+body.services-page .data-foot,
+body.services-page .footer-grid>div>b{
+  font-size:10px;
+  letter-spacing:.1em;
+}
+body.services-page .primary-nav a{font-size:13px}
+body.services-page .button,
+body.services-page .text-link{font-size:14px}
+body.services-page .hero-note{font-size:12px}
+@media(max-width:900px){
+  body.services-page .hero-copy h1{font-size:clamp(48px,7.5vw,68px)}
+  body.services-page .signature-copy h2,
+  body.services-page .section-heading h2,
+  body.services-page .data-grid h2,
+  body.services-page .closing-grid h2{font-size:clamp(36px,5.2vw,50px)}
+}
+@media(max-width:760px){
+  body.services-page .hero-copy h1{font-size:clamp(43px,10.5vw,58px);line-height:1.02}
+  body.services-page .hero-lede{font-size:16px;line-height:1.72}
+  body.services-page .signature-copy h2,
+  body.services-page .section-heading h2,
+  body.services-page .data-grid h2,
+  body.services-page .closing-grid h2{font-size:clamp(34px,8.5vw,43px);line-height:1.08}
+  body.services-page .signature-copy>p:not(.eyebrow):not(.fine-print),
+  body.services-page .section-heading>p,
+  body.services-page .data-intro,
+  body.services-page .closing-grid>div>p:last-child{font-size:15.5px}
+  body.services-page .service-card h3{font-size:23px}
+  body.services-page .service-card>p,
+  body.services-page .deliverables li p,
+  body.services-page .process-grid p,
+  body.services-page .data-points p,
+  body.services-page .pricing-note p,
+  body.services-page .service-card li,
+  body.services-page .deliverables li strong,
+  body.services-page .data-points b{font-size:14.5px}
+  body.services-page .button,.text-link{font-size:14px}
+}
+@media(max-width:420px){
+  body.services-page .hero-copy h1{font-size:clamp(40px,10.8vw,46px)}
+  body.services-page .signature-copy h2,
+  body.services-page .section-heading h2,
+  body.services-page .data-grid h2,
+  body.services-page .closing-grid h2{font-size:clamp(32px,9vw,38px)}
+}
