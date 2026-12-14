@@ -2041,6 +2041,7 @@ body main a.button,body main a.btn,body main button{
 /* Homepage mobile headline: retain impact without dominating narrow screens. */
 
 
+
 /* === Preserved source: assets/css/premium-brand-refresh.css === */
 /* Nuralam Analytics — premium editorial refresh
    Shared typography, colour and spacing. Loaded last on every HTML page. */
@@ -2205,6 +2206,7 @@ body.work-with-me-page .site-footer .footer-bottom{
   width:calc(100% - 40px)!important;
  }
 }
+
 /* === Preserved source: assets/css/brand-system.css === */
 /* Nuralam Analytics — canonical violet-and-orange brand layer.
    Loaded last on every page. Preserves page layouts and content. */
