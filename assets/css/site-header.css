@@ -219,3 +219,39 @@ html body header.site-header a.brand img.brand-logo{
     transition:none!important;will-change:auto;
   }
 }
+
+
+/* Unified logo hover frame: subtle violet/orange glow box on every page. */
+html body header.site-header a.brand{
+  position:relative!important;
+  isolation:isolate;
+  border-radius:12px!important;
+  transition:background-color .35s ease,box-shadow .35s ease!important;
+}
+html body header.site-header a.brand::before{
+  content:"";
+  position:absolute;
+  inset:10px;
+  z-index:-1;
+  border:1px solid rgba(167,139,250,0);
+  border-radius:10px;
+  background:linear-gradient(145deg,rgba(167,139,250,0),rgba(255,154,61,0));
+  box-shadow:0 0 0 rgba(167,139,250,0),inset 0 0 0 rgba(255,154,61,0);
+  opacity:0;
+  transform:scale(.96);
+  transition:opacity .35s ease,transform .4s cubic-bezier(.2,.75,.25,1),border-color .35s ease,box-shadow .35s ease,background .35s ease;
+  pointer-events:none;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  html body header.site-header a.brand:hover::before,
+  html body header.site-header a.brand:focus-visible::before{
+    opacity:1;
+    transform:scale(1);
+    border-color:rgba(167,139,250,.62);
+    background:linear-gradient(145deg,rgba(167,139,250,.10),rgba(255,154,61,.055));
+    box-shadow:0 0 18px rgba(167,139,250,.22),0 0 34px rgba(255,154,61,.10),inset 0 0 16px rgba(167,139,250,.08);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body header.site-header a.brand::before{transition:none!important}
+}
