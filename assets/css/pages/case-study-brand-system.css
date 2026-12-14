@@ -636,3 +636,84 @@ body.story-case-study .metric-notes p{color:#aeb9c8!important}
 @media(prefers-reduced-motion:reduce){
   :is(body.repeat-revenue-case,body.story-case-study) *,:is(body.repeat-revenue-case,body.story-case-study) *::before,:is(body.repeat-revenue-case,body.story-case-study) *::after{transition:none!important;animation:none!important}
 }
+
+
+/* Legacy component normalisation: retain each chart/layout, remove the old
+   pale-blue, white-card and teal/blue treatments from page-level components. */
+:is(body.repeat-revenue-case,body.story-case-study) :is(.site-header,header.site-header){
+  height:82px;min-height:82px;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.nav-shell,.wrap.nav,.wrap.nav-shell){
+  min-height:82px;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.hero,.hero-card,.cta,.final-cta,.rr-final-cta,.section-head,.story-context,.analysis-section,.analysis-walkthrough,.inventory-reading,.ss-results,.ss-results-panel){
+  background-color:transparent!important;
+  color:#e2e8f0!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.callout,.portfolio-note,.rr-callout,.rr-insight,.rr-limit-list>div,.rr-delivery,.rr-delivery aside,.ss-note,.ss-insight,.ss-method,.ss-formula,.ss-equation,.ss-decision-list,.ss-data-grid,.ss-deliverables,.importance-row,.metric-notes,.walkthrough-detail,.evidence-stat,.detail-panel,.result-card,.data-card){
+  background:#141923!important;
+  color:#e2e8f0!important;
+  border-color:rgba(226,232,240,.14)!important;
+  box-shadow:none!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.callout,.portfolio-note,.rr-callout,.rr-insight,.rr-limit-list>div,.rr-delivery,.ss-note,.importance-row,.metric-notes){
+  border-left:3px solid #8B5CF6!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.walkthrough-rail,.walkthrough-tab,.walkthrough-detail,.evidence-visual,.tradeoff-visual,.ss-detail-panel,.ss-formula,.ss-equation,.ss-data-grid,.ss-deliverables){
+  background:#111722!important;
+  color:#e2e8f0!important;
+  border-color:rgba(226,232,240,.14)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) .walkthrough-tab.active{
+  background:rgba(139,92,246,.16)!important;
+  border-color:rgba(139,92,246,.55)!important;
+  color:#fff!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.fill,.fill.green,.fill.alt,.model-fill,.bar-fill,.progress-fill){
+  background:linear-gradient(90deg,#8B5CF6,#a78bfa)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.baseline-fill,.rr-bar-primary,.bar-fill.primary){
+  background:linear-gradient(90deg,#ff9a3d,#ffc247)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.step span,.source a,.limit span,.mini .big-num,.ss-insight>span,.ss-method>span,.ss-simulation-grid article>span,.ss-formula strong,.ss-decision-list article>span,.hero-card .eyebrow,.meta span){
+  color:#8B5CF6!important;
+  -webkit-text-fill-color:#8B5CF6!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-table-wrap,.ss-table-wrap,.ss-results-table,.evidence-table,.diagnostic-table,.table-wrap){
+  background:#10141d!important;
+  border-color:rgba(226,232,240,.14)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-table-wrap th,.ss-results-table th,.evidence-table th,.diagnostic-table th){
+  background:#1a202c!important;
+  color:#f7f8fb!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-table-wrap td,.ss-results-table td,.evidence-table td,.diagnostic-table td){
+  background:#10141d!important;
+  color:#e2e8f0!important;
+  border-color:rgba(226,232,240,.12)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-delivery a:not(.rr-button),.source a,.text-link){
+  color:#8B5CF6!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-final-cta,.cta,.closing-cta){
+  background:#10141d!important;
+  border:1px solid rgba(226,232,240,.14)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-final-cta h2,.cta h2,.closing-cta h2){
+  color:#fff!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-final-cta p,.cta p,.closing-cta p,.metric-notes,.importance-row p,.walkthrough-detail p,.evidence-stat span){
+  color:#cbd5e1!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-final-cta .rr-button,.cta .button,.cta .btn){
+  background:linear-gradient(105deg,#ffc247,#ff9a3d)!important;
+  color:#08090d!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :focus-visible{
+  outline:2px solid #8B5CF6!important;
+  outline-offset:3px;
+}
+@media(max-width:760px){
+  :is(body.repeat-revenue-case,body.story-case-study) :is(.site-header,header.site-header){height:72px;min-height:72px}
+  :is(body.repeat-revenue-case,body.story-case-study) :is(.nav-shell,.wrap.nav,.wrap.nav-shell){min-height:72px}
+}
