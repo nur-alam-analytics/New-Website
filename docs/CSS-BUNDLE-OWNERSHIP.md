@@ -20,6 +20,10 @@ Do not edit the generated bundles directly. Edit the source stylesheets listed i
 - Case Studies retain their page-owned stylesheets and shared layers.
 - Other informational pages retain their page-specific stylesheet stacks until their selectors and responsive dependencies have been audited.
 
+## Legacy asset cleanup
+
+Ten CSS files with no page references, no code-search references, and no documentation ownership were removed. Documented legacy resources were retained rather than deleted solely because they are not currently linked.
+
 ## Scope and safeguards
 
 This is a delivery-layer consolidation, not a claim that the underlying CSS has been fully deduplicated. The original source files remain available for controlled refactoring. Preserve page-specific chart geometry, animations, reduced-motion behaviour, responsive rules, and data visualisations when making future changes.
