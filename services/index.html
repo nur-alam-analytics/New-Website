@@ -55,8 +55,19 @@
      <div class="signal-row"><span class="signal-no">03</span><div><b>Customer value</b><small>Where is value concentrated?</small></div><span class="signal-value">SEGMENTS</span></div>
     </div>
     <div class="mini-chart">
-     <div class="mini-chart-head"><span>REPEAT-PURCHASE PATTERN</span><span>ILLUSTRATIVE FRAMEWORK</span></div>
-     <svg viewBox="0 0 520 150" role="img" aria-label="Three cohort curves showing different repeat-purchase patterns"><path class="gridline" d="M12 24H508M12 65H508M12 106H508"/><path class="curve curve-one" d="M12 20 C75 24 100 50 155 57 S255 76 315 88 S430 101 508 113"/><path class="curve curve-two" d="M12 20 C70 35 105 62 155 67 S255 87 315 99 S430 112 508 124"/><path class="curve curve-three" d="M12 20 C75 43 105 74 155 81 S255 100 315 110 S430 122 508 132"/></svg>
+     <div class="mini-chart-head"><span>REPEAT-PURCHASE PATTERN</span><span>COHORT COMPARISON</span></div>
+     <svg class="cohort-bars" viewBox="0 0 520 150" role="img" aria-labelledby="cohort-bars-title cohort-bars-desc">
+      <title id="cohort-bars-title">Repeat-purchase patterns by cohort</title>
+      <desc id="cohort-bars-desc">Animated grouped bars compare how repeat purchasing builds across five time windows for Cohorts A, B and C.</desc>
+      <g class="gridline"><path d="M24 22H506M24 66H506M24 110H506"/></g>
+      <path class="bar-axis" d="M24 16V110H506"/>
+      <g class="bar-group group-1"><rect class="cohort-bar cohort-a" x="57" y="68" width="16" height="42" rx="2"/><rect class="cohort-bar cohort-b" x="77" y="78" width="16" height="32" rx="2"/><rect class="cohort-bar cohort-c" x="97" y="87" width="16" height="23" rx="2"/></g>
+      <g class="bar-group group-2"><rect class="cohort-bar cohort-a" x="151" y="56" width="16" height="54" rx="2"/><rect class="cohort-bar cohort-b" x="171" y="68" width="16" height="42" rx="2"/><rect class="cohort-bar cohort-c" x="191" y="78" width="16" height="32" rx="2"/></g>
+      <g class="bar-group group-3"><rect class="cohort-bar cohort-a" x="245" y="43" width="16" height="67" rx="2"/><rect class="cohort-bar cohort-b" x="265" y="57" width="16" height="53" rx="2"/><rect class="cohort-bar cohort-c" x="285" y="70" width="16" height="40" rx="2"/></g>
+      <g class="bar-group group-4"><rect class="cohort-bar cohort-a" x="339" y="32" width="16" height="78" rx="2"/><rect class="cohort-bar cohort-b" x="359" y="45" width="16" height="65" rx="2"/><rect class="cohort-bar cohort-c" x="379" y="58" width="16" height="52" rx="2"/></g>
+      <g class="bar-group group-5"><rect class="cohort-bar cohort-a" x="433" y="22" width="16" height="88" rx="2"/><rect class="cohort-bar cohort-b" x="453" y="36" width="16" height="74" rx="2"/><rect class="cohort-bar cohort-c" x="473" y="49" width="16" height="61" rx="2"/></g>
+      <g class="bar-periods"><text x="85" y="128">M1</text><text x="179" y="128">M2</text><text x="273" y="128">M3</text><text x="367" y="128">M4</text><text x="461" y="128">M5</text></g>
+     </svg>
      <div class="chart-legend"><span><i></i> Cohort A</span><span><i></i> Cohort B</span><span><i></i> Cohort C</span></div>
     </div>
     <div class="visual-foot"><span>THE BUSINESS QUESTION</span><b>What should you prioritise next?</b></div>
