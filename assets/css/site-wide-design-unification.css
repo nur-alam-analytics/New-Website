@@ -48,6 +48,15 @@ body.home-page main :is(.orbit-core,.brand-principle .brand-eyebrow)>span,
 body.home-page main .principle-rule i {
   background-color: var(--page-accent) !important;
 }
+/* Preserve the previously approved violet treatment for the Shopify hero eyebrow. */
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow,
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow span {
+  color: #B69CFF !important;
+  -webkit-text-fill-color: #B69CFF !important;
+}
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow span {
+  background: #B69CFF !important;
+}
 body.home-page main :focus-visible {
   outline-color: var(--page-accent) !important;
 }
@@ -65,7 +74,7 @@ body.home-page main .gd-kpis article small { font-size: 11px !important; }
 body.work-with-me-page {
   --page-accent: #ff9a3d;
 }
-body.work-with-me-page main :is(.profile-eyebrow,.section-kicker,.career-topline>span,.education-index,.profile-statement-label,.profile-section> .eyebrow) {
+body.work-with-me-page main :is(.eyebrow,.profile-eyebrow,.section-kicker,.career-topline>span,.education-index,.profile-statement-label) {
   color: var(--page-accent) !important;
   -webkit-text-fill-color: var(--page-accent) !important;
 }
