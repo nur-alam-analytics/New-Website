@@ -32,3 +32,20 @@ body.contact-page :focus-visible{outline:2px solid var(--contact-orange)!importa
 @media(prefers-reduced-motion:reduce){body.contact-page *{scroll-behavior:auto!important;transition:none!important}}
 
 /* Keep the booking heading as plain text; make the calendar action visibly button-like. */
+
+/* Contact page layout: keep the shared footer at the bottom on short pages. */
+body.contact-page{min-height:100vh;display:flex;flex-direction:column}
+body.contact-page>main{flex:1 0 auto}
+body.contact-page>footer.site-footer{flex-shrink:0;margin-top:auto}
+
+/* Contact-specific booking treatment must win over the shared button system. */
+body.contact-page main .contact-btn{
+  display:inline-flex!important;visibility:visible!important;opacity:1!important;
+  background:var(--contact-orange)!important;border-color:var(--contact-orange)!important;
+  color:#08090d!important;-webkit-text-fill-color:#08090d!important;
+  box-shadow:none!important;
+}
+body.contact-page main .contact-btn:hover{
+  background:#ffb36d!important;border-color:#ffb36d!important;
+  color:#08090d!important;-webkit-text-fill-color:#08090d!important;
+}
