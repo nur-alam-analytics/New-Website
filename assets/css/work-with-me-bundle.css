@@ -5335,55 +5335,39 @@ body.profile-page main .profile-faq-list p{max-width:790px;margin:12px 0 2px;col
 body.work-with-me-page footer.site-footer .foot-bottom span:last-child{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
 
 
-/* FAQ visibility fix: override the dark profile-section alternation and keep every question readable. */
+/* FAQ correction: preserve the dark section and make the questions white. */
 body.work-with-me-page.profile-page main .profile-section.profile-faq-section:nth-of-type(n){
-  display:block!important;
-  visibility:visible!important;
-  opacity:1!important;
-  background:#f5f7fa!important;
-  color:#18243a!important;
-  border-top:1px solid #e1e5ec!important;
-  border-bottom:1px solid #e1e5ec!important;
+  background:#0e1118!important;
+  color:#fff!important;
+  border-top:1px solid #29313a!important;
+  border-bottom:1px solid #29313a!important;
 }
 body.work-with-me-page.profile-page main .profile-faq-section .profile-section-heading,
 body.work-with-me-page.profile-page main .profile-faq-section .profile-section-heading h2{
-  color:#18243a!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
 }
 body.work-with-me-page.profile-page main .profile-faq-section .profile-section-heading>p{
-  color:#526078!important;
+  color:#c4cbd6!important;
+  -webkit-text-fill-color:#c4cbd6!important;
 }
 body.work-with-me-page.profile-page main .profile-faq-list{
-  display:block!important;
-  visibility:visible!important;
-  opacity:1!important;
-  border-top:1px solid #cbd5e1!important;
+  border-top:1px solid #29313a!important;
 }
 body.work-with-me-page.profile-page main .profile-faq-list details{
-  display:block!important;
-  visibility:visible!important;
-  padding:20px 4px!important;
-  border-bottom:1px solid #cbd5e1!important;
+  border-bottom:1px solid #29313a!important;
   background:transparent!important;
 }
 body.work-with-me-page.profile-page main .profile-faq-list summary{
-  display:block!important;
-  visibility:visible!important;
-  color:#18243a!important;
-  -webkit-text-fill-color:#18243a!important;
-  font-size:17px!important;
-  font-weight:650!important;
-  line-height:1.5!important;
-  cursor:pointer!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
 }
 body.work-with-me-page.profile-page main .profile-faq-list details p{
-  display:block!important;
-  color:#526078!important;
-  -webkit-text-fill-color:#526078!important;
-  font-size:15px!important;
-  line-height:1.75!important;
+  color:#c4cbd6!important;
+  -webkit-text-fill-color:#c4cbd6!important;
 }
 body.work-with-me-page.profile-page main .profile-faq-list summary::after{
-  color:#7254d8!important;
+  color:#a78bfa!important;
 }
 @media(max-width:700px){
   body.work-with-me-page.profile-page main .profile-faq-list summary{font-size:16px!important}
