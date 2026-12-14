@@ -77,3 +77,95 @@ body.brand-home .brand-journey .journey-step>p:last-child{max-width:250px}
  body.brand-home .brand-journey .journey-data-visual svg,
  body.brand-home .brand-journey .jv-curve{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;filter:none!important}
 }
+
+
+/* Clarity correction: prevent legacy circular-node dimensions from shrinking SVG cards. */
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual{
+  display:grid!important;
+  place-items:center!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  height:148px!important;
+  min-height:148px!important;
+  margin:0 0 22px!important;
+  padding:8px 10px!important;
+  border:1px solid rgba(255,255,255,.18)!important;
+  border-radius:7px!important;
+  background:linear-gradient(145deg,#151e29,#0d131b)!important;
+  transform:none!important;
+  overflow:hidden!important;
+}
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual::before,
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual::after{
+  display:none!important;content:none!important;
+}
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual svg{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  overflow:visible!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg text{
+  fill:#f7f9fc!important;
+  opacity:1!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-mono{
+  fill:#70dff0!important;
+  font-size:10px!important;
+  letter-spacing:.7px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-muted{
+  fill:#d7e0e9!important;
+  font-size:10px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-value{
+  fill:#ffad68!important;
+  font-size:12px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-main{
+  fill:#fff!important;
+  font-size:14px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-metric{
+  fill:#fff!important;
+  font-size:19px!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-panel{
+  fill:#172331!important;
+  stroke:#526477!important;
+  stroke-width:1.2!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-grid{
+  stroke:rgba(220,235,248,.24)!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-axis{
+  stroke:#b4c2d0!important;
+  stroke-width:1.2!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-curve{
+  stroke-width:1.8!important;
+}
+body.brand-home .brand-journey .journey-step:nth-child(4) .jv-curve{
+  stroke-dasharray:220;
+  animation:journey-curve-draw 16s ease-in-out infinite;
+}
+@media(max-width:760px){
+  body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual{
+    grid-column:2!important;
+    grid-row:1!important;
+    width:100%!important;
+    max-width:360px!important;
+    height:132px!important;
+    min-height:132px!important;
+    margin:0 0 12px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.brand-home .brand-journey .journey-data-visual svg,
+  body.brand-home .brand-journey .journey-data-visual .jv-curve{
+    animation:none!important;stroke-dashoffset:0!important;opacity:1!important;
+  }
+}
