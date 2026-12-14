@@ -4,10 +4,10 @@ body.brand-home .gd-question-story.is-transitioning .gd-chart-heading strong{opa
 body.brand-home .gd-question-story .gd-retention-plot .story-grid path{fill:none;stroke:rgba(221,230,240,.13);stroke-width:1}
 body.brand-home .gd-question-story .gd-retention-plot .story-axis{fill:none;stroke:rgba(221,230,240,.42);stroke-width:1.2}
 body.brand-home .gd-question-story .gd-retention-plot .story-axis-labels{fill:#e5e9ef;font:10px Arial,sans-serif;letter-spacing:.015em}
-body.brand-home .gd-question-story .gd-retention-plot .story-line{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px rgba(0,0,0,.28))}
+body.brand-home .gd-question-story .gd-retention-plot .story-line{fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 body.brand-home .gd-question-story .gd-retention-plot .line-a{stroke:#ff9142}
-body.brand-home .gd-question-story .gd-retention-plot .line-b{stroke:#65c9df;stroke-width:2.8}
-body.brand-home .gd-question-story .gd-retention-plot .line-c{stroke:#e7d49c;stroke-width:2.8}
+body.brand-home .gd-question-story .gd-retention-plot .line-b{stroke:#65c9df;stroke-width:1.7}
+body.brand-home .gd-question-story .gd-retention-plot .line-c{stroke:#e7d49c;stroke-width:1.7}
 body.brand-home .gd-question-story .gd-retention-plot .story-area{fill:url(#retention-fill);opacity:.85}
 body.brand-home .gd-question-story .gd-retention-plot .bubble-a{fill:rgba(255,145,66,.78);stroke:#ff9142;stroke-width:1.5}
 body.brand-home .gd-question-story .gd-retention-plot .bubble-b{fill:rgba(101,201,223,.68);stroke:#65c9df;stroke-width:1.5}
