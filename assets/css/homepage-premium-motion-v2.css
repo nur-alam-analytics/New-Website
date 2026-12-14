@@ -184,3 +184,63 @@ body.brand-home .signal-connectors circle{fill:#ff8a3d!important;filter:drop-sha
 body.brand-home .orbit-lines .orbit-pulse{animation:orangePulseGlow 2.8s ease-out infinite!important}
 @keyframes orangePulseGlow{0%{opacity:.95;transform:scale(.82);transform-origin:center}75%,100%{opacity:0;transform:scale(1.55);transform-origin:center}}
 @media(prefers-reduced-motion:reduce){body.brand-home .orbit-lines .orbit-pulse{animation:none!important}}
+
+
+/* Clean white-sphere hero preview: one orbit, one moving signal, no floating labels. */
+body.brand-home .brand-orbit{
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:2px!important;
+  background:radial-gradient(ellipse at 50% 48%,rgba(255,255,255,.045),transparent 58%),#08090d!important;
+  box-shadow:none!important;
+}
+body.brand-home .brand-orbit::before{display:none!important;animation:none!important}
+body.brand-home .brand-orbit::after{display:none!important;animation:none!important}
+body.brand-home .orbit-topline,
+body.brand-home .orbit-label,
+body.brand-home .orbit-caption{display:none!important}
+body.brand-home .orbit-lines{z-index:1!important;overflow:visible!important}
+body.brand-home .orbit-lines defs,
+body.brand-home .orbit-lines > circle:first-of-type,
+body.brand-home .orbit-lines > ellipse:nth-of-type(2),
+body.brand-home .orbit-lines > path,
+body.brand-home .orbit-lines > circle.orbit-pulse{display:none!important}
+body.brand-home .orbit-lines > ellipse:first-of-type{
+  display:block!important;fill:none!important;stroke:rgba(255,151,76,.82)!important;
+  stroke-width:1.15!important;stroke-dasharray:none!important;opacity:.78!important;
+  filter:drop-shadow(0 0 5px rgba(255,133,61,.22))!important;
+}
+body.brand-home .orbit-lines > circle:nth-of-type(2){
+  display:block!important;fill:#fff!important;stroke:#ff9a50!important;stroke-width:2!important;
+  transform-box:view-box!important;transform-origin:310px 275px!important;
+  animation:clean-orbit-signal 12s linear infinite!important;
+  filter:drop-shadow(0 0 5px rgba(255,255,255,.95)) drop-shadow(0 0 10px rgba(255,138,61,.8))!important;
+}
+body.brand-home .orbit-core{
+  z-index:2!important;width:clamp(168px,29%,218px)!important;height:auto!important;
+  min-height:0!important;aspect-ratio:1!important;padding:0!important;gap:0!important;
+  border:1px solid rgba(255,255,255,.9)!important;border-radius:50%!important;
+  background:radial-gradient(circle at 34% 27%,#fff 0%,#f9fbff 19%,#dce5f0 43%,#9eafc3 67%,#52657c 86%,#263346 100%)!important;
+  box-shadow:0 0 22px rgba(255,255,255,.30),0 0 64px rgba(255,255,255,.18),0 0 120px rgba(255,137,66,.10),inset -15px -18px 34px rgba(18,30,48,.28),inset 8px 9px 20px rgba(255,255,255,.85)!important;
+  backdrop-filter:none!important;animation:clean-sphere-breathe 7s ease-in-out infinite!important;
+}
+body.brand-home .orbit-core::before{
+  content:""!important;position:absolute!important;inset:-13px!important;
+  border:1px solid rgba(255,255,255,.20)!important;border-radius:50%!important;
+  background:transparent!important;box-shadow:0 0 34px rgba(255,255,255,.10)!important;
+  animation:clean-sphere-halo 5.5s ease-in-out infinite!important;
+}
+body.brand-home .orbit-core span,
+body.brand-home .orbit-core strong,
+body.brand-home .orbit-core small{display:none!important}
+@keyframes clean-orbit-signal{to{transform:rotate(360deg)}}
+@keyframes clean-sphere-breathe{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.025)}}
+@keyframes clean-sphere-halo{0%,100%{transform:scale(.98);opacity:.48}50%{transform:scale(1.06);opacity:.9}}
+@media(max-width:600px){
+ body.brand-home .orbit-core{width:clamp(148px,42%,180px)!important}
+ body.brand-home .orbit-lines > ellipse:first-of-type{rx:190px;ry:122px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.brand-home .orbit-core,body.brand-home .orbit-core::before,
+ body.brand-home .orbit-lines > circle:nth-of-type(2){animation:none!important}
+}
