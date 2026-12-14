@@ -95,3 +95,24 @@ body.work-with-me-page.profile-page .site-footer .foot-heading {
 body.work-with-me-page.profile-page :focus-visible {
   outline-color: #ff9a3d !important;
 }
+
+
+/* Keep every Free 20-minute fit review action unmistakably orange. */
+body.work-with-me-page.profile-page a.btn[href*="calendar.app.google"],
+body.work-with-me-page.profile-page .primary-nav a.nav-cta[href*="calendar.app.google"] {
+  background: #ff9a3d !important;
+  background-color: #ff9a3d !important;
+  border: 1px solid #ff9a3d !important;
+  color: #08090d !important;
+  -webkit-text-fill-color: #08090d !important;
+  opacity: 1 !important;
+  box-shadow: 0 8px 24px rgba(255,154,61,.18) !important;
+}
+body.work-with-me-page.profile-page a.btn[href*="calendar.app.google"]:hover,
+body.work-with-me-page.profile-page .primary-nav a.nav-cta[href*="calendar.app.google"]:hover {
+  background: #ffb36d !important;
+  background-color: #ffb36d !important;
+  border-color: #ffb36d !important;
+  color: #08090d !important;
+  -webkit-text-fill-color: #08090d !important;
+}
