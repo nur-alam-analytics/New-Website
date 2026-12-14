@@ -25,3 +25,16 @@ body.brand-home .gd-question-story .gd-story-count{color:#dfe3eb;font:10px/1 Ari
 body.brand-home .gd-question-story .gd-story-count i{color:#7f8796;font-style:normal;padding:0 3px}
 @media(max-width:600px){body.brand-home .gd-question-story .gd-story-controls{gap:8px}body.brand-home .gd-question-story .gd-story-arrow{width:26px;height:26px}body.brand-home .gd-question-story .gd-retention-plot .story-axis-labels{font-size:9px}}
 @media(prefers-reduced-motion:reduce){body.brand-home .gd-question-story *{transition:none!important;animation:none!important}}
+
+
+/* Keep the question carousel advancing independently of pointer hover or focus. */
+body.brand-home .gd-question-story .story-line{
+  fill:none!important;
+  stroke-width:1.35!important;
+  stroke-linecap:round!important;
+  stroke-linejoin:round!important;
+  filter:none!important;
+}
+@media(prefers-reduced-motion:reduce){
+  body.brand-home .gd-question-story.is-transitioning{opacity:1!important;transition:none!important}
+}

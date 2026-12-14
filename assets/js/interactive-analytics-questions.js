@@ -83,7 +83,6 @@
   legend.insertAdjacentElement('afterend',controls);
   let current=0;
   let timer;
-  const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const render=(index)=>{
     current=(index+scenes.length)%scenes.length;
     const scene=scenes[current];
@@ -102,7 +101,7 @@
     window.requestAnimationFrame(()=>root.classList.remove('is-transitioning'));
   };
   const stop=()=>window.clearInterval(timer);
-  const start=()=>{stop();if(!reduceMotion)timer=window.setInterval(()=>render(current+1),8500);};
+  const start=()=>{stop();if(!document.hidden)timer=window.setInterval(()=>render(current+1),8500);};
   controls.addEventListener('click',(event)=>{
     const step=event.target.closest('[data-index]');
     const arrow=event.target.closest('[data-step]');
@@ -110,10 +109,6 @@
     if(arrow)render(current+Number(arrow.dataset.step));
     start();
   });
-  root.addEventListener('mouseenter',stop);
-  root.addEventListener('mouseleave',start);
-  root.addEventListener('focusin',stop);
-  root.addEventListener('focusout',(event)=>{if(!root.contains(event.relatedTarget))start();});
   document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
   render(0);
   start();
