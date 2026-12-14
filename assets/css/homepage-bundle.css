@@ -6101,3 +6101,778 @@ body.brand-home .orbit-core small{color:#ffd36f!important}
     padding-right:22px!important;
   }
 }
+
+
+/* === Preserved source: assets/css/customer-journey-motion.css === */
+/* Customer journey — five distinct motion signatures, one continuous signal. */
+body.brand-home .brand-journey{position:relative;isolation:isolate;overflow:hidden}
+body.brand-home .brand-journey::before{
+ content:"";position:absolute;inset:8% -12% auto;height:420px;z-index:-1;pointer-events:none;
+ background:radial-gradient(ellipse at 50% 45%,rgba(255,111,48,.10),transparent 58%);
+ animation:journey-atmosphere 11s ease-in-out infinite alternate;
+}
+body.brand-home .journey-track{
+ position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2vw,28px);
+}
+body.brand-home .journey-track::before{
+ content:"";position:absolute;left:7%;right:7%;top:37px;height:2px;z-index:0;
+ background:linear-gradient(90deg,transparent,#273b48 8%,#273b48 92%,transparent);
+}
+body.brand-home .journey-track::after{
+ content:"";position:absolute;top:34px;left:7%;width:13%;height:7px;z-index:1;border-radius:50%;
+ background:#ff8a3d;filter:blur(3px);box-shadow:0 0 18px 5px rgba(255,138,61,.55);
+ animation:journey-signal-travel 12s cubic-bezier(.65,0,.25,1) infinite;
+}
+body.brand-home .journey-step{position:relative;z-index:2;min-width:0;padding-top:0}
+body.brand-home .journey-index{
+ display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;
+ border:1px solid #344452;border-radius:50%;background:#08090d;color:#fff!important;
+ font:500 11px/1 "DM Mono",monospace;letter-spacing:.08em;
+ box-shadow:0 0 0 7px #08090d;transition:border-color .35s,box-shadow .35s,transform .35s;
+}
+body.brand-home .journey-node{
+ position:relative;width:76px;height:76px;margin:20px 0 24px;display:grid;place-items:center;
+ border:1px solid rgba(53,216,242,.28);border-radius:24px;
+ background:linear-gradient(145deg,rgba(53,216,242,.09),rgba(255,138,61,.035));
+ transform:rotate(-7deg);overflow:visible;
+}
+body.brand-home .journey-node::before,body.brand-home .journey-node::after{
+ content:"";position:absolute;inset:-8px;border:1px solid rgba(53,216,242,.38);
+ border-radius:28px;transform:rotate(0);animation:journey-ring 4.8s ease-in-out infinite;
+}
+body.brand-home .journey-node::after{inset:7px;border-color:rgba(255,138,61,.55);border-radius:18px;animation:journey-inner 3.6s ease-in-out infinite}
+body.brand-home .journey-node i{
+ position:relative;display:block;width:13px;height:13px;border-radius:50%;background:#ff8a3d;
+ box-shadow:0 0 0 7px rgba(255,138,61,.12),0 0 24px rgba(255,138,61,.8);
+}
+body.brand-home .journey-step:nth-child(2) .journey-node{border-radius:50%;transform:none}
+body.brand-home .journey-step:nth-child(2) .journey-node::before{border-radius:50%;border-style:dashed;animation:journey-orbit 9s linear infinite}
+body.brand-home .journey-step:nth-child(2) .journey-node::after{border-radius:50%;inset:13px;animation:journey-ripple 2.8s ease-out infinite}
+body.brand-home .journey-step:nth-child(3) .journey-node{transform:rotate(45deg);border-radius:16px}
+body.brand-home .journey-step:nth-child(3) .journey-node::before{border-radius:50%;inset:-13px;border-color:rgba(255,138,61,.65);animation:journey-return 3.4s ease-in-out infinite}
+body.brand-home .journey-step:nth-child(3) .journey-node::after{inset:19px;border-radius:50%;background:#35d8f2;border:0;animation:journey-core 2.4s ease-in-out infinite}
+body.brand-home .journey-step:nth-child(4) .journey-node{border-radius:50%;transform:scale(.92)}
+body.brand-home .journey-step:nth-child(4) .journey-node::before{inset:-12px;border-radius:50%;border-style:dotted;animation:journey-orbit 14s linear infinite reverse}
+body.brand-home .journey-step:nth-child(4) .journey-node::after{inset:-2px;border-radius:50%;border-color:rgba(255,138,61,.65);animation:journey-ripple 3.5s ease-out infinite}
+body.brand-home .journey-step:nth-child(5) .journey-node{border-radius:26px 8px 26px 8px;transform:rotate(8deg)}
+body.brand-home .journey-step:nth-child(5) .journey-node::before{inset:-15px;border-radius:50%;border-color:rgba(255,138,61,.65);animation:journey-finale 4s ease-in-out infinite}
+body.brand-home .journey-step:nth-child(5) .journey-node::after{inset:12px;border-radius:50%;border-color:#35d8f2;animation:journey-finale 2.5s ease-in-out infinite reverse}
+body.brand-home .journey-step:nth-child(5) .journey-node i{background:#35d8f2;box-shadow:0 0 0 8px rgba(53,216,242,.12),0 0 28px rgba(53,216,242,.95)}
+body.brand-home .journey-step :is(.journey-kicker,h3,.journey-step p){position:relative}
+body.brand-home .journey-step .journey-kicker{color:#35d8f2!important;letter-spacing:.14em}
+body.brand-home .journey-step h3{color:#fff!important}
+body.brand-home .journey-step>p:last-child{color:#fff!important;line-height:1.7}
+body.brand-home .journey-step.is-visible .journey-index{border-color:#ff8a3d;box-shadow:0 0 0 7px #08090d,0 0 22px rgba(255,138,61,.22)}
+body.brand-home .journey-step:nth-child(2) .journey-node::before{animation-delay:.6s}
+body.brand-home .journey-step:nth-child(3) .journey-node::before{animation-delay:1.2s}
+body.brand-home .journey-step:nth-child(4) .journey-node::before{animation-delay:1.8s}
+body.brand-home .journey-step:nth-child(5) .journey-node::before{animation-delay:2.4s}
+@keyframes journey-signal-travel{0%,5%{transform:translateX(0) scaleX(.45);opacity:0}12%,86%{opacity:1}95%,100%{transform:translateX(610%) scaleX(.55);opacity:0}}
+@keyframes journey-ring{0%,100%{transform:scale(.9) rotate(-8deg);opacity:.35}50%{transform:scale(1.12) rotate(12deg);opacity:1}}
+@keyframes journey-inner{0%,100%{transform:scale(.88);opacity:.25}50%{transform:scale(1.08);opacity:.9}}
+@keyframes journey-orbit{to{transform:rotate(360deg)}}
+@keyframes journey-ripple{0%{transform:scale(.65);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+@keyframes journey-return{0%,100%{transform:rotate(0) scale(.82)}50%{transform:rotate(180deg) scale(1.2)}}
+@keyframes journey-core{0%,100%{transform:scale(.75);opacity:.55}50%{transform:scale(1.25);opacity:1}}
+@keyframes journey-finale{0%,100%{transform:scale(.82) rotate(0);opacity:.3}50%{transform:scale(1.16) rotate(45deg);opacity:1}}
+@keyframes journey-atmosphere{from{opacity:.35;transform:translateX(-4%)}to{opacity:1;transform:translateX(4%)}}
+@media(max-width:760px){
+ body.brand-home .journey-track{grid-template-columns:1fr;gap:24px;padding-left:5px}
+ body.brand-home .journey-track::before{left:25px;right:auto;top:22px;bottom:22px;width:2px;height:auto;background:linear-gradient(180deg,transparent,#273b48 8%,#273b48 92%,transparent)}
+ body.brand-home .journey-track::after{left:22px;top:22px;width:7px;height:14%;animation:journey-signal-mobile 12s cubic-bezier(.65,0,.25,1) infinite}
+ body.brand-home .journey-step{display:grid;grid-template-columns:52px 88px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px;align-items:center}
+ body.brand-home .journey-index{grid-column:1;grid-row:1/4;width:42px}
+ body.brand-home .journey-node{grid-column:2;grid-row:1/4;width:62px;height:62px;margin:0}
+ body.brand-home .journey-step .journey-kicker{grid-column:3;grid-row:1;margin:0 0 4px}
+ body.brand-home .journey-step h3{grid-column:3;grid-row:2;margin:0 0 5px}
+ body.brand-home .journey-step>p:last-child{grid-column:3;grid-row:3;margin:0}
+}
+@keyframes journey-signal-mobile{0%,5%{transform:translateY(0) scaleY(.4);opacity:0}12%,86%{opacity:1}95%,100%{transform:translateY(610%) scaleY(.55);opacity:0}}
+@media(prefers-reduced-motion:reduce){
+ body.brand-home .brand-journey::before,body.brand-home .journey-track::after,
+ body.brand-home .journey-node::before,body.brand-home .journey-node::after,
+ body.brand-home .journey-node i{animation:none!important}
+ body.brand-home .journey-node{transform:none!important}
+}
+
+
+/* Refined journey system: one geometry, aligned signal, calmer spacing. */
+body.brand-home .brand-journey .brand-section-heading{margin-bottom:42px}
+body.brand-home .journey-track{gap:clamp(18px,2.2vw,30px)}
+body.brand-home .journey-track::before{
+  left:7%;right:7%;top:58px;height:1px;
+  background:linear-gradient(90deg,rgba(53,216,242,.7),rgba(53,216,242,.42) 42%,rgba(255,154,61,.62));
+}
+body.brand-home .journey-track::after{
+  top:55px;width:9%;height:6px;
+  background:#ff9a3d;box-shadow:0 0 14px 3px rgba(255,154,61,.42);
+}
+body.brand-home .journey-step{padding:0;min-width:0}
+body.brand-home .journey-node,
+body.brand-home .journey-step:nth-child(n) .journey-node{
+  width:76px;height:76px;margin:20px 0 20px;
+  border:1px solid rgba(53,216,242,.48);border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(53,216,242,.11),rgba(12,18,27,.92) 68%);
+  transform:none;overflow:visible;
+}
+body.brand-home .journey-node::before,
+body.brand-home .journey-step:nth-child(n) .journey-node::before{
+  inset:-7px;border:1px solid rgba(53,216,242,.28);border-radius:50%;
+  transform:none;animation:journey-ring 5.5s ease-in-out infinite;
+}
+body.brand-home .journey-node::after,
+body.brand-home .journey-step:nth-child(n) .journey-node::after{
+  inset:13px;border:1px solid rgba(255,154,61,.5);border-radius:50%;
+  background:transparent;transform:none;animation:journey-inner 4.2s ease-in-out infinite;
+}
+body.brand-home .journey-node i,
+body.brand-home .journey-step:nth-child(n) .journey-node i{
+  width:13px;height:13px;border-radius:50%;background:#35d8f2;
+  box-shadow:0 0 0 7px rgba(53,216,242,.12),0 0 22px rgba(53,216,242,.55);
+}
+body.brand-home .journey-step:nth-child(3) .journey-node::after{
+  inset:10px;border-color:rgba(255,154,61,.72);
+}
+body.brand-home .journey-step .journey-kicker{
+  min-height:1.4em;margin:0 0 10px;
+  color:#35d8f2!important;font:500 9px/1.4 "DM Mono",monospace;
+  letter-spacing:.12em;text-transform:uppercase;
+}
+body.brand-home .journey-step h3{
+  margin:0 0 10px;color:#fff!important;font-size:21px;
+  line-height:1.2;font-weight:600;letter-spacing:-.035em;
+}
+body.brand-home .journey-step>p:last-child{
+  max-width:230px;margin:0;color:#f1f4f8!important;
+  font-size:13px;line-height:1.68;
+}
+body.brand-home .journey-footnote{
+  margin-top:34px;padding-top:16px;
+  border-top:1px solid rgba(255,255,255,.16);
+  color:#35d8f2!important;font-size:11px;line-height:1.6;
+}
+@media(max-width:760px){
+  body.brand-home .brand-journey .brand-section-heading{margin-bottom:32px}
+  body.brand-home .journey-track{gap:24px;padding-left:0}
+  body.brand-home .journey-track::before{
+    display:block;left:31px;right:auto;top:31px;bottom:31px;
+    width:1px;height:auto;background:linear-gradient(180deg,rgba(53,216,242,.65),rgba(255,154,61,.5));
+  }
+  body.brand-home .journey-track::after{
+    left:28px;top:31px;width:6px;height:12%;
+    animation:journey-signal-mobile 12s cubic-bezier(.65,0,.25,1) infinite;
+  }
+  body.brand-home .journey-step{
+    display:grid;grid-template-columns:64px minmax(0,1fr);
+    grid-template-rows:auto auto auto;column-gap:18px;align-items:center;
+  }
+  body.brand-home .journey-node,
+  body.brand-home .journey-step:nth-child(n) .journey-node{
+    grid-column:1;grid-row:1/4;width:62px;height:62px;margin:0;
+  }
+  body.brand-home .journey-step .journey-kicker{grid-column:2;grid-row:1;margin:0 0 4px}
+  body.brand-home .journey-step h3{grid-column:2;grid-row:2;margin:0 0 5px;font-size:19px}
+  body.brand-home .journey-step>p:last-child{grid-column:2;grid-row:3;max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  body.brand-home .journey-track::after{animation:none!important}
+}
+
+
+/* === Preserved source: assets/css/customer-journey-data-story.css === */
+/* Practical customer-journey story: transactions become customer intelligence. */
+body.brand-home .brand-journey{overflow:hidden}
+body.brand-home .brand-journey .journey-track{gap:clamp(12px,1.65vw,22px)}
+body.brand-home .brand-journey .journey-track::before{
+  top:69px;left:8%;right:8%;height:1px;
+  background:linear-gradient(90deg,rgba(53,216,242,.6),rgba(53,216,242,.28) 48%,rgba(255,154,61,.58));
+}
+body.brand-home .brand-journey .journey-track::after{
+  top:66px;width:7%;height:6px;border-radius:6px;
+  background:#ff9a3d;box-shadow:0 0 10px rgba(255,154,61,.38);
+  animation:journey-data-flow 16s ease-in-out infinite;
+}
+body.brand-home .brand-journey .journey-data-visual{
+  display:grid;place-items:center;width:100%;height:138px;margin:0 0 22px;
+  border:1px solid rgba(255,255,255,.13);border-radius:5px;
+  background:linear-gradient(145deg,#111821,#0b0f15);
+  box-shadow:inset 0 1px rgba(255,255,255,.035);
+  transform:none!important;overflow:hidden;
+}
+body.brand-home .brand-journey .journey-data-visual::before,
+body.brand-home .brand-journey .journey-data-visual::after{display:none!important;content:none!important}
+body.brand-home .brand-journey .journey-data-visual svg{display:block;width:100%;height:100%;overflow:visible}
+body.brand-home .brand-journey .journey-data-visual .jv-panel{fill:#121b26;stroke:#33414f;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-rule{stroke:#35414d;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-mono{fill:#65c9df;font:500 8px 'DM Mono',monospace;letter-spacing:1px}
+body.brand-home .brand-journey .journey-data-visual .jv-main{fill:#fff;font:500 12px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-muted{fill:#c2ccd6;font:9px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-value{fill:#ff9a3d;font:600 11px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-orange{fill:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-cyan{fill:#35d8f2}
+body.brand-home .brand-journey .journey-data-visual .jv-avatar{fill:rgba(53,216,242,.16);stroke:#35d8f2;stroke-width:1.2}
+body.brand-home .brand-journey .journey-data-visual .jv-avatar-line{fill:none;stroke:#35d8f2;stroke-width:1.5;stroke-linecap:round}
+body.brand-home .brand-journey .journey-data-visual .jv-connector{fill:none;stroke:#ff9a3d;stroke-width:1.2}
+body.brand-home .brand-journey .journey-data-visual .jv-product{fill:rgba(255,154,61,.12);stroke:#ff9a3d;stroke-width:1.2}
+body.brand-home .brand-journey .journey-data-visual .jv-product-line{fill:none;stroke:#ff9a3d;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-timeline{stroke:#586573;stroke-width:1.3}
+body.brand-home .brand-journey .journey-data-visual .jv-tick{stroke:#586573;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-dot-first{fill:#35d8f2}
+body.brand-home .brand-journey .journey-data-visual .jv-dot-next{fill:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-axis{fill:none;stroke:#7b8794;stroke-width:1}
+body.brand-home .brand-journey .journey-data-visual .jv-grid{fill:none;stroke:rgba(255,255,255,.12);stroke-width:.8}
+body.brand-home .brand-journey .journey-data-visual .jv-curve{fill:none;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+body.brand-home .brand-journey .journey-data-visual .jv-curve-a{stroke:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-curve-b{stroke:#65c9df}
+body.brand-home .brand-journey .journey-data-visual .jv-curve-c{stroke:#e7d49c}
+body.brand-home .brand-journey .journey-data-visual .jv-metric{fill:#fff;font:600 17px 'IBM Plex Sans',Arial,sans-serif}
+body.brand-home .brand-journey .journey-data-visual .jv-spark{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+body.brand-home .brand-journey .journey-data-visual .jv-orange-stroke{stroke:#ff9a3d}
+body.brand-home .brand-journey .journey-data-visual .jv-cyan-stroke{stroke:#35d8f2}
+body.brand-home .brand-journey .journey-step:nth-child(1) .journey-data-visual svg{animation:journey-record 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(2) .journey-data-visual svg{animation:journey-connect 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(3) .journey-data-visual svg{animation:journey-repeat 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(4) .jv-curve{stroke-dasharray:220;stroke-dashoffset:220;animation:journey-curve-draw 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step:nth-child(5) .journey-data-visual svg{animation:journey-insight 16s ease-in-out infinite}
+body.brand-home .brand-journey .journey-step .journey-kicker{margin-bottom:9px}
+body.brand-home .brand-journey .journey-step h3{font-size:20px}
+body.brand-home .brand-journey .journey-step>p:last-child{max-width:250px}
+@keyframes journey-data-flow{0%,5%{transform:translateX(0);opacity:0}12%,84%{opacity:1}96%,100%{transform:translateX(1200%);opacity:0}}
+@keyframes journey-record{0%,8%,100%{transform:translateY(0);opacity:.78}14%,24%{transform:translateY(-2px);opacity:1}30%,100%{opacity:.9}}
+@keyframes journey-connect{0%,22%,100%{opacity:.65}30%,42%{opacity:1;filter:brightness(1.2)}}
+@keyframes journey-repeat{0%,38%,100%{opacity:.68}46%,60%{opacity:1;filter:brightness(1.18)}}
+@keyframes journey-curve-draw{0%,52%{stroke-dashoffset:220;opacity:.35}68%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:.75}}
+@keyframes journey-insight{0%,72%,100%{opacity:.7}82%,94%{opacity:1;filter:brightness(1.18)}}
+@media(max-width:760px){
+ body.brand-home .brand-journey .journey-track{gap:22px}
+ body.brand-home .brand-journey .journey-track::before{top:20px;left:18px;bottom:20px;width:1px;height:auto}
+ body.brand-home .brand-journey .journey-track::after{left:15px;top:20px;width:6px;height:8px;animation:journey-data-flow-mobile 16s ease-in-out infinite}
+ body.brand-home .brand-journey .journey-step{grid-template-columns:42px minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:12px}
+ body.brand-home .brand-journey .journey-data-visual{grid-column:2;grid-row:1;width:100%;max-width:320px;height:118px;margin:0 0 12px}
+ body.brand-home .brand-journey .journey-step .journey-kicker{grid-column:2;grid-row:2}
+ body.brand-home .brand-journey .journey-step h3{grid-column:2;grid-row:3}
+ body.brand-home .brand-journey .journey-step>p:last-child{grid-column:2;grid-row:4}
+}
+@keyframes journey-data-flow-mobile{0%,5%{transform:translateY(0);opacity:0}12%,84%{opacity:1}96%,100%{transform:translateY(1000%);opacity:0}}
+@media(prefers-reduced-motion:reduce){
+ body.brand-home .brand-journey .journey-track::after,
+ body.brand-home .brand-journey .journey-data-visual svg,
+ body.brand-home .brand-journey .jv-curve{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;filter:none!important}
+}
+
+
+/* Clarity correction: prevent legacy circular-node dimensions from shrinking SVG cards. */
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual{
+  display:grid!important;
+  place-items:center!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  height:148px!important;
+  min-height:148px!important;
+  margin:0 0 22px!important;
+  padding:8px 10px!important;
+  border:1px solid rgba(255,255,255,.18)!important;
+  border-radius:7px!important;
+  background:linear-gradient(145deg,#151e29,#0d131b)!important;
+  transform:none!important;
+  overflow:hidden!important;
+}
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual::before,
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual::after{
+  display:none!important;content:none!important;
+}
+body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual svg{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  overflow:visible!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg text{
+  fill:#f7f9fc!important;
+  opacity:1!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-mono{
+  fill:#70dff0!important;
+  font-size:10px!important;
+  letter-spacing:.7px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-muted{
+  fill:#d7e0e9!important;
+  font-size:10px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-value{
+  fill:#ffad68!important;
+  font-size:12px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-main{
+  fill:#fff!important;
+  font-size:14px!important;
+}
+body.brand-home main .brand-journey .journey-data-visual svg .jv-metric{
+  fill:#fff!important;
+  font-size:19px!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-panel{
+  fill:#172331!important;
+  stroke:#526477!important;
+  stroke-width:1.2!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-grid{
+  stroke:rgba(220,235,248,.24)!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-axis{
+  stroke:#b4c2d0!important;
+  stroke-width:1.2!important;
+}
+body.brand-home .brand-journey .journey-data-visual .jv-curve{
+  stroke-width:1.8!important;
+}
+body.brand-home .brand-journey .journey-step:nth-child(4) .jv-curve{
+  stroke-dasharray:220;
+  animation:journey-curve-draw 16s ease-in-out infinite;
+}
+@media(max-width:760px){
+  body.brand-home .brand-journey .journey-track .journey-step .journey-node.journey-data-visual{
+    grid-column:2!important;
+    grid-row:1!important;
+    width:100%!important;
+    max-width:360px!important;
+    height:132px!important;
+    min-height:132px!important;
+    margin:0 0 12px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.brand-home .brand-journey .journey-data-visual svg,
+  body.brand-home .brand-journey .journey-data-visual .jv-curve{
+    animation:none!important;stroke-dashoffset:0!important;opacity:1!important;
+  }
+}
+
+
+/* === Preserved source: assets/css/interactive-analytics-questions.css === */
+/* Interactive homepage analytics question sequence */
+body.brand-home .gd-question-story .gd-chart-heading strong{transition:opacity .22s ease,transform .22s ease}
+body.brand-home .gd-question-story.is-transitioning .gd-chart-heading strong{opacity:.25;transform:translateY(4px)}
+body.brand-home .gd-question-story .gd-retention-plot .story-grid path{fill:none;stroke:rgba(221,230,240,.13);stroke-width:1}
+body.brand-home .gd-question-story .gd-retention-plot .story-axis{fill:none;stroke:rgba(221,230,240,.42);stroke-width:1.2}
+body.brand-home .gd-question-story .gd-retention-plot .story-axis-labels{fill:#e5e9ef;font:10px Arial,sans-serif;letter-spacing:.015em}
+body.brand-home .gd-question-story .gd-retention-plot .story-line{fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+body.brand-home .gd-question-story .gd-retention-plot .line-a{stroke:#ff9142}
+body.brand-home .gd-question-story .gd-retention-plot .line-b{stroke:#65c9df;stroke-width:1.7}
+body.brand-home .gd-question-story .gd-retention-plot .line-c{stroke:#e7d49c;stroke-width:1.7}
+body.brand-home .gd-question-story .gd-retention-plot .story-area{fill:url(#retention-fill);opacity:.85}
+body.brand-home .gd-question-story .gd-retention-plot .bubble-a{fill:rgba(255,145,66,.78);stroke:#ff9142;stroke-width:1.5}
+body.brand-home .gd-question-story .gd-retention-plot .bubble-b{fill:rgba(101,201,223,.68);stroke:#65c9df;stroke-width:1.5}
+body.brand-home .gd-question-story .gd-retention-plot .bubble-c{fill:rgba(231,212,156,.68);stroke:#e7d49c;stroke-width:1.5}
+body.brand-home .gd-question-story .gd-lower{display:none!important}
+body.brand-home .gd-question-story .gd-legend i{background:var(--story-key)!important}
+body.brand-home .gd-question-story .gd-story-controls{display:flex;align-items:center;gap:13px;margin:12px 0 2px;padding-top:10px;border-top:1px solid rgba(221,230,240,.12)}
+body.brand-home .gd-question-story .gd-story-arrow{display:grid;place-items:center;width:28px;height:28px;border:1px solid rgba(221,230,240,.2);border-radius:50%;background:transparent;color:#f4f5f8;font-size:15px;cursor:pointer;transition:background .2s,border-color .2s}
+body.brand-home .gd-question-story .gd-story-arrow:hover{background:rgba(182,156,255,.16);border-color:#b69cff}
+body.brand-home .gd-question-story .gd-story-progress{display:flex;align-items:center;gap:7px;flex:1}
+body.brand-home .gd-question-story .gd-story-step{height:18px;flex:1;padding:7px 0;border:0;background:transparent;cursor:pointer}
+body.brand-home .gd-question-story .gd-story-step span{display:block;height:2px;background:rgba(221,230,240,.22);transition:height .2s,background .2s}
+body.brand-home .gd-question-story .gd-story-step.is-active span{height:3px;background:#b69cff}
+body.brand-home .gd-question-story .gd-story-count{color:#dfe3eb;font:10px/1 Arial,sans-serif;letter-spacing:.12em;white-space:nowrap}
+body.brand-home .gd-question-story .gd-story-count i{color:#7f8796;font-style:normal;padding:0 3px}
+@media(max-width:600px){body.brand-home .gd-question-story .gd-story-controls{gap:8px}body.brand-home .gd-question-story .gd-story-arrow{width:26px;height:26px}body.brand-home .gd-question-story .gd-retention-plot .story-axis-labels{font-size:9px}}
+@media(prefers-reduced-motion:reduce){body.brand-home .gd-question-story *{transition:none!important;animation:none!important}}
+
+
+/* === Preserved source: assets/css/brand-dark-violet.css === */
+/* Unified dark-violet accent system: replaces cyan/aqua accents without changing the orange/amber brand. */
+:root{--brand-violet:#8B5CF6;--brand-violet-soft:rgba(139,92,246,.14);--brand-violet-line:rgba(139,92,246,.34)}
+body.services-page{--cyan:var(--brand-violet);--violet:var(--brand-violet)}
+body.services-page .services-hero{background-image:radial-gradient(ellipse at 82% 18%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 12% 82%,rgba(139,92,246,.09),transparent 30%)}
+body.services-page .data-section{background-image:radial-gradient(ellipse at 5% 50%,rgba(139,92,246,.07),transparent 32%)}
+body.services-page :is(.text-link,.visual-heading>span,.signal-value,.deliverables-head,.deliverables-foot,.card-top,.process-grid article>span,.footer-grid>div>b){color:var(--brand-violet)!important}
+body.services-page .hero-note i{background:var(--brand-violet)!important;box-shadow:0 0 0 4px var(--brand-violet-soft)!important}
+body.services-page .eyebrow>span{background:linear-gradient(90deg,var(--orange),var(--amber),var(--brand-violet))!important}
+body.services-page .curve-two{stroke:var(--brand-violet)!important}
+body.services-page .deliverables{border-color:var(--brand-violet-line)!important}
+body.services-page .service-card-partner{border-color:var(--brand-violet-line)!important}
+body.services-page .data-section{background-color:var(--night)!important}
+body.brand-home{--brand-violet:#8B5CF6}
+body.brand-home main :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label span,.orbit-core span,.signal-card span,.signal-card small,.brand-pullquote span,.proof-assets-note,.proof-asset-type,.proof-visual-top,.proof-visual-foot,.proof-report-head,.proof-report-tag,.hero-project-kicker,.hero-project-index,.hero-project-caption,.hero-project-footer){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
+body.brand-home main :is(.brand-text-link,.explore-links a,.brand-closing-email,.proof-asset-copy a){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
+body.brand-home main :is(.brand-section h2 em,.brand-principle h2 em,.brand-explore h2 em,.brand-closing h2 em){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
+body.brand-home main svg :is(.accent,.accent-text){fill:var(--brand-violet)!important}
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#35d8f2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#54e4f5"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#35D8F2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#54E4F5"]{stroke:var(--brand-violet)!important}
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#35d8f2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54e4f5"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#35D8F2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54E4F5"]{fill:var(--brand-violet)!important}
+body.brand-home .brand-hero{background-image:radial-gradient(ellipse at 78% 22%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 8% 82%,rgba(139,92,246,.09),transparent 30%)!important}
+
+
+/* Complete Services accent audit: remove remaining hard-coded cyan treatments. */
+body.services-page .deliverables{border-color:var(--brand-violet-line)!important}
+body.services-page .service-card-partner{border-color:var(--brand-violet-line)!important}
+body.services-page .data-section{background-image:radial-gradient(ellipse at 5% 50%,rgba(139,92,246,.07),transparent 32%)!important}
+body.services-page .services-hero{background-image:radial-gradient(ellipse at 82% 18%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 12% 82%,rgba(139,92,246,.09),transparent 30%)!important}
+
+
+/* === Preserved source: assets/css/footer-pure-black.css === */
+/* Shared footer finish: true black across Home, Work With Me and Services. */
+body .site-footer,
+body footer.site-footer{
+  background:#000!important;
+  background-color:#000!important;
+  background-image:none!important;
+  border-top:1px solid rgba(255,255,255,.14)!important;
+}
+body .site-footer::before,
+body .site-footer::after{background:none!important;opacity:0!important}
+body .site-footer :is(.wrap,.site-footer-grid,.footer-grid,.footer-bottom,.foot-bottom,.footer-column,.foot-brand-block,.footer-brand){
+  background:transparent!important;
+  background-color:transparent!important;
+}
+body .site-footer :is(p,small,li,.foot-note,.foot-bottom){
+  color:#cbd5e1!important;
+  -webkit-text-fill-color:#cbd5e1!important;
+}
+body .site-footer a:not(.brand):not(.footer-brand){
+  color:#e2e8f0!important;
+  -webkit-text-fill-color:#e2e8f0!important;
+}
+body .site-footer a:not(.brand):not(.footer-brand):hover{
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body .site-footer :is(.brand-name,.brand-name b){color:#fff!important;-webkit-text-fill-color:#fff!important}
+body .site-footer :is(.foot-heading,.footer-column>b){
+  color:#a78bfa!important;
+  -webkit-text-fill-color:#a78bfa!important;
+}
+
+
+/* === Preserved source: assets/css/site-wide-design-unification.css === */
+/* Shared visual unification pass for Home, Work With Me and Services.
+   Loaded last so page-specific accents and readable type rules win without
+   replacing page layouts, content or animations. */
+:root {
+  --site-ink: #08090d;
+  --site-white: #ffffff;
+  --site-copy: #e2e8f0;
+  --site-muted: #cbd5e1;
+  --site-orange: #ff9a3d;
+  --site-violet: #a78bfa;
+}
+body.home-page,
+body.work-with-me-page,
+body.services-page {
+  font-family: "IBM Plex Sans", Arial, sans-serif !important;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.home-page :is(h1,h2,h3,h4,p,li,a,button),
+body.work-with-me-page :is(h1,h2,h3,h4,p,li,a,button),
+body.services-page :is(h1,h2,h3,h4,p,li,a,button) {
+  font-family: "IBM Plex Sans", Arial, sans-serif;
+}
+body.home-page :is(.eyebrow,.brand-eyebrow,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label,.signal-card span,.proof-asset-type,.proof-visual-top,.proof-report-tag),
+body.work-with-me-page :is(.eyebrow,.profile-eyebrow,.section-kicker,.career-topline,.education-index,.profile-statement-label),
+body.services-page :is(.eyebrow,.card-top,.deliverables-head,.process-grid article>span,.footer-grid>div>b) {
+  font-family: "DM Mono", "IBM Plex Mono", monospace !important;
+}
+/* Home: orange is the primary brand accent; retain distinct data-series colours. */
+body.home-page {
+  --page-accent: #ff9a3d;
+  --page-accent-soft: rgba(255,154,61,.16);
+}
+body.home-page main :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label span,.orbit-core span,.brand-pullquote span,.proof-assets-note,.proof-asset-type,.proof-visual-top,.proof-visual-foot,.proof-report-tag,.hero-project-kicker,.hero-project-index,.hero-project-caption,.hero-project-footer) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.home-page main :is(.brand-text-link,.explore-links a i,.brand-closing-email,.proof-asset-copy a,.question-list article b) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.home-page main :is(.brand-section h2 em,.brand-principle h2 em,.brand-explore h2 em,.brand-closing h2 em,.proof-assets-heading h2 em) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.home-page main :is(.orbit-core,.brand-principle .brand-eyebrow)>span,
+body.home-page main .principle-rule i {
+  background-color: var(--page-accent) !important;
+}
+/* Preserve the previously approved violet treatment for the Shopify hero eyebrow. */
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow,
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow span {
+  color: #B69CFF !important;
+  -webkit-text-fill-color: #B69CFF !important;
+}
+body.home-page main .brand-hero .brand-hero-copy p.brand-eyebrow span {
+  background: #B69CFF !important;
+}
+body.home-page main :focus-visible {
+  outline-color: var(--page-accent) !important;
+}
+/* Dashboard text: improve legibility without changing chart geometry or animation. */
+body.home-page main :is(.gd-storyline,.gd-chart-heading>div>span,.gd-chart-heading>em,.gd-small-head,.gd-small-head b,.gd-legend,.gd-legend .gd-sample,.gd-heatmap span,.gd-heatmap b,.gd-heatmap i,.gd-forecast svg text,.gd-forecast-note,.gd-footer,.gd-footer i) {
+  font-size: 10px !important;
+}
+body.home-page main .gd-axis-labels text,
+body.home-page main .gd-retention-plot .gd-axis-labels text {
+  font-size: 10px !important;
+}
+body.home-page main .gd-kpis article span { font-size: 10px !important; }
+body.home-page main .gd-kpis article small { font-size: 11px !important; }
+/* Work With Me: orange emphasis and bright, readable supporting information. */
+body.work-with-me-page {
+  --page-accent: #ff9a3d;
+}
+body.work-with-me-page main :is(.eyebrow,.profile-eyebrow,.section-kicker,.career-topline>span,.education-index,.profile-statement-label) {
+  color: var(--page-accent) !important;
+  -webkit-text-fill-color: var(--page-accent) !important;
+}
+body.work-with-me-page main .career-topline>span { font-size: 11px !important; }
+body.work-with-me-page main :is(.profile-hero-copy .profile-lead,.career-content p,.education-entry p,.approach-item p,.principles-grid p) {
+  color: #e2e8f0 !important;
+}
+body.work-with-me-page .site-footer .foot-heading { color: var(--page-accent) !important; }
+/* Services: violet is the primary accent; orange/amber remain reserved for price highlights. */
+body.services-page {
+  --page-accent: #a78bfa;
+  --cyan: #a78bfa;
+  --violet: #a78bfa;
+  --brand-violet: #a78bfa;
+}
+body.services-page main :is(.text-link,.visual-heading>span,.signal-value,.deliverables-head,.deliverables-foot,.card-top,.process-grid article>span,.footer-grid>div>b,.eyebrow,.hero-note) {
+  color: var(--page-accent) !important;
+}
+body.services-page main :is(.deliverables,.service-card-partner) {
+  border-color: rgba(167,139,250,.38) !important;
+}
+body.services-page main .data-section {
+  background-image: radial-gradient(ellipse at 5% 50%,rgba(167,139,250,.07),transparent 32%) !important;
+}
+body.services-page main :is(.deliverables li p,.service-card>p,.service-card li,.process-grid p,.data-intro,.data-points p,.pricing-note p,.section-heading>p) {
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+body.services-page main :is(.fine-print,.service-card>small,.footer-brand small,.footer-brand p,.footer-bottom) {
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+}
+body.services-page .site-footer .foot-heading { color: var(--page-accent) !important; }
+/* Shared controls and footer foundation. */
+body.home-page :is(.nav-cta,.brand-button),
+body.work-with-me-page :is(.nav-cta,.profile-cta a),
+body.services-page :is(.nav-cta,.button) {
+  font-family: "IBM Plex Sans", Arial, sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+}
+body.home-page .site-footer,
+body.work-with-me-page .site-footer,
+body.services-page .site-footer {
+  background: #000 !important;
+  color: #e2e8f0 !important;
+}
+body.home-page .site-footer .foot-heading { color: #ff9a3d !important; }
+body.work-with-me-page .site-footer .foot-heading { color: #ff9a3d !important; }
+body.services-page .site-footer .foot-heading { color: #a78bfa !important; }
+@media (max-width: 600px) {
+  body.home-page main .gd-legend,
+  body.home-page main .gd-footer,
+  body.home-page main .gd-forecast-note { font-size: 10px !important; }
+  body.work-with-me-page main .career-topline>span { font-size: 11px !important; }
+  body.services-page main :is(.deliverables li p,.service-card>p,.service-card li,.process-grid p,.data-intro,.data-points p) {
+    font-size: 14px !important;
+  }
+}
+
+/* Final Services accent cleanup: remove the remaining cyan-tinted ambient effects. */
+body.services-page .services-hero {
+  background-image:
+    radial-gradient(ellipse at 82% 18%,rgba(255,107,53,.13),transparent 34%),
+    radial-gradient(ellipse at 12% 82%,rgba(167,139,250,.09),transparent 30%) !important;
+}
+body.services-page .hero-note i {
+  background: #a78bfa !important;
+  box-shadow: 0 0 0 4px rgba(167,139,250,.12) !important;
+}
+
+
+/* === Preserved source: assets/css/consistent-typography-scale.css === */
+/* One controlled typography scale shared by Home, Work With Me and Services.
+   Loaded after every legacy page stylesheet to prevent competing heading sizes. */
+body.home-page,
+body.work-with-me-page,
+body.services-page {
+  --type-hero: clamp(2.625rem, 4.6vw, 4rem);
+  --type-section: clamp(2rem, 3.15vw, 2.75rem);
+  --type-card: clamp(1.125rem, 1.45vw, 1.375rem);
+  --type-body: 1rem;
+  --type-small: .875rem;
+}
+body.home-page main .brand-hero h1,
+body.work-with-me-page main .profile-hero h1,
+body.services-page main .services-hero h1 {
+  font-size: var(--type-hero) !important;
+  line-height: 1.06 !important;
+  letter-spacing: -.052em !important;
+  text-wrap: balance;
+}
+body.home-page main :is(.brand-section-intro h2,.brand-section-heading h2,.brand-principle h2,.brand-explore h2,.brand-closing h2,.proof-assets-heading h2),
+body.work-with-me-page main :is(.profile-section-heading h2,.profile-section h2,.section h2,.cta h2),
+body.services-page main :is(.section-heading h2,.data-intro h2,.services-section h2,.pricing-section h2) {
+  font-size: var(--type-section) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -.04em !important;
+  text-wrap: balance;
+}
+body.home-page main :is(.journey-step h3,.signal-card h3,.proof-asset-copy h3),
+body.work-with-me-page main :is(.career-content h3,.education-entry h3,.approach-item h3,.principles-grid h3),
+body.services-page main :is(.service-card h3,.process-grid h3,.deliverable h3,.data-point h3) {
+  font-size: var(--type-card) !important;
+  line-height: 1.3 !important;
+  letter-spacing: -.02em !important;
+}
+body.home-page main :is(.brand-hero-lede,.brand-story-copy p,.brand-section p),
+body.work-with-me-page main :is(.profile-hero-copy>p,.profile-lead,.profile-section p),
+body.services-page main :is(.hero-lede,.section-heading>p,.data-intro p,.service-card>p,.process-grid p,.deliverables li p) {
+  font-size: var(--type-body) !important;
+  line-height: 1.7 !important;
+}
+body.home-page main .brand-principle h2 { font-size: clamp(2.375rem,4.4vw,3.375rem) !important; }
+body.home-page main .brand-closing h2 { font-size: clamp(2.5rem,4.5vw,3.5rem) !important; }
+body.work-with-me-page main .profile-statement p { font-size: clamp(1.5rem,2.3vw,2rem) !important; line-height:1.25 !important; }
+body.services-page main :is(.visual-heading h2,.service-card h2,.pricing-card h2) { font-size: clamp(1.25rem,1.8vw,1.5rem) !important; line-height:1.25 !important; }
+body.services-page main :is(.price,.price strong,.pricing-price,.pricing-amount) { font-size: clamp(1.75rem,2.4vw,1.875rem) !important; line-height:1.1 !important; }
+@media (max-width: 700px) {
+  body.home-page,
+  body.work-with-me-page,
+  body.services-page {
+    --type-hero: clamp(2.375rem, 9vw, 2.75rem);
+    --type-section: clamp(1.875rem, 7vw, 2.125rem);
+    --type-card: 1.125rem;
+    --type-body: .9375rem;
+  }
+  body.home-page main .brand-principle h2,
+  body.home-page main .brand-closing h2 { font-size: clamp(2.125rem,8vw,2.625rem) !important; }
+  body.work-with-me-page main .profile-statement p { font-size: 1.5rem !important; }
+}
+
+
+/* === Preserved source: assets/css/home-dashboard-alignment.css === */
+/* Align the four dashboard stages and their surrounding text into a consistent grid. */
+body.brand-home .gd-topbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+  min-height: 30px !important;
+}
+body.brand-home .gd-topbar > span {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 18px !important;
+  line-height: 1.35 !important;
+}
+body.brand-home .gd-storyline {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) minmax(12px,.35fr) minmax(0,1fr) minmax(12px,.35fr) minmax(0,1fr) minmax(12px,.35fr) minmax(0,1fr) !important;
+  align-items: center !important;
+  column-gap: 10px !important;
+  min-height: 48px !important;
+  padding: 14px 0 16px !important;
+}
+body.brand-home .gd-storyline span {
+  display: block !important;
+  min-width: 0 !important;
+  text-align: center !important;
+  line-height: 1.35 !important;
+  white-space: nowrap !important;
+  letter-spacing: .10em !important;
+}
+body.brand-home .gd-storyline span:nth-of-type(1) { grid-column: 1; }
+body.brand-home .gd-storyline i:nth-of-type(1) { grid-column: 2; }
+body.brand-home .gd-storyline span:nth-of-type(2) { grid-column: 3; }
+body.brand-home .gd-storyline i:nth-of-type(2) { grid-column: 4; }
+body.brand-home .gd-storyline span:nth-of-type(3) { grid-column: 5; }
+body.brand-home .gd-storyline i:nth-of-type(3) { grid-column: 6; }
+body.brand-home .gd-storyline span:nth-of-type(4) { grid-column: 7; }
+body.brand-home .gd-storyline i {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  align-self: center !important;
+}
+body.brand-home .gd-chart-heading {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+}
+body.brand-home .gd-chart-heading > div {
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+body.brand-home .gd-chart-heading > div > span {
+  line-height: 1.4 !important;
+}
+body.brand-home .gd-chart-heading > div > strong {
+  margin-top: 7px !important;
+  line-height: 1.22 !important;
+}
+body.brand-home .gd-chart-heading > em {
+  flex: 0 0 auto !important;
+  align-self: center !important;
+  line-height: 1.4 !important;
+  text-align: right !important;
+}
+body.brand-home .gd-small-head {
+  align-items: center !important;
+  line-height: 1.45 !important;
+}
+body.brand-home .gd-footer {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  line-height: 1.5 !important;
+}
+body.brand-home .gd-footer > span,
+body.brand-home .gd-footer > b,
+body.brand-home .gd-footer > i {
+  display: inline-flex !important;
+  align-items: center !important;
+  line-height: inherit !important;
+}
+@media (max-width: 600px) {
+  body.brand-home .gd-storyline {
+    column-gap: 5px !important;
+    min-height: 42px !important;
+    padding: 12px 0 14px !important;
+  }
+  body.brand-home .gd-storyline span {
+    font-size: 7px !important;
+    letter-spacing: .055em !important;
+  }
+  body.brand-home .gd-chart-heading {
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+  body.brand-home .gd-chart-heading > div > strong {
+    font-size: 18px !important;
+  }
+  body.brand-home .gd-footer {
+    flex-wrap: wrap !important;
+    row-gap: 7px !important;
+  }
+  body.brand-home .gd-footer > i {
+    flex-basis: 100% !important;
+    margin-left: 0 !important;
+  }
+}
