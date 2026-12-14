@@ -11,13 +11,13 @@
  --na-lavender:var(--na-soft);
  --na-line:#dce4e2;
  --na-line-strong:#cbd8d2;
- --na-violet:#176b67; /* legacy alias: primary teal */
- --na-violet-dark:#174d49;
- --na-violet-deep:#102f32;
+ --na-violet:#7c3aed;
+ --na-violet-dark:#6d28d9;
+ --na-violet-deep:#4c1d95;
  --na-deep:#102f32;
- --na-electric:#1b8178;
- --na-sapphire:#176b67;
- --na-sky:#8abbb0;
+ --na-electric:#ff9a3d;
+ --na-sapphire:#7c3aed;
+ --na-sky:#c4b5fd;
  --na-radius:10px;
  --na-content:1160px;
  --na-body:17px;
