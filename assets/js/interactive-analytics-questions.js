@@ -6,8 +6,7 @@
   const title = heading && heading.querySelector('strong');
   const label = heading && heading.querySelector('em');
   const plot = root.querySelector('.gd-retention-plot');
-  const legend = root.querySelector('.gd-legend');
-  if (!heading || !eyebrow || !title || !label || !plot || !legend) return;
+  if (!heading || !eyebrow || !title || !label || !plot) return;
 
   const axis = (yLabels, xLabels) => {
     const ys = [22,66,110,154,198];
@@ -80,7 +79,7 @@
   let controlsHTML = '<button class="gd-story-arrow" type="button" data-step="-1" aria-label="Previous question">←</button><div class="gd-story-progress" role="group" aria-label="Choose an analytics question">';
   scenes.forEach((scene,i)=>{ controlsHTML += '<button type="button" class="gd-story-step'+(i===0?' is-active':'')+'" data-index="'+i+'" aria-label="Show question '+(i+1)+'" aria-current="'+(i===0?'step':'false')+'"><span></span></button>'; });
   controls.innerHTML = controlsHTML+'</div><span class="gd-story-count" aria-live="polite">01 <i>/</i> 04</span><button class="gd-story-arrow" type="button" data-step="1" aria-label="Next question">→</button>';
-  legend.insertAdjacentElement('afterend',controls);
+  plot.insertAdjacentElement('afterend',controls);
   let current=0;
   let timer;
   const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -93,7 +92,6 @@
     label.textContent=scene.label;
     plot.setAttribute('aria-label',scene.aria);
     plot.innerHTML='<defs><linearGradient id="retention-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9142" stop-opacity=".18"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></linearGradient></defs>'+scene.svg;
-    legend.innerHTML=scene.legend.map(item=>'<span><i style="--story-key:'+item[0]+'"></i>'+item[1]+'</span>').join('');
     controls.querySelectorAll('.gd-story-step').forEach((button,i)=>{
       button.classList.toggle('is-active',i===current);
       button.setAttribute('aria-current',i===current?'step':'false');
