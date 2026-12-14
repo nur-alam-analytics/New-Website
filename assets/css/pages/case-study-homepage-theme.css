@@ -100,7 +100,7 @@
 .repeat-revenue-case .rr-kicker span{color:var(--rr-data)!important}
 .repeat-revenue-case .rr-hero h1{
   max-width:980px;margin:23px auto 19px;
-  color:#fff!important;font-size:clamp(42px,6vw,74px)!important;
+  color:#fff!important;font-size:clamp(2.35rem,4.5vw,3.8rem)!important;
   line-height:1.035!important;letter-spacing:-.06em!important;font-weight:700!important;
 }
 .repeat-revenue-case .rr-intro{
@@ -160,7 +160,7 @@
 .repeat-revenue-case .rr-delivery h2,
 .repeat-revenue-case .rr-final-cta h2{
   margin:10px 0 14px;color:#fff!important;
-  font-size:clamp(30px,3.8vw,48px)!important;
+  font-size:clamp(1.8rem,3.1vw,2.55rem)!important;
   line-height:1.09!important;letter-spacing:-.05em!important;font-weight:700!important;
 }
 .repeat-revenue-case .rr-section-heading>p:last-child{
@@ -406,7 +406,7 @@
   .repeat-revenue-case .rr-section:not(.rr-delivery)>*{width:calc(100% - 40px)}
   .repeat-revenue-case .site-header .wrap.nav{width:calc(100% - 36px)!important;min-height:72px!important}
   .repeat-revenue-case .rr-hero{padding:52px 20px 46px}
-  .repeat-revenue-case .rr-hero h1{font-size:clamp(38px,9vw,54px)!important}
+  .repeat-revenue-case .rr-hero h1{font-size:clamp(2.1rem,8.5vw,2.8rem)!important}
   .repeat-revenue-case .rr-section{padding:52px 0}
   .repeat-revenue-case .rr-section-heading{margin-bottom:26px!important}
   .repeat-revenue-case .rr-two-col,
