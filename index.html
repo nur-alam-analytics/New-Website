@@ -646,45 +646,41 @@
 
   <!-- Refined hero charts: delicate, smooth analytical strokes with calm draw-on motion. -->
   <style id="hero-chart-line-refinement">
+    /* Keep every chart series visible as a continuous line. No animated dash offsets. */
     body.brand-home .gd-retention-plot .gd-grid path:not(.gd-axis),
-    body.brand-home .gd-question-story .story-grid path{stroke:rgba(221,230,240,.11)!important;stroke-width:.7!important;stroke-dasharray:none!important}
+    body.brand-home .gd-question-story .story-grid path{stroke:rgba(221,230,240,.12)!important;stroke-width:.7!important;stroke-dasharray:none!important}
     body.brand-home .gd-retention-plot .gd-grid .gd-axis,
     body.brand-home .gd-question-story .story-axis{stroke:rgba(221,230,240,.30)!important;stroke-width:.85!important}
     body.brand-home .gd-retention-plot .gd-line,
-    body.brand-home .gd-question-story .story-line{
-      fill:none!important;stroke-width:1.3!important;stroke-linecap:round!important;stroke-linejoin:round!important;
-      stroke-miterlimit:1!important;filter:none!important;stroke-dasharray:1100!important;stroke-dashoffset:1100!important;
-      animation:heroChartDraw 2.8s cubic-bezier(.22,.62,.28,1) .45s both!important;
+    body.brand-home .gd-question-story .story-line,
+    body.brand-home .gd-history,
+    body.brand-home .gd-projection{
+      fill:none!important;stroke-width:1.35!important;stroke-linecap:round!important;stroke-linejoin:round!important;
+      stroke-miterlimit:1!important;filter:none!important;stroke-dasharray:none!important;stroke-dashoffset:0!important;
+      animation:none!important;opacity:1!important;
     }
-    body.brand-home .gd-retention-plot .gd-line-b,
-    body.brand-home .gd-retention-plot .gd-line-c,
-    body.brand-home .gd-question-story .story-line.line-b,
-    body.brand-home .gd-question-story .story-line.line-c{animation-delay:.8s!important}
     body.brand-home .gd-retention-plot .gd-line-a,
     body.brand-home .gd-question-story .story-line.line-a{stroke:#ff9a50!important}
     body.brand-home .gd-retention-plot .gd-line-b,
     body.brand-home .gd-question-story .story-line.line-b{stroke:#83b8c7!important}
     body.brand-home .gd-retention-plot .gd-line-c,
     body.brand-home .gd-question-story .story-line.line-c{stroke:#d9c99f!important}
-    body.brand-home .gd-retention-plot .gd-area,
-    body.brand-home .gd-question-story .story-area{opacity:.42!important}
-    body.brand-home .gd-history,body.brand-home .gd-projection{
-      fill:none!important;stroke-width:1.3!important;stroke-linecap:round!important;stroke-linejoin:round!important;
-      filter:none!important;stroke-dasharray:520!important;stroke-dashoffset:520!important;
-    }
-    body.brand-home .gd-history{animation:heroChartDraw 1.9s cubic-bezier(.22,.62,.28,1) 5.9s both!important}
-    body.brand-home .gd-projection{animation:heroChartDraw 1.6s cubic-bezier(.22,.62,.28,1) 7.5s both!important}
-    body.brand-home .gd-forecast-divider{stroke:rgba(221,230,240,.28)!important;stroke-width:.8!important;stroke-dasharray:2 4!important}
-    body.brand-home .gd-forecast-band{fill:rgba(255,154,80,.075)!important}
+    /* Remove point markers so the plots read as clean line charts, not dot plots. */
+    body.brand-home .gd-retention-plot .gd-data-points,
+    body.brand-home .gd-retention-plot .gd-points,
+    body.brand-home .gd-retention-plot .gd-point,
     body.brand-home .gd-question-story .bubble-a,
     body.brand-home .gd-question-story .bubble-b,
-    body.brand-home .gd-question-story .bubble-c{stroke-width:.9!important}
-    @keyframes heroChartDraw{to{stroke-dashoffset:0}}
+    body.brand-home .gd-question-story .bubble-c,
+    body.brand-home .gd-question-story .story-points,
+    body.brand-home .gd-question-story .story-markers{display:none!important}
+    body.brand-home .gd-retention-plot .gd-area,
+    body.brand-home .gd-question-story .story-area{opacity:.30!important}
+    body.brand-home .gd-forecast-divider{stroke:rgba(221,230,240,.28)!important;stroke-width:.8!important;stroke-dasharray:2 4!important}
+    body.brand-home .gd-forecast-band{fill:rgba(255,154,80,.055)!important}
     @media(prefers-reduced-motion:reduce){
       body.brand-home .gd-retention-plot .gd-line,body.brand-home .gd-question-story .story-line,
-      body.brand-home .gd-history,body.brand-home .gd-projection{
-        animation:none!important;stroke-dasharray:none!important;stroke-dashoffset:0!important;
-      }
+      body.brand-home .gd-history,body.brand-home .gd-projection{animation:none!important;stroke-dasharray:none!important;stroke-dashoffset:0!important}
     }
   </style>
 
