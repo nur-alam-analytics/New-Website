@@ -616,6 +616,30 @@
     }
   </style>
 
+  <style id="principle-crescent-soft-glow">
+    /* A quiet, visible crescent behind section 05. */
+    body.brand-home .brand-principle:before{
+      border-color:rgba(255,196,107,.30)!important;
+      box-shadow:0 0 0 42px rgba(255,138,61,.055),0 0 0 84px rgba(255,196,107,.038)!important;
+      opacity:.92;
+      animation:principleCrescentGlow 8s ease-in-out infinite;
+    }
+    @keyframes principleCrescentGlow{
+      0%,100%{
+        opacity:.78;
+        border-color:rgba(255,196,107,.24);
+        box-shadow:0 0 0 42px rgba(255,138,61,.042),0 0 0 84px rgba(255,196,107,.028);
+      }
+      50%{
+        opacity:1;
+        border-color:rgba(255,210,145,.38);
+        box-shadow:0 0 0 42px rgba(255,150,75,.075),0 0 0 84px rgba(255,205,135,.05);
+      }
+    }
+    @media(prefers-reduced-motion:reduce){
+      body.brand-home .brand-principle:before{animation:none;opacity:.9}
+    }
+  </style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
