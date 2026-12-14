@@ -791,12 +791,12 @@
             <i aria-hidden="true">✳</i>
           </div>
           <svg class="signal-connectors" viewBox="0 0 900 420" preserveAspectRatio="none" aria-hidden="true">
-            <path class="signal-flow-line" d="M160 100 L450 210 M740 100 L450 210 M160 320 L450 210 M740 320 L450 210" fill="none"/>
-            <circle class="signal-particle" r="3"><animateMotion dur="4.8s" repeatCount="indefinite" path="M160 100 L450 210"/></circle>
-            <circle class="signal-particle" r="3"><animateMotion dur="5.4s" begin="-1.3s" repeatCount="indefinite" path="M740 100 L450 210"/></circle>
-            <circle class="signal-particle" r="3"><animateMotion dur="5.1s" begin="-2.1s" repeatCount="indefinite" path="M160 320 L450 210"/></circle>
-            <circle class="signal-particle" r="3"><animateMotion dur="5.7s" begin="-3.2s" repeatCount="indefinite" path="M740 320 L450 210"/></circle>
-            <circle cx="450" cy="210" r="5" class="signal-hub-dot"/>
+            <!-- Each route ends just outside the Customer Economics hub so the moving signal stays visible. -->
+            <path class="signal-flow-line" d="M160 100 L346 170 M740 100 L554 170 M160 320 L346 250 M740 320 L554 250" fill="none"/>
+            <circle class="signal-particle" r="3.5"><animateMotion dur="4.8s" repeatCount="indefinite" path="M160 100 L346 170"/></circle>
+            <circle class="signal-particle" r="3.5"><animateMotion dur="5.4s" begin="-1.3s" repeatCount="indefinite" path="M740 100 L554 170"/></circle>
+            <circle class="signal-particle" r="3.5"><animateMotion dur="5.1s" begin="-2.1s" repeatCount="indefinite" path="M160 320 L346 250"/></circle>
+            <circle class="signal-particle" r="3.5"><animateMotion dur="5.7s" begin="-3.2s" repeatCount="indefinite" path="M740 320 L554 250"/></circle>
           </svg>
         </div>
         <div class="signal-outcomes">
