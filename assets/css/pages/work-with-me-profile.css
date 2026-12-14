@@ -431,3 +431,39 @@ body.profile-page .site-footer .foot-heading{color:var(--profile-cyan)!important
 @media(prefers-reduced-motion:reduce){
   body.profile-page main *{scroll-behavior:auto!important;transition:none!important}
 }
+
+/* Final contrast pass: keep every supporting text element readable on dark surfaces. */
+body.profile-page main :is(p,li,span,small,strong,b,a,dt,dd,label,figcaption){
+  color:#e2e8f0!important;
+  -webkit-text-fill-color:#e2e8f0!important;
+}
+body.profile-page main :is(.eyebrow,.career-date,.career-topline>span,.education-year,.education-index,.approach-item>span,.principles-grid article>span,.statement-caption){
+  color:#67e8f9!important;
+  -webkit-text-fill-color:#67e8f9!important;
+}
+body.profile-page main :is(h1,h2,h3,h4){
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body.profile-page main .profile-hero-copy .profile-lead,
+body.profile-page main .collaboration-intro{
+  color:#f8fafc!important;
+  -webkit-text-fill-color:#f8fafc!important;
+}
+body.profile-page main .profile-statement strong,
+body.profile-page main em{
+  color:#ffb36d!important;
+  -webkit-text-fill-color:#ffb36d!important;
+}
+body.profile-page main .profile-actions .text-link{
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body.profile-page main .btn{
+  color:#08090d!important;
+  -webkit-text-fill-color:#08090d!important;
+}
+body.profile-page .site-header .primary-nav .nav-cta{
+  color:#08090d!important;
+  -webkit-text-fill-color:#08090d!important;
+}
