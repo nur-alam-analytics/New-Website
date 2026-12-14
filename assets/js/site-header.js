@@ -44,11 +44,11 @@
   if(document.querySelector('script[data-nuralam-chatbot]'))return;
   if(!document.querySelector('link[data-nuralam-chatbot-style]')){
    const style=document.createElement('link');
-   style.rel='stylesheet';style.href='/assets/css/chatbot.css?v=20261215-chatbot1';
+   style.rel='stylesheet';style.href='/assets/css/chatbot.css?v=20261215-chatbot-orange1';
    style.dataset.nuralamChatbotStyle='true';document.head.appendChild(style);
   }
   const script=document.createElement('script');
-  script.src='/assets/js/chatbot.js?v=20261215-chatbot1';
+  script.src='/assets/js/chatbot.js?v=20261215-chatbot-orange1';
   script.dataset.nuralamChatbot='true';script.async=true;document.body.appendChild(script);
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',installAssistant,{once:true});else installAssistant();
