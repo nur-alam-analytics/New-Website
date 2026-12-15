@@ -5,8 +5,9 @@
   const eyebrow = heading && heading.querySelector('span');
   const title = heading && heading.querySelector('strong');
   const label = heading && heading.querySelector('em');
+  const stages = Array.from(root.querySelectorAll('.gd-storyline span'));
   const plot = root.querySelector('.gd-retention-plot');
-  if (!heading || !eyebrow || !title || !label || !plot) return;
+  if (!heading || !eyebrow || !title || !label || !plot || stages.length !== 4) return;
 
   const axis = (yLabels, xLabels) => {
     const ys = [22,66,110,154,198];
@@ -23,7 +24,7 @@
   const scenes = [
     {
       kicker:'01 / RETENTION',question:'Who comes back?',label:'RETENTION BY COHORT',
-      legend:[['#ff9142','COHORT A'],['#65c9df','COHORT B'],['#e7d49c','COHORT C']],
+      legend:[['#ff9142','COHORT A'],['#a88cff','COHORT B'],['#d9dce3','COHORT C']],
       aria:'Three smooth customer cohort retention curves declining across six months.',
       svg:axis(['100%','75%','50%','25%','0%'],['M0','M1','M2','M3','M4','M5'])+
       '<path class="story-area" d="M58 22 C95 31 128 45 166 60 S238 83 274 91 S346 111 382 120 S454 139 490 146 S562 159 598 166 L598 198H58Z"/>'+
@@ -36,7 +37,7 @@
     },
     {
       kicker:'02 / CUSTOMER VALUE',question:'Who grows in value?',label:'CUSTOMER VALUE',
-      legend:[['#ff9142','HIGH'],['#65c9df','STEADY'],['#e7d49c','EMERGING']],
+      legend:[['#ff9142','HIGH'],['#a88cff','STEADY'],['#d9dce3','EMERGING']],
       aria:'Three rising customer value trajectories over a twelve-month period.',
       svg:axis(['$600','$450','$300','$150','$0'],['M0','M2','M4','M6','M8','M12'])+
       '<path class="story-area" d="M58 192 C105 180 130 152 166 139 S235 110 274 91 S345 69 382 58 S455 43 490 35 S560 27 598 22 L598 198H58Z"/>'+
@@ -49,7 +50,7 @@
     },
     {
       kicker:'03 / REPEAT REVENUE',question:'Where does repeat revenue slow?',label:'REPEAT REVENUE',
-      legend:[['#ff9142','REPEAT REVENUE'],['#65c9df','FIRST-TIME REVENUE'],['#e7d49c','TOTAL TREND']],
+      legend:[['#ff9142','REPEAT REVENUE'],['#a88cff','FIRST-TIME REVENUE'],['#d9dce3','TOTAL TREND']],
       aria:'Repeat purchase revenue trend compared with first-time purchase revenue across six periods.',
       svg:axis(['$120k','$90k','$60k','$30k','$0'],['JAN','FEB','MAR','APR','MAY','JUN'])+
       '<path class="story-line line-a" d="M58 68 C94 73 130 82 166 89 S238 104 274 111 S346 132 382 139 S454 151 490 163 S562 171 598 183"/>'+
@@ -61,7 +62,7 @@
     },
     {
       kicker:'04 / SEGMENTS',question:'Which customers need attention?',label:'CUSTOMER SEGMENTS',
-      legend:[['#ff9142','HIGH VALUE'],['#65c9df','MID VALUE'],['#e7d49c','AT RISK']],
+      legend:[['#ff9142','HIGH VALUE'],['#a88cff','MID VALUE'],['#d9dce3','AT RISK']],
       aria:'Customer segment map comparing purchase frequency and customer value.',
       svg:'<g class="story-grid"><path d="M58 22H600M58 66H600M58 110H600M58 154H600M58 198H600"/><path d="M166 22V198M274 22V198M382 22V198M490 22V198"/></g>'+
       '<path class="story-axis" d="M58 22V198H600"/>'+
@@ -87,7 +88,10 @@
     title.textContent=scene.question;
     label.textContent=scene.label;
     plot.setAttribute('aria-label',scene.aria);
-    plot.innerHTML='<defs><linearGradient id="retention-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9142" stop-opacity=".18"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></linearGradient></defs>'+scene.svg;
+    plot.innerHTML='<defs><linearGradient id="retention-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9142" stop-opacity=".14"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></linearGradient></defs>'+scene.svg;
+    stages.forEach((stage,i)=>{stage.classList.toggle('is-active',i===current);stage.setAttribute('aria-current',i===current?'step':'false');});
+    plot.querySelectorAll('.story-line').forEach(path=>{try{const length=path.getTotalLength();path.style.setProperty('--path-length',length);path.classList.add('is-drawing');}catch(e){}});
+    plot.querySelectorAll('.story-bubbles circle').forEach((bubble,i)=>{bubble.style.animationDelay=(i*45)+'ms';});
     controls.querySelectorAll('.gd-story-step').forEach((button,i)=>{
       button.classList.toggle('is-active',i===current);
       button.setAttribute('aria-current',i===current?'step':'false');
@@ -97,7 +101,7 @@
   };
   const stop=()=>window.clearInterval(timer);
   // Keep the four chart scenes cycling in sequence; pause only while the page is hidden.
-  const start=()=>{stop();if(!document.hidden)timer=window.setInterval(()=>render(current+1),7000);};
+  const start=()=>{stop();if(!document.hidden)timer=window.setInterval(()=>render(current+1),8500);};
   controls.addEventListener('click',(event)=>{
     const step=event.target.closest('[data-index]');
     const arrow=event.target.closest('[data-step]');
