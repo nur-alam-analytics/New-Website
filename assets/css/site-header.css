@@ -438,3 +438,11 @@ html body header.site-header a.brand::before{
     border-radius:5px!important;font-size:13px!important;margin-left:0!important;
   }
 }
+
+
+/* Fine-tune desktop navigation vertical position slightly upward. */
+@media (min-width:1051px){
+  html body header.site-header nav#site-navigation{
+    transform:translateY(-6px)!important;
+  }
+}
