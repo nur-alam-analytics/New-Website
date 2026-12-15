@@ -22,7 +22,7 @@
   const dots = () => '';
   const scenes = [
     {
-      kicker:'01 / CUSTOMER RETENTION',question:'Which customers keep coming back?',label:'RETENTION BY COHORT',
+      kicker:'01 / RETENTION',question:'Who comes back?',label:'RETENTION BY COHORT',
       legend:[['#ff9142','COHORT A'],['#65c9df','COHORT B'],['#e7d49c','COHORT C']],
       aria:'Three smooth customer cohort retention curves declining across six months.',
       svg:axis(['100%','75%','50%','25%','0%'],['M0','M1','M2','M3','M4','M5'])+
@@ -35,8 +35,8 @@
       dots([[58,22],[166,52],[274,105],[382,101],[490,149],[598,177]],'#e7d49c',1.8)
     },
     {
-      kicker:'02 / CUSTOMER VALUE',question:'Which customers become more valuable over time?',label:'CUMULATIVE CUSTOMER VALUE',
-      legend:[['#ff9142','HIGH VALUE'],['#65c9df','STEADY VALUE'],['#e7d49c','EMERGING VALUE']],
+      kicker:'02 / CUSTOMER VALUE',question:'Who grows in value?',label:'CUSTOMER VALUE',
+      legend:[['#ff9142','HIGH'],['#65c9df','STEADY'],['#e7d49c','EMERGING']],
       aria:'Three rising customer value trajectories over a twelve-month period.',
       svg:axis(['$600','$450','$300','$150','$0'],['M0','M2','M4','M6','M8','M12'])+
       '<path class="story-area" d="M58 192 C105 180 130 152 166 139 S235 110 274 91 S345 69 382 58 S455 43 490 35 S560 27 598 22 L598 198H58Z"/>'+
@@ -48,7 +48,7 @@
       dots([[58,192],[166,176],[274,154],[382,136],[490,119],[598,101]],'#e7d49c')
     },
     {
-      kicker:'03 / REVENUE LEAKAGE',question:'Where are repeat purchases losing momentum?',label:'REPEAT PURCHASE REVENUE',
+      kicker:'03 / REPEAT REVENUE',question:'Where does repeat revenue slow?',label:'REPEAT REVENUE',
       legend:[['#ff9142','REPEAT REVENUE'],['#65c9df','FIRST-TIME REVENUE'],['#e7d49c','TOTAL TREND']],
       aria:'Repeat purchase revenue trend compared with first-time purchase revenue across six periods.',
       svg:axis(['$120k','$90k','$60k','$30k','$0'],['JAN','FEB','MAR','APR','MAY','JUN'])+
@@ -60,8 +60,8 @@
       dots([[58,42],[166,56],[274,72],[382,91],[490,107],[598,128]],'#e7d49c')
     },
     {
-      kicker:'04 / GROWTH OPPORTUNITY',question:'Which customer segments deserve more attention?',label:'CUSTOMER SEGMENT LANDSCAPE',
-      legend:[['#ff9142','HIGH VALUE · HIGH FREQUENCY'],['#65c9df','MID-VALUE · MODERATE FREQUENCY'],['#e7d49c','AT-RISK VALUE']],
+      kicker:'04 / SEGMENTS',question:'Which customers need attention?',label:'CUSTOMER SEGMENTS',
+      legend:[['#ff9142','HIGH VALUE'],['#65c9df','MID VALUE'],['#e7d49c','AT RISK']],
       aria:'Customer segment map comparing purchase frequency and customer value.',
       svg:'<g class="story-grid"><path d="M58 22H600M58 66H600M58 110H600M58 154H600M58 198H600"/><path d="M166 22V198M274 22V198M382 22V198M490 22V198"/></g>'+
       '<path class="story-axis" d="M58 22V198H600"/>'+
