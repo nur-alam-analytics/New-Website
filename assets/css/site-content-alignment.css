@@ -1,0 +1,58 @@
+/* Shared content alignment system
+   Keeps page content, section grids and footers on a consistent centered grid.
+   Page-specific typography, colours, card layouts and intentional narrow reading
+   columns remain controlled by their existing stylesheets. */
+
+:root {
+  --site-content-max: 1200px;
+  --site-content-gutter: clamp(32px, 5vw, 64px);
+}
+
+/* Main section containers. The header/navigation is intentionally excluded. */
+body main > .wrap,
+body main > .section-shell,
+body main > section > .wrap,
+body main > section > .section-shell,
+body main > div > .wrap,
+body main > div > .section-shell {
+  box-sizing: border-box !important;
+  width: min(var(--site-content-max), calc(100% - var(--site-content-gutter) * 2)) !important;
+  max-width: var(--site-content-max) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* Shared footer grid aligns with the same page content edges. */
+body footer :is(.wrap, .site-footer-grid, .foot-bottom) {
+  box-sizing: border-box;
+  width: min(var(--site-content-max), calc(100% - var(--site-content-gutter) * 2));
+  max-width: var(--site-content-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Prevent grid and flex children from forcing uneven overflow. */
+body main :is(.grid, .service-grid, .contact-options-grid, .evidence-grid,
+              .story-grid, .metrics, .kpis, .dash-grid, .profile-hero-grid,
+              .hero-grid, .section-shell) > * {
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --site-content-gutter: 20px;
+  }
+
+  body main > .wrap,
+  body main > .section-shell,
+  body main > section > .wrap,
+  body main > section > .section-shell,
+  body main > div > .wrap,
+  body main > div > .section-shell {
+    width: calc(100% - 40px) !important;
+  }
+
+  body footer :is(.wrap, .site-footer-grid, .foot-bottom) {
+    width: calc(100% - 40px);
+  }
+}
