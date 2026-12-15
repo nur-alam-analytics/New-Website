@@ -501,3 +501,25 @@ html body header.site-header a.brand::before{
   html body header.site-header a.brand{flex-basis:66px!important;width:66px!important;min-width:66px!important;height:66px!important;min-height:66px!important}
   html body header.site-header img.brand-logo{flex-basis:62px!important;width:62px!important;height:62px!important;min-width:62px!important;min-height:62px!important;max-width:62px!important;max-height:62px!important}
 }
+
+
+/* Reduce excess space between the shared header and the first page section. */
+@media (min-width:761px){
+  html body main>.hero,
+  html body main>section:first-child,
+  html body main>.brand-hero{
+    margin-top:0!important;
+    padding-top:clamp(28px,3.2vw,42px)!important;
+  }
+  html body.brand-home main>.brand-hero{
+    padding-top:clamp(30px,3.4vw,44px)!important;
+  }
+}
+@media (max-width:760px){
+  html body main>.hero,
+  html body main>section:first-child,
+  html body main>.brand-hero{
+    margin-top:0!important;
+    padding-top:28px!important;
+  }
+}
