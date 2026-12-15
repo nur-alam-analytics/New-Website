@@ -353,3 +353,45 @@ html body header.site-header a.brand::before{
   }
   html body header.site-header nav#site-navigation{top:100%!important}
 }
+
+
+/* Separate the desktop brand row from the navigation row. */
+@media (min-width:1051px){
+  html body header.site-header{
+    height:172px!important;min-height:172px!important;max-height:172px!important;
+    padding:0!important;
+  }
+  html body header.site-header>.nav-shell{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    justify-content:flex-start!important;gap:4px!important;
+    width:min(1320px,calc(100% - 64px))!important;
+    height:172px!important;min-height:172px!important;max-height:172px!important;
+    margin:0 auto!important;padding:5px 0 9px!important;box-sizing:border-box!important;
+  }
+  html body header.site-header a.brand{
+    display:flex!important;align-self:flex-start!important;flex:0 0 96px!important;
+    width:100px!important;min-width:100px!important;height:96px!important;min-height:96px!important;
+    margin:0!important;padding:0!important;
+  }
+  html body header.site-header img.brand-logo{
+    display:block!important;flex:0 0 96px!important;
+    width:96px!important;height:96px!important;min-width:96px!important;min-height:96px!important;
+    max-width:96px!important;max-height:96px!important;object-fit:contain!important;
+  }
+  html body header.site-header nav#site-navigation{
+    position:static!important;display:flex!important;flex:0 0 52px!important;
+    width:100%!important;height:52px!important;min-height:52px!important;max-height:52px!important;
+    align-items:center!important;justify-content:flex-start!important;gap:clamp(22px,2.1vw,32px)!important;
+    margin:0!important;padding:0 18px!important;overflow:visible!important;
+    background:#0d1118!important;border:1px solid #293541!important;
+    border-radius:7px!important;box-shadow:0 8px 22px rgba(0,0,0,.24)!important;
+    box-sizing:border-box!important;
+  }
+  html body header.site-header nav#site-navigation>a:not(.nav-cta){
+    min-height:48px!important;font-size:14px!important;
+  }
+  html body header.site-header nav#site-navigation>a.nav-cta{
+    min-height:40px!important;padding:8px 15px!important;border-radius:5px!important;
+    font-size:13px!important;margin-left:auto!important;
+  }
+}
