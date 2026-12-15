@@ -6889,7 +6889,7 @@ body.brand-home .gd-footer > i {
 
 /* Premium connected four-scene hero story */
 body.brand-home .gd-storyline{gap:clamp(9px,1.5vw,18px)!important;padding:14px 0 16px!important;letter-spacing:.13em!important}
-body.brand-home .gd-storyline span{position:relative;opacity:.48;transition:opacity .35s ease,color .35s ease}
+body.brand-home .gd-storyline span{position:relative;animation:none!important;opacity:.48;transition:opacity .35s ease,color .35s ease}
 body.brand-home .gd-storyline span.is-active{opacity:1!important;color:#fff!important}
 body.brand-home .gd-storyline span.is-active:after{content:"";position:absolute;left:0;right:0;bottom:-17px;height:2px;background:#ff9142;box-shadow:0 0 8px rgba(255,145,66,.22)}
 body.brand-home .gd-storyline i{opacity:.55!important;background:linear-gradient(90deg,#ff9142,rgba(168,140,255,.45))!important}
