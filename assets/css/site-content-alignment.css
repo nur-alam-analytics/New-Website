@@ -56,3 +56,57 @@ body main :is(.grid, .service-grid, .contact-options-grid, .evidence-grid,
     width: calc(100% - 40px);
   }
 }
+
+
+/* Final consistency pass: shared typography and reusable content wrappers. */
+:root {
+  --site-font: "IBM Plex Sans", Arial, sans-serif;
+  --site-content-max: 1200px;
+  --site-content-gutter: clamp(24px, 4vw, 56px);
+}
+
+body,
+body main,
+body main :is(p, li, dt, dd, blockquote, label, input, select, textarea, button) {
+  font-family: var(--site-font) !important;
+}
+
+/* Apply one centered content width to reusable wrappers inside page sections.
+   Full-bleed section backgrounds remain full width; only their inner content aligns. */
+body main :is(.wrap, .section-shell, .privacy-content) {
+  box-sizing: border-box;
+  width: min(100% - var(--site-content-gutter) * 2, var(--site-content-max));
+  max-width: var(--site-content-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Preserve deliberately narrow legal/editorial reading measure. */
+body main .privacy-content {
+  max-width: 820px;
+}
+
+/* Keep all common content grids from expanding beyond their parent. */
+body main :is(.grid, .tools, .service-grid, .contact-options-grid, .evidence-grid,
+              .story-grid, .metrics, .kpis, .dash-grid, .profile-hero-grid,
+              .hero-grid, .principles, .feature, .decision-grid) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+body main :is(img, svg, canvas, video, iframe) {
+  max-width: 100%;
+}
+
+body main :is(.table-wrap, .rr-table-wrap, .ss-table-wrap, .diagnostic-table) {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 760px) {
+  :root { --site-content-gutter: 20px; }
+  body main :is(.wrap, .section-shell) {
+    width: calc(100% - 40px);
+  }
+}
