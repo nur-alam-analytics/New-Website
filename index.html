@@ -915,6 +915,18 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
  body.brand-home main .hi-value-labels text{font-size:9px!important}
 }
 </style>
+
+  <style id="homepage-journey-visual-first">
+    /* Make the five analytical visuals the focal point; keep supporting copy concise. */
+    body.home-page main .brand-journey .brand-section-heading>p:last-child{max-width:620px!important;margin-top:14px!important;font-size:clamp(16px,1.1vw,18px)!important;line-height:1.5!important}
+    body.home-page main .brand-journey .journey-node{min-height:158px!important;display:flex!important;align-items:center!important;justify-content:center!important;margin:0 0 24px!important;padding:14px!important;border:1px solid rgba(160,177,198,.2)!important;border-radius:12px!important;background:linear-gradient(145deg,rgba(24,34,48,.88),rgba(11,16,24,.96))!important;overflow:hidden!important}
+    body.home-page main .brand-journey .journey-node svg{display:block!important;width:100%!important;height:auto!important;max-height:142px!important;overflow:visible!important}
+    body.home-page main .brand-journey .journey-step .journey-kicker{margin:0 0 8px!important;font-size:10px!important;letter-spacing:.14em!important;color:#f5a15a!important}
+    body.home-page main .brand-journey .journey-step h3{margin:0 0 7px!important;font-size:clamp(19px,1.35vw,22px)!important;line-height:1.2!important}
+    body.home-page main .brand-journey .journey-step>p:last-child{max-width:230px!important;margin:0!important;font-size:14px!important;line-height:1.45!important;color:#b9c4d2!important}
+    body.home-page main .brand-journey .journey-footnote{margin-top:30px!important;font-size:13px!important;letter-spacing:.025em!important;color:#aeb9c8!important}
+    @media(max-width:760px){body.home-page main .brand-journey .journey-node{min-height:132px!important;margin-bottom:17px!important}body.home-page main .brand-journey .journey-node svg{max-height:118px!important}body.home-page main .brand-journey .journey-step>p:last-child{max-width:100%!important;font-size:14px!important}}
+  </style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -1026,7 +1038,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
         <div class="brand-section-heading">
           <p class="brand-eyebrow">02 / FROM CUSTOMER DATA TO GROWTH OPPORTUNITIES</p>
           <h2 id="journey-title">Every order tells a story.<br><em>The pattern reveals the opportunity.</em></h2>
-          <p>A first purchase is only the beginning. I analyse what happens next to reveal repeat-purchase behaviour, customer value and opportunities to improve retention.</p>
+          <p>Follow the customer journey from first order to lasting value.</p>
         </div>
         <div class="journey-track" aria-label="Five stages of customer and repeat-revenue analysis">
           <article class="journey-step">
@@ -1041,9 +1053,9 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                 <circle cx="192" cy="55" r="7" class="jv-dot-next"/>
               </svg>
             </div>
-            <p class="journey-kicker">01 / FIRST PURCHASE ANALYSIS</p>
-            <h3>Understand where customers begin.</h3>
-            <p>Identify first-time buyers, purchase patterns, order values and the products customers buy.</p>
+            <p class="journey-kicker">01 / FIRST ORDER</p>
+            <h3>Where it begins.</h3>
+            <p>First orders, products and spend.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1059,9 +1071,9 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                 <text x="120" y="91" text-anchor="middle" class="jv-muted">TIME BETWEEN PURCHASES</text>
               </svg>
             </div>
-            <p class="journey-kicker">02 / REPEAT PURCHASE &amp; RETENTION</p>
-            <h3>Discover who comes back.</h3>
-            <p>Measure repeat-purchase rates, time between orders and when customers are most likely to return.</p>
+            <p class="journey-kicker">02 / REPEAT ORDERS</p>
+            <h3>Who comes back?</h3>
+            <p>Repeat rate and time to return.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1076,9 +1088,9 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                 <text x="38" y="104" class="jv-mono">M0</text><text x="199" y="104" text-anchor="end" class="jv-mono">M4</text>
               </svg>
             </div>
-            <p class="journey-kicker">03 / COHORT &amp; RETENTION ANALYSIS</p>
-            <h3>See how customer groups develop.</h3>
-            <p>Compare cohorts over time to understand differences in repeat purchasing and customer activity.</p>
+            <p class="journey-kicker">03 / COHORTS</p>
+            <h3>How cohorts behave.</h3>
+            <p>Compare repeat activity over time.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1093,9 +1105,9 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                 <text x="171" y="105" text-anchor="middle" class="jv-mono">TOP</text>
               </svg>
             </div>
-            <p class="journey-kicker">04 / CUSTOMER VALUE ANALYSIS</p>
-            <h3>Understand which customers matter most.</h3>
-            <p>Analyse purchase frequency, cumulative spending and customer-value segments to identify your most valuable customer groups.</p>
+            <p class="journey-kicker">04 / CUSTOMER VALUE</p>
+            <h3>Who creates more value?</h3>
+            <p>Frequency, spend and value segments.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1109,12 +1121,12 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                 <text x="120" y="108" text-anchor="middle" class="jv-mono">EVIDENCE → ACTION</text>
               </svg>
             </div>
-            <p class="journey-kicker">05 / ACTIONABLE GROWTH PRIORITIES</p>
-            <h3>Turn insights into decisions.</h3>
-            <p>Identify customer groups that deserve attention, opportunities to strengthen repeat purchasing and areas where further investigation could improve commercial decisions.</p>
+            <p class="journey-kicker">05 / NEXT ACTIONS</p>
+            <h3>Where to focus next.</h3>
+            <p>Prioritise retention opportunities.</p>
           </article>
         </div>
-        <p class="journey-footnote">From individual orders to clearer customer insights and better business decisions.</p>
+        <p class="journey-footnote">From orders to action.</p>
       </div>
     </section>
 
