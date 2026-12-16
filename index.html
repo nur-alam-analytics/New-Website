@@ -1607,12 +1607,12 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
     <section class="brands-worked-with" id="brands-worked-with" aria-labelledby="brands-worked-title">
       <div class="brands-worked-inner">
         <p class="brands-worked-kicker" id="brands-worked-title">BRANDS I’VE WORKED WITH</p>
-        <div class="brands-worked-logos" aria-label="Brand wordmarks">
-          <div class="brands-worked-logo"><span>Prequel</span></div>
-          <div class="brands-worked-logo"><span>OGEE</span></div>
-          <div class="brands-worked-logo"><span>clevr</span></div>
-          <div class="brands-worked-logo"><span>tuft + paw</span></div>
-          <div class="brands-worked-logo"><span>Alleyoop</span></div>
+        <div class="brands-worked-logos" aria-label="Brands and analytics specialisms">
+          <article class="brands-worked-logo"><span class="brands-worked-wordmark">Prequel</span><span class="brands-worked-specialism">Customer Intelligence</span></article>
+          <article class="brands-worked-logo"><span class="brands-worked-wordmark">OGEE</span><span class="brands-worked-specialism">Sales Performance Analysis</span></article>
+          <article class="brands-worked-logo"><span class="brands-worked-wordmark">clevr</span><span class="brands-worked-specialism">Customer Retention Analytics</span></article>
+          <article class="brands-worked-logo"><span class="brands-worked-wordmark">tuft + paw</span><span class="brands-worked-specialism">Marketing Performance Analysis</span></article>
+          <article class="brands-worked-logo"><span class="brands-worked-wordmark">Alleyoop</span><span class="brands-worked-specialism">Inventory &amp; Demand Planning</span></article>
         </div>
       </div>
     </section>
@@ -1654,32 +1654,33 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
 
 
     <style id="brands-worked-with-style">
-      body.brand-home .brands-worked-with{width:100%;padding:clamp(64px,7vw,96px) clamp(22px,5vw,76px);background:#090a0f!important;border-top:1px solid #30283e;border-bottom:1px solid #30283e;box-sizing:border-box}
+      body.brand-home .brands-worked-with{width:100%;padding:clamp(64px,7vw,96px) clamp(22px,5vw,76px);background:#090a0f!important;border-top:1px solid #293541;border-bottom:1px solid #293541;box-sizing:border-box}
       body.brand-home .brands-worked-inner{width:min(1320px,100%);margin:0 auto}
-      body.brand-home .brands-worked-kicker{margin:0 0 clamp(38px,4vw,54px);text-align:center;color:#c4b5fd!important;-webkit-text-fill-color:#c4b5fd!important;font:600 clamp(12px,1vw,14px)/1.5 'DM Mono',monospace;letter-spacing:.2em}
-      body.brand-home .brands-worked-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2.2vw,30px);align-items:center}
-      body.brand-home .brands-worked-logo{min-width:0;min-height:112px;display:flex;align-items:center;justify-content:center;padding:18px 8px;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible;transition:transform .22s ease}
-      body.brand-home .brands-worked-logo:hover{transform:translateY(-3px)}
-      body.brand-home .brands-worked-logo span{display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:100%;color:var(--brand-mark-color)!important;-webkit-text-fill-color:var(--brand-mark-color)!important;text-align:center;font-family:Arial,sans-serif;font-size:clamp(22px,2.2vw,33px);font-weight:750;line-height:1.05;letter-spacing:-.055em;white-space:nowrap;text-shadow:0 0 24px color-mix(in srgb,var(--brand-mark-color) 18%,transparent)}
-      body.brand-home .brands-worked-logo span:before{content:"";display:inline-block;flex:0 0 auto;width:13px;height:13px;border:2px solid currentColor;border-radius:50%;opacity:.9}
+      body.brand-home .brands-worked-kicker{margin:0 0 clamp(34px,4vw,48px);text-align:center;color:#78a9ff!important;-webkit-text-fill-color:#78a9ff!important;font:600 clamp(12px,1vw,14px)/1.5 'DM Mono',monospace;letter-spacing:.18em}
+      body.brand-home .brands-worked-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);align-items:stretch}
+      body.brand-home .brands-worked-logo{min-width:0;min-height:154px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:19px;padding:24px 14px;background:linear-gradient(155deg,#131923 0%,#0e1219 100%)!important;border:1px solid #293541!important;border-radius:10px!important;box-shadow:0 8px 24px rgba(0,0,0,.16)!important;overflow:hidden;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+      body.brand-home .brands-worked-logo:hover{transform:translateY(-3px);border-color:#0f62fe!important;box-shadow:0 12px 28px rgba(15,98,254,.12)!important}
+      body.brand-home .brands-worked-wordmark{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:100%;color:var(--brand-mark-color)!important;-webkit-text-fill-color:var(--brand-mark-color)!important;text-align:center;font-family:Arial,sans-serif;font-size:clamp(22px,2.1vw,31px);font-weight:750;line-height:1.05;letter-spacing:-.055em;white-space:nowrap;text-shadow:0 0 20px color-mix(in srgb,var(--brand-mark-color) 14%,transparent)}
+      body.brand-home .brands-worked-wordmark:before{content:"";display:inline-block;flex:0 0 auto;width:12px;height:12px;border:2px solid currentColor;border-radius:50%;opacity:.85}
       body.brand-home .brands-worked-logo:nth-child(1){--brand-mark-color:#f4d8d7}
-      body.brand-home .brands-worked-logo:nth-child(1) span{font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em;font-size:clamp(26px,2.5vw,37px)}
-      body.brand-home .brands-worked-logo:nth-child(1) span:before{width:12px;height:12px;border-radius:3px;transform:rotate(45deg)}
+      body.brand-home .brands-worked-logo:nth-child(1) .brands-worked-wordmark{font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em;font-size:clamp(26px,2.4vw,35px)}
+      body.brand-home .brands-worked-logo:nth-child(1) .brands-worked-wordmark:before{width:11px;height:11px;border-radius:3px;transform:rotate(45deg)}
       body.brand-home .brands-worked-logo:nth-child(2){--brand-mark-color:#c6d5a8}
-      body.brand-home .brands-worked-logo:nth-child(2) span{font-family:Georgia,serif;font-weight:500;letter-spacing:.16em;font-size:clamp(23px,2vw,30px)}
-      body.brand-home .brands-worked-logo:nth-child(2) span:before{width:15px;height:15px;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+      body.brand-home .brands-worked-logo:nth-child(2) .brands-worked-wordmark{font-family:Georgia,serif;font-weight:500;letter-spacing:.16em;font-size:clamp(22px,1.9vw,28px)}
+      body.brand-home .brands-worked-logo:nth-child(2) .brands-worked-wordmark:before{width:14px;height:14px;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
       body.brand-home .brands-worked-logo:nth-child(3){--brand-mark-color:#f2b4c7}
-      body.brand-home .brands-worked-logo:nth-child(3) span{font-weight:800;letter-spacing:-.075em;font-size:clamp(29px,2.7vw,40px)}
-      body.brand-home .brands-worked-logo:nth-child(3) span:before{width:10px;height:10px;border:0;background:currentColor;box-shadow:6px 0 0 currentColor,3px 6px 0 currentColor}
+      body.brand-home .brands-worked-logo:nth-child(3) .brands-worked-wordmark{font-weight:800;letter-spacing:-.075em;font-size:clamp(28px,2.5vw,37px)}
+      body.brand-home .brands-worked-logo:nth-child(3) .brands-worked-wordmark:before{width:9px;height:9px;border:0;background:currentColor;box-shadow:6px 0 0 currentColor,3px 6px 0 currentColor}
       body.brand-home .brands-worked-logo:nth-child(4){--brand-mark-color:#e9c7a9}
-      body.brand-home .brands-worked-logo:nth-child(4) span{font-weight:650;letter-spacing:-.07em;font-size:clamp(20px,1.9vw,28px)}
-      body.brand-home .brands-worked-logo:nth-child(4) span:before{width:17px;height:11px;border-radius:10px 10px 3px 3px;border-width:2px}
+      body.brand-home .brands-worked-logo:nth-child(4) .brands-worked-wordmark{font-weight:650;letter-spacing:-.07em;font-size:clamp(19px,1.8vw,26px)}
+      body.brand-home .brands-worked-logo:nth-child(4) .brands-worked-wordmark:before{width:16px;height:10px;border-radius:10px 10px 3px 3px;border-width:2px}
       body.brand-home .brands-worked-logo:nth-child(5){--brand-mark-color:#d6b8ff}
-      body.brand-home .brands-worked-logo:nth-child(5) span{font-weight:800;letter-spacing:-.07em;font-size:clamp(23px,2.2vw,33px)}
-      body.brand-home .brands-worked-logo:nth-child(5) span:before{width:12px;height:17px;border-radius:8px 8px 3px 3px;border-width:2px}
-      @media(max-width:900px){body.brand-home .brands-worked-logos{grid-template-columns:repeat(3,minmax(0,1fr))}body.brand-home .brands-worked-logo{min-height:92px}}
-      @media(max-width:640px){body.brand-home .brands-worked-with{padding:54px 18px}body.brand-home .brands-worked-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}body.brand-home .brands-worked-logo{min-height:78px;padding:12px 3px}body.brand-home .brands-worked-logo span{font-size:clamp(20px,5vw,26px);gap:7px}body.brand-home .brands-worked-logo:nth-child(1) span{font-size:clamp(24px,5.6vw,30px)}body.brand-home .brands-worked-logo:nth-child(2) span{font-size:clamp(20px,5vw,25px)}body.brand-home .brands-worked-logo:nth-child(3) span{font-size:clamp(26px,6vw,32px)}body.brand-home .brands-worked-logo:nth-child(4) span{font-size:clamp(18px,4.6vw,23px)}body.brand-home .brands-worked-logo:nth-child(5) span{font-size:clamp(22px,5.3vw,28px)}body.brand-home .brands-worked-logo:last-child{grid-column:1/-1;max-width:calc(50% - 6px);width:100%;justify-self:center}}
-      @media(max-width:360px){body.brand-home .brands-worked-logo span{gap:5px;font-size:19px!important}}
+      body.brand-home .brands-worked-logo:nth-child(5) .brands-worked-wordmark{font-weight:800;letter-spacing:-.07em;font-size:clamp(22px,2vw,30px)}
+      body.brand-home .brands-worked-logo:nth-child(5) .brands-worked-wordmark:before{width:11px;height:16px;border-radius:8px 8px 3px 3px;border-width:2px}
+      body.brand-home .brands-worked-specialism{display:block;width:100%;padding-top:15px;border-top:1px solid #303b49;color:#b7c2d0!important;-webkit-text-fill-color:#b7c2d0!important;text-align:center;font:500 11px/1.45 'DM Mono',monospace;letter-spacing:.035em}
+      @media(max-width:1000px){body.brand-home .brands-worked-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+      @media(max-width:640px){body.brand-home .brands-worked-with{padding:54px 18px}body.brand-home .brands-worked-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}body.brand-home .brands-worked-logo{min-height:136px;padding:20px 10px;gap:16px}body.brand-home .brands-worked-wordmark{font-size:clamp(20px,5vw,26px)}body.brand-home .brands-worked-logo:nth-child(1) .brands-worked-wordmark{font-size:clamp(24px,5.6vw,30px)}body.brand-home .brands-worked-logo:nth-child(2) .brands-worked-wordmark{font-size:clamp(20px,5vw,25px)}body.brand-home .brands-worked-logo:nth-child(3) .brands-worked-wordmark{font-size:clamp(26px,6vw,32px)}body.brand-home .brands-worked-logo:nth-child(4) .brands-worked-wordmark{font-size:clamp(18px,4.6vw,23px)}body.brand-home .brands-worked-logo:nth-child(5) .brands-worked-wordmark{font-size:clamp(22px,5.3vw,28px)}body.brand-home .brands-worked-logo:last-child{grid-column:1/-1;max-width:calc(50% - 6px);width:100%;justify-self:center}}
+      @media(max-width:360px){body.brand-home .brands-worked-wordmark{font-size:19px!important}body.brand-home .brands-worked-specialism{font-size:10px}}
       @media(prefers-reduced-motion:reduce){body.brand-home .brands-worked-logo{transition:none}body.brand-home .brands-worked-logo:hover{transform:none}}
     </style>
 
