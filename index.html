@@ -873,6 +873,53 @@ body.brand-home main .hi-topline,body.brand-home main .hi-chart-head>div>span,bo
     @media(prefers-reduced-motion:reduce){body.brand-home main .brand-hero *,body.brand-home main .hero-insights *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 
+
+<style id="homepage-hero-expert-dashboard">
+/* A crisp, product-grade analytics surface that contrasts with the dark hero. */
+body.brand-home main .hero-insights{
+ background:#f8fafc!important;color:#111827!important;
+ border:1px solid #e2e8f0!important;border-radius:18px!important;
+ box-shadow:0 26px 70px rgba(0,0,0,.30),0 2px 8px rgba(0,0,0,.08)!important;
+ padding:clamp(20px,2.35vw,30px)!important;
+}
+body.brand-home main .hero-insights:before{height:3px!important;background:linear-gradient(90deg,#e97828 0 62%,#8b5cf6 62% 82%,#e2e8f0 82%)!important}
+body.brand-home main .hi-topline{color:#334155!important;border-color:#e2e8f0!important;padding-bottom:15px!important}
+body.brand-home main .hi-source{color:#6d4acb!important;background:#f1edff!important;border:1px solid #e3dcff!important;border-radius:4px!important;padding:5px 8px!important;font-weight:600!important;letter-spacing:.07em!important}
+body.brand-home main .hi-kpis{border-color:#e2e8f0!important;padding:16px 0!important}
+body.brand-home main .hi-kpis article{border-color:#e2e8f0!important}
+body.brand-home main .hi-kpis article>span{color:#64748b!important;font-size:8px!important;letter-spacing:.065em!important}
+body.brand-home main .hi-kpis strong{color:#111827!important;font-size:clamp(18px,2vw,25px)!important}
+body.brand-home main .hi-kpis strong i{color:#64748b!important}
+body.brand-home main .hi-kpis small{color:#64748b!important}
+body.brand-home main .hi-chart-panel{padding:17px 0 12px!important}
+body.brand-home main .hi-chart-head>div>span,body.brand-home main .hi-small-head{color:#6d4acb!important;font-size:8px!important;letter-spacing:.10em!important}
+body.brand-home main .hi-chart-head>div>strong{color:#475569!important;font-size:10px!important;font-weight:400!important;margin-top:4px!important;line-height:1.4!important}
+body.brand-home main .hi-chart-unit{color:#94a3b8!important}
+body.brand-home main .hi-grid path{stroke:#e2e8f0!important;stroke-dasharray:none!important}
+body.brand-home main .hi-grid .hi-axis{stroke:#94a3b8!important}
+body.brand-home main .hi-y-labels text,body.brand-home main .hi-x-labels text{fill:#64748b!important;font-size:10px!important}
+body.brand-home main .hi-area{fill:url(#hi-line-fill)!important;opacity:.7!important}
+body.brand-home main .hi-line{stroke:#e97828!important;stroke-width:3.5!important}
+body.brand-home main .hi-points circle{fill:#fff!important;stroke:#e97828!important;stroke-width:2.6!important}
+body.brand-home main .hi-value-labels text{fill:#263244!important;font-size:10px!important;font-weight:700!important;stroke:#f8fafc!important;stroke-width:3px!important;paint-order:stroke!important}
+body.brand-home main .hi-bottom{border-color:#e2e8f0!important;padding-top:15px!important}
+body.brand-home main .hi-small-head span:last-child{color:#64748b!important}
+body.brand-home main .hi-donut-track{stroke:#e2e8f0!important}
+body.brand-home main .hi-donut-number{fill:#111827!important}
+body.brand-home main .hi-donut-label{fill:#64748b!important}
+body.brand-home main .hi-legend p{color:#475569!important}
+body.brand-home main .hi-legend b{color:#111827!important}
+body.brand-home main .hi-key-other{background:#cbd5e1!important}
+body.brand-home main .hi-footnote{border-color:#e2e8f0!important;color:#64748b!important;font-size:7px!important;letter-spacing:.09em!important}
+@media(max-width:560px){
+ body.brand-home main .hero-insights{padding:15px!important;border-radius:15px!important}
+ body.brand-home main .hi-chart-head{align-items:flex-start!important}
+ body.brand-home main .hi-chart-head>div{min-width:0!important}
+ body.brand-home main .hi-chart-head>div>strong{max-width:235px!important}
+ body.brand-home main .hi-chart-unit{white-space:nowrap!important}
+ body.brand-home main .hi-value-labels text{font-size:9px!important}
+}
+</style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -911,7 +958,7 @@ body.brand-home main .hi-topline,body.brand-home main .hi-chart-head>div>span,bo
 <article><span>MEDIAN TO 2ND ORDER</span><strong>138 <i>days</i></strong></article>
 <article><span>NET COLLECTED</span><strong>$60.07m</strong></article>
 </div>
-<div class="hi-chart-panel"><div class="hi-chart-head"><div><span>REPEAT PURCHASE RATE</span></div></div>
+<div class="hi-chart-panel"><div class="hi-chart-head"><div><span>REPEAT PURCHASE RATE</span><strong>Customers with another paid order within each window</strong></div><span class="hi-chart-unit">30D–365D</span></div>
 <svg class="hi-line-chart" viewBox="0 0 620 210" role="img" aria-label="Repeat purchase rates: 15.74 percent at 30 days, 26.65 percent at 60 days, 35.90 percent at 90 days, 56.64 percent at 180 days and 80.61 percent at 365 days">
 <defs><linearGradient id="hi-line-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3d" stop-opacity=".20"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></linearGradient></defs>
 <g class="hi-grid"><path d="M54 20H600M54 60H600M54 100H600M54 140H600M54 180H600"/><path class="hi-axis" d="M54 20V180H600"/></g>
