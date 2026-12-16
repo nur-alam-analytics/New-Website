@@ -1265,3 +1265,57 @@ body.repeat-revenue-case .rr-button{
   box-shadow:none!important;border-radius:6px!important;
 }
 body.repeat-revenue-case .rr-button:hover{background:#0b4fc4!important;color:#fff!important}
+
+
+/* Case Study 02 — match Case Study 01's white, charcoal and Carbon blue hierarchy. */
+body.story-case-study.cdnow-case :is(.hero-card,.panel,.mini,.story-item,.limit,.metric,.evidence-visual,.cdnow-figure,.detail-answer,.detail-copy){
+  background:#f7f9fc!important;border:1px solid #e3e7ed!important;
+  color:#374151!important;box-shadow:none!important;border-radius:12px!important;
+}
+body.story-case-study.cdnow-case :is(.hero-card,.panel,.mini,.story-item,.limit,.metric,.evidence-visual,.cdnow-figure,.detail-answer,.detail-copy) :is(h2,h3,h4,strong,b){
+  color:#111827!important;
+}
+body.story-case-study.cdnow-case :is(.hero-card,.panel,.mini,.story-item,.limit,.metric,.evidence-visual,.cdnow-figure,.detail-answer,.detail-copy) :is(p,li,span,small){
+  color:#4b5563!important;
+}
+body.story-case-study.cdnow-case :is(.big,.big-num,.metric strong,.evidence-stat strong,.bar-val){color:#0f62fe!important}
+body.story-case-study.cdnow-case :is(.chart-foot,.note,.fine-print,.muted){color:#5f6672!important}
+body.story-case-study.cdnow-case .limits{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:14px!important;padding:22px!important;margin-top:26px!important;
+  background:#111827!important;border:1px solid #273244!important;
+  border-radius:14px!important;box-shadow:0 14px 34px rgba(17,24,39,.10)!important;
+}
+body.story-case-study.cdnow-case .limits .limit{
+  padding:20px!important;background:#1f2937!important;
+  border:1px solid #374151!important;border-radius:10px!important;
+}
+body.story-case-study.cdnow-case .limits .limit span{
+  display:block;margin-bottom:12px!important;color:#9bbcff!important;
+  font:500 10px/1.5 "DM Mono",monospace!important;letter-spacing:.1em!important;
+}
+body.story-case-study.cdnow-case .limits .limit p{color:#d1d5db!important}
+body.story-case-study.cdnow-case .cta{
+  background:#f4f7fc!important;border:1px solid #dce5f2!important;
+  border-radius:14px!important;box-shadow:none!important;
+}
+body.story-case-study.cdnow-case .cta :is(h2,p){color:#17242b!important}
+body.story-case-study.cdnow-case .cta .text-link{color:#0f62fe!important}
+body.story-case-study.cdnow-case .btn{
+  background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important;
+  border-radius:6px!important;box-shadow:none!important;
+}
+body.story-case-study.cdnow-case .btn:hover{background:#0b4fc4!important;color:#fff!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-rail{
+  background:#f4f7fc!important;border-right:1px solid #dce5f2!important;
+}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab.active{
+  background:#eaf1ff!important;border-color:#c8d9ff!important;
+}
+body.story-case-study.cdnow-case .analysis-walkthrough .evidence-visual{
+  background:#f4f7fc!important;border:1px solid #dce5f2!important;
+}
+@media(max-width:760px){
+  body.story-case-study.cdnow-case .limits{grid-template-columns:1fr!important;padding:14px!important}
+  body.story-case-study.cdnow-case .limits .limit{padding:17px!important}
+}
