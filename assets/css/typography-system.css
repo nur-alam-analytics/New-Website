@@ -1,6 +1,6 @@
-/* Nuralam Analytics — shared typography foundation
-   IBM Plex Sans for all editorial/interface text; DM Mono for technical metadata.
-   Page-specific component sizes remain in their own stylesheets to protect layouts. */
+/* Nuralam Analytics — global typography
+   IBM Plex Sans is the site-wide family. DM Mono is reserved for data labels.
+   Intentional employer wordmarks/logotypes retain their own brand lettering. */
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
 
 :root{
@@ -11,38 +11,24 @@
 }
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{
-  font-family:var(--na-font-sans);
+  font-family:var(--na-font-sans)!important;
   font-synthesis:none;
   font-kerning:normal;
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
 }
-body :is(h1,h2,h3,h4,h5,h6,p,li,dd,dt,blockquote,button,input,select,textarea,label){
+body :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,a,button,input,select,textarea,label,summary,figcaption,caption,th,td,span,strong,em,small){
   font-family:var(--na-font-sans)!important;
 }
 body :is(h1,h2,h3,h4,h5,h6){
   font-synthesis:none;
   text-wrap:pretty;
 }
-body main :is(p,li,dd,blockquote){
-  line-height:var(--na-body-leading);
+body main :is(p,li,dd,blockquote){line-height:var(--na-body-leading)}
+body header :is(nav a,.navlinks a,.primary-nav a){font-weight:500!important}
+body :is(button,.button,.btn,.nav-cta,.contact-btn,input[type=submit]){font-weight:600!important}
+body :is(code,pre,kbd,samp,.mono,.data-mono,.eyebrow,.kicker,.section-kicker,.case-label,.metric-label,.chart-label,.data-label,.visual-label,.panel-label,.tagline,.card-index,.work-type,.signal-value,.visual-topline,.visual-foot,.chart-caption,.art-kicker){
+  font-family:var(--na-font-mono)!important;
 }
-body main :is(.eyebrow,.kicker,.section-kicker,.case-label,.metric-label,.chart-label,.data-label,.visual-label,.panel-label,.tagline,.card-index,.work-type,.signal-value,.visual-topline,.visual-foot,.chart-caption,.art-kicker){
-  font-family:var(--na-font-mono);
-  font-weight:500;
-  letter-spacing:.075em;
-}
-body header :is(nav a,.navlinks a,.primary-nav a){
-  font-family:var(--na-font-sans);
-  font-weight:500;
-}
-body :is(button,.button,.btn,.nav-cta,.contact-btn,input[type=submit]){
-  font-family:var(--na-font-sans);
-  font-weight:600;
-}
-body :is(code,pre,kbd,samp,.mono,.data-mono){
-  font-family:var(--na-font-mono);
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-}
+body :is(.brands-worked-logo span,.brand-wordmark,.company-wordmark){font-family:inherit}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
