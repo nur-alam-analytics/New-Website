@@ -1,0 +1,59 @@
+name: Marketing analysis validation
+
+on:
+  push:
+    paths:
+      - "projects/marketing-channel-efficiency/**"
+      - ".github/workflows/marketing-analysis.yml"
+  pull_request:
+    paths:
+      - "projects/marketing-channel-efficiency/**"
+      - ".github/workflows/marketing-analysis.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-marketing-analysis:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/marketing-channel-efficiency
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: projects/marketing-channel-efficiency/requirements.txt
+      - name: Install analysis dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run analysis pipeline
+        run: python src/analyze_marketing.py
+      - name: Validate generated summaries and charts
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import pandas as pd
+
+          root = Path("outputs")
+          channel = pd.read_csv(root / "channel_summary.csv")
+          monthly = pd.read_csv(root / "monthly_summary.csv")
+          assert len(channel) == 6, f"Expected 6 channels, got {len(channel)}"
+          assert len(monthly) == 12, f"Expected 12 months, got {len(monthly)}"
+          assert channel["campaign_month_records"].sum() == 288
+          assert monthly["campaign_month_records"].sum() == 288
+          for name in ("channel_roas.png", "channel_roas.svg", "monthly_roas.png", "monthly_roas.svg"):
+              assert (root / name).is_file(), f"Missing generated chart: {name}"
+          print("Validated 6 channels, 12 months, 288 campaign-month records and four chart files.")
+          PY
+      - name: Upload reproducible analysis outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: marketing-analysis-outputs
+          path: projects/marketing-channel-efficiency/outputs/
+          if-no-files-found: error
