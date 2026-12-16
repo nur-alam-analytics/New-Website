@@ -559,3 +559,26 @@ body.case-studies-index footer.site-footer .foot-bottom{
 .case-studies-index .study .question{line-height:1.7}
 .case-studies-index .study .takeaway{line-height:1.7}
 .case-studies-index .disclaimer{line-height:1.8}
+
+
+/* Client confidentiality callout */
+body.case-studies-index .portfolio-data-note{
+  max-width:760px;margin:26px 0 0;padding:21px 24px;
+  background:linear-gradient(135deg,rgba(23,30,42,.98),rgba(15,22,33,.98));
+  border:1px solid rgba(255,154,61,.38);
+  border-left:4px solid #ff9a3d;border-radius:8px;
+  box-shadow:0 12px 32px rgba(0,0,0,.18);
+}
+body.case-studies-index .portfolio-data-note-label{
+  display:block;margin:0 0 9px;color:#ffad63;
+  font:500 10px "DM Mono",monospace;letter-spacing:.13em;
+}
+body.case-studies-index .portfolio-data-note p{
+  margin:0;color:#dbe3ee;font-size:13px;line-height:1.75;
+}
+body.case-studies-index .portfolio-data-note strong{
+  color:#fff;font-weight:650;
+}
+@media(max-width:520px){
+  body.case-studies-index .portfolio-data-note{padding:17px 18px;margin-top:21px}
+}
