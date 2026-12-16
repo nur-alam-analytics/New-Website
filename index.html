@@ -1169,6 +1169,27 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
   body.brand-home main .brand-hero-image figcaption{padding:11px 16px!important;background:#101722!important;color:#e7eaf0!important;font-size:10px!important;letter-spacing:.11em!important;text-transform:uppercase!important}
   @media(max-width:820px){body.brand-home main .brand-hero{grid-template-columns:minmax(0,1fr)!important;gap:30px!important}body.brand-home main .brand-hero-image{width:100%!important}}
 </style>
+
+<style id="homepage-image-borderless-finish">
+  /* Keep homepage imagery clean and integrated with the dark visual system. */
+  body.brand-home main .brand-hero-image,
+  body.brand-home main .brand-evidence-image{
+    border:0!important;
+    outline:0!important;
+    border-radius:10px!important;
+    box-shadow:0 14px 38px rgba(0,0,0,.22)!important;
+    overflow:hidden!important;
+    background:transparent!important;
+  }
+  body.brand-home main .brand-hero-image img,
+  body.brand-home main .brand-evidence-image img{
+    display:block!important;
+    border:0!important;
+    outline:0!important;
+    box-shadow:none!important;
+    border-radius:0!important;
+  }
+</style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
