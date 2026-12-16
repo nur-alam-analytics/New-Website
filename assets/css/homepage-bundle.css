@@ -7101,3 +7101,129 @@ body.brand-home .gd-question-story .gd-retention-plot .story-bar-repeat{fill:#ff
 body.brand-home .gd-question-story .gd-retention-plot .story-bar-first{fill:#a88cff}
 @keyframes gdRevenueBarRise{to{transform:scaleY(1)}}
 @media(prefers-reduced-motion:reduce){body.brand-home .gd-question-story .gd-retention-plot .story-bars .story-bar{animation:none!important;transform:scaleY(1)!important}}
+
+
+/* Homepage evidence-led competitive advantage section */
+body.brand-home main .brand-evidence {
+  padding: clamp(68px, 8vw, 108px) 0;
+  background: #f4f2f8;
+  border-top: 1px solid #e7e1f0;
+  border-bottom: 1px solid #e7e1f0;
+}
+body.brand-home main .brand-evidence-inner {
+  width: min(1180px, calc(100% - clamp(36px, 8vw, 128px)));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(300px, .82fr);
+  align-items: center;
+  gap: 28px clamp(36px, 7vw, 92px);
+}
+body.brand-home main .brand-evidence-eyebrow {
+  margin: 0 0 18px;
+  color: #7055ad;
+  font: 500 10px/1.5 "DM Mono", monospace;
+  letter-spacing: .12em;
+}
+body.brand-home main .brand-evidence-copy h2 {
+  max-width: 680px;
+  margin: 0 0 20px;
+  color: #171725;
+  font-size: clamp(38px, 4.5vw, 60px);
+  font-weight: 550;
+  line-height: 1.04;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+body.brand-home main .brand-evidence-copy h2 em {
+  color: #7254b4;
+  font-style: normal;
+}
+body.brand-home main .brand-evidence-copy > p:last-child {
+  max-width: 620px;
+  margin: 0;
+  color: #535365;
+  font-size: 16px;
+  line-height: 1.78;
+}
+body.brand-home main .brand-evidence-stat {
+  padding: clamp(26px, 3.2vw, 38px);
+  border: 1px solid #e1dbea;
+  border-left: 3px solid #8062c5;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 18px 48px rgba(35, 25, 58, .06);
+}
+body.brand-home main .brand-evidence-stat > strong {
+  display: block;
+  margin: 0 0 5px;
+  color: #7052b0;
+  font-size: clamp(48px, 5.2vw, 68px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -.06em;
+  font-variant-numeric: tabular-nums;
+}
+body.brand-home main .brand-evidence-stat-label {
+  display: block;
+  color: #242334;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+body.brand-home main .brand-evidence-stat p {
+  margin: 15px 0 12px;
+  color: #5d5a69;
+  font-size: 13px;
+  line-height: 1.65;
+}
+body.brand-home main .brand-evidence-stat > small {
+  display: block;
+  color: #777182;
+  font-size: 11px;
+  line-height: 1.55;
+}
+body.brand-home main .brand-evidence-stat > a {
+  display: inline-block;
+  margin-top: 13px;
+  color: #684ba7;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+body.brand-home main .brand-evidence-stat .brand-evidence-caveat {
+  margin-top: 13px;
+  color: #827d8b;
+  font-size: 10px;
+}
+body.brand-home main .brand-evidence-close {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 16px 32px;
+  padding-top: 25px;
+  border-top: 1px solid #dcd5e7;
+}
+body.brand-home main .brand-evidence-close p {
+  max-width: 760px;
+  margin: 0;
+  color: #535365;
+  font-size: 15px;
+  line-height: 1.7;
+}
+body.brand-home main .brand-evidence-close strong {
+  color: #30234a;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  body.brand-home main .brand-evidence-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.brand-home main .brand-evidence-close {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+}
