@@ -1218,3 +1218,50 @@ body.story-case-study.cdnow-case .site-footer :is(.foot-heading,.footer-column>b
   body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-rail{border-right:0!important;border-bottom:1px solid #e3e7ed!important}
   body.story-case-study.cdnow-case .cta{padding:25px!important}
 }
+
+
+/* Case Study 01 — contrast and focal-panel refinement.
+   White editorial canvas, near-black typography, restrained blue accents,
+   and one deep-navy technical handover panel for visual hierarchy. */
+body.repeat-revenue-case :is(.rr-callout,.rr-insight,.rr-check-grid>div,.rr-metrics>div,.rr-disclosure){
+  background:#f7f9fc!important;border:1px solid #e3e7ed!important;
+  color:#374151!important;box-shadow:none!important;
+}
+body.repeat-revenue-case :is(.rr-callout,.rr-insight,.rr-check-grid>div) :is(strong,b,h3,h4){
+  color:#111827!important;
+}
+body.repeat-revenue-case :is(.rr-callout,.rr-insight,.rr-check-grid>div) :is(p,li,span){
+  color:#4b5563!important;
+}
+body.repeat-revenue-case .rr-check-grid strong{color:#0f62fe!important}
+body.repeat-revenue-case .rr-check-grid span{color:#5f6672!important}
+body.repeat-revenue-case .rr-note,
+body.repeat-revenue-case .rr-small-note{color:#5f6672!important}
+body.repeat-revenue-case .rr-recommendations li{color:#374151!important}
+body.repeat-revenue-case .rr-recommendations strong{color:#111827!important}
+body.repeat-revenue-case .rr-recommendations li::marker{color:#0f62fe!important}
+body.repeat-revenue-case .rr-section.rr-delivery{
+  background:#111827!important;border:1px solid #273244!important;
+  border-radius:14px!important;box-shadow:0 14px 34px rgba(17,24,39,.12)!important;
+}
+body.repeat-revenue-case .rr-delivery :is(h2,h3,h4,b,strong){color:#fff!important}
+body.repeat-revenue-case .rr-delivery .rr-overline{color:#9bbcff!important}
+body.repeat-revenue-case .rr-delivery p{color:#d1d5db!important}
+body.repeat-revenue-case .rr-delivery aside{
+  background:#1f2937!important;border:1px solid #374151!important;border-radius:10px!important;
+}
+body.repeat-revenue-case .rr-delivery aside :is(b,strong){color:#fff!important}
+body.repeat-revenue-case .rr-delivery a:not(.rr-button),
+body.repeat-revenue-case .rr-delivery .rr-actions a{color:#9bbcff!important}
+body.repeat-revenue-case .rr-delivery a:hover{color:#fff!important}
+body.repeat-revenue-case .rr-final-cta{
+  background:#f4f7fc!important;border:1px solid #dce5f2!important;
+  border-radius:14px!important;box-shadow:none!important;
+}
+body.repeat-revenue-case .rr-final-cta :is(h2,h3,p){color:#17242b!important}
+body.repeat-revenue-case .rr-final-cta .rr-overline{color:#0f62fe!important}
+body.repeat-revenue-case .rr-button{
+  background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important;
+  box-shadow:none!important;border-radius:6px!important;
+}
+body.repeat-revenue-case .rr-button:hover{background:#0b4fc4!important;color:#fff!important}
