@@ -1086,3 +1086,46 @@ body.story-case-study .metric-notes p{color:#aeb9c8!important}
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:14px;
 }
+
+
+/* Case Study 01 — clean editorial treatment aligned with the site's IBM-inspired blue system.
+   Scoped to Northstar only; other case studies retain their current shared skin. */
+body.repeat-revenue-case{
+  --cs-bg:#ffffff;--cs-panel:#ffffff;--cs-line:#e3e7ed;--cs-text:#111827;
+  --cs-copy:#374151;--cs-muted:#5f6672;--cs-orange:#0f62fe;--cs-violet:#0f62fe;
+  background:#ffffff!important;color:#17242b!important;color-scheme:light!important;
+}
+body.repeat-revenue-case :is(h1,h2,h3,h4,h5){color:#111827!important}
+body.repeat-revenue-case :is(p,li,dd,dt){color:#374151}
+body.repeat-revenue-case :is(.rr-kicker,.rr-overline){color:#0f62fe!important}
+body.repeat-revenue-case :is(.site-header,header){background:rgba(255,255,255,.97)!important;border-bottom:1px solid #e3e7ed!important}
+body.repeat-revenue-case :is(.navlinks a,.primary-nav a){color:#374151!important}
+body.repeat-revenue-case :is(.navlinks a:hover,.primary-nav a:hover,.navlinks a[aria-current=page]){color:#0f62fe!important}
+body.repeat-revenue-case .nav-cta{background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important;border-radius:4px!important}
+body.repeat-revenue-case :is(.rr-callout,.rr-insight,.rr-check-grid>div,.rr-metrics>div,.rr-disclosure){background:#f7f9fc!important;border:1px solid #e3e7ed!important;border-radius:10px!important;color:#374151!important;box-shadow:none!important}
+body.repeat-revenue-case .rr-metrics{background:#fff!important;border:1px solid #e3e7ed!important;border-radius:12px!important}
+body.repeat-revenue-case :is(.rr-metrics strong,.rr-check-grid strong){color:#0f62fe!important}
+body.repeat-revenue-case :is(.rr-metrics span,.rr-small-note,.rr-figure figcaption){color:#5f6672!important}
+body.repeat-revenue-case :is(.rr-table-wrap){border:1px solid #e3e7ed!important;border-radius:10px!important;background:#fff!important;box-shadow:none!important}
+body.repeat-revenue-case table{background:#fff!important;color:#374151!important}
+body.repeat-revenue-case :is(th,td){color:#374151!important;border-color:#e3e7ed!important}
+body.repeat-revenue-case th{background:#f3f6fa!important;color:#374151!important}
+body.repeat-revenue-case tbody tr:nth-child(even){background:#fafbfc!important}
+body.repeat-revenue-case :is(.rr-chart,.rr-figure){background:#fff!important;border:1px solid #e3e7ed!important;border-radius:12px!important;box-shadow:0 8px 24px rgba(17,24,39,.045)!important;overflow:hidden}
+body.repeat-revenue-case :is(.rr-chart img,.rr-figure img){background:#fff!important;border:0!important}
+body.repeat-revenue-case :is(.rr-figure figcaption,.rr-chart figcaption){background:#fff!important;border-top:1px solid #e3e7ed!important;color:#5f6672!important;padding:16px 20px!important}
+body.repeat-revenue-case :is(.rr-figure figcaption strong,.rr-chart figcaption strong){display:block;color:#111827!important;margin-bottom:4px}
+body.repeat-revenue-case .rr-recommendations li::marker{color:#0f62fe}
+body.repeat-revenue-case :is(.rr-actions a,.rr-final-cta a){color:#0f62fe!important}
+body.repeat-revenue-case .rr-final-cta{background:#f4f7fc!important;border:1px solid #dce5f2!important;border-radius:14px!important;color:#17242b!important}
+body.repeat-revenue-case .rr-final-cta :is(h2,p){color:#17242b!important}
+body.repeat-revenue-case .rr-button{background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important}
+body.repeat-revenue-case :is(.site-footer,footer.site-footer){background:#111827!important;color:#e5e7eb!important;border-top:1px solid #273244!important}
+body.repeat-revenue-case .site-footer :is(p,small,.foot-note,.foot-bottom,.footer-column a){color:#d1d5db!important}
+body.repeat-revenue-case .site-footer :is(.foot-heading,.footer-column>b){color:#fff!important}
+@media(max-width:760px){
+  body.repeat-revenue-case .rr-metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.repeat-revenue-case .rr-metrics>div:nth-child(2){border-right:0!important}
+  body.repeat-revenue-case .rr-metrics>div:nth-child(-n+2){border-bottom:1px solid #e3e7ed!important}
+  body.repeat-revenue-case .rr-figure figcaption{padding:13px 15px!important}
+}
