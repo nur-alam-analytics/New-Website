@@ -1360,33 +1360,35 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
     body.brand-home .brand-signals .na-outcomes b+b:before{margin:0 8px}
   }
   @media(prefers-reduced-motion:reduce){body.brand-home .brand-signals .na-data-card{transition:none}}
-  /* Editorial insight cards: no numbered markers */
-  body.brand-home .brand-signals .brand-section-heading{margin-bottom:38px}
-  body.brand-home .brand-signals .na-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0;padding:0;border:0}
-  body.brand-home .brand-signals .na-data-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto 1fr;gap:0;min-height:245px;padding:26px 27px 25px;border:1px solid #343b4b;border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.018));box-shadow:0 12px 30px rgba(0,0,0,.13);transition:border-color .22s ease,background .22s ease,transform .22s ease,box-shadow .22s ease;overflow:hidden}
-  body.brand-home .brand-signals .na-data-card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,#c7a8ff,#ffad68);opacity:.75}
-  body.brand-home .brand-signals .na-data-card:hover{transform:translateY(-4px);border-color:rgba(199,168,255,.7);background:linear-gradient(145deg,rgba(126,93,190,.15),rgba(255,255,255,.03));box-shadow:0 18px 38px rgba(0,0,0,.22)}
+  /* Compact commercial overview */
+  body.brand-home .brand-signals .brand-section-heading{margin-bottom:27px}
+  body.brand-home .brand-signals .brand-signals-heading>p:last-child{max-width:390px;font-size:14px;line-height:1.65}
+  body.brand-home .brand-signals .na-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:0;padding:0;border:0}
+  body.brand-home .brand-signals .na-data-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto 1fr;min-height:188px;padding:20px 22px 19px;border:1px solid #343b4b;border-radius:13px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015));box-shadow:0 8px 22px rgba(0,0,0,.1);transition:border-color .2s ease,background .2s ease,transform .2s ease;overflow:hidden}
+  body.brand-home .brand-signals .na-data-card:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(180deg,#c7a8ff,#ffad68);opacity:.7}
+  body.brand-home .brand-signals .na-data-card:hover{transform:translateY(-2px);border-color:rgba(199,168,255,.65);background:linear-gradient(145deg,rgba(126,93,190,.12),rgba(255,255,255,.02))}
   body.brand-home .brand-signals .na-data-card .na-card-index{display:none!important}
-  body.brand-home .brand-signals .na-data-card:after{content:"";grid-column:1;grid-row:1;width:44px;height:44px;display:grid;place-items:center;margin:0 0 24px;border:1px solid rgba(199,168,255,.36);border-radius:13px;background:rgba(126,93,190,.13);color:#dfceff;font:500 23px/1 "DM Mono",monospace}
+  body.brand-home .brand-signals .na-data-card:after{content:"";grid-column:1;grid-row:1;width:34px;height:34px;display:grid;place-items:center;margin:0 0 15px;border:1px solid rgba(199,168,255,.32);border-radius:10px;background:rgba(126,93,190,.1);color:#dfceff;font:500 19px/1 "DM Mono",monospace}
   body.brand-home .brand-signals .na-data-card:nth-child(1):after{content:"◎"}
   body.brand-home .brand-signals .na-data-card:nth-child(2):after{content:"↗"}
   body.brand-home .brand-signals .na-data-card:nth-child(3):after{content:"▦"}
   body.brand-home .brand-signals .na-data-card:nth-child(4):after{content:"∿"}
-  body.brand-home .brand-signals .na-data-card>small{grid-column:1;grid-row:2;margin:0 0 10px;padding:0;color:#c7a8ff!important;font:500 10px/1.5 "DM Mono",monospace;letter-spacing:.14em}
-  body.brand-home .brand-signals .na-data-card>strong{grid-column:1;grid-row:3;margin:0;color:#fff!important;font-size:clamp(21px,2vw,26px);font-weight:600;line-height:1.2;letter-spacing:-.035em}
-  body.brand-home .brand-signals .na-data-card>p{grid-column:1;grid-row:4;max-width:43ch;margin:12px 0 0;color:#e1e6ee!important;font-size:15px;line-height:1.72}
-  body.brand-home .brand-signals .na-outcomes{width:100%;margin:30px 0 0;padding:22px 0 0;border:0;border-top:1px solid #39404d;border-radius:0;background:transparent;box-shadow:none;text-align:left}
-  body.brand-home .brand-signals .na-outcomes>small{color:#c7a8ff!important;font:500 10px/1.5 "DM Mono",monospace;letter-spacing:.15em}
-  body.brand-home .brand-signals .na-outcomes>div{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:9px;margin-top:14px}
-  body.brand-home .brand-signals .na-outcomes b{padding:8px 13px;margin:0;border:1px solid #41495a;border-radius:999px;background:rgba(255,255,255,.035);color:#fff!important;font-size:13px;font-weight:500}
+  body.brand-home .brand-signals .na-data-card>small{grid-column:1;grid-row:2;margin:0 0 7px;padding:0;color:#c7a8ff!important;font:500 9px/1.5 "DM Mono",monospace;letter-spacing:.13em}
+  body.brand-home .brand-signals .na-data-card>strong{grid-column:1;grid-row:3;margin:0;color:#fff!important;font-size:clamp(18px,1.6vw,21px);font-weight:600;line-height:1.2;letter-spacing:-.025em}
+  body.brand-home .brand-signals .na-data-card>p{grid-column:1;grid-row:4;max-width:46ch;margin:8px 0 0;color:#e1e6ee!important;font-size:13px;line-height:1.55}
+  body.brand-home .brand-signals .na-outcomes{width:100%;margin:21px 0 0;padding:16px 0 0;border:0;border-top:1px solid #39404d;border-radius:0;background:transparent;box-shadow:none;text-align:left}
+  body.brand-home .brand-signals .na-outcomes>small{color:#c7a8ff!important;font:500 9px/1.5 "DM Mono",monospace;letter-spacing:.14em}
+  body.brand-home .brand-signals .na-outcomes>div{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:7px;margin-top:10px}
+  body.brand-home .brand-signals .na-outcomes b{padding:6px 10px;margin:0;border:1px solid #41495a;border-radius:999px;background:rgba(255,255,255,.03);color:#fff!important;font-size:11px;font-weight:500}
   body.brand-home .brand-signals .na-outcomes b+b:before{content:none}
   @media(max-width:760px){
-    body.brand-home .brand-signals .brand-signals-heading{grid-template-columns:1fr;gap:14px}
+    body.brand-home .brand-signals .brand-section-heading{margin-bottom:22px;grid-template-columns:1fr;gap:11px}
     body.brand-home .brand-signals .brand-signals-heading>p:last-child{grid-column:1;grid-row:auto;max-width:58ch}
-    body.brand-home .brand-signals .na-data-grid{grid-template-columns:1fr;gap:12px}
-    body.brand-home .brand-signals .na-data-card{min-height:0;padding:23px 22px 22px}
-    body.brand-home .brand-signals .na-data-card>strong{font-size:22px}
-    body.brand-home .brand-signals .na-data-card>p{font-size:14px}
+    body.brand-home .brand-signals .na-data-grid{grid-template-columns:1fr;gap:10px}
+    body.brand-home .brand-signals .na-data-card{min-height:0;padding:18px 19px 17px}
+    body.brand-home .brand-signals .na-data-card:after{margin-bottom:12px}
+    body.brand-home .brand-signals .na-data-card>strong{font-size:19px}
+    body.brand-home .brand-signals .na-data-card>p{font-size:13px}
   }
   @media(prefers-reduced-motion:reduce){body.brand-home .brand-signals .na-data-card{transition:none}}
 </style>
@@ -1395,32 +1397,32 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
     <div class="brand-section-heading brand-signals-heading">
       <p class="brand-eyebrow">THE COMMERCIAL PICTURE</p>
       <h2 id="signals-title">Understand the business.<br><em>Not just the numbers.</em></h2>
-      <p>Connect customer, sales, product and financial data to see what is happening, what is changing and where to investigate next.</p>
+      <p>Bring customer, sales and product data together to understand performance and identify where to focus.</p>
     </div>
     <div class="na-data-grid" aria-label="Four areas of customer and commercial analytics">
       <article class="na-data-card">
         
         <small>CUSTOMER INTELLIGENCE</small>
         <strong>Understand who buys.</strong>
-        <p>Segment customers, measure purchase frequency and examine how value and retention differ across groups.</p>
+        <p>Understand who returns, how often they buy and which customer groups contribute most value.</p>
       </article>
       <article class="na-data-card">
         
         <small>SALES &amp; REVENUE</small>
         <strong>See what drives sales.</strong>
-        <p>Track revenue, order volume, average order value and growth to understand how sales performance changes over time.</p>
+        <p>Track revenue, order volume and average order value to see what is changing.</p>
       </article>
       <article class="na-data-card">
         
         <small>PRODUCT &amp; CATEGORY</small>
         <strong>Find product patterns.</strong>
-        <p>Compare product and category performance, identify revenue concentration and examine which items are purchased together.</p>
+        <p>Compare category performance, spot revenue concentration and discover which products sell together.</p>
       </article>
       <article class="na-data-card">
         
         <small>STATISTICS &amp; FORECASTING</small>
         <strong>Look beyond the past.</strong>
-        <p>Test patterns, quantify variation and apply appropriate forecasting methods to support more informed planning.</p>
+        <p>Use statistical analysis and forecasting to test patterns and support better planning.</p>
       </article>
     </div>
     <div class="na-outcomes">
