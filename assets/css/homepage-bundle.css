@@ -6923,3 +6923,170 @@ body.brand-home .gd-footer b{color:#ff9142!important}
 @media(prefers-reduced-motion:reduce){
  body.brand-home .gd-storyline span,body.brand-home .gd-question-story .gd-retention-plot,body.brand-home .gd-question-story .gd-retention-plot *{animation:none!important;transition:none!important;stroke-dashoffset:0!important}
 }
+
+
+/* Repeat Revenue Diagnostic: homepage offer and five deliverables */
+body.brand-home main .brand-hero-offer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 13px;
+  margin: 20px 0 0;
+  color: #e5eaf2;
+  font-size: 12px;
+  line-height: 1.6;
+}
+body.brand-home main .brand-hero-offer strong {
+  color: #fff;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -.025em;
+}
+body.brand-home main .brand-hero-offer i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--orange, #ff9142);
+}
+body.brand-home main .brand-hero-nda {
+  margin: 13px 0 0;
+  color: #c5ceda;
+  font-size: 12px;
+  line-height: 1.6;
+}
+body.brand-home main .brand-diagnostic {
+  position: relative;
+  padding: clamp(58px, 7vw, 92px) 0;
+  background: var(--night-2, #101722);
+  border-top: 1px solid rgba(255,255,255,.07);
+  border-bottom: 1px solid rgba(255,255,255,.07);
+}
+body.brand-home main .brand-diagnostic-inner {
+  width: min(1180px, calc(100% - 64px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr);
+  align-items: center;
+  gap: clamp(34px,6vw,82px);
+}
+body.brand-home main .brand-diagnostic-copy .brand-eyebrow {
+  margin: 0 0 18px;
+  color: #b69cff;
+  font: 500 10px/1.5 'DM Mono',monospace;
+  letter-spacing: .11em;
+}
+body.brand-home main .brand-diagnostic-copy h2 {
+  max-width: 540px;
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(34px,4.2vw,54px);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+}
+body.brand-home main .brand-diagnostic-copy h2 em {
+  color: var(--amber, #ffc247);
+  font-style: normal;
+}
+body.brand-home main .brand-diagnostic-copy>p:not(.brand-eyebrow):not(.brand-diagnostic-nda) {
+  max-width: 520px;
+  margin: 0;
+  color: var(--body, #c5ceda);
+  font-size: 15px;
+  line-height: 1.75;
+}
+body.brand-home main .brand-diagnostic-price {
+  display: grid;
+  gap: 5px;
+  margin: 25px 0 22px;
+}
+body.brand-home main .brand-diagnostic-price strong {
+  color: #fff;
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+body.brand-home main .brand-diagnostic-price span {
+  color: #c5ceda;
+  font-size: 12px;
+  line-height: 1.6;
+}
+body.brand-home main .brand-diagnostic-nda {
+  margin: 13px 0 0;
+  color: #c5ceda;
+  font-size: 12px;
+  line-height: 1.6;
+}
+body.brand-home main .brand-diagnostic-deliverables {
+  padding: clamp(22px,3vw,34px);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 12px;
+  background: rgba(255,255,255,.035);
+  box-shadow: 0 22px 55px rgba(0,0,0,.16);
+}
+body.brand-home main .brand-diagnostic-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,.13);
+  color: #b69cff;
+  font: 500 10px/1.5 'DM Mono',monospace;
+  letter-spacing: .08em;
+}
+body.brand-home main .brand-diagnostic-deliverables ol {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+}
+body.brand-home main .brand-diagnostic-deliverables li {
+  display: grid;
+  grid-template-columns: 34px minmax(0,1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+body.brand-home main .brand-diagnostic-deliverables li>span {
+  color: var(--orange, #ff9142);
+  font: 500 11px/1.4 'DM Mono',monospace;
+}
+body.brand-home main .brand-diagnostic-deliverables li strong {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+body.brand-home main .brand-diagnostic-foot {
+  margin: 17px 0 0;
+  color: #c5ceda;
+  font-size: 12px;
+  line-height: 1.6;
+}
+@media (max-width: 760px) {
+  body.brand-home main .brand-diagnostic-inner {
+    width: calc(100% - 38px);
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  body.brand-home main .brand-diagnostic-copy h2 {
+    font-size: clamp(32px,8vw,44px);
+  }
+  body.brand-home main .brand-diagnostic-deliverables {
+    padding: 20px 17px;
+  }
+  body.brand-home main .brand-diagnostic-heading {
+    font-size: 9px;
+  }
+}
+@media (max-width: 520px) {
+  body.brand-home main .brand-hero-offer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  body.brand-home main .brand-hero-offer i { display: none; }
+  body.brand-home main .brand-diagnostic-deliverables li strong { font-size: 14px; }
+}
