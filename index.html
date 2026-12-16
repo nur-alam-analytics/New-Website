@@ -716,13 +716,14 @@
 
 
   <style id="homepage-hero-video-layer">
-    /* The supplied motion asset is a restrained backdrop; the live analytics dashboard stays in front. */
-    body.brand-home main .growth-dashboard{position:relative!important;isolation:isolate!important;overflow:hidden!important;border-radius:18px!important;background:rgba(8,12,20,.72)!important}
-    body.brand-home main .growth-dashboard .gd-background-video{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;z-index:0!important;opacity:.28!important;pointer-events:none!important}
-    body.brand-home main .growth-dashboard:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(110deg,rgba(7,10,16,.78),rgba(7,10,16,.48) 48%,rgba(7,10,16,.7))}
-    body.brand-home main .growth-dashboard>*:not(.gd-background-video){position:relative!important;z-index:2!important}
-    @media(max-width:600px){body.brand-home main .growth-dashboard .gd-background-video{opacity:.18!important}}
-    @media(prefers-reduced-motion:reduce){body.brand-home main .growth-dashboard .gd-background-video{display:none!important}}
+    /* One continuous cinematic layer connects the hero copy and the live analytics dashboard. */
+    body.brand-home main .brand-hero{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+    body.brand-home main .brand-hero .brand-hero-video{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 48%!important;z-index:0!important;opacity:.24!important;pointer-events:none!important}
+    body.brand-home main .brand-hero:before{content:"";position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(90deg,rgba(8,9,13,.94) 0%,rgba(8,9,13,.78) 36%,rgba(8,9,13,.58) 68%,rgba(8,9,13,.78) 100%),linear-gradient(180deg,rgba(8,9,13,.30),rgba(8,9,13,.52))}
+    body.brand-home main .brand-hero>.brand-hero-copy,body.brand-home main .brand-hero>.growth-dashboard{position:relative!important;z-index:2!important}
+    body.brand-home main .growth-dashboard{isolation:isolate!important;overflow:hidden!important;border:1px solid rgba(255,255,255,.15)!important;border-left:1px solid rgba(255,255,255,.22)!important;border-radius:18px!important;background:rgba(8,12,20,.48)!important;box-shadow:0 22px 70px rgba(0,0,0,.22)!important;backdrop-filter:blur(3px)!important;-webkit-backdrop-filter:blur(3px)!important}
+    @media(max-width:820px){body.brand-home main .brand-hero .brand-hero-video{opacity:.19!important;object-position:62% center!important}body.brand-home main .brand-hero:before{background:linear-gradient(180deg,rgba(8,9,13,.78),rgba(8,9,13,.91))!important}}
+    @media(prefers-reduced-motion:reduce){body.brand-home main .brand-hero .brand-hero-video{display:none!important}}
   </style>
 
 </head>
@@ -746,6 +747,7 @@
 </header>
   <main id="main">
     <section class="brand-hero section-shell" aria-labelledby="brand-hero-title">
+    <video class="brand-hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="/assets/Data_science_video_generation_brief_1080p_optimized%20(3).mp4" type="video/mp4"></video>
       <div class="brand-hero-copy">
         <p class="brand-eyebrow"><span></span> CUSTOMER RETENTION &amp; REVENUE ANALYTICS FOR SHOPIFY</p>
         <h1 id="brand-hero-title">Know what repeat revenue is worth, <em>not just how much it is.</em></h1>
@@ -760,7 +762,6 @@
         <p class="brand-hero-nda">An NDA can be signed before you share business data.</p>
       </div>
       <div class="growth-dashboard" aria-label="Four animated analytics views covering retention, customer value, repeat revenue and customer segments">
-        <video class="gd-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="/assets/Data_science_video_generation_brief_1080p_optimized%20(3).mp4" type="video/mp4"></video>
         <div class="gd-storyline" aria-label="Four analytics views: retention, customer value, repeat revenue and segments">
           <span class="is-active" aria-current="step">RETENTION</span><i></i><span>CUSTOMER VALUE</span><i></i><span>REPEAT REVENUE</span><i></i><span>SEGMENTS</span>
           <b aria-hidden="true"></b>
