@@ -39,12 +39,7 @@
   "inLanguage": "en"
 }
 </script>
-
-<meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
-  <meta property="og:image:alt" content="Customer cohort analytics visual from Nuralam Analytics">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
-  <meta name="twitter:image:alt" content="Customer cohort analytics visual from Nuralam Analytics">
 
 
   <link rel="stylesheet" href="/assets/css/logo-sizing.css?v=20261214-logo200">
@@ -54,6 +49,8 @@
   <link rel="stylesheet" href="/assets/css/site-brand-system.css?v=20261216-brand1">
 
 <link rel="stylesheet" href="/assets/css/typography-system.css?v=20261216-globaltype2">
+<link rel="stylesheet" href="/assets/css/pages/case-study-finish.css?v=20261216-shared1">
+<meta property="og:image" content="https://nuralamanalytics.com/assets/images/case-studies/stocksense/forecast_vs_actual.png"><meta property="og:image:alt" content="Harbor & Pine — Inventory & Demand Planning portfolio case study visual"><meta name="twitter:image" content="https://nuralamanalytics.com/assets/images/case-studies/stocksense/forecast_vs_actual.png"><meta name="twitter:image:alt" content="Harbor & Pine — Inventory & Demand Planning portfolio case study visual">
 </head>
 <body class="story-case-study"><a class="skip-link" href="#main-content">Skip to content</a>
 <div class="topline"></div>
@@ -75,7 +72,7 @@
 </header>
 <main id="main-content">
 <section class="wrap hero">
-<div><p class="eyebrow">HARBOR &amp; PINE · PORTFOLIO ANALYSIS / 03 · DEMAND PLANNING</p><h1>Harbor &amp; Pine: how much stock should a small retailer hold?</h1><p class="lead">For a small retailer, too much stock ties up working capital; too little risks missed orders and disappointed customers. This SKU-level backtest demonstrates how demand forecasts can inform that trade-off. This SKU-level backtest compares a Prophet demand forecast and interval-based reorder rule with a simple last-28-day average plus a fixed buffer. It evaluates two distinct questions: how closely each method forecasts demand, and what happens when each forecast is translated into a one-time 21-day stock allocation.</p><div class="meta"><span>UCI ONLINE RETAIL DATA</span><span>10 HIGH-ACTIVITY PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div><p class="portfolio-note">Public historical evidence: 541,909 transactions in the UCI Online Retail dataset, December 2010–December 2011. The ten products were selected by distinct selling days; the dataset does not include a verified inventory ledger.</p></div>
+<div><p class="eyebrow">HARBOR &amp; PINE · PORTFOLIO ANALYSIS / 03 · DEMAND PLANNING</p><h1>Harbor &amp; Pine: how much stock should a small retailer hold?</h1><p class="lead">For a small retailer, too much stock ties up working capital; too little risks missed orders and disappointed customers. This SKU-level backtest compares a Prophet demand forecast and interval-based reorder rule with a simple last-28-day average plus a fixed buffer. It evaluates two distinct questions: how closely each method forecasts demand, and what happens when each forecast is translated into a one-time 21-day stock allocation.</p><div class="meta"><span>UCI ONLINE RETAIL DATA</span><span>10 HIGH-ACTIVITY PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div><p class="portfolio-note">Public historical evidence: 541,909 transactions in the UCI Online Retail dataset, December 2010–December 2011. The ten products were selected by distinct selling days; the dataset does not include a verified inventory ledger.</p></div>
 <aside class="hero-card"><p class="eyebrow">FORECAST ACCURACY</p><div class="big">−9.9%</div><p>Reported mean SKU-level WAPE reduction versus the last-month-average baseline, across ten products and three expanding-history, non-overlapping 21-day test windows per SKU.</p><div class="rule"><p>Forecast error improved on <strong>9 of 10</strong> tested products.</p></div></aside>
 </section>
 <section class="wrap story-context" aria-labelledby="story-context-title"><p class="story-kicker">THE BUSINESS STORY · INVENTORY &amp; DEMAND PLANNING</p><h2 id="story-context-title">Meet Harbor &amp; Pine: a small homewares shop caught between empty shelves and excess stock.</h2><p class="story-lead">Harbor &amp; Pine is a fictional independent retailer with a broad product range and limited working capital. When demand is underestimated, popular products run short before replenishment arrives. When it is overestimated, cash sits in stock that may take months to sell. The owner wants a practical answer: can a better demand forecast improve availability without simply moving the problem into leftover inventory?</p><div class="story-grid"><div class="story-item"><b>The decision</b><p>How much stock should be allocated to each product for the next planning window?</p></div><div class="story-item"><b>The investigation</b><p>Compare a forecast-led reorder rule with a recent-sales baseline, then evaluate forecast error, simulated shortages and leftover stock separately.</p></div><div class="story-item"><b>The practical lesson</b><p>Forecast accuracy is not the same as inventory performance. Replenishment policy must balance service levels, cash, supplier lead times and margin.</p></div></div></section><section class="wrap metrics" aria-label="Backtest results">
