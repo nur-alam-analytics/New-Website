@@ -888,7 +888,7 @@ body.home-page main .client-logos-grid{display:grid;grid-template-columns:repeat
 body.home-page main .client-logo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;width:100%;min-height:112px;padding:8px 10px;text-decoration:none;text-align:center}
 body.home-page main .client-logo img{display:block;width:76px;height:76px;max-width:100%;object-fit:contain;filter:none;opacity:1}
 body.home-page main .client-logo-name{display:block;color:#263238;font-size:13px;font-weight:650;line-height:1.25;letter-spacing:-.015em}
-body.home-page main .client-logo:hover .client-logo-name,body.home-page main .client-logo:focus-visible .client-logo-name{color:#0f62fe}
+body.home-page main .client-logo:hover .client-logo-name,body.home-page main .client-logo:focus-visible .client-logo-name{color:#7c3aed}
 @media(max-width:760px){body.home-page main .client-logos-section{padding:24px 0 32px}body.home-page main .client-logos-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 10px}body.home-page main .client-logo{min-height:94px;padding:5px 2px;gap:7px}body.home-page main .client-logo img{width:58px;height:58px}body.home-page main .client-logo-name{font-size:11px}}
 @media(max-width:420px){body.home-page main .client-logos-inner{width:calc(100% - 32px)}body.home-page main .client-logos-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 6px}body.home-page main .client-logo img{width:48px;height:48px}body.home-page main .client-logo-name{font-size:10px}}
 @media(prefers-reduced-motion:reduce){body.home-page main .client-logo,body.home-page main .client-logo img{transition:none}}
@@ -3784,7 +3784,7 @@ body.work-with-me-page .sample-analysis-prompt span{
 /* IBM Carbon-inspired colour system: text and button colours only.
    Layout, spacing, sizing, imagery, card surfaces and animations remain unchanged. */
 body.home-page main{
-  --ibm-blue:#0f62fe;
+  --ibm-blue:#7c3aed;
   --ibm-blue-hover:#0043ce;
   --ibm-violet:#8a3ffc;
   --ibm-text:#161616;
@@ -3926,8 +3926,8 @@ body.home-page main > section:not(.closing-section) :is(.eyebrow,.card-index,.wo
   color:#6f6f6f !important;
 }
 body.home-page main > section:not(.closing-section) :is(h1 em,h2 em,.service-card-question,.signature-sample-link,.work-link,.work-card .work-link,.home-pricing-heading>div:last-child>a,.home-price-card>a,.section-link-row a:not(.button),.work-footer a,a.text-link){
-  color:#0f62fe !important;
-  -webkit-text-fill-color:#0f62fe;
+  color:#7c3aed !important;
+  -webkit-text-fill-color:#7c3aed;
 }
 body.home-page main > section:not(.closing-section) :is(.hero h1>span){
   color:#161616 !important;
@@ -3968,7 +3968,7 @@ body.home-page main .hero-insight-card.hero-project-card{
 }
 body.home-page main .hero-insight-card.hero-project-card::before{
   width:2px !important;
-  background:#0f62fe !important;
+  background:#7c3aed !important;
   opacity:.9 !important;
 }
 body.home-page main .hero-insight-card.hero-project-card::after{
@@ -4059,14 +4059,14 @@ body.home-page main > section:not(.closing-section) :is(
   .work-footer a:not(.button),
   a.text-link
 ){
-  color:#0f62fe !important;
-  -webkit-text-fill-color:#0f62fe;
+  color:#7c3aed !important;
+  -webkit-text-fill-color:#7c3aed;
 }
 body.home-page main .service-card li::before{
-  background:#0f62fe;
+  background:#7c3aed;
 }
 body.home-page main .project-chart-heading b{
-  color:#0f62fe;
+  color:#7c3aed;
 }
 
 /* Bring important labels and explanatory evidence above the tiny-caption range. */
@@ -4175,7 +4175,7 @@ body.home-page main .hero-insight-card.hero-project-card .hero-project-tag{
   background:#eaf0f6;
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-project-footer a{
-  color:#0f62fe;
+  color:#7c3aed;
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
   background:none;
@@ -4188,7 +4188,7 @@ body.home-page main .hero-insight-card.hero-project-card .hero-project-track{
   background:#dce3ea;
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-project-track span{
-  background:#0f62fe;
+  background:#7c3aed;
 }
 
 
@@ -4201,7 +4201,7 @@ body.home-page main .hero-insight-card.hero-project-card{
   box-shadow:0 12px 34px rgba(22,35,48,.09) !important;
 }
 body.home-page main .hero-insight-card.hero-project-card::before{
-  background:#0f62fe !important;
+  background:#7c3aed !important;
   opacity:.75 !important;
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-project-kicker,
@@ -4220,8 +4220,8 @@ body.home-page main .hero-insight-card.hero-project-card .hero-project-tag{
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-project-footer a,
 body.home-page main .hero-insight-card.hero-project-card .hero-project-footer a b{
-  color:#0f62fe !important;
-  -webkit-text-fill-color:#0f62fe !important;
+  color:#7c3aed !important;
+  -webkit-text-fill-color:#7c3aed !important;
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-insight-counter{
   background:none !important;
@@ -4235,7 +4235,7 @@ body.home-page main .hero-insight-card.hero-project-card .hero-project-track{
   background:#dce3ea !important;
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-project-track span{
-  background:#0f62fe !important;
+  background:#7c3aed !important;
   box-shadow:none !important;
 }
 body.home-page main .hero-insight-card.hero-project-card .hero-project-hand{
@@ -4743,13 +4743,13 @@ body.home-page main .section-heading h2 em,
 body.home-page main .home-pricing-heading h2 em,
 body.home-page main .about-grid h2 em,
 body.home-page main .closing-inner h2 em {
-  color:#0f62fe !important;
-  -webkit-text-fill-color:#0f62fe !important;
+  color:#7c3aed !important;
+  -webkit-text-fill-color:#7c3aed !important;
   background:none !important;
 }
 body.home-page main .hero-kicker .eyebrow-line,
 body.home-page main .eyebrow-line {
-  background:#0f62fe !important;
+  background:#7c3aed !important;
 }
 body.home-page main .service-card-question,
 body.home-page main .signature-pricing-note a,
@@ -4760,8 +4760,8 @@ body.home-page main .home-price-card>a,
 body.home-page main .section-link-row a:not(.button),
 body.home-page main .work-footer a:not(.button),
 body.home-page main .about-principles b {
-  color:#0f62fe !important;
-  -webkit-text-fill-color:#0f62fe !important;
+  color:#7c3aed !important;
+  -webkit-text-fill-color:#7c3aed !important;
 }
 body.home-page main .service-card li:before,
 body.home-page main .process-card>span,
@@ -4771,8 +4771,8 @@ body.home-page main .home-price-meta,
 body.home-page main .home-pricing-footnote,
 body.home-page main .signature-pricing-note,
 body.home-page main .work-result {
-  color:#0f62fe !important;
-  -webkit-text-fill-color:#0f62fe !important;
+  color:#7c3aed !important;
+  -webkit-text-fill-color:#7c3aed !important;
 }
 /* Readable action labels and evidence notes. */
 body.home-page main .hero-actions .button,
@@ -5734,7 +5734,7 @@ body.brand-home{
   --line:rgba(210,222,239,.16);
   --orange:#ff6b35;
   --amber:#ffc247;
-  --cyan:#35d8f2;
+  --cyan:#b69cff;
   --violet:#a78bfa;
   --lime:#c4f45b;
   background:var(--night)!important;
@@ -5969,7 +5969,7 @@ body.brand-home .orbit-core{
 }
 body.brand-home .orbit-core span{
   display:block!important;
-  color:#35d8f2!important;
+  color:#b69cff!important;
   font:700 clamp(10px,1vw,12px)/1.2 'DM Mono',monospace!important;
   letter-spacing:.19em!important;
   text-shadow:0 0 16px rgba(53,216,242,.28)!important;
@@ -6089,8 +6089,8 @@ body.brand-home .orbit-label strong{
   color:#f4f7fb!important;
   opacity:1!important;
 }
-body.brand-home .orbit-label span{color:#35d8f2!important}
-body.brand-home .orbit-core span{color:#35d8f2!important}
+body.brand-home .orbit-label span{color:#b69cff!important}
+body.brand-home .orbit-core span{color:#b69cff!important}
 body.brand-home .orbit-core strong{color:#fff!important}
 body.brand-home .orbit-core small{color:#ffd36f!important}
 @media(max-width:820px){
@@ -6149,16 +6149,16 @@ body.brand-home .journey-step:nth-child(2) .journey-node::before{border-radius:5
 body.brand-home .journey-step:nth-child(2) .journey-node::after{border-radius:50%;inset:13px;animation:journey-ripple 2.8s ease-out infinite}
 body.brand-home .journey-step:nth-child(3) .journey-node{transform:rotate(45deg);border-radius:16px}
 body.brand-home .journey-step:nth-child(3) .journey-node::before{border-radius:50%;inset:-13px;border-color:rgba(255,138,61,.65);animation:journey-return 3.4s ease-in-out infinite}
-body.brand-home .journey-step:nth-child(3) .journey-node::after{inset:19px;border-radius:50%;background:#35d8f2;border:0;animation:journey-core 2.4s ease-in-out infinite}
+body.brand-home .journey-step:nth-child(3) .journey-node::after{inset:19px;border-radius:50%;background:#b69cff;border:0;animation:journey-core 2.4s ease-in-out infinite}
 body.brand-home .journey-step:nth-child(4) .journey-node{border-radius:50%;transform:scale(.92)}
 body.brand-home .journey-step:nth-child(4) .journey-node::before{inset:-12px;border-radius:50%;border-style:dotted;animation:journey-orbit 14s linear infinite reverse}
 body.brand-home .journey-step:nth-child(4) .journey-node::after{inset:-2px;border-radius:50%;border-color:rgba(255,138,61,.65);animation:journey-ripple 3.5s ease-out infinite}
 body.brand-home .journey-step:nth-child(5) .journey-node{border-radius:26px 8px 26px 8px;transform:rotate(8deg)}
 body.brand-home .journey-step:nth-child(5) .journey-node::before{inset:-15px;border-radius:50%;border-color:rgba(255,138,61,.65);animation:journey-finale 4s ease-in-out infinite}
-body.brand-home .journey-step:nth-child(5) .journey-node::after{inset:12px;border-radius:50%;border-color:#35d8f2;animation:journey-finale 2.5s ease-in-out infinite reverse}
-body.brand-home .journey-step:nth-child(5) .journey-node i{background:#35d8f2;box-shadow:0 0 0 8px rgba(53,216,242,.12),0 0 28px rgba(53,216,242,.95)}
+body.brand-home .journey-step:nth-child(5) .journey-node::after{inset:12px;border-radius:50%;border-color:#b69cff;animation:journey-finale 2.5s ease-in-out infinite reverse}
+body.brand-home .journey-step:nth-child(5) .journey-node i{background:#b69cff;box-shadow:0 0 0 8px rgba(53,216,242,.12),0 0 28px rgba(53,216,242,.95)}
 body.brand-home .journey-step :is(.journey-kicker,h3,.journey-step p){position:relative}
-body.brand-home .journey-step .journey-kicker{color:#35d8f2!important;letter-spacing:.14em}
+body.brand-home .journey-step .journey-kicker{color:#b69cff!important;letter-spacing:.14em}
 body.brand-home .journey-step h3{color:#fff!important}
 body.brand-home .journey-step>p:last-child{color:#fff!important;line-height:1.7}
 body.brand-home .journey-step.is-visible .journey-index{border-color:#ff8a3d;box-shadow:0 0 0 7px #08090d,0 0 22px rgba(255,138,61,.22)}
@@ -6226,7 +6226,7 @@ body.brand-home .journey-step:nth-child(n) .journey-node::after{
 }
 body.brand-home .journey-node i,
 body.brand-home .journey-step:nth-child(n) .journey-node i{
-  width:13px;height:13px;border-radius:50%;background:#35d8f2;
+  width:13px;height:13px;border-radius:50%;background:#b69cff;
   box-shadow:0 0 0 7px rgba(53,216,242,.12),0 0 22px rgba(53,216,242,.55);
 }
 body.brand-home .journey-step:nth-child(3) .journey-node::after{
@@ -6234,7 +6234,7 @@ body.brand-home .journey-step:nth-child(3) .journey-node::after{
 }
 body.brand-home .journey-step .journey-kicker{
   min-height:1.4em;margin:0 0 10px;
-  color:#35d8f2!important;font:500 9px/1.4 "DM Mono",monospace;
+  color:#b69cff!important;font:500 9px/1.4 "DM Mono",monospace;
   letter-spacing:.12em;text-transform:uppercase;
 }
 body.brand-home .journey-step h3{
@@ -6248,7 +6248,7 @@ body.brand-home .journey-step>p:last-child{
 body.brand-home .journey-footnote{
   margin-top:34px;padding-top:16px;
   border-top:1px solid rgba(255,255,255,.16);
-  color:#35d8f2!important;font-size:11px;line-height:1.6;
+  color:#b69cff!important;font-size:11px;line-height:1.6;
 }
 @media(max-width:760px){
   body.brand-home .brand-journey .brand-section-heading{margin-bottom:32px}
@@ -6308,15 +6308,15 @@ body.brand-home .brand-journey .journey-data-visual .jv-main{fill:#fff;font:500 
 body.brand-home .brand-journey .journey-data-visual .jv-muted{fill:#c2ccd6;font:9px 'IBM Plex Sans',Arial,sans-serif}
 body.brand-home .brand-journey .journey-data-visual .jv-value{fill:#ff9a3d;font:600 11px 'IBM Plex Sans',Arial,sans-serif}
 body.brand-home .brand-journey .journey-data-visual .jv-orange{fill:#ff9a3d}
-body.brand-home .brand-journey .journey-data-visual .jv-cyan{fill:#35d8f2}
-body.brand-home .brand-journey .journey-data-visual .jv-avatar{fill:rgba(53,216,242,.16);stroke:#35d8f2;stroke-width:1.2}
-body.brand-home .brand-journey .journey-data-visual .jv-avatar-line{fill:none;stroke:#35d8f2;stroke-width:1.5;stroke-linecap:round}
+body.brand-home .brand-journey .journey-data-visual .jv-cyan{fill:#b69cff}
+body.brand-home .brand-journey .journey-data-visual .jv-avatar{fill:rgba(53,216,242,.16);stroke:#b69cff;stroke-width:1.2}
+body.brand-home .brand-journey .journey-data-visual .jv-avatar-line{fill:none;stroke:#b69cff;stroke-width:1.5;stroke-linecap:round}
 body.brand-home .brand-journey .journey-data-visual .jv-connector{fill:none;stroke:#ff9a3d;stroke-width:1.2}
 body.brand-home .brand-journey .journey-data-visual .jv-product{fill:rgba(255,154,61,.12);stroke:#ff9a3d;stroke-width:1.2}
 body.brand-home .brand-journey .journey-data-visual .jv-product-line{fill:none;stroke:#ff9a3d;stroke-width:1}
 body.brand-home .brand-journey .journey-data-visual .jv-timeline{stroke:#586573;stroke-width:1.3}
 body.brand-home .brand-journey .journey-data-visual .jv-tick{stroke:#586573;stroke-width:1}
-body.brand-home .brand-journey .journey-data-visual .jv-dot-first{fill:#35d8f2}
+body.brand-home .brand-journey .journey-data-visual .jv-dot-first{fill:#b69cff}
 body.brand-home .brand-journey .journey-data-visual .jv-dot-next{fill:#ff9a3d}
 body.brand-home .brand-journey .journey-data-visual .jv-axis{fill:none;stroke:#7b8794;stroke-width:1}
 body.brand-home .brand-journey .journey-data-visual .jv-grid{fill:none;stroke:rgba(255,255,255,.12);stroke-width:.8}
@@ -6327,7 +6327,7 @@ body.brand-home .brand-journey .journey-data-visual .jv-curve-c{stroke:#e7d49c}
 body.brand-home .brand-journey .journey-data-visual .jv-metric{fill:#fff;font:600 17px 'IBM Plex Sans',Arial,sans-serif}
 body.brand-home .brand-journey .journey-data-visual .jv-spark{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 body.brand-home .brand-journey .journey-data-visual .jv-orange-stroke{stroke:#ff9a3d}
-body.brand-home .brand-journey .journey-data-visual .jv-cyan-stroke{stroke:#35d8f2}
+body.brand-home .brand-journey .journey-data-visual .jv-cyan-stroke{stroke:#b69cff}
 body.brand-home .brand-journey .journey-step:nth-child(1) .journey-data-visual svg{animation:journey-record 16s ease-in-out infinite}
 body.brand-home .brand-journey .journey-step:nth-child(2) .journey-data-visual svg{animation:journey-connect 16s ease-in-out infinite}
 body.brand-home .brand-journey .journey-step:nth-child(3) .journey-data-visual svg{animation:journey-repeat 16s ease-in-out infinite}
@@ -6500,13 +6500,13 @@ body.brand-home main :is(.brand-eyebrow,.brand-hero-note,.journey-index,.journey
 body.brand-home main :is(.brand-text-link,.explore-links a,.brand-closing-email,.proof-asset-copy a){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
 body.brand-home main :is(.brand-section h2 em,.brand-principle h2 em,.brand-explore h2 em,.brand-closing h2 em){color:var(--brand-violet)!important;-webkit-text-fill-color:var(--brand-violet)!important}
 body.brand-home main svg :is(.accent,.accent-text){fill:var(--brand-violet)!important}
-body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#35d8f2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#b69cff"],
 body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#54e4f5"],
-body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#35D8F2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#b69cff"],
 body.brand-home main svg :is(path,line,polyline,circle,rect)[stroke="#54E4F5"]{stroke:var(--brand-violet)!important}
-body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#35d8f2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#b69cff"],
 body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54e4f5"],
-body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#35D8F2"],
+body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#b69cff"],
 body.brand-home main svg :is(path,line,polyline,circle,rect)[fill="#54E4F5"]{fill:var(--brand-violet)!important}
 body.brand-home .brand-hero{background-image:radial-gradient(ellipse at 78% 22%,rgba(255,107,53,.13),transparent 34%),radial-gradient(ellipse at 8% 82%,rgba(139,92,246,.09),transparent 30%)!important}
 
