@@ -4945,7 +4945,7 @@ body.brand-home .brand-questions{background:#fbfcf9}
 body.brand-home .brand-questions-layout{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(42px,8vw,116px);align-items:start}
 body.brand-home .brand-questions .brand-section-intro>p:last-child{max-width:370px;margin:18px 0 0;color:#6b7d75;font-size:14px;line-height:1.75}
 body.brand-home .question-list{border-top:1px solid #dce5dd}
-body.brand-home .question-list article{display:grid;grid-template-columns:38px 1fr 18px;gap:15px;align-items:center;padding:23px 0;border-bottom:1px solid #dce5dd}
+body.brand-home .question-list article{display:grid;grid-template-columns:minmax(0,1fr) 18px;gap:15px;align-items:center;padding:23px 0;border-bottom:1px solid #dce5dd}
 body.brand-home .question-list article>span{color:#82968a;font:500 9px "DM Mono",monospace}
 body.brand-home .question-list article p{margin:0;color:#28483f;font-size:16px;line-height:1.5;font-weight:500}
 body.brand-home .question-list article b{color:#5b8879;font-size:13px;font-weight:400}
@@ -7043,7 +7043,7 @@ body.brand-home main .brand-diagnostic-deliverables ol {
 }
 body.brand-home main .brand-diagnostic-deliverables li {
   display: grid;
-  grid-template-columns: 34px minmax(0,1fr);
+  grid-template-columns: minmax(0,1fr);
   align-items: center;
   gap: 12px;
   padding: 17px 0;
