@@ -816,6 +816,29 @@ body.brand-home main .hero-insights .hi-insight{display:none!important}
 body.brand-home main .hero-insights .hi-footnote{margin-top:10px;padding-top:10px}
 @media(max-width:560px){body.brand-home main .brand-hero-copy .brand-hero-offer{gap:6px 9px}body.brand-home main .brand-hero-copy .brand-hero-actions{align-items:flex-start;flex-direction:column}body.brand-home main .hero-insights .hi-kpis strong{font-size:15px}}
 </style>
+<style id="homepage-hero-sharpness">
+/* Keep the dashboard above decorative media and render charts crisply. */
+body.brand-home main .brand-hero .brand-hero-video{display:none!important;visibility:hidden!important;opacity:0!important}
+body.brand-home main .brand-hero:before{z-index:0!important}
+body.brand-home main .brand-hero>.brand-hero-copy,
+body.brand-home main .brand-hero>.hero-insights{position:relative!important;z-index:2!important}
+body.brand-home main .hero-insights{filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;opacity:1!important;transform:none!important}
+body.brand-home main .hero-insights *{filter:none!important;text-shadow:none!important}
+body.brand-home main .hi-line-chart{width:100%!important;height:auto!important;overflow:visible!important;shape-rendering:geometricPrecision}
+body.brand-home main .hi-grid path{stroke:#ffffff35!important;stroke-dasharray:none!important}
+body.brand-home main .hi-line{stroke-width:4!important;stroke-dasharray:none!important;stroke-dashoffset:0!important;animation:hi-line-reveal 1.2s ease-out both!important}
+body.brand-home main .hi-points circle{stroke-width:3!important}
+body.brand-home main .hi-value-labels text{font-size:12px!important}
+body.brand-home main .hi-x-labels text,body.brand-home main .hi-y-labels text{fill:#e1e7f0!important;font-size:11px!important}
+body.brand-home main .hi-kpis article>span{color:#d4dceb!important;font-size:9px!important}
+body.brand-home main .hi-topline,body.brand-home main .hi-chart-head>div>span,body.brand-home main .hi-small-head{font-size:9px!important}
+@media(max-width:560px){
+ body.brand-home main .hero-insights{padding:14px!important}
+ body.brand-home main .hi-value-labels text{font-size:10px!important}
+ body.brand-home main .hi-line-chart{margin-left:-2px;width:calc(100% + 4px)!important}
+}
+@media(prefers-reduced-motion:reduce){body.brand-home main .hi-line{animation:none!important}}
+</style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
