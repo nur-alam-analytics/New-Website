@@ -1,4 +1,4 @@
-month,campaigns,spend,attributed_revenue,conversions,roas
+month,campaign_month_records,spend,attributed_revenue,conversions,roas
 "2025-01",24,"10707.28","22460.47",268,"2.10"
 "2025-02",24,"13954.14","35056.49",422,"2.51"
 "2025-03",24,"11116.10","24878.36",305,"2.24"
