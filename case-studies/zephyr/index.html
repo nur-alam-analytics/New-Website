@@ -39,12 +39,27 @@
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta name="twitter:image:alt" content="Customer cohort analytics visual from Nuralam Analytics">
   <link rel="stylesheet" href="/assets/css/logo-sizing.css?v=20261214-logo200">
-  <link rel="stylesheet" href="/assets/css/site-header.css?v=20261215-logohvr3">
   <script src="/assets/js/site-header.js?v=20261214-cleanheader1" defer></script>
   <link rel="stylesheet" href="/assets/css/site-content-alignment.css?v=20261215-grid1">
+  <link rel="stylesheet" href="/assets/css/site-header.css?v=20261216-uniformnav1">
 </head>
 <body><a class="skip-link" href="#top">Skip to content</a>
-<header class="site-header"><div class="wrap nav nav-shell"><a class="brand" href="/" aria-label="Nuralam Analytics home"><img class="brand-logo" src="/assets/Logo.webp?v=20261214-brandlogo1" alt="Nuralam Analytics" width="180" height="180" decoding="async"></a><button class="menu menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button><nav class="navlinks primary-nav" id="site-navigation" aria-label="Main navigation"><a href="/">Home</a><a href="/work-with-me/">Work With Me</a><a href="/services/">Services</a><a href="/case-studies/" aria-current="page">Case Studies</a><a href="/contact/">Contact</a><a class="nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation (opens in a new tab)">Book a consultation <span aria-hidden="true">↗</span></a></nav></div></header>
+<header class="site-header">
+  <div class="wrap nav nav-shell">
+    <a class="brand" href="/" aria-label="Nuralam Analytics home">
+      <img class="brand-logo" src="/assets/Logo.webp?v=20261214-brandlogo1" alt="Nuralam Analytics" width="180" height="180" decoding="async">
+    </a>
+    <button class="menu menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+    <nav class="navlinks primary-nav" id="site-navigation" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/services/">Services</a>
+      <a href="/case-studies/" aria-current="page">Case Studies</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer" aria-label="Book a consultation (opens in a new tab)">Book a consultation <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
 <main id="top"><section class="wrap callout" aria-label="Portfolio publication status"><strong>Unlisted exploratory exercise — source verification pending</strong><p>This page is not included in the public portfolio while the dataset provenance and churn event horizon remain undocumented. The reported scores describe only the supplied file; they are not evidence of future churn prediction, client outcomes or business impact.</p></section>
 <section class="wrap hero"><div><p class="eyebrow">RETAINIQ · EXPLORATORY TECHNICAL EXERCISE / CHURN-RISK PRIORITISATION</p><h1>Which at-risk Shopify customers should your team review first?</h1><p class="lead">An exploratory churn-risk exercise framed around a Shopify retention workflow: when a team cannot review every customer, can a risk model help prioritise a small review queue? The supplied dataset has undocumented provenance and no event timestamps, so it cannot establish real-world or forward-looking churn prediction.</p><div class="tags"><span>UNVERIFIED SCENARIO DATA</span><span>5,015 RAW ROWS</span><span>218 CHURN LABELS</span></div></div><aside class="hero-card"><p class="eyebrow">TOP 10% · HOLDOUT REVIEW QUEUE</p><div class="big">45.5%</div><p>of the holdout churn-labelled customers were found in the highest-risk tenth of the ranked queue.</p><div class="rule"><p><strong>Not churn prevented.</strong> This is retrospective ranking performance, not proof of advance warning or retention impact.</p></div></aside></section>
 <section class="wrap section"><div class="head"><h2>How this would be validated for a Shopify retention team</h2><p>This dataset is not suitable for a live churn deployment. A real Shopify engagement would first define a future inactivity window and use timestamped order history to test whether risk signals are available before a customer lapses.</p></div><div class="limits"><article class="limit"><span>01 / DEFINE THE OUTCOME</span><p>Agree what “at risk” means for the store’s purchase cycle, product replenishment pattern and customer lifecycle. Avoid treating every customer with no recent order as churned.</p></article><article class="limit"><span>02 / BUILD TIME-AWARE FEATURES</span><p>Use order recency, purchase frequency, net spend after refunds, product category, discount behaviour and customer tenure, calculated only from data available at each scoring date.</p></article><article class="limit"><span>03 / TEST BUSINESS IMPACT</span><p>Evaluate precision and recall on a later time period, then run a controlled retention test to measure incremental repeat orders, contribution margin and contact cost.</p></article></div></section>
