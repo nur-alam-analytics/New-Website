@@ -1124,6 +1124,18 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
   }
 </style>
 
+
+<style id="homepage-journey-data-separation">
+  body.brand-home main .brand-journey .journey-step>p:last-child { max-width:260px!important; }
+  body.brand-home main .brand-signals .na-data-card { min-height:230px!important; }
+  body.brand-home main .brand-signals .na-data-card>small { letter-spacing:.07em!important; }
+  body.brand-home main .brand-signals .na-data-card>strong { max-width:240px!important; }
+  body.brand-home main .brand-signals .na-data-card>p { max-width:240px!important; }
+  body.brand-home main .brand-signals .na-economics-hub strong { line-height:1.35!important; }
+  @media(max-width:760px) {
+    body.brand-home main .brand-signals .na-data-card { min-height:205px!important; }
+  }
+</style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -1220,7 +1232,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
         <div class="brand-section-heading">
           <p class="brand-eyebrow">01 / FROM CUSTOMER DATA TO GROWTH OPPORTUNITIES</p>
           <h2 id="journey-title">Every order tells a story.<br><em>The pattern reveals the opportunity.</em></h2>
-          <p>Follow the customer journey from first order to lasting value.</p>
+          <p>Trace the path from a customer’s first purchase to a clear retention priority.</p>
         </div>
         <div class="journey-track" aria-label="Five stages of customer and repeat-revenue analysis">
           <article class="journey-step">
@@ -1237,7 +1249,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
             </div>
             <p class="journey-kicker">01 / FIRST ORDER</p>
             <h3>Where it begins.</h3>
-            <p>First orders, products and spend.</p>
+            <p>Establish each customer’s first paid order and starting value.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1255,7 +1267,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
             </div>
             <p class="journey-kicker">02 / REPEAT ORDERS</p>
             <h3>Who comes back?</h3>
-            <p>Repeat rate and time to return.</p>
+            <p>Measure how many return and how long the second purchase takes.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1272,7 +1284,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
             </div>
             <p class="journey-kicker">03 / COHORTS</p>
             <h3>How cohorts behave.</h3>
-            <p>Compare repeat activity over time.</p>
+            <p>Compare purchasing activity across first-order groups.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1289,7 +1301,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
             </div>
             <p class="journey-kicker">04 / CUSTOMER VALUE</p>
             <h3>Who creates more value?</h3>
-            <p>Frequency, spend and value segments.</p>
+            <p>Group customers by observed order frequency and spend.</p>
           </article>
           <article class="journey-step">
             <div class="journey-node journey-data-visual">
@@ -1305,10 +1317,10 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
             </div>
             <p class="journey-kicker">05 / NEXT ACTIONS</p>
             <h3>Where to focus next.</h3>
-            <p>Prioritise retention opportunities.</p>
+            <p>Turn the strongest evidence into practical areas to investigate.</p>
           </article>
         </div>
-        <p class="journey-footnote">From orders to action.</p>
+        <p class="journey-footnote">A clear path from purchase history to commercial priorities.</p>
       </div>
     </section>
 
@@ -1317,12 +1329,12 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
         <div class="brand-section-heading brand-signals-heading">
           <p class="brand-eyebrow">02 / CONNECT THE SIGNALS</p>
           <h2 id="signals-title">See the full picture<br><em>behind repeat revenue.</em></h2>
-          <p>Connect Shopify customers, orders and products to understand who returns, what they buy and how customer value develops.</p>
+          <p>Bring the underlying Shopify records together before calculating customer and revenue metrics.</p>
         </div>
         <div class="na-data-flow" aria-label="Shopify data is analysed across four connected areas to reveal customer value and retention opportunities">
           <div class="na-source">
             <span class="na-source-icon" aria-hidden="true">S</span>
-            <div><small>YOUR SHOPIFY STORE</small><strong>Customers <i>·</i> Orders <i>·</i> Products</strong></div>
+            <div><small>SHOPIFY DATA</small><strong>Customer <i>·</i> Order <i>·</i> Product records</strong></div>
           </div>
           <div class="na-flow-stem" aria-hidden="true"></div>
           <div class="na-data-grid">
@@ -1338,7 +1350,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                   <rect x="170" y="9" width="20" height="59" rx="3" class="na-bar-orange"/>
                 </svg>
               </div>
-              <small>01 / PURCHASE HISTORY</small><strong>Who buys?</strong><p>First orders · Frequency</p>
+              <small>01 / CUSTOMER RECORDS</small><strong>Who is buying?</strong><p>Customer IDs · Account details</p>
             </article>
             <article class="na-data-card">
               <div class="na-visual na-visual-products" aria-hidden="true">
@@ -1346,7 +1358,7 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                 <span class="na-product-label">B</span><i style="--bar:66%"></i>
                 <span class="na-product-label">C</span><i style="--bar:43%"></i>
               </div>
-              <small>02 / PRODUCT MIX</small><strong>What sells?</strong><p>Products · Basket value</p>
+              <small>02 / ORDER RECORDS</small><strong>What was ordered?</strong><p>Order dates · Items · Totals</p>
             </article>
             <article class="na-data-card">
               <div class="na-visual na-visual-repeat" aria-hidden="true">
@@ -1357,25 +1369,25 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
                   <circle cx="66" cy="49" r="4" class="na-chart-point"/><circle cx="126" cy="39" r="4" class="na-chart-point"/><circle cx="212" cy="11" r="4" class="na-chart-point"/>
                 </svg>
               </div>
-              <small>03 / REPEAT PURCHASE</small><strong>Who returns?</strong><p>Repeat rate · Time to return</p>
+              <small>03 / PRODUCT DETAILS</small><strong>What was purchased?</strong><p>SKUs · Product names · Prices</p>
             </article>
             <article class="na-data-card">
               <div class="na-visual na-visual-cohorts" aria-hidden="true">
                 <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
                 <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
               </div>
-              <small>04 / CUSTOMER COHORTS</small><strong>How do groups behave?</strong><p>Repeat activity · Cohort trends</p>
+              <small>04 / PAYMENT &amp; REFUND RECORDS</small><strong>What was collected?</strong><p>Payment status · Refund amounts</p>
             </article>
           </div>
           <div class="na-flow-stem na-flow-stem-bottom" aria-hidden="true"></div>
           <div class="na-economics-hub">
             <span>CUSTOMER ECONOMICS</span>
-            <strong>Understand the value<br>behind every order.</strong>
+            <strong>Validate the records<br>before analysis.</strong>
           </div>
           <div class="na-flow-stem na-flow-stem-bottom" aria-hidden="true"></div>
           <div class="na-outcomes">
-            <small>TURN ANALYSIS INTO DIRECTION</small>
-            <div><b>Repeat revenue</b><b>Customer value</b><b>Retention priorities</b></div>
+            <small>BUILD A RELIABLE ANALYSIS BASE</small>
+            <div><b>Joined records</b><b>Checked metrics</b><b>Clear definitions</b></div>
           </div>
         </div>
       </div>
