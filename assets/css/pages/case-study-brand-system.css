@@ -1129,3 +1129,92 @@ body.repeat-revenue-case .site-footer :is(.foot-heading,.footer-column>b){color:
   body.repeat-revenue-case .rr-metrics>div:nth-child(-n+2){border-bottom:1px solid #e3e7ed!important}
   body.repeat-revenue-case .rr-figure figcaption{padding:13px 15px!important}
 }
+
+
+/* Case Study 02 — aligned with the clean IBM-inspired blue visual benchmark. */
+body.story-case-study.cdnow-case{
+  --cs-bg:#fff;--cs-surface:#fff;--cs-panel:#fff;--cs-panel-raised:#f7f9fc;
+  --cs-line:#e3e7ed;--cs-text:#111827;--cs-copy:#374151;--cs-muted:#5f6672;
+  --cs-orange:#0f62fe;--cs-orange-bright:#0f62fe;--cs-violet:#0f62fe;
+  background:#fff!important;color:#17242b!important;color-scheme:light!important;
+  font-family:"IBM Plex Sans",Arial,sans-serif!important;
+}
+body.story-case-study.cdnow-case :is(h1,h2,h3,h4,h5){color:#111827!important}
+body.story-case-study.cdnow-case :is(p,li,dd,dt){color:#374151!important}
+body.story-case-study.cdnow-case :is(.eyebrow,.kicker,.story-kicker,.detail-kicker,.chart-title,.foot-heading){color:#0f62fe!important}
+body.story-case-study.cdnow-case :is(header,.site-header){background:rgba(255,255,255,.97)!important;border-bottom:1px solid #e3e7ed!important}
+body.story-case-study.cdnow-case :is(.brand,.brand-name,.brand-name b){color:#111827!important}
+body.story-case-study.cdnow-case :is(.navlinks a,.primary-nav a){color:#374151!important}
+body.story-case-study.cdnow-case :is(.navlinks a:hover,.primary-nav a:hover,.navlinks a[aria-current=page]){color:#0f62fe!important}
+body.story-case-study.cdnow-case .nav-cta{background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important;border-radius:4px!important}
+body.story-case-study.cdnow-case :is(.panel,.mini,.story-item,.step,.limit,.validation,.hero-card,.portfolio-brief,.visual-card,.study,.detail-copy,.detail-answer,.ss-detail-panel,.ss-insight,.ss-method){
+  background:#fff!important;border:1px solid #e3e7ed!important;border-radius:12px!important;
+  color:#374151!important;box-shadow:0 8px 24px rgba(17,24,39,.045)!important;
+}
+body.story-case-study.cdnow-case :is(.hero-card h2,.hero-card p,.hero-card .big,.hero-card .rule strong){color:#111827!important}
+body.story-case-study.cdnow-case .hero-card .eyebrow{color:#0f62fe!important}
+body.story-case-study.cdnow-case :is(.big,.big-num,.metric strong,.stat strong,.result-number,.evidence-stat strong){color:#0f62fe!important}
+body.story-case-study.cdnow-case :is(.metric span,.metric small,.note,.fine-print,.muted,.mini p,.limit p,.step p){color:#5f6672!important}
+body.story-case-study.cdnow-case :is(.metrics,.stats){background:#fff!important;border:1px solid #e3e7ed!important;border-radius:12px!important}
+body.story-case-study.cdnow-case :is(.metric,.stat){border-color:#e3e7ed!important}
+body.story-case-study.cdnow-case :is(.callout,.disclosure,.portfolio-note,.story-context){
+  background:#f4f7fc!important;border:1px solid #dce5f2!important;border-left:3px solid #0f62fe!important;
+  border-radius:10px!important;color:#374151!important;box-shadow:none!important;
+}
+body.story-case-study.cdnow-case :is(.callout strong,.disclosure strong,.portfolio-note strong,.story-context h2){color:#111827!important}
+body.story-case-study.cdnow-case :is(.callout p,.disclosure p,.portfolio-note,.story-context .story-lead){color:#4b5563!important}
+body.story-case-study.cdnow-case .story-context .story-kicker{color:#0f62fe!important}
+body.story-case-study.cdnow-case .story-context .story-item{background:#fff!important;border:1px solid #e3e7ed!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-shell{
+  background:#fff!important;border:1px solid #e3e7ed!important;border-radius:14px!important;
+  box-shadow:0 10px 28px rgba(17,24,39,.05)!important;
+}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-rail{
+  background:#f4f7fc!important;border-right:1px solid #e3e7ed!important;
+}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab{color:#374151!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab>span:first-child,
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab small{color:#5f6672!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab.active{
+  background:#eaf1ff!important;border-color:#c8d9ff!important;color:#111827!important;
+}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab.active>span:first-child,
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab.active small{color:#0f62fe!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-tab:focus-visible{outline:2px solid #0f62fe!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .rail-note{color:#5f6672!important;border-color:#e3e7ed!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-detail{background:#fff!important;color:#374151!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .detail-title{color:#111827!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .detail-copy,
+body.story-case-study.cdnow-case .analysis-walkthrough .detail-question,
+body.story-case-study.cdnow-case .analysis-walkthrough .detail-answer{color:#4b5563!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .evidence-visual{background:#f4f7fc!important;border-color:#dce5f2!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .evidence-stat strong{color:#0f62fe!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .evidence-stat span{color:#374151!important}
+body.story-case-study.cdnow-case .analysis-walkthrough .evidence-divider{background:#d5deeb!important}
+body.story-case-study.cdnow-case :is(.track,.visual-track,.bar-track){background:#edf2fa!important}
+body.story-case-study.cdnow-case :is(.fill,.visual-track>span){background:#0f62fe!important}
+body.story-case-study.cdnow-case .fill.alt{background:#9bbcff!important}
+body.story-case-study.cdnow-case :is(.table-wrap,.diagnostic-table){border-color:#e3e7ed!important;border-radius:10px!important}
+body.story-case-study.cdnow-case table{background:#fff!important;color:#374151!important}
+body.story-case-study.cdnow-case :is(th,td){color:#374151!important;border-color:#e3e7ed!important}
+body.story-case-study.cdnow-case :is(th,.diagnostic-table thead th){background:#f3f6fa!important;color:#374151!important}
+body.story-case-study.cdnow-case .diagnostic-table tbody th{color:#111827!important}
+body.story-case-study.cdnow-case .cdnow-figure{background:#fff!important;border:1px solid #e3e7ed!important;border-radius:12px!important;box-shadow:0 8px 24px rgba(17,24,39,.045)!important}
+body.story-case-study.cdnow-case .cdnow-figure figcaption{background:#fff!important;border-top:1px solid #e3e7ed!important}
+body.story-case-study.cdnow-case .cdnow-figure figcaption strong{color:#111827!important}
+body.story-case-study.cdnow-case .cdnow-figure figcaption span{color:#5f6672!important}
+body.story-case-study.cdnow-case .cta{
+  background:#f4f7fc!important;border:1px solid #dce5f2!important;border-radius:14px!important;
+  color:#17242b!important;box-shadow:none!important;
+}
+body.story-case-study.cdnow-case .cta :is(h2,p){color:#17242b!important}
+body.story-case-study.cdnow-case .btn{background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important}
+body.story-case-study.cdnow-case .btn:hover{background:#0b4fc4!important}
+body.story-case-study.cdnow-case :is(.site-footer,footer.site-footer){background:#111827!important;color:#e5e7eb!important;border-top:1px solid #273244!important}
+body.story-case-study.cdnow-case .site-footer :is(p,small,.foot-note,.foot-bottom,.footer-column a){color:#d1d5db!important}
+body.story-case-study.cdnow-case .site-footer :is(.foot-heading,.footer-column>b){color:#fff!important}
+@media(max-width:760px){
+  body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-shell{grid-template-columns:1fr!important}
+  body.story-case-study.cdnow-case .analysis-walkthrough .walkthrough-rail{border-right:0!important;border-bottom:1px solid #e3e7ed!important}
+  body.story-case-study.cdnow-case .cta{padding:25px!important}
+}
