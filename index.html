@@ -927,6 +927,50 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
     body.home-page main .brand-journey .journey-footnote{margin-top:30px!important;font-size:13px!important;letter-spacing:.025em!important;color:#aeb9c8!important}
     @media(max-width:760px){body.home-page main .brand-journey .journey-node{min-height:132px!important;margin-bottom:17px!important}body.home-page main .brand-journey .journey-node svg{max-height:118px!important}body.home-page main .brand-journey .journey-step>p:last-child{max-width:100%!important;font-size:14px!important}}
   </style>
+
+  <style id="homepage-connected-data-flow-refinement">
+    body.brand-home .brand-signals .na-data-flow{max-width:1040px;margin:42px auto 0;display:flex;flex-direction:column;align-items:center;position:relative}
+    body.brand-home .brand-signals .na-source{display:flex;align-items:center;gap:14px;padding:15px 24px;border:1px solid #465264;border-radius:12px;background:linear-gradient(135deg,#171f2b,#10151e);box-shadow:0 10px 28px rgba(0,0,0,.2);min-width:min(440px,100%)}
+    body.brand-home .brand-signals .na-source-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#29213d;border:1px solid #8d76c8;color:#e3d7ff;font-weight:700;font-size:19px}
+    body.brand-home .brand-signals .na-source small,.brand-home .brand-signals .na-outcomes>small{display:block;color:#c4b1ee!important;font:500 9px/1.5 "DM Mono",monospace;letter-spacing:.13em}
+    body.brand-home .brand-signals .na-source strong{display:block;margin-top:3px;color:#fff!important;font-size:15px;line-height:1.4}
+    body.brand-home .brand-signals .na-source i{color:#ff9a3d;font-style:normal}
+    body.brand-home .brand-signals .na-flow-stem{width:1px;height:28px;background:linear-gradient(#8d76c8,#ff9a3d);position:relative}
+    body.brand-home .brand-signals .na-flow-stem:after{content:"";position:absolute;bottom:0;left:-3px;width:7px;height:7px;border-right:1px solid #ffad68;border-bottom:1px solid #ffad68;transform:rotate(45deg)}
+    body.brand-home .brand-signals .na-data-grid{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    body.brand-home .brand-signals .na-data-card{min-width:0;min-height:185px;padding:16px 15px 17px;border:1px solid #354252;border-radius:11px;background:linear-gradient(150deg,#171f2b,#10151e);box-shadow:0 9px 24px rgba(0,0,0,.17);display:flex;flex-direction:column;align-items:flex-start}
+    body.brand-home .brand-signals .na-data-card>small{margin-top:13px;color:#d2baf8!important;font:500 8px/1.5 "DM Mono",monospace;letter-spacing:.09em}
+    body.brand-home .brand-signals .na-data-card>strong{margin-top:4px;color:#fff!important;font-size:18px;line-height:1.25}
+    body.brand-home .brand-signals .na-data-card>p{margin:5px 0 0;color:#b9c4d2!important;font-size:12px;line-height:1.4}
+    body.brand-home .brand-signals .na-visual{height:48px;width:100%;display:flex;align-items:flex-end;gap:6px;padding:4px 3px 0;border-bottom:1px solid #465264}
+    body.brand-home .brand-signals .na-visual-orders span{width:17%;border-radius:3px 3px 0 0;background:#8d76c8}
+    body.brand-home .brand-signals .na-visual-orders span:nth-child(1){height:28%}
+    body.brand-home .brand-signals .na-visual-orders span:nth-child(2){height:52%}
+    body.brand-home .brand-signals .na-visual-orders span:nth-child(3){height:40%}
+    body.brand-home .brand-signals .na-visual-orders span:nth-child(4){height:78%;background:#ff9a3d}
+    body.brand-home .brand-signals .na-visual-orders span:nth-child(5){height:95%;background:#ffb36d}
+    body.brand-home .brand-signals .na-visual-products{align-items:center;justify-content:space-around}
+    body.brand-home .brand-signals .na-visual-products i{display:block;width:23px;height:23px;border:1px solid #8d76c8;border-radius:5px;background:linear-gradient(145deg,#3b3155,#171326);transform:rotate(45deg)}
+    body.brand-home .brand-signals .na-visual-products i:nth-child(2){width:30px;height:30px;border-color:#ff9a3d}
+    body.brand-home .brand-signals .na-visual-repeat{position:relative;align-items:center;justify-content:space-between;height:48px}
+    body.brand-home .brand-signals .na-visual-repeat:before{content:"";position:absolute;left:8px;right:8px;top:23px;height:2px;background:#66758a}
+    body.brand-home .brand-signals .na-visual-repeat i{z-index:1;width:9px;height:9px;border-radius:50%;background:#8d76c8;border:2px solid #171f2b}
+    body.brand-home .brand-signals .na-visual-repeat i:nth-child(2),body.brand-home .brand-signals .na-visual-repeat i:nth-child(3){width:13px;height:13px;background:#ff9a3d}
+    body.brand-home .brand-signals .na-visual-repeat b{position:absolute;right:0;top:7px;width:7px;height:7px;border-top:1px solid #ffad68;border-right:1px solid #ffad68;transform:rotate(45deg)}
+    body.brand-home .brand-signals .na-visual-cohorts{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,15px);gap:4px;align-content:center;border-bottom:1px solid #465264}
+    body.brand-home .brand-signals .na-visual-cohorts i{display:block;border-radius:2px;background:#8d76c8;opacity:.9}
+    body.brand-home .brand-signals .na-visual-cohorts i:nth-child(3n){background:#ff9a3d}
+    body.brand-home .brand-signals .na-visual-cohorts i:nth-child(4),body.brand-home .brand-signals .na-visual-cohorts i:nth-child(8){opacity:.28}
+    body.brand-home .brand-signals .na-flow-stem-bottom{height:30px}
+    body.brand-home .brand-signals .na-economics-hub{width:min(520px,100%);padding:21px 24px;text-align:center;border:1px solid #8d76c8;border-radius:12px;background:linear-gradient(120deg,#29213d,#171326);box-shadow:0 0 0 6px rgba(146,114,216,.07),0 14px 32px rgba(0,0,0,.25)}
+    body.brand-home .brand-signals .na-economics-hub span{display:block;color:#d9caff!important;font:500 9px/1.5 "DM Mono",monospace;letter-spacing:.15em}
+    body.brand-home .brand-signals .na-economics-hub strong{display:block;margin-top:7px;color:#fff!important;font-size:21px;line-height:1.25}
+    body.brand-home .brand-signals .na-outcomes{width:min(760px,100%);margin-top:0;padding:16px 20px 18px;border:1px solid #354252;border-radius:11px;background:#10151e;text-align:center}
+    body.brand-home .brand-signals .na-outcomes>div{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-top:11px}
+    body.brand-home .brand-signals .na-outcomes b{padding:8px 13px;border:1px solid #51436f;border-radius:7px;background:#1b1728;color:#f4efff!important;font-size:12px;font-weight:500}
+    @media(max-width:760px){body.brand-home .brand-signals .na-data-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}body.brand-home .brand-signals .na-data-card{min-height:170px;padding:13px}body.brand-home .brand-signals .na-data-card>strong{font-size:16px}body.brand-home .brand-signals .na-data-card>p{font-size:11px}body.brand-home .brand-signals .na-source{min-width:0;width:100%;padding:13px 15px}body.brand-home .brand-signals .na-economics-hub strong{font-size:18px}}
+    @media(prefers-reduced-motion:reduce){body.brand-home .brand-signals .na-data-card{animation:none!important;transition:none!important}}
+  </style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -1137,44 +1181,39 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
           <h2 id="signals-title">See the full picture<br><em>behind repeat revenue.</em></h2>
           <p>Connect Shopify customers, orders and products to understand who returns, what they buy and how customer value develops.</p>
         </div>
-        <div class="signal-composition signal-shopify-workflow" aria-label="Shopify data connected to customer economics">
-          <div class="signal-card signal-customer">
-            <span>01 / SHOPIFY CUSTOMERS &amp; ORDERS</span>
-            <strong>Purchase behaviour</strong>
-            <small>First order · Order history · Frequency</small>
+        <div class="na-data-flow" aria-label="Shopify data is analysed across four connected areas to reveal customer value and retention opportunities">
+          <div class="na-source">
+            <span class="na-source-icon" aria-hidden="true">S</span>
+            <div><small>YOUR SHOPIFY STORE</small><strong>Customers <i>·</i> Orders <i>·</i> Products</strong></div>
           </div>
-          <div class="signal-card signal-product">
-            <span>02 / PRODUCTS &amp; ORDER MIX</span>
-            <strong>What customers buy</strong>
-            <small>Products purchased · Basket value · Product mix</small>
+          <div class="na-flow-stem" aria-hidden="true"></div>
+          <div class="na-data-grid">
+            <article class="na-data-card">
+              <div class="na-visual na-visual-orders" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+              <small>01 / PURCHASE HISTORY</small><strong>Who buys?</strong><p>First orders · Frequency</p>
+            </article>
+            <article class="na-data-card">
+              <div class="na-visual na-visual-products" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <small>02 / PRODUCT MIX</small><strong>What sells?</strong><p>Products · Basket value</p>
+            </article>
+            <article class="na-data-card">
+              <div class="na-visual na-visual-repeat" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+              <small>03 / REPEAT PURCHASE</small><strong>Who returns?</strong><p>Repeat rate · Time to return</p>
+            </article>
+            <article class="na-data-card">
+              <div class="na-visual na-visual-cohorts" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <small>04 / CUSTOMER COHORTS</small><strong>How do groups behave?</strong><p>Repeat activity · Cohort trends</p>
+            </article>
           </div>
-          <div class="signal-card signal-experience">
-            <span>03 / REPEAT PURCHASE</span>
-            <strong>Return behaviour</strong>
-            <small>Repeat rate · Time to second order · Purchase intervals</small>
+          <div class="na-flow-stem na-flow-stem-bottom" aria-hidden="true"></div>
+          <div class="na-economics-hub">
+            <span>CUSTOMER ECONOMICS</span>
+            <strong>Understand the value<br>behind every order.</strong>
           </div>
-          <div class="signal-card signal-context">
-            <span>04 / CUSTOMER COHORTS</span>
-            <strong>Cohort behaviour</strong>
-            <small>First-purchase month · Repeat activity · Cohort trends</small>
-          </div>
-          <div class="signal-center">
-            <strong>Repeat<br>revenue</strong>
-            <small>CUSTOMER DATA → RETENTION WHAT THE ANALYSIS REVEALS</small>
-          </div>
-          <svg class="signal-connectors" viewBox="0 0 900 420" preserveAspectRatio="none" aria-hidden="true">
-            <!-- Each route ends just outside the Customer Economics hub so the moving signal stays visible. -->
-            <path class="signal-flow-line" d="M160 100 L346 170 M740 100 L554 170 M160 320 L346 250 M740 320 L554 250" fill="none"/>
-            <circle class="signal-particle" r="3.5"><animateMotion dur="4.8s" repeatCount="indefinite" path="M160 100 L346 170"/></circle>
-            <circle class="signal-particle" r="3.5"><animateMotion dur="5.4s" begin="-1.3s" repeatCount="indefinite" path="M740 100 L554 170"/></circle>
-            <circle class="signal-particle" r="3.5"><animateMotion dur="5.1s" begin="-2.1s" repeatCount="indefinite" path="M160 320 L346 250"/></circle>
-            <circle class="signal-particle" r="3.5"><animateMotion dur="5.7s" begin="-3.2s" repeatCount="indefinite" path="M740 320 L554 250"/></circle>
-          </svg>
-        </div>
-        <div class="signal-outcomes">
-          <span>INSIGHTS</span>
-          <div class="signal-outcome-tags">
-            <b>Repeat-purchase rate</b><b>Customer-value segments</b><b>Cohort behaviour</b><b>Retention opportunities</b>
+          <div class="na-flow-stem na-flow-stem-bottom" aria-hidden="true"></div>
+          <div class="na-outcomes">
+            <small>TURN ANALYSIS INTO DIRECTION</small>
+            <div><b>Repeat revenue</b><b>Customer value</b><b>Retention priorities</b></div>
           </div>
         </div>
       </div>
