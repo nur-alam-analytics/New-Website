@@ -61,7 +61,7 @@
       '<rect class="story-bar story-bar-repeat" x="436" y="121" width="23" height="77" rx="3"/><rect class="story-bar story-bar-first" x="463" y="111" width="23" height="87" rx="3"/>'+
       '<rect class="story-bar story-bar-repeat" x="526" y="104" width="23" height="94" rx="3"/><rect class="story-bar story-bar-first" x="553" y="118" width="23" height="80" rx="3"/>'+
       '</g>'
-    }
+    },
     {
       kicker:'04 / SEGMENTS',question:'Which customer groups need attention?',label:'CUSTOMER SEGMENTS',
       legend:[['#ff9142','HIGH VALUE'],['#a88cff','MID VALUE'],['#d9dce3','AT RISK']],
