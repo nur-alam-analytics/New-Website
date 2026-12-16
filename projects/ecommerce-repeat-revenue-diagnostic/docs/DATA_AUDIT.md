@@ -5,7 +5,7 @@
 **Source note:** Dataset provenance and classification are recorded in the project README.  
 **Audit script:** `src/analysis.py` (`audit_tables`)
 
-**Audit scope note:** The initial published audit did not separately test whether each refund's `order_id` matches the order attached to its `payment_id`, whether multiple refund events cumulatively exceed a payment, or whether any order has no order-line rows. These checks have now been added to the Python and SQL audit scripts. Their results are intentionally not stated until the source data is rerun.
+**Audit scope note:** The published audit includes checks that each refund references an existing payment and order, and that an individual refund event does not exceed its associated payment amount. Additional checks have since been added for refund-to-payment/order ID consistency, cumulative refunds per payment, and orders with no order-line rows. Those additional checks have not yet been rerun against the source CSVs, so their results are not reported here.
 
 ## Table profile
 
@@ -33,7 +33,7 @@
 
 - Order subtotal vs. sum of order-line totals: **0** orders differ by more than $0.01.
 - Order total vs. subtotal + tax + shipping: **0** orders differ by more than $0.01.
-- The audit now separately checks orders without line items, refund-to-payment/order ID consistency, and aggregate refunds per payment. These new checks must be rerun against the source CSVs before their results can be reported.
+- Additional checks for orders without line items, exact refund-to-payment/order ID consistency, and cumulative refunds per payment are present in the updated audit code but remain unverified until that code is rerun against the source CSVs.
 
 ## Date and semantic observations
 
@@ -55,4 +55,4 @@ This audit contains no client data. Client information is not displayed in portf
 
 ## Refund timestamp exception
 
-A join from refund events to their payment attempts found **173 refund records timestamped before the associated payment timestamp**. All 7,910 refunds link to successful payments, and no refund event exceeds its associated payment amount. The 173 timestamp exceptions should be investigated with the source owner before using refund timing for operational SLA analysis. Refund amount totals remain included in the financial summary because the monetary records reconcile, but refund-date sequence is not treated as reliable for time-to-refund analysis.
+A join from refund events to their payment attempts found **173 refund records timestamped before the associated payment timestamp**. All 7,910 refunds link to successful payments, and no individual refund event exceeds its associated payment amount. This is a per-event check; it does not establish that the sum of multiple refund events against one payment remains within the payment total. The separate cumulative-refund check is still pending. The 173 timestamp exceptions should be investigated with the source owner before using refund timing for operational SLA analysis. Refund amount totals remain included in the financial summary because the monetary records reconcile, but refund-date sequence is not treated as reliable for time-to-refund analysis.
