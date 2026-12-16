@@ -23,7 +23,7 @@
   const dots = () => '';
   const scenes = [
     {
-      kicker:'01 / RETENTION',question:'Who comes back?',label:'RETENTION BY COHORT',
+      kicker:'01 / RETENTION',question:'Which customers come back?',label:'RETENTION BY COHORT',
       legend:[['#ff9142','COHORT A'],['#a88cff','COHORT B'],['#d9dce3','COHORT C']],
       aria:'Three smooth customer cohort retention curves declining across six months.',
       svg:axis(['100%','75%','50%','25%','0%'],['M0','M1','M2','M3','M4','M5'])+
@@ -36,7 +36,7 @@
       dots([[58,22],[166,52],[274,105],[382,101],[490,149],[598,177]],'#e7d49c',1.8)
     },
     {
-      kicker:'02 / CUSTOMER VALUE',question:'Who grows in value?',label:'CUSTOMER VALUE',
+      kicker:'02 / CUSTOMER VALUE',question:'Which customers become more valuable?',label:'CUSTOMER LIFETIME VALUE',
       legend:[['#ff9142','HIGH'],['#a88cff','STEADY'],['#d9dce3','EMERGING']],
       aria:'Three rising customer value trajectories over a twelve-month period.',
       svg:axis(['$600','$450','$300','$150','$0'],['M0','M2','M4','M6','M8','M12'])+
@@ -49,19 +49,21 @@
       dots([[58,192],[166,176],[274,154],[382,136],[490,119],[598,101]],'#e7d49c')
     },
     {
-      kicker:'03 / REPEAT REVENUE',question:'Where does repeat revenue slow?',label:'REPEAT REVENUE',
-      legend:[['#ff9142','REPEAT REVENUE'],['#a88cff','FIRST-TIME REVENUE'],['#d9dce3','TOTAL TREND']],
-      aria:'Repeat purchase revenue trend compared with first-time purchase revenue across six periods.',
+      kicker:'03 / REPEAT REVENUE',question:'Where does repeat revenue weaken?',label:'MONTHLY REVENUE MIX',
+      legend:[['#ff9142','REPEAT REVENUE'],['#a88cff','FIRST-TIME REVENUE']],
+      aria:'Grouped monthly bars comparing repeat-purchase revenue with first-time customer revenue across six months.',
       svg:axis(['$120k','$90k','$60k','$30k','$0'],['JAN','FEB','MAR','APR','MAY','JUN'])+
-      '<path class="story-line line-a" d="M58 68 C94 73 130 82 166 89 S238 104 274 111 S346 132 382 139 S454 151 490 163 S562 171 598 183"/>'+
-      '<path class="story-line line-b" d="M58 150 C94 145 130 138 166 141 S238 132 274 128 S346 119 382 122 S454 108 490 105 S562 96 598 90"/>'+
-      '<path class="story-line line-c" d="M58 42 C94 43 130 51 166 56 S238 66 274 72 S346 83 382 91 S454 99 490 107 S562 119 598 128"/>'+
-      dots([[58,68],[166,89],[274,111],[382,139],[490,163],[598,183]],'#ff9142')+
-      dots([[58,150],[166,141],[274,128],[382,122],[490,105],[598,90]],'#65c9df')+
-      dots([[58,42],[166,56],[274,72],[382,91],[490,107],[598,128]],'#e7d49c')
-    },
+      '<g class="story-bars">'+
+      '<rect class="story-bar story-bar-repeat" x="76" y="136" width="23" height="62" rx="3"/><rect class="story-bar story-bar-first" x="103" y="83" width="23" height="115" rx="3"/>'+
+      '<rect class="story-bar story-bar-repeat" x="166" y="142" width="23" height="56" rx="3"/><rect class="story-bar story-bar-first" x="193" y="89" width="23" height="109" rx="3"/>'+
+      '<rect class="story-bar story-bar-repeat" x="256" y="126" width="23" height="72" rx="3"/><rect class="story-bar story-bar-first" x="283" y="96" width="23" height="102" rx="3"/>'+
+      '<rect class="story-bar story-bar-repeat" x="346" y="116" width="23" height="82" rx="3"/><rect class="story-bar story-bar-first" x="373" y="101" width="23" height="97" rx="3"/>'+
+      '<rect class="story-bar story-bar-repeat" x="436" y="121" width="23" height="77" rx="3"/><rect class="story-bar story-bar-first" x="463" y="111" width="23" height="87" rx="3"/>'+
+      '<rect class="story-bar story-bar-repeat" x="526" y="104" width="23" height="94" rx="3"/><rect class="story-bar story-bar-first" x="553" y="118" width="23" height="80" rx="3"/>'+
+      '</g>'
+    }
     {
-      kicker:'04 / SEGMENTS',question:'Which customers need attention?',label:'CUSTOMER SEGMENTS',
+      kicker:'04 / SEGMENTS',question:'Which customer groups need attention?',label:'CUSTOMER SEGMENTS',
       legend:[['#ff9142','HIGH VALUE'],['#a88cff','MID VALUE'],['#d9dce3','AT RISK']],
       aria:'Customer segment map comparing purchase frequency and customer value.',
       svg:'<g class="story-grid"><path d="M58 22H600M58 66H600M58 110H600M58 154H600M58 198H600"/><path d="M166 22V198M274 22V198M382 22V198M490 22V198"/></g>'+
@@ -92,6 +94,7 @@
     stages.forEach((stage,i)=>{stage.classList.toggle('is-active',i===current);stage.setAttribute('aria-current',i===current?'step':'false');});
     plot.querySelectorAll('.story-line').forEach(path=>{try{const length=path.getTotalLength();path.style.setProperty('--path-length',length);path.classList.add('is-drawing');}catch(e){}});
     plot.querySelectorAll('.story-bubbles circle').forEach((bubble,i)=>{bubble.style.animationDelay=(i*45)+'ms';});
+    plot.querySelectorAll('.story-bar').forEach((bar,i)=>{bar.style.animationDelay=(i*55)+'ms';});
     controls.querySelectorAll('.gd-story-step').forEach((button,i)=>{
       button.classList.toggle('is-active',i===current);
       button.setAttribute('aria-current',i===current?'step':'false');
