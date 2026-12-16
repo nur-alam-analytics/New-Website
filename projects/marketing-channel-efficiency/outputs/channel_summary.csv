@@ -1,4 +1,4 @@
-channel,campaigns,impressions,clicks,spend,conversions,revenue,ctr_pct,conversion_rate_pct,cpa,roas,spend_share_pct,revenue_share_pct
+channel,campaign_month_records,impressions,clicks,spend,conversions,revenue,ctr_pct,conversion_rate_pct,cpa,roas,spend_share_pct,revenue_share_pct
 "Email",48,1313209,102893,"21996.99",2060,"158304.32","7.84","2.00","10.68","7.20","13.65","39.19"
 "Paid Search",48,1820559,73327,"45315.24",1331,"119122.93","4.03","1.82","34.05","2.63","28.12","29.49"
 "Affiliate",48,1314488,31968,"28754.36",632,"59290.40","2.43","1.98","45.50","2.06","17.84","14.68"
