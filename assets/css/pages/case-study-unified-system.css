@@ -1,0 +1,76 @@
+/* Unified case-study visual system — aligned with Case Study 01.
+   Keeps each study's content and layout intact while standardising the
+   graphite/navy canvas, Carbon-blue accents, evidence panels and CTA. */
+:root{--cs-bg:#080d16;--cs-alt:#0d1522;--cs-panel:#121e2d;--cs-panel2:#172538;--cs-line:#29384b;--cs-ink:#f4f7fb;--cs-copy:#d1dae6;--cs-muted:#9eacbd;--cs-blue:#0f62fe;--cs-blue-soft:#9bbcff;--cs-width:1180px}
+body.story-case-study{margin:0!important;background:var(--cs-bg)!important;color:var(--cs-copy)!important;color-scheme:dark;font-family:"IBM Plex Sans",Arial,sans-serif!important;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body.story-case-study *{box-sizing:border-box}
+body.story-case-study h1,body.story-case-study h2,body.story-case-study h3,body.story-case-study h4{color:var(--cs-ink)!important;font-family:"IBM Plex Sans",Arial,sans-serif;font-weight:650;letter-spacing:-.04em;line-height:1.15;text-wrap:balance}
+body.story-case-study p,body.story-case-study li{color:var(--cs-copy)}
+body.story-case-study a{text-underline-offset:4px}
+body.story-case-study .wrap{width:min(var(--cs-width),calc(100% - 48px));margin-inline:auto}
+body.story-case-study header,body.story-case-study .site-header{position:relative;background:rgba(8,13,22,.97)!important;border-bottom:1px solid var(--cs-line)!important;color:#fff!important}
+body.story-case-study header .nav,body.story-case-study .site-header .wrap.nav{min-height:78px}
+body.story-case-study .brand,body.story-case-study .brand-name,body.story-case-study .brand-name b{color:#fff!important}
+body.story-case-study header nav a,body.story-case-study .navlinks a:not(.nav-cta),body.story-case-study nav.links a{color:#dbe4ef!important}
+body.story-case-study header nav a:hover,body.story-case-study .navlinks a:hover,body.story-case-study nav.links a:hover{color:var(--cs-blue-soft)!important}
+body.story-case-study .nav-cta,body.story-case-study header .navlinks .nav-cta{background:var(--cs-blue)!important;color:#fff!important;border:1px solid var(--cs-blue)!important;border-radius:5px}
+body.story-case-study .menu{background:var(--cs-panel)!important;color:#fff!important;border:1px solid var(--cs-line)!important}
+body.story-case-study .topline{height:3px;background:var(--cs-blue)!important}
+body.story-case-study main{background:var(--cs-bg)!important;color:var(--cs-copy)}
+/* Hero treatments across the different page structures */
+body.story-case-study .hero,body.story-case-study .rr-hero{position:relative;background:radial-gradient(ellipse at 82% 18%,rgba(15,98,254,.16),transparent 35%),linear-gradient(135deg,#101c2c 0%,#0a111d 72%)!important;border-bottom:1px solid var(--cs-line);color:var(--cs-copy)!important}
+body.story-case-study .hero h1{color:#fff!important}
+body.story-case-study .hero h1 em{color:var(--cs-blue-soft)!important}
+body.story-case-study .eyebrow,body.story-case-study .story-kicker,body.story-case-study .section-head .eyebrow{color:var(--cs-blue-soft)!important}
+body.story-case-study .lead,body.story-case-study .story-lead{color:#d4deeb!important}
+body.story-case-study .tags span,body.story-case-study .meta span{background:rgba(255,255,255,.045)!important;border:1px solid #34445a!important;color:#c6d5e8!important;border-radius:4px}
+body.story-case-study .portfolio-note{background:#142237!important;border:1px solid #30445d!important;border-left:3px solid var(--cs-blue)!important;border-radius:8px;color:#d2dce9!important}
+body.story-case-study .portfolio-note p,body.story-case-study .portfolio-note strong{color:#fff!important}
+/* Main section rhythm */
+body.story-case-study .section,body.story-case-study section.section{background:var(--cs-bg)!important;border-color:rgba(255,255,255,.06)!important;color:var(--cs-copy)}
+body.story-case-study main>section:nth-of-type(even),body.story-case-study .section:nth-of-type(even){background:var(--cs-alt)!important}
+body.story-case-study .head p,body.story-case-study .section-head p{color:var(--cs-muted)!important}
+body.story-case-study .panel,body.story-case-study .mini,body.story-case-study .step,body.story-case-study .validation,body.story-case-study .limit,body.story-case-study .story-item,body.story-case-study .hero-card,body.story-case-study .ss-insight,body.story-case-study .ss-method,body.story-case-study .ss-detail-panel,body.story-case-study .ss-deliverables,body.story-case-study .ss-data-grid,body.story-case-study .ss-formula,body.story-case-study .ss-equation,body.story-case-study .ss-simulation-grid>*,body.story-case-study .walkthrough-shell,body.story-case-study .walkthrough-detail,body.story-case-study .walkthrough-rail,body.story-case-study .story-boundary{
+ background:linear-gradient(145deg,#142237,#101a29)!important;border:1px solid #30445d!important;border-radius:8px;color:var(--cs-copy)!important;box-shadow:0 10px 28px rgba(0,0,0,.12)}
+body.story-case-study .mini p,body.story-case-study .step p,body.story-case-study .validation p,body.story-case-study .limit p,body.story-case-study .story-item p,body.story-case-study .ss-insight p,body.story-case-study .ss-method p,body.story-case-study .walkthrough-detail p{color:#d2dce9!important}
+body.story-case-study .big-num,body.story-case-study .metric strong,body.story-case-study .metric .value,body.story-case-study .big{color:#fff!important}
+body.story-case-study .metric,body.story-case-study .metric-card{background:#111e2e!important;border:1px solid #30445d!important;border-top:2px solid var(--cs-blue)!important;border-radius:7px;color:#fff!important}
+body.story-case-study .metric span,body.story-case-study .metric p{color:#c6d2e1!important}
+body.story-case-study .callout,body.story-case-study .inline-callout,body.story-case-study .ss-note,body.story-case-study .ss-insight-grid{
+ background:linear-gradient(145deg,#142237,#101a29)!important;border:1px solid #30445d!important;border-left:3px solid var(--cs-blue)!important;border-radius:8px;color:#d2dce9!important}
+body.story-case-study .callout strong,body.story-case-study .inline-callout strong{color:#fff!important}
+body.story-case-study .rule,body.story-case-study hr{border-color:var(--cs-line)!important;background-color:var(--cs-line)!important}
+body.story-case-study .story-kicker,body.story-case-study .step>b,body.story-case-study .validation>span,body.story-case-study .limit>span{font-family:"DM Mono",monospace;letter-spacing:.1em}
+/* Data tables */
+body.story-case-study .table-wrap,body.story-case-study .ss-table-wrap,body.story-case-study .rr-table-wrap{overflow-x:auto;background:#101a28!important;border:1px solid var(--cs-line)!important;border-radius:8px}
+body.story-case-study table{background:transparent!important;color:#dce5ef!important;border-collapse:collapse}
+body.story-case-study th{background:#1a2a3e!important;color:#b9d0f4!important;border-color:#29384b!important}
+body.story-case-study td{background:transparent!important;color:#dce5ef!important;border-color:#29384b!important}
+body.story-case-study tbody tr:nth-child(even){background:rgba(255,255,255,.025)!important}
+body.story-case-study .chart-title,body.story-case-study .chart-title strong{color:#fff!important}
+body.story-case-study .chart-title span,body.story-case-study .chart-foot,body.story-case-study .metric-notes{color:var(--cs-muted)!important}
+body.story-case-study .track{background:#29384b!important}
+body.story-case-study .fill{background:var(--cs-blue)!important}
+/* Analytical images remain on clean white surfaces for legibility */
+body.story-case-study figure,body.story-case-study .visual-card,body.story-case-study .cdnow-figure,body.story-case-study .chart{
+ background:#fff!important;border:1px solid #dce3ec!important;border-radius:9px!important;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+body.story-case-study figure img,body.story-case-study .visual-card img,body.story-case-study .cdnow-figure img,body.story-case-study .chart img{display:block;background:#fff!important;max-width:100%;height:auto;object-fit:contain}
+body.story-case-study figcaption{background:#f7f9fc!important;border-top:1px solid #e5eaf1!important;color:#596579!important;padding:14px 18px 17px}
+body.story-case-study figcaption strong{color:#17202d!important}
+body.story-case-study figcaption span{color:#596579!important}
+body.story-case-study .visual-source,body.story-case-study .source{color:var(--cs-muted)!important}
+/* CTA is the same pale contrast panel used on Case Study 01 */
+body.story-case-study .cta,body.story-case-study .final-cta{
+ background:#eaf1fb!important;border:1px solid #d3deed!important;border-radius:0!important;color:#17202d!important}
+body.story-case-study .cta h2,body.story-case-study .cta h3,body.story-case-study .cta p,body.story-case-study .final-cta h2,body.story-case-study .final-cta p{color:#17202d!important}
+body.story-case-study .cta .btn,body.story-case-study .cta>a.btn,body.story-case-study .final-cta .btn{
+ display:inline-flex;align-items:center;justify-content:center;background:var(--cs-blue)!important;border:1px solid var(--cs-blue)!important;color:#fff!important;border-radius:5px;padding:12px 19px;text-decoration:none;font-weight:700}
+body.story-case-study .cta .text-link{color:#0f62fe!important}
+/* Footer consistency */
+body.story-case-study .site-footer,body.story-case-study footer{background:#050910!important;color:#fff!important;border-top:1px solid #26364a!important}
+body.story-case-study .site-footer a,body.story-case-study footer a{color:#d1dae6!important}
+body.story-case-study .site-footer a:hover,body.story-case-study footer a:hover{color:var(--cs-blue-soft)!important}
+body.story-case-study .foot-heading{color:var(--cs-blue-soft)!important}
+body.story-case-study .foot-note,body.story-case-study .foot-bottom,body.story-case-study footer small{color:#aebdce!important}
+@media(max-width:760px){body.story-case-study .wrap{width:calc(100% - 40px)}body.story-case-study .hero{padding-top:52px;padding-bottom:44px}body.story-case-study .hero h1{font-size:clamp(2.15rem,8vw,2.8rem)}body.story-case-study .cta{gap:20px}body.story-case-study .cta .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){body.story-case-study *,body.story-case-study *::before,body.story-case-study *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
