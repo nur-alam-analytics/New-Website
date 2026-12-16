@@ -886,3 +886,20 @@ body.case-studies-index main .section-head:last-child>a{
   body.case-studies-index main .stat{padding:14px 12px!important}
   body.case-studies-index main .section-head:last-child{padding:20px!important}
 }
+
+
+/* 2026-12-16 — final decluttering pass.
+   Remove the duplicated portfolio stat strip and repeated mini-charts from
+   the overview; each study keeps its key measured results and interpretation. */
+body.case-studies-index main .case-hero{padding-bottom:clamp(42px,5vw,60px)!important}
+body.case-studies-index main .portfolio-data-note{margin-top:20px!important}
+body.case-studies-index main .grid{margin-top:0!important;gap:18px!important}
+body.case-studies-index main .study{padding:25px!important}
+body.case-studies-index main .study .metric-row{
+  margin-top:12px!important;
+  padding:14px 0!important;
+}
+body.case-studies-index main .study .takeaway{margin-top:14px!important}
+@media(max-width:560px){
+  body.case-studies-index main .study{padding:20px!important}
+}
