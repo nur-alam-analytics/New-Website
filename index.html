@@ -1239,104 +1239,94 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
       </div>
     </section>
 
-    <section class="brand-section brand-journey" aria-labelledby="journey-title">
-      <div class="brand-section-inner">
-        <div class="brand-section-heading">
-          <p class="brand-eyebrow">01 / FROM CUSTOMER DATA TO GROWTH OPPORTUNITIES</p>
-          <h2 id="journey-title">Every order tells a story.<br><em>The pattern reveals the opportunity.</em></h2>
-          <p>Trace the path from a customer’s first purchase to a clear retention priority.</p>
+    <style id="homepage-analysis-process-layout">
+  body.brand-home .brand-journey .journey-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:38px}
+  body.brand-home .brand-journey .journey-step{min-width:0;padding:22px;border:1px solid #303744;border-radius:16px;background:#10151e!important}
+  body.brand-home .brand-journey .journey-node{display:flex;align-items:center;justify-content:center;min-height:150px;margin-bottom:22px;padding:16px;border:1px solid #293445;border-radius:10px;background:#0b1018!important}
+  body.brand-home .brand-journey .journey-node svg{display:block;width:100%;max-width:320px;height:auto;overflow:visible}
+  body.brand-home .brand-journey .journey-kicker{margin:0 0 10px;color:#b69cff!important;font:500 10px/1.5 'DM Mono',monospace;letter-spacing:.09em}
+  body.brand-home .brand-journey .journey-step h3{margin:0 0 9px;color:#fff!important;font-size:1.3rem;letter-spacing:-.025em}
+  body.brand-home .brand-journey .journey-step>p:last-child{margin:0;color:#d8e0eb!important;line-height:1.7}
+  body.brand-home .brand-journey .journey-footnote{margin-top:24px;color:#ffb16f!important}
+  @media(max-width:820px){body.brand-home .brand-journey .journey-track{grid-template-columns:1fr;gap:14px}body.brand-home .brand-journey .journey-step{display:grid;grid-template-columns:minmax(0,1fr);}}
+</style>
+<section class="brand-section brand-journey" aria-labelledby="journey-title">
+  <div class="brand-section-inner">
+    <div class="brand-section-heading">
+      <p class="brand-eyebrow">01 / HOW THE ANALYSIS WORKS</p>
+      <h2 id="journey-title">From business records to<br><em>better decisions.</em></h2>
+      <p>A structured analysis of customer, order, payment and refund data, built to give you a more dependable view of business performance.</p>
+    </div>
+    <div class="journey-track" aria-label="Three stages of the analytics process">
+      <article class="journey-step">
+        <div class="journey-node journey-data-visual">
+          <svg viewBox="0 0 320 150" role="img" aria-label="Data-quality review showing linked customer, order, payment and refund records">
+            <text x="12" y="16" class="jv-mono">SOURCE RECORDS</text>
+            <g fill="#131d2a" stroke="#43516a" stroke-width="1">
+              <rect x="12" y="30" width="132" height="26" rx="5"/><rect x="12" y="64" width="132" height="26" rx="5"/><rect x="12" y="98" width="132" height="26" rx="5"/>
+            </g>
+            <g fill="#e8edf5" font-size="10" font-family="DM Mono,monospace">
+              <text x="23" y="47">CUSTOMERS</text><text x="23" y="81">ORDERS</text><text x="23" y="115">PAYMENTS / REFUNDS</text>
+            </g>
+            <path d="M151 43H183V77H199M151 77H199M151 111H183V77" fill="none" stroke="#9d8bd5" stroke-width="1.7"/>
+            <rect x="200" y="54" width="108" height="46" rx="6" fill="#1c2940" stroke="#f2a064"/>
+            <text x="254" y="72" text-anchor="middle" fill="#ffb16f" font-size="9" font-family="DM Mono,monospace">QUALITY CHECK</text>
+            <text x="254" y="86" text-anchor="middle" fill="#fff" font-size="9" font-family="DM Mono,monospace">RECONCILED</text>
+            <text x="12" y="143" class="jv-muted">CONSISTENT DEFINITIONS · TRACEABLE METRICS</text>
+          </svg>
         </div>
-        <div class="journey-track" aria-label="Five stages of customer and repeat-revenue analysis">
-          <article class="journey-step">
-            <div class="journey-node journey-data-visual">
-              <svg viewBox="0 0 240 112" role="img" aria-label="Customer order record showing first purchase date and order value">
-                <rect x="20" y="10" width="200" height="92" rx="6" class="jv-panel"/>
-                <text x="34" y="29" class="jv-mono">CUSTOMER ORDER</text>
-                <path d="M34 38H206" class="jv-rule"/>
-                <text x="34" y="58" class="jv-main">First purchase</text>
-                <text x="34" y="77" class="jv-muted">Order date · Order value</text>
-                <rect x="34" y="87" width="68" height="4" rx="2" class="jv-orange"/>
-                <circle cx="192" cy="55" r="7" class="jv-dot-next"/>
-              </svg>
-            </div>
-            <p class="journey-kicker">01 / FIRST ORDER</p>
-            <h3>Where it begins.</h3>
-            <p>Establish each customer’s first paid order and starting value.</p>
-          </article>
-          <article class="journey-step">
-            <div class="journey-node journey-data-visual">
-              <svg viewBox="0 0 240 112" role="img" aria-label="Customer timeline showing first and repeat purchases">
-                <path d="M28 56H212" class="jv-timeline"/>
-                <circle cx="48" cy="56" r="8" class="jv-dot-first"/>
-                <circle cx="126" cy="56" r="8" class="jv-dot-next"/>
-                <circle cx="194" cy="56" r="8" class="jv-dot-next"/>
-                <path d="M48 44V29M126 44V29M194 44V29" class="jv-tick"/>
-                <text x="48" y="19" text-anchor="middle" class="jv-mono">FIRST</text>
-                <text x="126" y="19" text-anchor="middle" class="jv-mono">RETURN</text>
-                <text x="194" y="19" text-anchor="middle" class="jv-mono">AGAIN</text>
-                <text x="120" y="91" text-anchor="middle" class="jv-muted">TIME BETWEEN PURCHASES</text>
-              </svg>
-            </div>
-            <p class="journey-kicker">02 / REPEAT ORDERS</p>
-            <h3>Who comes back?</h3>
-            <p>Measure how many return and how long the second purchase takes.</p>
-          </article>
-          <article class="journey-step">
-            <div class="journey-node journey-data-visual">
-              <svg viewBox="0 0 240 112" role="img" aria-label="Cohort retention heatmap comparing customer groups over time">
-                <text x="42" y="16" class="jv-mono">MONTH AFTER FIRST ORDER</text>
-                <text x="12" y="40" class="jv-mono">A</text><text x="12" y="63" class="jv-mono">B</text><text x="12" y="86" class="jv-mono">C</text>
-                <g>
-                  <rect x="38" y="26" width="29" height="16" rx="2" class="jv-dot-next"/><rect x="71" y="26" width="29" height="16" rx="2" class="jv-orange"/><rect x="104" y="26" width="29" height="16" rx="2" class="jv-orange"/><rect x="137" y="26" width="29" height="16" rx="2" class="jv-panel"/><rect x="170" y="26" width="29" height="16" rx="2" class="jv-panel"/>
-                  <rect x="38" y="49" width="29" height="16" rx="2" class="jv-dot-next"/><rect x="71" y="49" width="29" height="16" rx="2" class="jv-dot-next"/><rect x="104" y="49" width="29" height="16" rx="2" class="jv-orange"/><rect x="137" y="49" width="29" height="16" rx="2" class="jv-panel"/><rect x="170" y="49" width="29" height="16" rx="2" class="jv-panel"/>
-                  <rect x="38" y="72" width="29" height="16" rx="2" class="jv-dot-next"/><rect x="71" y="72" width="29" height="16" rx="2" class="jv-panel"/><rect x="104" y="72" width="29" height="16" rx="2" class="jv-panel"/><rect x="137" y="72" width="29" height="16" rx="2" class="jv-panel"/><rect x="170" y="72" width="29" height="16" rx="2" class="jv-panel"/>
-                </g>
-                <text x="38" y="104" class="jv-mono">M0</text><text x="199" y="104" text-anchor="end" class="jv-mono">M4</text>
-              </svg>
-            </div>
-            <p class="journey-kicker">03 / COHORTS</p>
-            <h3>How cohorts behave.</h3>
-            <p>Compare purchasing activity across first-order groups.</p>
-          </article>
-          <article class="journey-step">
-            <div class="journey-node journey-data-visual">
-              <svg viewBox="0 0 240 112" role="img" aria-label="Customer value chart comparing observed customer segments">
-                <path d="M30 15V91H218" class="jv-axis"/>
-                <path d="M30 38H218M30 63H218" class="jv-grid"/>
-                <rect x="52" y="60" width="30" height="31" rx="2" class="jv-panel"/>
-                <rect x="104" y="42" width="30" height="49" rx="2" class="jv-dot-next"/>
-                <rect x="156" y="22" width="30" height="69" rx="2" class="jv-orange"/>
-                <text x="67" y="105" text-anchor="middle" class="jv-mono">CORE</text>
-                <text x="119" y="105" text-anchor="middle" class="jv-mono">HIGH</text>
-                <text x="171" y="105" text-anchor="middle" class="jv-mono">TOP</text>
-              </svg>
-            </div>
-            <p class="journey-kicker">04 / CUSTOMER VALUE</p>
-            <h3>Who creates more value?</h3>
-            <p>Group customers by observed order frequency and spend.</p>
-          </article>
-          <article class="journey-step">
-            <div class="journey-node journey-data-visual">
-              <svg viewBox="0 0 240 112" role="img" aria-label="Commercial insight summary with retention, customer value and priorities">
-                <rect x="12" y="14" width="64" height="82" rx="5" class="jv-panel"/>
-                <rect x="88" y="14" width="64" height="82" rx="5" class="jv-panel"/>
-                <rect x="164" y="14" width="64" height="82" rx="5" class="jv-panel"/>
-                <text x="22" y="32" class="jv-mono">RETURN</text><path d="M22 70L33 62L44 65L57 48L67 42" class="jv-spark jv-orange-stroke"/>
-                <text x="98" y="32" class="jv-mono">VALUE</text><path d="M98 73L109 68L120 58L132 52L143 43" class="jv-spark jv-orange-stroke"/>
-                <text x="174" y="32" class="jv-mono">FOCUS</text><circle cx="184" cy="61" r="5" class="jv-dot-next"/><circle cx="200" cy="52" r="8" class="jv-dot-first"/><circle cx="216" cy="70" r="4" class="jv-dot-next"/>
-                <text x="120" y="108" text-anchor="middle" class="jv-mono">EVIDENCE → ACTION</text>
-              </svg>
-            </div>
-            <p class="journey-kicker">05 / NEXT ACTIONS</p>
-            <h3>Where to focus next.</h3>
-            <p>Turn the strongest evidence into practical areas to investigate.</p>
-          </article>
+        <p class="journey-kicker">01 / ESTABLISH THE FACTS</p>
+        <h3>Start with reliable data.</h3>
+        <p>Bring the underlying records together, check data quality and establish consistent definitions for customers, orders, payments and refunds.</p>
+      </article>
+      <article class="journey-step">
+        <div class="journey-node journey-data-visual">
+          <svg viewBox="0 0 320 150" role="img" aria-label="Analytical view combining statistical comparisons, distribution and trend analysis">
+            <text x="12" y="16" class="jv-mono">ANALYTICAL REVIEW</text>
+            <path d="M18 119H304M18 35V119" class="jv-axis"/>
+            <path d="M18 56H304M18 87H304" class="jv-grid"/>
+            <g fill="#9d8bd5">
+              <rect x="42" y="82" width="24" height="37" rx="2"/><rect x="76" y="65" width="24" height="54" rx="2"/><rect x="110" y="48" width="24" height="71" rx="2"/>
+            </g>
+            <path d="M164 105C183 99 194 76 211 82S244 53 263 48S286 40 302 29" fill="none" stroke="#f2a064" stroke-width="2.6" stroke-linecap="round"/>
+            <g fill="#f2a064"><circle cx="164" cy="105" r="3"/><circle cx="211" cy="82" r="3"/><circle cx="263" cy="48" r="3"/><circle cx="302" cy="29" r="3"/></g>
+            <text x="42" y="135" class="jv-muted">GROUP COMPARISON</text><text x="190" y="135" class="jv-muted">TREND EVALUATION</text>
+          </svg>
         </div>
-        <p class="journey-footnote">A clear path from purchase history to commercial priorities.</p>
-      </div>
-    </section>
+        <p class="journey-kicker">02 / MEASURE WHAT MATTERS</p>
+        <h3>Look beyond headline revenue.</h3>
+        <p>Use customer-level analysis, statistical methods and relevant comparisons to understand purchasing behaviour, revenue patterns and differences between customer groups.</p>
+      </article>
+      <article class="journey-step">
+        <div class="journey-node journey-data-visual">
+          <svg viewBox="0 0 320 150" role="img" aria-label="Prioritisation summary connecting evidence, business questions and next steps">
+            <text x="12" y="16" class="jv-mono">FROM FINDING TO FOCUS</text>
+            <g fill="#131d2a" stroke="#43516a">
+              <rect x="12" y="34" width="84" height="76" rx="6"/><rect x="118" y="34" width="84" height="76" rx="6"/><rect x="224" y="34" width="84" height="76" rx="6"/>
+            </g>
+            <g fill="#b69cff" font-size="9" font-family="DM Mono,monospace" text-anchor="middle">
+              <text x="54" y="51">EVIDENCE</text><text x="160" y="51">INTERPRET</text><text x="266" y="51">PRIORITY</text>
+            </g>
+            <g fill="#fff" font-size="10" text-anchor="middle">
+              <text x="54" y="73">Measured</text><text x="54" y="87">patterns</text>
+              <text x="160" y="73">Meaningful</text><text x="160" y="87">differences</text>
+              <text x="266" y="73">Questions</text><text x="266" y="87">to investigate</text>
+            </g>
+            <path d="M98 72H113M204 72H219" stroke="#f2a064" stroke-width="2" stroke-linecap="round"/>
+            <path d="M108 67L113 72L108 77M214 67L219 72L214 77" fill="none" stroke="#f2a064" stroke-width="2"/>
+            <text x="12" y="136" class="jv-muted">CLEAR INTERPRETATION · PRACTICAL NEXT STEPS</text>
+          </svg>
+        </div>
+        <p class="journey-kicker">03 / IDENTIFY WHERE TO FOCUS</p>
+        <h3>Turn findings into priorities.</h3>
+        <p>Interpret the results, distinguish meaningful patterns from noise and highlight the commercial questions that deserve further attention.</p>
+      </article>
+    </div>
+    <p class="journey-footnote">Clear methods. Defensible findings. Practical next steps.</p>
+  </div>
+</section>
 
-    <style id="homepage-evidence-foundation">
+<style id="homepage-evidence-foundation">
       body.brand-home .brand-signals .na-data-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin:42px auto 0;gap:16px}
       body.brand-home .brand-signals .na-data-card{min-height:190px}
       body.brand-home .brand-signals .na-data-card>small{margin-top:14px}
