@@ -1,0 +1,37 @@
+/* Portfolio case-study finish layer — shared visual and responsive rules. */
+:root{--portfolio-blue:#0f62fe;--portfolio-bg:#080d16;--portfolio-panel:#142237;--portfolio-line:#30445d;--portfolio-copy:#d1dae6;--portfolio-muted:#9eacbd}
+body.story-case-study,body.repeat-revenue-case{font-family:"IBM Plex Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body.story-case-study main,body.repeat-revenue-case main{overflow:hidden}
+body.story-case-study .wrap,body.repeat-revenue-case .wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+body.story-case-study .hero,body.story-case-study .rr-hero{padding-top:clamp(58px,7vw,92px);padding-bottom:clamp(48px,6vw,72px)}
+body.story-case-study .hero h1,body.repeat-revenue-case .rr-hero h1{max-width:940px;text-wrap:balance}
+body.story-case-study .lead,body.story-case-study .story-lead,body.repeat-revenue-case .rr-intro{max-width:790px;line-height:1.75}
+body.story-case-study .section,body.story-case-study section.section{padding-top:clamp(48px,5.5vw,72px);padding-bottom:clamp(48px,5.5vw,72px)}
+body.story-case-study .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.8fr);gap:12px 34px;align-items:end;margin-bottom:26px}
+body.story-case-study .head h2{margin:0;max-width:780px}
+body.story-case-study .head p{margin:0;max-width:560px}
+body.story-case-study .head .eyebrow{grid-column:1/-1}
+body.story-case-study .columns,body.story-case-study .story-grid,body.story-case-study .steps,body.story-case-study .validation-grid{align-items:stretch}
+body.story-case-study .mini,body.story-case-study .step,body.story-case-study .validation,body.story-case-study .story-item,body.story-case-study .hero-card,body.story-case-study .panel,body.story-case-study .limit{min-width:0;box-shadow:0 12px 30px rgba(0,0,0,.14)}
+body.story-case-study .mini h3,body.story-case-study .step h3,body.story-case-study .validation h3{line-height:1.3}
+body.story-case-study .metric strong,body.story-case-study .big,body.repeat-revenue-case .rr-metrics strong,body.repeat-revenue-case .rr-check-grid strong{font-variant-numeric:tabular-nums}
+body.story-case-study .table-wrap,body.story-case-study .ss-table-wrap{border-radius:8px;box-shadow:0 10px 28px rgba(0,0,0,.12)}
+body.story-case-study .evidence-table{font-variant-numeric:tabular-nums}
+body.story-case-study .evidence-table th,body.story-case-study .evidence-table td{line-height:1.55}
+body.story-case-study .cta{border:1px solid #30445d;border-left:3px solid var(--portfolio-blue);border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.18)}
+body.story-case-study a:focus-visible,body.repeat-revenue-case a:focus-visible{outline:3px solid #9bbcff;outline-offset:3px;border-radius:3px}
+body.story-case-study .site-footer,body.repeat-revenue-case .site-footer{border-top:1px solid var(--portfolio-line)}
+body.story-case-study .site-footer-grid,body.repeat-revenue-case .site-footer-grid{gap:28px}
+body.repeat-revenue-case .rr-metrics{margin-top:0}
+body.repeat-revenue-case .rr-section-heading{max-width:850px}
+body.repeat-revenue-case .rr-figure img{max-width:100%;height:auto}
+body.repeat-revenue-case .rr-table-wrap{overflow-x:auto;border-radius:8px}
+.marketing-visual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.marketing-visual{min-width:0;margin:0;overflow:hidden;background:linear-gradient(145deg,#142237,#101a29);border:1px solid #30445d;border-radius:8px}
+.marketing-visual img{display:block;width:100%;height:auto;aspect-ratio:1000/520;object-fit:contain;padding:12px}
+.marketing-visual figcaption{padding:15px 18px;border-top:1px solid #30445d;display:grid;gap:5px}
+.marketing-visual figcaption strong{color:#fff;font-size:15px}
+.marketing-visual figcaption span{color:#c1ccda;font-size:13px;line-height:1.6}
+@media(max-width:820px){body.story-case-study .head{display:block}body.story-case-study .head h2{margin-bottom:10px}body.story-case-study .head p{margin-top:9px}.marketing-visual-grid{grid-template-columns:1fr}}
+@media(max-width:640px){body.story-case-study .wrap,body.repeat-revenue-case .wrap{width:calc(100% - 30px)}body.story-case-study .hero{padding-top:48px}body.story-case-study .hero h1{font-size:clamp(2.25rem,11vw,3rem)}body.story-case-study .metrics{margin-bottom:48px}body.story-case-study .cta{padding:25px 22px}body.repeat-revenue-case .rr-hero{padding-left:15px;padding-right:15px}}
+@media(prefers-reduced-motion:reduce){body.story-case-study *,body.repeat-revenue-case *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
