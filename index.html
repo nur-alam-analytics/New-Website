@@ -685,26 +685,33 @@
   <style id="homepage-founder-credibility">
     body.brand-home .credibility-strip{background:#10131b!important;color:#fff!important;padding:clamp(64px,8vw,104px) 24px!important;border-top:1px solid rgba(255,255,255,.08)!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
     body.brand-home .credibility-inner{width:min(1180px,100%)!important;margin:0 auto!important}
-    body.brand-home .credibility-heading{max-width:760px;margin-bottom:34px}
+    body.brand-home .credibility-heading{max-width:850px;margin-bottom:34px}
     body.brand-home .credibility-heading .brand-eyebrow{color:#b69cff!important;-webkit-text-fill-color:#b69cff!important}
     body.brand-home .credibility-heading h2{margin:12px 0 14px;color:#fff!important;font-size:clamp(2rem,4.2vw,3.35rem)!important;line-height:1.08!important;letter-spacing:-.045em!important}
     body.brand-home .credibility-heading h2 em{color:#ff9a3d!important;-webkit-text-fill-color:#ff9a3d!important;font-style:normal}
-    body.brand-home .credibility-heading>p:last-child{max-width:650px;color:#dce2eb!important;-webkit-text-fill-color:#dce2eb!important;line-height:1.7}
-    body.brand-home .credibility-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-    body.brand-home .credibility-metrics article{min-width:0;padding:23px 20px 21px;border:1px solid #343b49;border-top:2px solid #8d6bdf;border-radius:10px;background:#151a24}
-    body.brand-home .credibility-metrics article:nth-child(even){border-top-color:#ff9a3d}
-    body.brand-home .credibility-metrics strong{display:block;color:#fff!important;font-size:clamp(1.8rem,3.2vw,2.65rem);line-height:1.1;letter-spacing:-.045em;font-weight:650}
-    body.brand-home .credibility-metrics span{display:block;margin-top:9px;color:#d4dbe5!important;font-size:13px;line-height:1.5}
-    body.brand-home .credibility-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:26px;padding-top:21px;border-top:1px solid #343b49}
-    body.brand-home .credibility-footer p{margin:0;color:#fff!important;font-size:14px}
-    body.brand-home .credibility-footer p span{display:block;margin-bottom:8px;color:#b69cff!important;font:500 10px/1.4 'DM Mono',monospace;letter-spacing:.09em}
-    body.brand-home .credibility-footer p i{color:#ff9a3d!important;font-style:normal}
+    body.brand-home .credibility-heading>p:last-child{max-width:760px;color:#dce2eb!important;-webkit-text-fill-color:#dce2eb!important;line-height:1.7}
+    body.brand-home .credibility-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    body.brand-home .credibility-metrics article{min-width:0;min-height:156px;padding:24px 22px 22px;border:1px solid #343b49;border-top:2px solid #8d6bdf;border-radius:10px;background:#151a24}
+    body.brand-home .credibility-metrics article:nth-child(2){border-top-color:#ff9a3d}
+    body.brand-home .credibility-metrics article:nth-child(3){border-top-color:#b69cff}
+    body.brand-home .credibility-metrics strong{display:block;color:#fff!important;font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.2;letter-spacing:-.035em;font-weight:650}
+    body.brand-home .credibility-metrics span{display:block;margin-top:12px;color:#d4dbe5!important;font-size:14px;line-height:1.6}
+    body.brand-home .credibility-questions{display:grid;grid-template-columns:.72fr 1.5fr;gap:34px;margin-top:34px;padding:26px 0;border-top:1px solid #343b49;border-bottom:1px solid #343b49}
+    body.brand-home .credibility-questions-heading .brand-eyebrow{margin:0 0 10px;color:#b69cff!important;-webkit-text-fill-color:#b69cff!important}
+    body.brand-home .credibility-questions-heading>p:last-child{margin:0;color:#fff!important;font-size:15px;line-height:1.55}
+    body.brand-home .credibility-question-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px 24px}
+    body.brand-home .credibility-question-grid p{display:flex;gap:12px;align-items:flex-start;margin:0;color:#e8edf5!important;font-size:14px;line-height:1.55}
+    body.brand-home .credibility-question-grid span{flex:0 0 auto;color:#ff9a3d!important;font:500 10px/1.8 'DM Mono',monospace}
+    body.brand-home .credibility-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:24px}
+    body.brand-home .credibility-footer>p{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 10px;margin:0;color:#fff!important}
+    body.brand-home .credibility-footer>p strong{color:#fff!important;font-size:1.35rem;letter-spacing:-.04em}
+    body.brand-home .credibility-footer>p span{color:#cbd5e1!important;font-size:12px}
+    body.brand-home .credibility-footer>p i{width:1px;height:20px;margin:0 5px;background:#596273}
     body.brand-home .credibility-footer>div{display:flex;flex-wrap:wrap;gap:18px}
     body.brand-home .credibility-footer a{color:#ffb36f!important;font-size:13px;font-weight:600;text-decoration:none}
     body.brand-home .credibility-footer a:hover{text-decoration:underline}
-    body.brand-home .credibility-note{margin:17px 0 0;color:#aeb8c7!important;font-size:11px;line-height:1.6}
-    @media(max-width:850px){body.brand-home .credibility-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}body.brand-home .credibility-footer{align-items:flex-start;flex-direction:column}}
-    @media(max-width:480px){body.brand-home .credibility-metrics{gap:10px}body.brand-home .credibility-metrics article{padding:18px 14px}body.brand-home .credibility-metrics span{font-size:12px}body.brand-home .credibility-footer>div{flex-direction:column;gap:12px}}
+    @media(max-width:850px){body.brand-home .credibility-metrics{grid-template-columns:1fr 1fr}body.brand-home .credibility-questions{grid-template-columns:1fr;gap:18px}body.brand-home .credibility-footer{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){body.brand-home .credibility-metrics,.brand-home .credibility-question-grid{grid-template-columns:1fr}body.brand-home .credibility-metrics{gap:10px}body.brand-home .credibility-metrics article{min-height:0;padding:20px 17px}body.brand-home .credibility-metrics span{font-size:13px}body.brand-home .credibility-question-grid{gap:12px}body.brand-home .credibility-footer>div{flex-direction:column;gap:12px}}
   </style>
 
 </head>
@@ -798,21 +805,31 @@
     <section class="credibility-strip" aria-labelledby="credibility-title">
       <div class="credibility-inner">
         <div class="credibility-heading">
-          <p class="brand-eyebrow">EXPERIENCE &amp; ANALYTICAL EVIDENCE</p>
-          <h2 id="credibility-title">Experience built through<br><em>more than 100 projects.</em></h2>
-          <p>Over a decade of professional experience, combining financial understanding with analytics and data science to solve business problems and support measurable improvements.</p>
+          <p class="brand-eyebrow">COMMERCIAL THINKING / ANALYTICAL EVIDENCE</p>
+          <h2 id="credibility-title">Commercial insight.<br><em>Backed by analytical expertise.</em></h2>
+          <p>I bring financial and commercial understanding together with data science to help Shopify businesses see what customer behaviour means for repeat revenue, customer value and the decisions that shape growth.</p>
         </div>
-        <div class="credibility-metrics" aria-label="Professional experience, completed projects and evidence">
-          <article><strong>10+</strong><span>Years of professional experience</span></article>
-          <article><strong>100+</strong><span>Projects completed across finance, analytics and data science</span></article>
-          <article><strong>4</strong><span>Public-data portfolio case studies</span></article>
-          <article><strong>PROVEN</strong><span>Evidence-backed analysis and business improvements</span></article>
+        <div class="credibility-metrics" aria-label="How the work creates business value">
+          <article><strong>Commercial perspective</strong><span>Connect customer behaviour with revenue, costs, margins and the economics behind growth.</span></article>
+          <article><strong>Analytical depth</strong><span>Use Python, SQL, statistics and machine learning to find patterns that basic reporting can miss.</span></article>
+          <article><strong>Practical direction</strong><span>Translate the evidence into clear priorities, meaningful findings and next steps.</span></article>
+        </div>
+        <div class="credibility-questions">
+          <div class="credibility-questions-heading">
+            <p class="brand-eyebrow">THE BUSINESS QUESTIONS THAT MATTER</p>
+            <p>Analysis should help you answer questions such as:</p>
+          </div>
+          <div class="credibility-question-grid">
+            <p><span>01</span> Which customers create the most value over time?</p>
+            <p><span>02</span> Where are repeat-purchase opportunities being missed?</p>
+            <p><span>03</span> Which customer groups deserve more attention?</p>
+            <p><span>04</span> What should the business focus on next?</p>
+          </div>
         </div>
         <div class="credibility-footer">
-          <p><span>PROFESSIONAL EXPERIENCE</span> Automattic <i>·</i> Deel <i>·</i> Independent practice</p>
-          <div><a href="/work-with-me/">Explore my professional background ↗</a><a href="/case-studies/">Examine the portfolio evidence ↗</a></div>
+          <p><strong>10+</strong><span>Years of professional experience</span><i aria-hidden="true"></i><strong>100+</strong><span>Projects completed</span></p>
+          <div><a href="/work-with-me/">Explore my professional background ↗</a><a href="/case-studies/">See the analytical work ↗</a></div>
         </div>
-        <p class="credibility-note">Portfolio figures describe public historical datasets and independent studies, including a published synthetic dataset. They are not client results or claims of commercial impact.</p>
       </div>
     </section>
 
