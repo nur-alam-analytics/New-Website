@@ -1,0 +1,289 @@
+date,campaign,campaign_type,channel,impressions,clicks,spend,conversions,revenue
+"2025-01-01","Always-on Paid Search 01","Always-on","Paid Search",36634,1653,852.54,25,1998.43
+"2025-01-01","Product Launch Paid Search 01","Product Launch","Paid Search",15427,675,408.18,13,1346.26
+"2025-01-01","Seasonal Paid Search 01","Seasonal","Paid Search",26041,865,620.05,14,1113.69
+"2025-01-01","Retargeting Paid Search 01","Retargeting","Paid Search",28889,1066,745.15,16,1448.84
+"2025-01-01","Always-on Paid Social 01","Always-on","Paid Social",32373,516,359.66,7,565.4
+"2025-01-01","Product Launch Paid Social 01","Product Launch","Paid Social",26670,513,333.77,6,540.72
+"2025-01-01","Seasonal Paid Social 01","Seasonal","Paid Social",32984,627,433.74,7,451.03
+"2025-01-01","Retargeting Paid Social 01","Retargeting","Paid Social",32476,533,389.12,6,470.8
+"2025-01-01","Always-on Email 01","Always-on","Email",19488,1501,455.92,25,2104.64
+"2025-01-01","Product Launch Email 01","Product Launch","Email",16038,1330,454.45,26,1698.97
+"2025-01-01","Seasonal Email 01","Seasonal","Email",20327,1703,455.59,30,2191.83
+"2025-01-01","Retargeting Email 01","Retargeting","Email",18401,1339,455.61,26,1836.94
+"2025-01-01","Always-on Affiliate 01","Always-on","Affiliate",33428,706,679.61,14,1552.51
+"2025-01-01","Product Launch Affiliate 01","Product Launch","Affiliate",33576,693,672.01,14,1511.77
+"2025-01-01","Seasonal Affiliate 01","Seasonal","Affiliate",14772,391,329.87,7,586.38
+"2025-01-01","Retargeting Affiliate 01","Retargeting","Affiliate",18871,431,428.63,7,712
+"2025-01-01","Always-on Display 01","Always-on","Display",47508,494,420.73,4,400.65
+"2025-01-01","Product Launch Display 01","Product Launch","Display",32533,302,289.54,2,195.73
+"2025-01-01","Seasonal Display 01","Seasonal","Display",22202,199,164.17,1,82.35
+"2025-01-01","Retargeting Display 01","Retargeting","Display",29537,239,221.5,1,89.95
+"2025-01-01","Always-on Video 01","Always-on","Video",56415,682,499.8,5,442.39
+"2025-01-01","Product Launch Video 01","Product Launch","Video",52091,725,514.43,7,656.13
+"2025-01-01","Seasonal Video 01","Seasonal","Video",38689,394,353.72,3,274.67
+"2025-01-01","Retargeting Video 01","Retargeting","Video",15880,217,169.49,2,188.39
+"2025-02-01","Always-on Paid Search 02","Always-on","Paid Search",36056,1302,783.64,20,1695.55
+"2025-02-01","Product Launch Paid Search 02","Product Launch","Paid Search",43071,1545,1197.08,30,2690.9
+"2025-02-01","Seasonal Paid Search 02","Seasonal","Paid Search",41692,1920,968.17,34,2647.31
+"2025-02-01","Retargeting Paid Search 02","Retargeting","Paid Search",17277,675,452.95,12,1122.23
+"2025-02-01","Always-on Paid Social 02","Always-on","Paid Social",79603,1351,903.39,15,1003.01
+"2025-02-01","Product Launch Paid Social 02","Product Launch","Paid Social",53037,853,561.23,9,819.4
+"2025-02-01","Seasonal Paid Social 02","Seasonal","Paid Social",30182,617,340.62,9,824.88
+"2025-02-01","Retargeting Paid Social 02","Retargeting","Paid Social",49317,808,659.42,9,726.81
+"2025-02-01","Always-on Email 02","Always-on","Email",28938,2510,458.54,51,4306.28
+"2025-02-01","Product Launch Email 02","Product Launch","Email",19408,1512,455.27,28,2281.76
+"2025-02-01","Seasonal Email 02","Seasonal","Email",33942,2891,459.19,66,5057.03
+"2025-02-01","Retargeting Email 02","Retargeting","Email",31106,2655,460.39,58,4744.16
+"2025-02-01","Always-on Affiliate 02","Always-on","Affiliate",36349,852,841.3,16,1751.77
+"2025-02-01","Product Launch Affiliate 02","Product Launch","Affiliate",24670,596,547.52,13,1055.12
+"2025-02-01","Seasonal Affiliate 02","Seasonal","Affiliate",38901,836,921.11,16,1261.2
+"2025-02-01","Retargeting Affiliate 02","Retargeting","Affiliate",19745,414,395.98,7,702.36
+"2025-02-01","Always-on Display 02","Always-on","Display",68071,616,619.57,5,468.07
+"2025-02-01","Product Launch Display 02","Product Launch","Display",58696,434,508.88,3,228.22
+"2025-02-01","Seasonal Display 02","Seasonal","Display",55622,454,468.77,3,291.57
+"2025-02-01","Retargeting Display 02","Retargeting","Display",34730,364,254,3,209.47
+"2025-02-01","Always-on Video 02","Always-on","Video",32022,330,303.02,2,177.17
+"2025-02-01","Product Launch Video 02","Product Launch","Video",34754,446,310.03,3,224.36
+"2025-02-01","Seasonal Video 02","Seasonal","Video",68917,808,629.17,6,436.34
+"2025-02-01","Retargeting Video 02","Retargeting","Video",48504,635,454.9,4,331.52
+"2025-03-01","Always-on Paid Search 03","Always-on","Paid Search",44160,1786,1136.35,32,2573.36
+"2025-03-01","Product Launch Paid Search 03","Product Launch","Paid Search",17620,825,380.27,17,1474.04
+"2025-03-01","Seasonal Paid Search 03","Seasonal","Paid Search",21542,1005,545.19,15,1471.83
+"2025-03-01","Retargeting Paid Search 03","Retargeting","Paid Search",14946,649,399.66,11,927.54
+"2025-03-01","Always-on Paid Social 03","Always-on","Paid Social",29522,497,329.07,6,443.29
+"2025-03-01","Product Launch Paid Social 03","Product Launch","Paid Social",51485,908,603.17,11,951.14
+"2025-03-01","Seasonal Paid Social 03","Seasonal","Paid Social",44023,757,481.21,8,582.72
+"2025-03-01","Retargeting Paid Social 03","Retargeting","Paid Social",20081,348,222.39,4,277.49
+"2025-03-01","Always-on Email 03","Always-on","Email",21394,1507,456.62,30,1930.9
+"2025-03-01","Product Launch Email 03","Product Launch","Email",17113,1180,455.31,27,1957.59
+"2025-03-01","Seasonal Email 03","Seasonal","Email",42356,2826,463.56,47,3478.02
+"2025-03-01","Retargeting Email 03","Retargeting","Email",10662,947,453.39,22,1493.79
+"2025-03-01","Always-on Affiliate 03","Always-on","Affiliate",38037,796,747.13,18,1987.1
+"2025-03-01","Product Launch Affiliate 03","Product Launch","Affiliate",26819,567,565.82,12,1149.84
+"2025-03-01","Seasonal Affiliate 03","Seasonal","Affiliate",14200,349,296.11,6,660.89
+"2025-03-01","Retargeting Affiliate 03","Retargeting","Affiliate",21814,634,430,13,1243.37
+"2025-03-01","Always-on Display 03","Always-on","Display",45871,360,416.24,3,214.64
+"2025-03-01","Product Launch Display 03","Product Launch","Display",44859,406,323.67,2,192.31
+"2025-03-01","Seasonal Display 03","Seasonal","Display",49918,411,385.84,3,253.76
+"2025-03-01","Retargeting Display 03","Retargeting","Display",24436,231,178.99,1,74.53
+"2025-03-01","Always-on Video 03","Always-on","Video",38256,483,376.84,4,362.73
+"2025-03-01","Product Launch Video 03","Product Launch","Video",39590,533,427.28,5,482.27
+"2025-03-01","Seasonal Video 03","Seasonal","Video",61251,630,560.05,5,397.46
+"2025-03-01","Retargeting Video 03","Retargeting","Video",42573,461,481.94,3,297.75
+"2025-04-01","Always-on Paid Search 04","Always-on","Paid Search",59674,2534,1409.55,42,3717.66
+"2025-04-01","Product Launch Paid Search 04","Product Launch","Paid Search",20105,714,491.17,11,876.67
+"2025-04-01","Seasonal Paid Search 04","Seasonal","Paid Search",45702,1910,1193.07,40,4000.61
+"2025-04-01","Retargeting Paid Search 04","Retargeting","Paid Search",19853,751,477.89,16,1460.81
+"2025-04-01","Always-on Paid Social 04","Always-on","Paid Social",39785,793,522.73,8,634.45
+"2025-04-01","Product Launch Paid Social 04","Product Launch","Paid Social",29100,573,364.74,6,459.4
+"2025-04-01","Seasonal Paid Social 04","Seasonal","Paid Social",62023,1084,831.15,12,949.87
+"2025-04-01","Retargeting Paid Social 04","Retargeting","Paid Social",47058,804,561.6,9,645.76
+"2025-04-01","Always-on Email 04","Always-on","Email",21730,2045,456.81,37,2554.2
+"2025-04-01","Product Launch Email 04","Product Launch","Email",27303,2379,458.84,56,3627.61
+"2025-04-01","Seasonal Email 04","Seasonal","Email",37644,3194,460.42,66,4860.01
+"2025-04-01","Retargeting Email 04","Retargeting","Email",26621,1893,458.18,37,3103.86
+"2025-04-01","Always-on Affiliate 04","Always-on","Affiliate",26033,757,647.47,15,1661.61
+"2025-04-01","Product Launch Affiliate 04","Product Launch","Affiliate",28821,744,681.09,13,1173.66
+"2025-04-01","Seasonal Affiliate 04","Seasonal","Affiliate",44301,1182,1060.11,20,1580.55
+"2025-04-01","Retargeting Affiliate 04","Retargeting","Affiliate",28079,787,541.58,16,1525.64
+"2025-04-01","Always-on Display 04","Always-on","Display",40730,321,301.46,2,169.04
+"2025-04-01","Product Launch Display 04","Product Launch","Display",34457,272,304.86,2,180.36
+"2025-04-01","Seasonal Display 04","Seasonal","Display",37846,369,330.38,3,210.37
+"2025-04-01","Retargeting Display 04","Retargeting","Display",18900,179,157.19,1,76.7
+"2025-04-01","Always-on Video 04","Always-on","Video",36954,368,355.59,3,233.13
+"2025-04-01","Product Launch Video 04","Product Launch","Video",53338,713,459.47,6,614.25
+"2025-04-01","Seasonal Video 04","Seasonal","Video",37999,499,381.71,3,264.65
+"2025-04-01","Retargeting Video 04","Retargeting","Video",40509,420,437.42,3,297.34
+"2025-05-01","Always-on Paid Search 05","Always-on","Paid Search",50702,1786,1368.77,35,3596.71
+"2025-05-01","Product Launch Paid Search 05","Product Launch","Paid Search",28666,1172,803.85,22,1785.61
+"2025-05-01","Seasonal Paid Search 05","Seasonal","Paid Search",58461,2722,1377.02,48,4031.97
+"2025-05-01","Retargeting Paid Search 05","Retargeting","Paid Search",17691,589,381.16,10,829.39
+"2025-05-01","Always-on Paid Social 05","Always-on","Paid Social",35778,633,375.29,8,669.54
+"2025-05-01","Product Launch Paid Social 05","Product Launch","Paid Social",30886,608,345.45,6,455.14
+"2025-05-01","Seasonal Paid Social 05","Seasonal","Paid Social",91840,1496,1051.77,20,1449.07
+"2025-05-01","Retargeting Paid Social 05","Retargeting","Paid Social",18964,380,225.05,5,446.87
+"2025-05-01","Always-on Email 05","Always-on","Email",36506,2854,462.21,48,3838.47
+"2025-05-01","Product Launch Email 05","Product Launch","Email",38886,2658,462.23,54,3486.56
+"2025-05-01","Seasonal Email 05","Seasonal","Email",27941,1909,459.12,43,2706.57
+"2025-05-01","Retargeting Email 05","Retargeting","Email",10600,922,452.9,18,1235.26
+"2025-05-01","Always-on Affiliate 05","Always-on","Affiliate",16043,401,396.09,8,824.58
+"2025-05-01","Product Launch Affiliate 05","Product Launch","Affiliate",24550,665,583.83,13,1071.04
+"2025-05-01","Seasonal Affiliate 05","Seasonal","Affiliate",34375,835,852.59,16,1389.74
+"2025-05-01","Retargeting Affiliate 05","Retargeting","Affiliate",15582,369,365.57,8,660.6
+"2025-05-01","Always-on Display 05","Always-on","Display",65654,591,469.4,4,330.75
+"2025-05-01","Product Launch Display 05","Product Launch","Display",20920,214,178.9,2,162.52
+"2025-05-01","Seasonal Display 05","Seasonal","Display",43974,351,354.27,2,173.87
+"2025-05-01","Retargeting Display 05","Retargeting","Display",18848,198,134.76,2,163.02
+"2025-05-01","Always-on Video 05","Always-on","Video",20669,290,182.11,2,158.09
+"2025-05-01","Product Launch Video 05","Product Launch","Video",22745,247,210.66,2,164.38
+"2025-05-01","Seasonal Video 05","Seasonal","Video",48837,512,477.35,4,384.36
+"2025-05-01","Retargeting Video 05","Retargeting","Video",26566,303,250.42,2,158.8
+"2025-06-01","Always-on Paid Search 06","Always-on","Paid Search",41831,1439,1115.39,28,2685.38
+"2025-06-01","Product Launch Paid Search 06","Product Launch","Paid Search",28796,1351,770.77,25,2596.35
+"2025-06-01","Seasonal Paid Search 06","Seasonal","Paid Search",67208,3156,1649.57,62,5813.76
+"2025-06-01","Retargeting Paid Search 06","Retargeting","Paid Search",16849,558,437.08,11,1102.08
+"2025-06-01","Always-on Paid Social 06","Always-on","Paid Social",58837,917,746.47,12,927.12
+"2025-06-01","Product Launch Paid Social 06","Product Launch","Paid Social",65768,1083,710.48,14,948.06
+"2025-06-01","Seasonal Paid Social 06","Seasonal","Paid Social",31712,550,376.71,6,513.23
+"2025-06-01","Retargeting Paid Social 06","Retargeting","Paid Social",32096,563,340.63,7,498.12
+"2025-06-01","Always-on Email 06","Always-on","Email",15905,1321,454.9,23,1531.04
+"2025-06-01","Product Launch Email 06","Product Launch","Email",33941,2684,461.05,63,5522.14
+"2025-06-01","Seasonal Email 06","Seasonal","Email",14905,1083,454.63,20,1388.55
+"2025-06-01","Retargeting Email 06","Retargeting","Email",27432,2004,459.33,42,3149.89
+"2025-06-01","Always-on Affiliate 06","Always-on","Affiliate",19983,413,391.49,9,828.57
+"2025-06-01","Product Launch Affiliate 06","Product Launch","Affiliate",28355,733,548.54,16,1791.74
+"2025-06-01","Seasonal Affiliate 06","Seasonal","Affiliate",22515,600,444.53,13,1036.39
+"2025-06-01","Retargeting Affiliate 06","Retargeting","Affiliate",23856,618,546.3,12,1211.83
+"2025-06-01","Always-on Display 06","Always-on","Display",60685,564,495.75,4,347.64
+"2025-06-01","Product Launch Display 06","Product Launch","Display",25742,236,215.31,1,92.83
+"2025-06-01","Seasonal Display 06","Seasonal","Display",58107,578,506.12,4,390.83
+"2025-06-01","Retargeting Display 06","Retargeting","Display",40652,363,316.21,2,189.58
+"2025-06-01","Always-on Video 06","Always-on","Video",38742,388,365.12,3,244.02
+"2025-06-01","Product Launch Video 06","Product Launch","Video",43219,470,401.82,4,318.58
+"2025-06-01","Seasonal Video 06","Seasonal","Video",35906,404,381.61,3,248.88
+"2025-06-01","Retargeting Video 06","Retargeting","Video",46162,513,455.59,4,303.52
+"2025-07-01","Always-on Paid Search 07","Always-on","Paid Search",32671,1522,907.82,26,2433.51
+"2025-07-01","Product Launch Paid Search 07","Product Launch","Paid Search",37712,1636,927.16,31,2949.29
+"2025-07-01","Seasonal Paid Search 07","Seasonal","Paid Search",30871,1200,698.88,24,1798.95
+"2025-07-01","Retargeting Paid Search 07","Retargeting","Paid Search",25564,1194,696.09,18,1348.47
+"2025-07-01","Always-on Paid Social 07","Always-on","Paid Social",48197,981,574.19,10,644.04
+"2025-07-01","Product Launch Paid Social 07","Product Launch","Paid Social",72669,1484,951.93,20,1320
+"2025-07-01","Seasonal Paid Social 07","Seasonal","Paid Social",91489,1639,954.76,21,1706.86
+"2025-07-01","Retargeting Paid Social 07","Retargeting","Paid Social",26418,542,305.55,6,384.75
+"2025-07-01","Always-on Email 07","Always-on","Email",27559,1950,457.82,46,3045.3
+"2025-07-01","Product Launch Email 07","Product Launch","Email",31358,2140,460.35,50,3799.77
+"2025-07-01","Seasonal Email 07","Seasonal","Email",23274,1924,456.9,37,2774.79
+"2025-07-01","Retargeting Email 07","Retargeting","Email",33165,2220,459.97,42,3209.88
+"2025-07-01","Always-on Affiliate 07","Always-on","Affiliate",12898,339,273.24,6,478.91
+"2025-07-01","Product Launch Affiliate 07","Product Launch","Affiliate",30049,717,688.08,12,1303.11
+"2025-07-01","Seasonal Affiliate 07","Seasonal","Affiliate",39774,827,980.32,14,1310.28
+"2025-07-01","Retargeting Affiliate 07","Retargeting","Affiliate",25909,717,511.74,15,1669.12
+"2025-07-01","Always-on Display 07","Always-on","Display",58834,615,535.65,4,345.48
+"2025-07-01","Product Launch Display 07","Product Launch","Display",32097,294,224.9,2,165.8
+"2025-07-01","Seasonal Display 07","Seasonal","Display",37764,396,308.76,3,260.71
+"2025-07-01","Retargeting Display 07","Retargeting","Display",47684,388,424.04,3,210.43
+"2025-07-01","Always-on Video 07","Always-on","Video",39877,491,377.74,4,399
+"2025-07-01","Product Launch Video 07","Product Launch","Video",34350,398,353,3,299.13
+"2025-07-01","Seasonal Video 07","Seasonal","Video",34901,374,321.66,3,258.07
+"2025-07-01","Retargeting Video 07","Retargeting","Video",16471,172,183.78,2,151.45
+"2025-08-01","Always-on Paid Search 08","Always-on","Paid Search",45024,1556,1090.59,23,2030.09
+"2025-08-01","Product Launch Paid Search 08","Product Launch","Paid Search",44214,1620,952.18,32,2947.69
+"2025-08-01","Seasonal Paid Search 08","Seasonal","Paid Search",62565,2672,1469.85,55,4181.92
+"2025-08-01","Retargeting Paid Search 08","Retargeting","Paid Search",39320,1806,954.14,33,2628.97
+"2025-08-01","Always-on Paid Social 08","Always-on","Paid Social",80086,1541,876.07,19,1709.39
+"2025-08-01","Product Launch Paid Social 08","Product Launch","Paid Social",33295,507,404.89,6,522.54
+"2025-08-01","Seasonal Paid Social 08","Seasonal","Paid Social",86536,1332,1139.96,17,1363.87
+"2025-08-01","Retargeting Paid Social 08","Retargeting","Paid Social",54634,1154,733.51,14,1288.17
+"2025-08-01","Always-on Email 08","Always-on","Email",39139,3646,462.48,70,5390.96
+"2025-08-01","Product Launch Email 08","Product Launch","Email",13968,941,454.1,20,1585.6
+"2025-08-01","Seasonal Email 08","Seasonal","Email",46394,3868,463.14,88,7079.04
+"2025-08-01","Retargeting Email 08","Retargeting","Email",17833,1485,455.04,32,2522.43
+"2025-08-01","Always-on Affiliate 08","Always-on","Affiliate",15912,338,314.92,7,609.08
+"2025-08-01","Product Launch Affiliate 08","Product Launch","Affiliate",23800,622,567.73,14,1325.51
+"2025-08-01","Seasonal Affiliate 08","Seasonal","Affiliate",21073,620,450.09,10,1083.83
+"2025-08-01","Retargeting Affiliate 08","Retargeting","Affiliate",28959,624,568.89,11,1074.56
+"2025-08-01","Always-on Display 08","Always-on","Display",65238,627,512.79,4,364.45
+"2025-08-01","Product Launch Display 08","Product Launch","Display",43412,449,329.23,4,346.72
+"2025-08-01","Seasonal Display 08","Seasonal","Display",51749,414,440.77,3,235.15
+"2025-08-01","Retargeting Display 08","Retargeting","Display",44125,444,375.07,3,239.45
+"2025-08-01","Always-on Video 08","Always-on","Video",35060,395,317.75,4,370.84
+"2025-08-01","Product Launch Video 08","Product Launch","Video",33580,366,303.25,3,219.4
+"2025-08-01","Seasonal Video 08","Seasonal","Video",43266,504,479.82,4,408.98
+"2025-08-01","Retargeting Video 08","Retargeting","Video",43399,505,484.96,5,491.91
+"2025-09-01","Always-on Paid Search 09","Always-on","Paid Search",46678,1799,1122.6,33,2792.48
+"2025-09-01","Product Launch Paid Search 09","Product Launch","Paid Search",18563,743,400.46,14,1106.51
+"2025-09-01","Seasonal Paid Search 09","Seasonal","Paid Search",36733,1335,990.26,25,1966.92
+"2025-09-01","Retargeting Paid Search 09","Retargeting","Paid Search",38476,1475,1016.45,25,2539.25
+"2025-09-01","Always-on Paid Social 09","Always-on","Paid Social",43357,720,509.54,9,636.42
+"2025-09-01","Product Launch Paid Social 09","Product Launch","Paid Social",22969,471,275.06,6,531.97
+"2025-09-01","Seasonal Paid Social 09","Seasonal","Paid Social",60761,945,818.02,10,793.97
+"2025-09-01","Retargeting Paid Social 09","Retargeting","Paid Social",34362,676,359.09,8,566.24
+"2025-09-01","Always-on Email 09","Always-on","Email",35475,2545,461.44,57,4981.1
+"2025-09-01","Product Launch Email 09","Product Launch","Email",17385,1569,455.7,35,2814.92
+"2025-09-01","Seasonal Email 09","Seasonal","Email",45613,3751,464.77,70,5400.54
+"2025-09-01","Retargeting Email 09","Retargeting","Email",14063,1090,453.86,20,1579.96
+"2025-09-01","Always-on Affiliate 09","Always-on","Affiliate",38156,844,829.04,18,1943.46
+"2025-09-01","Product Launch Affiliate 09","Product Launch","Affiliate",32103,700,797.36,14,1524.6
+"2025-09-01","Seasonal Affiliate 09","Seasonal","Affiliate",27451,754,545.88,14,1291.38
+"2025-09-01","Retargeting Affiliate 09","Retargeting","Affiliate",26176,653,549.5,14,1157.18
+"2025-09-01","Always-on Display 09","Always-on","Display",35938,358,260.61,3,284.08
+"2025-09-01","Product Launch Display 09","Product Launch","Display",44752,331,335.45,2,156.23
+"2025-09-01","Seasonal Display 09","Seasonal","Display",69256,587,562.97,4,313.83
+"2025-09-01","Retargeting Display 09","Retargeting","Display",29865,302,224.73,2,194.68
+"2025-09-01","Always-on Video 09","Always-on","Video",36521,366,327.75,3,301.5
+"2025-09-01","Product Launch Video 09","Product Launch","Video",22997,252,241.98,2,200.34
+"2025-09-01","Seasonal Video 09","Seasonal","Video",72613,881,816.44,8,829.1
+"2025-09-01","Retargeting Video 09","Retargeting","Video",41998,503,450.18,5,481.4
+"2025-10-01","Always-on Paid Search 10","Always-on","Paid Search",45822,1620,1295.93,30,2471.28
+"2025-10-01","Product Launch Paid Search 10","Product Launch","Paid Search",31050,1350,834.26,22,2152.92
+"2025-10-01","Seasonal Paid Search 10","Seasonal","Paid Search",37179,1351,813.13,24,2532.32
+"2025-10-01","Retargeting Paid Search 10","Retargeting","Paid Search",28900,1152,697.25,22,1882.28
+"2025-10-01","Always-on Paid Social 10","Always-on","Paid Social",55774,964,666.74,11,855.93
+"2025-10-01","Product Launch Paid Social 10","Product Launch","Paid Social",43041,671,455.09,8,573.04
+"2025-10-01","Seasonal Paid Social 10","Seasonal","Paid Social",41064,709,495.7,9,639.64
+"2025-10-01","Retargeting Paid Social 10","Retargeting","Paid Social",44852,880,511.41,11,768
+"2025-10-01","Always-on Email 10","Always-on","Email",16608,1497,455.6,25,2003.05
+"2025-10-01","Product Launch Email 10","Product Launch","Email",18889,1465,456.45,26,2236.71
+"2025-10-01","Seasonal Email 10","Seasonal","Email",38017,3142,460.86,66,5803.68
+"2025-10-01","Retargeting Email 10","Retargeting","Email",18721,1582,455.55,30,2563.74
+"2025-10-01","Always-on Affiliate 10","Always-on","Affiliate",20486,473,425.28,9,918.49
+"2025-10-01","Product Launch Affiliate 10","Product Launch","Affiliate",19711,471,453.34,10,887.42
+"2025-10-01","Seasonal Affiliate 10","Seasonal","Affiliate",30813,733,644,13,1290.47
+"2025-10-01","Retargeting Affiliate 10","Retargeting","Affiliate",22221,564,446.23,10,837.11
+"2025-10-01","Always-on Display 10","Always-on","Display",52867,434,418.21,4,399.7
+"2025-10-01","Product Launch Display 10","Product Launch","Display",44736,449,387.27,3,211.43
+"2025-10-01","Seasonal Display 10","Seasonal","Display",55263,423,483.47,3,291.99
+"2025-10-01","Retargeting Display 10","Retargeting","Display",42515,365,337.97,2,191.43
+"2025-10-01","Always-on Video 10","Always-on","Video",44888,576,453.51,5,503.13
+"2025-10-01","Product Launch Video 10","Product Launch","Video",40436,489,407.54,4,345.71
+"2025-10-01","Seasonal Video 10","Seasonal","Video",23384,279,245.46,2,204.1
+"2025-10-01","Retargeting Video 10","Retargeting","Video",40180,425,431.76,4,348.6
+"2025-11-01","Always-on Paid Search 11","Always-on","Paid Search",24515,976,631.64,17,1587.72
+"2025-11-01","Product Launch Paid Search 11","Product Launch","Paid Search",66110,2264,1688.8,35,3273.54
+"2025-11-01","Seasonal Paid Search 11","Seasonal","Paid Search",80464,3195,1732.49,58,5041.93
+"2025-11-01","Retargeting Paid Search 11","Retargeting","Paid Search",33328,1151,880.18,23,1952.87
+"2025-11-01","Always-on Paid Social 11","Always-on","Paid Social",40661,623,499.66,7,613.11
+"2025-11-01","Product Launch Paid Social 11","Product Launch","Paid Social",63635,1021,716.24,13,838.73
+"2025-11-01","Seasonal Paid Social 11","Seasonal","Paid Social",105770,1947,1384.06,22,1703.02
+"2025-11-01","Retargeting Paid Social 11","Retargeting","Paid Social",76341,1247,1018.77,18,1377.13
+"2025-11-01","Always-on Email 11","Always-on","Email",34123,2620,458.97,44,2872.31
+"2025-11-01","Product Launch Email 11","Product Launch","Email",19314,1698,455.58,34,2608.67
+"2025-11-01","Seasonal Email 11","Seasonal","Email",38042,2539,460.36,59,5198.86
+"2025-11-01","Retargeting Email 11","Retargeting","Email",19839,1406,455.46,31,2067.81
+"2025-11-01","Always-on Affiliate 11","Always-on","Affiliate",46394,1150,962.85,23,2064.91
+"2025-11-01","Product Launch Affiliate 11","Product Launch","Affiliate",15683,378,353.15,8,709.98
+"2025-11-01","Seasonal Affiliate 11","Seasonal","Affiliate",51933,1461,1049.04,30,2360.17
+"2025-11-01","Retargeting Affiliate 11","Retargeting","Affiliate",25863,651,507.62,14,1135.24
+"2025-11-01","Always-on Display 11","Always-on","Display",81941,849,705.93,6,512.2
+"2025-11-01","Product Launch Display 11","Product Launch","Display",24710,244,190.01,2,177.59
+"2025-11-01","Seasonal Display 11","Seasonal","Display",51031,509,439.53,3,287.96
+"2025-11-01","Retargeting Display 11","Retargeting","Display",27849,252,215.38,2,187.92
+"2025-11-01","Always-on Video 11","Always-on","Video",47791,608,525.1,4,347.82
+"2025-11-01","Product Launch Video 11","Product Launch","Video",39472,535,370.97,4,405.84
+"2025-11-01","Seasonal Video 11","Seasonal","Video",65878,766,589.36,7,513.6
+"2025-11-01","Retargeting Video 11","Retargeting","Video",40900,464,457.11,3,223.64
+"2025-12-01","Always-on Paid Search 12","Always-on","Paid Search",71056,3191,1795.54,64,6148.44
+"2025-12-01","Product Launch Paid Search 12","Product Launch","Paid Search",34337,1393,750.42,25,1929.33
+"2025-12-01","Seasonal Paid Search 12","Seasonal","Paid Search",81073,3435,2259.64,64,6558.9
+"2025-12-01","Retargeting Paid Search 12","Retargeting","Paid Search",29441,1043,744.96,19,1860.37
+"2025-12-01","Always-on Paid Social 12","Always-on","Paid Social",69434,1409,817.66,18,1277.3
+"2025-12-01","Product Launch Paid Social 12","Product Launch","Paid Social",48728,850,512.12,10,744.8
+"2025-12-01","Seasonal Paid Social 12","Seasonal","Paid Social",63195,1101,789.09,15,1328.03
+"2025-12-01","Retargeting Paid Social 12","Retargeting","Paid Social",24667,464,269.6,5,392.14
+"2025-12-01","Always-on Email 12","Always-on","Email",50329,4353,464.15,74,6492.05
+"2025-12-01","Product Launch Email 12","Product Launch","Email",18745,1376,456.32,26,2275.72
+"2025-12-01","Seasonal Email 12","Seasonal","Email",56450,4132,465.35,69,5296.56
+"2025-12-01","Retargeting Email 12","Retargeting","Email",40319,3107,462.31,66,4614.8
+"2025-12-01","Always-on Affiliate 12","Always-on","Affiliate",23154,585,539.48,13,1040.93
+"2025-12-01","Product Launch Affiliate 12","Product Launch","Affiliate",36111,897,824.86,18,1474.67
+"2025-12-01","Seasonal Affiliate 12","Seasonal","Affiliate",39876,859,970.46,20,1587.66
+"2025-12-01","Retargeting Affiliate 12","Retargeting","Affiliate",26308,622,586.98,13,1282.07
+"2025-12-01","Always-on Display 12","Always-on","Display",38927,321,284.82,2,192.18
+"2025-12-01","Product Launch Display 12","Product Launch","Display",37326,287,323.3,2,150.78
+"2025-12-01","Seasonal Display 12","Seasonal","Display",79527,766,686.2,5,363.25
+"2025-12-01","Retargeting Display 12","Retargeting","Display",37763,287,309.58,2,181.71
+"2025-12-01","Always-on Video 12","Always-on","Video",73588,948,662.58,8,699.91
+"2025-12-01","Product Launch Video 12","Product Launch","Video",39940,495,412.7,4,391.09
+"2025-12-01","Seasonal Video 12","Seasonal","Video",58913,780,594.72,7,627.37
+"2025-12-01","Retargeting Video 12","Retargeting","Video",34229,443,386.43,3,219.75
