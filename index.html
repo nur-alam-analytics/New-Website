@@ -1540,25 +1540,36 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
     <style id="brands-worked-with-style">
       body.brand-home .brands-worked-with{width:100%;padding:clamp(64px,7vw,96px) clamp(22px,5vw,76px);background:#090a0f!important;border-top:1px solid #30283e;border-bottom:1px solid #30283e;box-sizing:border-box}
       body.brand-home .brands-worked-inner{width:min(1320px,100%);margin:0 auto}
-      body.brand-home .brands-worked-kicker{margin:0 0 clamp(30px,3.5vw,46px);text-align:center;color:#c4b5fd!important;-webkit-text-fill-color:#c4b5fd!important;font:600 clamp(12px,1vw,14px)/1.5 'DM Mono',monospace;letter-spacing:.2em}
-      body.brand-home .brands-worked-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);align-items:stretch}
-      body.brand-home .brands-worked-logo{min-width:0;min-height:174px;display:flex;align-items:center;justify-content:center;padding:24px 14px;background:#fff!important;border:1px solid #e8e5e1;border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.24);overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
-      body.brand-home .brands-worked-logo:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(0,0,0,.3)}
-      body.brand-home .brands-worked-logo span{display:block;width:100%;color:#171717!important;-webkit-text-fill-color:#171717!important;text-align:center;font-family:Arial,sans-serif;font-size:clamp(21px,2.1vw,31px);font-weight:750;line-height:1.05;letter-spacing:-.055em;white-space:nowrap}
-      body.brand-home .brands-worked-logo:nth-child(1) span{font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em;font-size:clamp(24px,2.5vw,36px)}
-      body.brand-home .brands-worked-logo:nth-child(2) span{font-family:Georgia,serif;font-weight:500;letter-spacing:.18em;font-size:clamp(22px,2vw,29px)}
-      body.brand-home .brands-worked-logo:nth-child(3) span{font-weight:800;letter-spacing:-.075em;font-size:clamp(27px,2.6vw,38px)}
-      body.brand-home .brands-worked-logo:nth-child(4) span{font-weight:650;letter-spacing:-.07em;font-size:clamp(19px,1.8vw,27px)}
-      body.brand-home .brands-worked-logo:nth-child(5) span{font-weight:800;letter-spacing:-.07em;font-size:clamp(22px,2.1vw,31px)}
-      @media(max-width:900px){body.brand-home .brands-worked-logos{grid-template-columns:repeat(3,minmax(0,1fr))}body.brand-home .brands-worked-logo{min-height:150px}}
-      @media(max-width:640px){body.brand-home .brands-worked-with{padding:54px 18px}body.brand-home .brands-worked-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}body.brand-home .brands-worked-logo{min-height:126px;padding:16px 8px}body.brand-home .brands-worked-logo span{font-size:clamp(20px,5vw,26px)}body.brand-home .brands-worked-logo:nth-child(1) span{font-size:clamp(23px,5.4vw,29px)}body.brand-home .brands-worked-logo:nth-child(2) span{font-size:clamp(19px,4.8vw,24px)}body.brand-home .brands-worked-logo:nth-child(3) span{font-size:clamp(25px,6vw,31px)}body.brand-home .brands-worked-logo:nth-child(4) span{font-size:clamp(18px,4.5vw,22px)}body.brand-home .brands-worked-logo:nth-child(5) span{font-size:clamp(21px,5.2vw,27px)}body.brand-home .brands-worked-logo:last-child{grid-column:1/-1;max-width:calc(50% - 5px);width:100%;justify-self:center}}
-      @media(max-width:360px){body.brand-home .brands-worked-logo{min-height:112px;padding:12px 5px}}
+      body.brand-home .brands-worked-kicker{margin:0 0 clamp(38px,4vw,54px);text-align:center;color:#c4b5fd!important;-webkit-text-fill-color:#c4b5fd!important;font:600 clamp(12px,1vw,14px)/1.5 'DM Mono',monospace;letter-spacing:.2em}
+      body.brand-home .brands-worked-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2.2vw,30px);align-items:center}
+      body.brand-home .brands-worked-logo{min-width:0;min-height:112px;display:flex;align-items:center;justify-content:center;padding:18px 8px;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible;transition:transform .22s ease}
+      body.brand-home .brands-worked-logo:hover{transform:translateY(-3px)}
+      body.brand-home .brands-worked-logo span{display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:100%;color:var(--brand-mark-color)!important;-webkit-text-fill-color:var(--brand-mark-color)!important;text-align:center;font-family:Arial,sans-serif;font-size:clamp(22px,2.2vw,33px);font-weight:750;line-height:1.05;letter-spacing:-.055em;white-space:nowrap;text-shadow:0 0 24px color-mix(in srgb,var(--brand-mark-color) 18%,transparent)}
+      body.brand-home .brands-worked-logo span:before{content:"";display:inline-block;flex:0 0 auto;width:13px;height:13px;border:2px solid currentColor;border-radius:50%;opacity:.9}
+      body.brand-home .brands-worked-logo:nth-child(1){--brand-mark-color:#f4d8d7}
+      body.brand-home .brands-worked-logo:nth-child(1) span{font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em;font-size:clamp(26px,2.5vw,37px)}
+      body.brand-home .brands-worked-logo:nth-child(1) span:before{width:12px;height:12px;border-radius:3px;transform:rotate(45deg)}
+      body.brand-home .brands-worked-logo:nth-child(2){--brand-mark-color:#c6d5a8}
+      body.brand-home .brands-worked-logo:nth-child(2) span{font-family:Georgia,serif;font-weight:500;letter-spacing:.16em;font-size:clamp(23px,2vw,30px)}
+      body.brand-home .brands-worked-logo:nth-child(2) span:before{width:15px;height:15px;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+      body.brand-home .brands-worked-logo:nth-child(3){--brand-mark-color:#f2b4c7}
+      body.brand-home .brands-worked-logo:nth-child(3) span{font-weight:800;letter-spacing:-.075em;font-size:clamp(29px,2.7vw,40px)}
+      body.brand-home .brands-worked-logo:nth-child(3) span:before{width:10px;height:10px;border:0;background:currentColor;box-shadow:6px 0 0 currentColor,3px 6px 0 currentColor}
+      body.brand-home .brands-worked-logo:nth-child(4){--brand-mark-color:#e9c7a9}
+      body.brand-home .brands-worked-logo:nth-child(4) span{font-weight:650;letter-spacing:-.07em;font-size:clamp(20px,1.9vw,28px)}
+      body.brand-home .brands-worked-logo:nth-child(4) span:before{width:17px;height:11px;border-radius:10px 10px 3px 3px;border-width:2px}
+      body.brand-home .brands-worked-logo:nth-child(5){--brand-mark-color:#d6b8ff}
+      body.brand-home .brands-worked-logo:nth-child(5) span{font-weight:800;letter-spacing:-.07em;font-size:clamp(23px,2.2vw,33px)}
+      body.brand-home .brands-worked-logo:nth-child(5) span:before{width:12px;height:17px;border-radius:8px 8px 3px 3px;border-width:2px}
+      @media(max-width:900px){body.brand-home .brands-worked-logos{grid-template-columns:repeat(3,minmax(0,1fr))}body.brand-home .brands-worked-logo{min-height:92px}}
+      @media(max-width:640px){body.brand-home .brands-worked-with{padding:54px 18px}body.brand-home .brands-worked-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}body.brand-home .brands-worked-logo{min-height:78px;padding:12px 3px}body.brand-home .brands-worked-logo span{font-size:clamp(20px,5vw,26px);gap:7px}body.brand-home .brands-worked-logo:nth-child(1) span{font-size:clamp(24px,5.6vw,30px)}body.brand-home .brands-worked-logo:nth-child(2) span{font-size:clamp(20px,5vw,25px)}body.brand-home .brands-worked-logo:nth-child(3) span{font-size:clamp(26px,6vw,32px)}body.brand-home .brands-worked-logo:nth-child(4) span{font-size:clamp(18px,4.6vw,23px)}body.brand-home .brands-worked-logo:nth-child(5) span{font-size:clamp(22px,5.3vw,28px)}body.brand-home .brands-worked-logo:last-child{grid-column:1/-1;max-width:calc(50% - 6px);width:100%;justify-self:center}}
+      @media(max-width:360px){body.brand-home .brands-worked-logo span{gap:5px;font-size:19px!important}}
       @media(prefers-reduced-motion:reduce){body.brand-home .brands-worked-logo{transition:none}body.brand-home .brands-worked-logo:hover{transform:none}}
     </style>
     <section class="brands-worked-with" id="brands-worked-with" aria-labelledby="brands-worked-title">
       <div class="brands-worked-inner">
         <p class="brands-worked-kicker" id="brands-worked-title">BRANDS I’VE WORKED WITH</p>
-        <div class="brands-worked-logos" aria-label="Brand names">
+        <div class="brands-worked-logos" aria-label="Brand wordmarks">
           <div class="brands-worked-logo"><span>Prequel</span></div>
           <div class="brands-worked-logo"><span>OGEE</span></div>
           <div class="brands-worked-logo"><span>clevr</span></div>
