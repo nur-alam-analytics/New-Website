@@ -1772,5 +1772,33 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
   }
 </style>
 
+
+<style id="homepage-image-violet-borders-final">
+  /* Visible violet borders applied directly to every photographic homepage visual. */
+  body.brand-home main :is(.brand-hero-image,.brand-evidence-image) {
+    overflow:visible!important;
+    background:transparent!important;
+  }
+  body.brand-home main :is(.brand-hero-image,.brand-evidence-image) img {
+    display:block!important;
+    border:2px solid #a78bfa!important;
+    border-radius:12px!important;
+    box-sizing:border-box!important;
+    outline:1px solid rgba(167,139,250,.28)!important;
+    outline-offset:3px!important;
+    box-shadow:0 0 0 1px rgba(167,139,250,.12),0 8px 24px rgba(0,0,0,.22)!important;
+  }
+  body.brand-home main :is(.brand-hero-image,.brand-evidence-image) img:focus,
+  body.brand-home main :is(.brand-hero-image,.brand-evidence-image) img:hover {
+    border-color:#c4b5fd!important;
+  }
+  @media(max-width:820px){
+    body.brand-home main :is(.brand-hero-image,.brand-evidence-image) img{
+      border-width:2px!important;
+      border-radius:10px!important;
+    }
+  }
+</style>
+
 </body>
 </html>
