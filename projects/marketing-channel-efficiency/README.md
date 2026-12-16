@@ -27,3 +27,4 @@ Attribution is not incrementality. Before budget changes, reconcile platform spe
 - docs/EXECUTIVE_REPORT.md — findings and decision implications
 - docs/METHODOLOGY.md — metric definitions and limitations
 - outputs/channel_summary.csv and outputs/monthly_summary.csv — generated summaries
+- outputs/channel_roas.png/.svg and outputs/monthly_roas.png/.svg — generated visual checks
