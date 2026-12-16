@@ -44,7 +44,8 @@
 /* Personal portrait in the Work With Me introduction */
 body.work-with-me-page .profile-hero-grid{align-items:center}
 body.work-with-me-page .profile-portrait{position:relative;justify-self:end;width:min(100%,520px);margin:0;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
-body.work-with-me-page .profile-portrait img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;background:transparent}
+body.work-with-me-page .profile-portrait::before{content:"";position:absolute;z-index:1;top:0;right:0;width:48px;height:2px;background:#ffad63;border-radius:2px}
+body.work-with-me-page .profile-portrait img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;background:transparent;border:1px solid rgba(255,255,255,.18);border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.16)}
 body.work-with-me-page .profile-portrait figcaption{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:7px;padding:20px 2px 4px;margin-top:2px;background:transparent;border-top:1px solid rgba(255,255,255,.18)}
 body.work-with-me-page .portrait-caption-name{display:block;color:#fff;font-size:clamp(24px,2.3vw,30px);line-height:1.12;font-weight:700;letter-spacing:-.045em}
 body.work-with-me-page .portrait-caption-role{display:block;color:#ffad63;font-size:11px;line-height:1.5;font-weight:600;letter-spacing:.13em;text-transform:uppercase;text-align:left}
