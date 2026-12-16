@@ -1661,32 +1661,45 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
 
 
 <style id="homepage-evidence-image-fit-fix">
-  /* Keep the full research visual visible and prevent an oversized, cropped image. */
-  body.brand-home main .brand-evidence-image{
-    width:100%!important;
-    max-width:500px!important;
-    min-width:0!important;
-    justify-self:center!important;
-    align-self:center!important;
-    overflow:visible!important;
-  }
-  body.brand-home main .brand-evidence-image img{
-    display:block!important;
-    width:100%!important;
-    max-width:100%!important;
-    height:auto!important;
-    max-height:390px!important;
-    aspect-ratio:auto!important;
-    object-fit:contain!important;
-    object-position:center!important;
-    border-radius:12px!important;
-  }
-  @media(max-width:760px){
+  /* Match the image column to the full height of the adjacent copy and statistic. */
+  @media(min-width:821px){
+    body.brand-home main .brand-evidence-inner{
+      align-items:stretch!important;
+    }
     body.brand-home main .brand-evidence-image{
-      max-width:100%!important;
+      width:100%!important;
+      max-width:none!important;
+      min-width:0!important;
+      height:100%!important;
+      align-self:stretch!important;
+      overflow:hidden!important;
     }
     body.brand-home main .brand-evidence-image img{
-      max-height:340px!important;
+      display:block!important;
+      width:100%!important;
+      max-width:100%!important;
+      height:100%!important;
+      max-height:none!important;
+      aspect-ratio:auto!important;
+      object-fit:cover!important;
+      object-position:center!important;
+    }
+  }
+  @media(max-width:820px){
+    body.brand-home main .brand-evidence-image{
+      width:100%!important;
+      max-width:640px!important;
+      height:auto!important;
+      margin-inline:auto!important;
+      overflow:visible!important;
+    }
+    body.brand-home main .brand-evidence-image img{
+      width:100%!important;
+      height:auto!important;
+      max-height:none!important;
+      aspect-ratio:auto!important;
+      object-fit:contain!important;
+      object-position:center!important;
     }
   }
 </style>
