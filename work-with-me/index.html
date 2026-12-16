@@ -113,6 +113,49 @@ body.work-with-me-page .career-logo-automattic{max-width:190px!important;max-hei
  body.work-with-me-page .career-logo-deel{max-width:115px!important;max-height:30px!important}
 }
 
+
+/* Hero portrait: balanced scale and alignment beside the introduction. */
+body.work-with-me-page .profile-hero-grid{
+  grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);
+  align-items:center;
+  column-gap:clamp(34px,5vw,68px);
+}
+body.work-with-me-page .profile-portrait{
+  justify-self:center!important;
+  align-self:center!important;
+  width:min(100%,460px)!important;
+  margin:0 auto!important;
+}
+body.work-with-me-page .profile-portrait img{
+  display:block!important;
+  width:100%!important;
+  max-height:540px!important;
+  height:auto!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  margin:0 auto!important;
+}
+@media(max-width:900px){
+  body.work-with-me-page .profile-hero-grid{
+    grid-template-columns:minmax(0,1fr);
+    row-gap:30px;
+  }
+  body.work-with-me-page .profile-portrait{
+    justify-self:center!important;
+    width:min(100%,440px)!important;
+    margin:8px auto 0!important;
+  }
+}
+@media(max-width:560px){
+  body.work-with-me-page .profile-portrait{
+    width:100%!important;
+    max-width:440px!important;
+  }
+  body.work-with-me-page .profile-portrait img{
+    max-height:none!important;
+  }
+}
+
 </style>
 <link rel="stylesheet" href="/assets/css/typography-system.css?v=20261216-globaltype2">
 <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
