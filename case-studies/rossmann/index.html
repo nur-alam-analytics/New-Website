@@ -75,7 +75,7 @@
 <div class="bar-row"><span class="bar-label">Random Forest</span><div class="track"><div class="fill mid" style="width:67.3%"></div></div><span class="bar-val">15.0%</span></div>
 <div class="bar-row"><span class="bar-label">XGBoost</span><div class="track"><div class="fill" style="width:59.2%"></div></div><span class="bar-val">13.2%</span></div>
 </div><p class="chart-foot">XGBoost RMSPE is approximately 40.8% lower than the linear baseline: (22.3 − 13.2) ÷ 22.3. The comparison uses the same held-out store-day observations for all three models.</p>
-<div class="table-wrap"><table class="evidence-table"><caption>Full evaluation metrics · 72,918 cleaned open-day records across 100 stores; holdout 20 June–31 July 2015</caption><thead><tr><th>Model</th><th>MAE</th><th>RMSE</th><th>RMSPE</th><th>R²</th></tr></thead><tbody>
+<div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table class="evidence-table"><caption>Full evaluation metrics · 72,918 cleaned open-day records across 100 stores; holdout 20 June–31 July 2015</caption><thead><tr><th>Model</th><th>MAE</th><th>RMSE</th><th>RMSPE</th><th>R²</th></tr></thead><tbody>
 <tr><th>Linear Regression</th><td>€988.85</td><td>€1,348.65</td><td>22.32%</td><td>0.828</td></tr>
 <tr><th>Random Forest</th><td>€690.94</td><td>€959.94</td><td>14.99%</td><td>0.913</td></tr>
 <tr class="best-row"><th>XGBoost</th><td>€638.46</td><td>€884.94</td><td>13.19%</td><td>0.926</td></tr>
@@ -104,7 +104,7 @@
 <article class="validation"><span>05 / UNCERTAINTY</span><h3>Measure forecast ranges</h3><p>Evaluate prediction intervals and their coverage. Planning teams need to understand plausible demand ranges, not only a single point estimate.</p></article>
 <article class="validation"><span>06 / BUSINESS IMPACT</span><h3>Test the decision policy</h3><p>Connect forecasts to a defined action and compare outcomes such as stock availability, labour fit, waste, service levels or manager workload against the current process.</p></article>
 </div></section>
-<section class="wrap section"><div class="head"><h2>Data needed for a retailer deployment</h2><p>The public competition data is a useful demonstration. A live retailer engagement would begin with the client's own store history, operating calendar and decision requirements.</p></div><div class="table-wrap"><table class="evidence-table"><thead><tr><th>Data area</th><th>Examples</th><th>Why it matters</th></tr></thead><tbody>
+<section class="wrap section"><div class="head"><h2>Data needed for a retailer deployment</h2><p>The public competition data is a useful demonstration. A live retailer engagement would begin with the client's own store history, operating calendar and decision requirements.</p></div><div class="table-wrap" role="region" aria-label="Scrollable data table" tabindex="0"><table class="evidence-table"><thead><tr><th>Data area</th><th>Examples</th><th>Why it matters</th></tr></thead><tbody>
 <tr><th>Daily trading</th><td>Store, date, net sales, units, transactions, returns</td><td>Defines the target and separates turnover changes from customer-volume changes.</td></tr>
 <tr><th>Trading calendar</th><td>Opening hours, closures, local holidays, exceptional events</td><td>Distinguishes zero demand from a store that was not trading.</td></tr>
 <tr><th>Promotions &amp; pricing</th><td>Promotion mechanics, discount depth, products, start/end dates, regular price</td><td>Provides context for planned trading conditions; causal promotion lift requires a separate design.</td></tr>
