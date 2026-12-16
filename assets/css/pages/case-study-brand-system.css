@@ -1319,3 +1319,53 @@ body.story-case-study.cdnow-case .analysis-walkthrough .evidence-visual{
   body.story-case-study.cdnow-case .limits{grid-template-columns:1fr!important;padding:14px!important}
   body.story-case-study.cdnow-case .limits .limit{padding:17px!important}
 }
+
+
+/* Case Study 01 — restore visual contrast and section rhythm. */
+body.repeat-revenue-case .rr-hero{
+  background:linear-gradient(135deg,#f4f7fc 0%,#eaf1fb 100%)!important;
+  border:1px solid #dce5f2!important;border-radius:16px!important;
+  padding:42px!important;margin-top:28px!important;
+}
+body.repeat-revenue-case .rr-hero :is(h1,.rr-intro){color:#111827!important}
+body.repeat-revenue-case .rr-hero-meta span{
+  background:#fff!important;border:1px solid #dce5f2!important;
+  color:#334155!important;border-radius:5px!important;
+}
+body.repeat-revenue-case .rr-metrics{
+  background:#111827!important;border:1px solid #273244!important;
+  border-radius:14px!important;box-shadow:0 12px 30px rgba(17,24,39,.12)!important;
+  overflow:hidden!important;
+}
+body.repeat-revenue-case .rr-metrics>div{background:transparent!important;border-color:#374151!important}
+body.repeat-revenue-case .rr-metrics strong{color:#9bbcff!important}
+body.repeat-revenue-case .rr-metrics span{color:#e5e7eb!important}
+body.repeat-revenue-case main > .rr-section:nth-of-type(odd){
+  background:#f4f7fc!important;border:1px solid #e3eaf4!important;
+  border-radius:16px!important;padding:34px!important;
+}
+body.repeat-revenue-case .rr-scenario{
+  background:#fff!important;border:1px solid #e3e7ed!important;
+  border-radius:16px!important;padding:34px!important;
+}
+body.repeat-revenue-case :is(.rr-callout,.rr-insight){
+  background:#edf3fc!important;border:1px solid #d8e4f5!important;
+  border-left:3px solid #0f62fe!important;border-radius:10px!important;
+}
+body.repeat-revenue-case .rr-check-grid>div{
+  background:#fff!important;border:1px solid #dce5f2!important;
+  border-top:3px solid #0f62fe!important;border-radius:9px!important;
+}
+body.repeat-revenue-case .rr-table-wrap{
+  background:#fff!important;border:1px solid #d5deeb!important;
+  border-radius:10px!important;
+}
+body.repeat-revenue-case .rr-table-wrap th{background:#eaf0f8!important;color:#17242b!important}
+body.repeat-revenue-case .rr-section.rr-delivery{
+  background:#111827!important;border:1px solid #273244!important;
+}
+@media(max-width:760px){
+  body.repeat-revenue-case .rr-hero{padding:26px 20px!important;margin-top:18px!important}
+  body.repeat-revenue-case main > .rr-section:nth-of-type(odd),
+  body.repeat-revenue-case .rr-scenario{padding:22px!important}
+}
