@@ -7090,3 +7090,14 @@ body.brand-home main .brand-diagnostic-foot {
   body.brand-home main .brand-hero-offer i { display: none; }
   body.brand-home main .brand-diagnostic-deliverables li strong { font-size: 14px; }
 }
+
+
+/* Repeat-revenue scene: restrained grouped bars, staggered from a shared baseline. */
+body.brand-home .gd-question-story .gd-retention-plot .story-bars .story-bar{
+  transform-box:fill-box;transform-origin:center bottom;transform:scaleY(.04);
+  animation:gdRevenueBarRise .78s cubic-bezier(.2,.72,.25,1) forwards;
+}
+body.brand-home .gd-question-story .gd-retention-plot .story-bar-repeat{fill:#ff9142}
+body.brand-home .gd-question-story .gd-retention-plot .story-bar-first{fill:#a88cff}
+@keyframes gdRevenueBarRise{to{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){body.brand-home .gd-question-story .gd-retention-plot .story-bars .story-bar{animation:none!important;transform:scaleY(1)!important}}
