@@ -776,6 +776,25 @@ body.brand-home main .hi-footnote{padding-top:13px;margin-top:13px;border-top:1p
 @media(max-width:560px){body.brand-home main .hero-insights{padding:15px!important}body.brand-home main .hi-kpis article{padding:0 6px}body.brand-home main .hi-kpis article>span{font-size:7px;min-height:30px}body.brand-home main .hi-kpis strong{font-size:15px}body.brand-home main .hi-kpis small{font-size:8px}body.brand-home main .hi-bottom{grid-template-columns:1fr;gap:13px}body.brand-home main .hi-value-labels text{font-size:9px}body.brand-home main .hi-y-labels text,body.brand-home main .hi-x-labels text{font-size:9px}}
 @media(prefers-reduced-motion:reduce){body.brand-home main .hi-line{animation:none;stroke-dashoffset:0}}
 </style>
+<style id="credibility-evidence-refresh">
+body.brand-home main .credibility-strip .credibility-inner{gap:clamp(22px,3vw,38px)}
+body.brand-home main .credibility-strip .credibility-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+body.brand-home main .credibility-strip .credibility-metrics article{padding:19px 18px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:rgba(255,255,255,.035)}
+body.brand-home main .credibility-strip .credibility-metrics article strong,body.brand-home main .credibility-strip .credibility-metrics article span{display:block}
+body.brand-home main .credibility-strip .credibility-metrics article strong{margin-bottom:8px;color:#fff}
+body.brand-home main .credibility-strip .credibility-metrics article span{color:#cbd5e1;line-height:1.6}
+body.brand-home main .credibility-strip .credibility-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+body.brand-home main .credibility-strip .credibility-proof>div{padding:15px 16px;border-left:2px solid #a78bfa;background:rgba(255,255,255,.035)}
+body.brand-home main .credibility-strip .credibility-proof strong,body.brand-home main .credibility-strip .credibility-proof span{display:block}
+body.brand-home main .credibility-strip .credibility-proof strong{margin-bottom:5px;color:#fff}
+body.brand-home main .credibility-strip .credibility-proof span{color:#cbd5e1;font-size:.88em;line-height:1.5}
+body.brand-home main .credibility-strip .credibility-footer{display:flex;justify-content:space-between;align-items:center;gap:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)}
+body.brand-home main .credibility-strip .credibility-footer>p{display:flex;flex-direction:column;gap:5px;margin:0}
+body.brand-home main .credibility-strip .credibility-footer>p strong{color:#fff;font-size:1rem}
+body.brand-home main .credibility-strip .credibility-footer>p span{color:#cbd5e1;font-size:.82rem;line-height:1.45}
+body.brand-home main .credibility-strip .credibility-footer>div{display:flex;flex-wrap:wrap;gap:12px 22px}
+@media(max-width:760px){body.brand-home main .credibility-strip .credibility-metrics,body.brand-home main .credibility-strip .credibility-proof{grid-template-columns:1fr}body.brand-home main .credibility-strip .credibility-footer{align-items:flex-start;flex-direction:column}}
+</style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -834,35 +853,17 @@ body.brand-home main .hi-footnote{padding-top:13px;margin-top:13px;border-top:1p
     </section>
 
     <section class="credibility-strip" aria-labelledby="credibility-title">
-      <div class="credibility-inner">
-        <div class="credibility-heading">
-          <p class="brand-eyebrow">COMMERCIAL THINKING / ANALYTICAL EVIDENCE</p>
-          <h2 id="credibility-title">Commercial insight.<br><em>Backed by analytical expertise.</em></h2>
-          <p>I bring financial and commercial understanding together with data science to help Shopify businesses see what customer behaviour means for repeat revenue, customer value and the decisions that shape growth.</p>
-        </div>
-        <div class="credibility-metrics" aria-label="How the work creates business value">
-          <article><strong>Commercial perspective</strong><span>Connect customer behaviour with revenue, costs, margins and the economics behind growth.</span></article>
-          <article><strong>Analytical depth</strong><span>Use Python, SQL, statistics and machine learning to find patterns that basic reporting can miss.</span></article>
-          <article><strong>Practical direction</strong><span>Translate the evidence into clear priorities, meaningful findings and next steps.</span></article>
-        </div>
-        <div class="credibility-questions">
-          <div class="credibility-questions-heading">
-            <p class="brand-eyebrow">THE BUSINESS QUESTIONS THAT MATTER</p>
-            <p>Analysis should help you answer questions such as:</p>
-          </div>
-          <div class="credibility-question-grid">
-            <p><span>01</span> Which customers create the most value over time?</p>
-            <p><span>02</span> Where are repeat-purchase opportunities being missed?</p>
-            <p><span>03</span> Which customer groups deserve more attention?</p>
-            <p><span>04</span> What should the business focus on next?</p>
-          </div>
-        </div>
-        <div class="credibility-footer">
-          <p><strong>10+</strong><span>Years of professional experience</span><i aria-hidden="true"></i><strong>100+</strong><span>Projects completed</span></p>
-          <div><a href="/work-with-me/">Explore my professional background ↗</a><a href="/case-studies/">See the analytical work ↗</a></div>
-        </div>
-      </div>
-    </section>
+<div class="credibility-inner">
+<div class="credibility-heading"><p class="brand-eyebrow">HOW THE ANALYSIS IS BUILT</p><h2 id="credibility-title">Evidence first.<br><em>Business decisions next.</em></h2><p>Useful recommendations start with reliable definitions, careful validation and a clear understanding of what the data can and cannot tell you.</p></div>
+<div class="credibility-metrics" aria-label="Three principles behind the analysis">
+<article><strong>Validate the numbers</strong><span>Reconcile orders, payments and refunds before interpreting commercial performance.</span></article>
+<article><strong>Understand customers</strong><span>Analyse repeat purchasing, cohorts and customer-value segments over meaningful time windows.</span></article>
+<article><strong>Make findings useful</strong><span>Translate the evidence into clear priorities, limitations and practical next steps.</span></article>
+</div>
+<div class="credibility-questions"><div class="credibility-questions-heading"><p class="brand-eyebrow">SEE THE WORK, NOT JUST THE PROMISE</p><p>Explore a complete worked example, including its methods and limitations.</p></div>
+<div class="credibility-proof"><div><strong>Python + SQL</strong><span>Reproducible analytical workflow</span></div><div><strong>Metric definitions</strong><span>Transparent calculations and observation windows</span></div><div><strong>Honest reporting</strong><span>Synthetic portfolio data clearly identified</span></div></div></div>
+<div class="credibility-footer"><p><strong>Explore the analysis</strong><span>Northstar Home &amp; Living · independent portfolio case study · synthetic educational dataset</span></p><div><a href="/case-studies/repeat-revenue/">View the case study ↗</a><a href="https://github.com/nur-alam-analytics/New-Website/tree/main/projects/ecommerce-repeat-revenue-diagnostic" target="_blank" rel="noopener noreferrer">Review the reproducible project ↗</a></div></div>
+</div></section>
 
     <section class="brand-diagnostic" id="repeat-revenue-diagnostic" aria-labelledby="diagnostic-title">
       <div class="brand-diagnostic-inner">
