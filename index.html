@@ -1815,5 +1815,39 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
     }
   }
 </style>
+
+<style id="homepage-navigation-balanced-layout">
+  /* Give the full navigation a consistent rhythm instead of clustering it at the far right. */
+  @media(min-width:901px){
+    body.brand-home header.site-header .nav-shell{
+      display:grid!important;
+      grid-template-columns:auto minmax(0,1fr)!important;
+      align-items:center!important;
+      column-gap:clamp(28px,3.5vw,54px)!important;
+    }
+    body.brand-home header.site-header .primary-nav{
+      display:flex!important;
+      width:100%!important;
+      min-width:0!important;
+      margin:0!important;
+      align-items:center!important;
+      justify-content:space-between!important;
+      gap:clamp(10px,1.35vw,20px)!important;
+    }
+    body.brand-home header.site-header .primary-nav a:not(.nav-cta){
+      flex:0 0 auto!important;
+      white-space:nowrap!important;
+      font-size:clamp(11px,.88vw,13px)!important;
+      letter-spacing:0!important;
+    }
+    body.brand-home header.site-header .primary-nav .nav-cta{
+      flex:0 0 auto!important;
+      white-space:nowrap!important;
+      padding:12px clamp(12px,1.15vw,17px)!important;
+      font-size:clamp(10px,.82vw,12px)!important;
+      line-height:1.2!important;
+    }
+  }
+</style>
 </body>
 </html>
