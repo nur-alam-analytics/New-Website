@@ -1495,6 +1495,46 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
     }
   </style>
 
+  <style id="analytics-toolbelt-style">
+    body.brand-home .analytics-toolbelt{
+      position:relative;overflow:hidden;width:100%;padding:25px 0 28px;
+      background:linear-gradient(90deg,#100d18 0%,#171126 48%,#100d18 100%);
+      border-top:1px solid rgba(167,139,250,.2);border-bottom:1px solid rgba(167,139,250,.2);
+    }
+    body.brand-home .analytics-toolbelt-inner{width:100%;margin:0 auto}
+    body.brand-home .analytics-toolbelt-label{
+      margin:0 24px 17px;text-align:center;color:#c4b5fd!important;
+      -webkit-text-fill-color:#c4b5fd!important;font:700 10px/1.4 'DM Mono',monospace;
+      letter-spacing:.24em;text-transform:uppercase;
+    }
+    body.brand-home .analytics-toolbelt-window{position:relative;overflow:hidden;width:100%;
+      mask-image:linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%);
+      -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%)}
+    body.brand-home .analytics-toolbelt-track{display:flex;width:max-content;animation:analytics-toolbelt-scroll 48s linear infinite}
+    body.brand-home .analytics-toolbelt-group{display:flex;align-items:center;flex:0 0 auto;gap:25px;padding:0 13px}
+    body.brand-home .analytics-toolbelt-group span{
+      color:#f5f0ff!important;-webkit-text-fill-color:#f5f0ff!important;
+      font:600 14px/1.5 'DM Sans',sans-serif;letter-spacing:.015em;white-space:nowrap;
+    }
+    body.brand-home .analytics-toolbelt-group span:nth-of-type(5n+1){color:#d8c8ff!important;-webkit-text-fill-color:#d8c8ff!important}
+    body.brand-home .analytics-toolbelt-group i{display:block;width:5px;height:5px;flex:0 0 5px;
+      border-radius:50%;background:#ed9b5c;box-shadow:0 0 10px rgba(237,155,92,.42)}
+    body.brand-home .analytics-toolbelt:hover .analytics-toolbelt-track{animation-play-state:paused}
+    @keyframes analytics-toolbelt-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media(max-width:600px){
+      body.brand-home .analytics-toolbelt{padding:21px 0 23px}
+      body.brand-home .analytics-toolbelt-label{font-size:9px;margin-bottom:14px}
+      body.brand-home .analytics-toolbelt-group{gap:18px}
+      body.brand-home .analytics-toolbelt-group span{font-size:12px}
+      body.brand-home .analytics-toolbelt-track{animation-duration:38s}
+    }
+    @media(prefers-reduced-motion:reduce){
+      body.brand-home .analytics-toolbelt-window{overflow-x:auto;mask-image:none;-webkit-mask-image:none}
+      body.brand-home .analytics-toolbelt-track{animation:none}
+      body.brand-home .analytics-toolbelt-group[aria-hidden="true"]{display:none}
+    }
+  </style>
+
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -1530,6 +1570,22 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
   <img src="/assets/Gemini_Generated_Image_5e476114ba5da61e.jpeg" alt="Customer analytics visual showing first and repeat purchases, customer lifetime value, cohort retention, repeat purchase rates and RFM customer segments" width="1536" height="1024" fetchpriority="high" decoding="async">
   <figcaption>Customer intelligence · Retention · Revenue · Segmentation</figcaption>
 </figure></section>
+
+    <section class="analytics-toolbelt" aria-label="Analytics tools and technologies">
+      <div class="analytics-toolbelt-inner">
+        <p class="analytics-toolbelt-label">THE ANALYTICS TOOLKIT</p>
+        <div class="analytics-toolbelt-window">
+          <div class="analytics-toolbelt-track">
+            <div class="analytics-toolbelt-group" aria-hidden="false">
+              <span>Python</span><i></i><span>SQL</span><i></i><span>pandas</span><i></i><span>NumPy</span><i></i><span>scikit-learn</span><i></i><span>XGBoost</span><i></i><span>LightGBM</span><i></i><span>Statistical Analysis</span><i></i><span>Jupyter</span><i></i><span>Power BI</span><i></i><span>SQL Server</span><i></i><span>Streamlit</span><i></i><span>Git &amp; GitHub</span>
+            </div>
+            <div class="analytics-toolbelt-group" aria-hidden="true">
+              <span>Python</span><i></i><span>SQL</span><i></i><span>pandas</span><i></i><span>NumPy</span><i></i><span>scikit-learn</span><i></i><span>XGBoost</span><i></i><span>LightGBM</span><i></i><span>Statistical Analysis</span><i></i><span>Jupyter</span><i></i><span>Power BI</span><i></i><span>SQL Server</span><i></i><span>Streamlit</span><i></i><span>Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="credibility-strip" aria-labelledby="credibility-title">
       <div class="credibility-inner">
