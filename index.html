@@ -725,6 +725,57 @@
     @media(max-width:820px){body.brand-home main .brand-hero .brand-hero-video{opacity:.5!important;object-position:72% center!important}body.brand-home main .brand-hero:before{background:linear-gradient(180deg,rgba(8,9,13,.52),rgba(8,9,13,.72))!important}}
     @media(prefers-reduced-motion:reduce){body.brand-home main .brand-hero .brand-hero-video{display:none!important}}</style>
 
+<style id="homepage-hero-insights-dashboard">
+body.brand-home main .hero-insights{position:relative!important;display:block!important;min-width:0!important;width:100%!important;padding:clamp(18px,2.2vw,28px)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:15px!important;background:linear-gradient(145deg,#141923,#0b0e15)!important;box-shadow:0 28px 80px rgba(0,0,0,.34)!important;overflow:hidden!important;color:#fff!important}
+body.brand-home main .hero-insights:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,#ff9a3d 0 34%,#a78bfa 34% 66%,transparent 90%)}
+body.brand-home main .hi-topline,body.brand-home main .hi-chart-head,body.brand-home main .hi-small-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+body.brand-home main .hi-topline{padding-bottom:16px;border-bottom:1px solid #ffffff19;font:600 9px 'DM Mono',monospace;letter-spacing:.12em}
+body.brand-home main .hi-source{color:#b69cff!important;font-size:8px}
+body.brand-home main .hi-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:17px 0;border-bottom:1px solid #ffffff19}
+body.brand-home main .hi-kpis article{min-width:0;padding:0 11px;border-right:1px solid #ffffff19}
+body.brand-home main .hi-kpis article:first-child{padding-left:0}body.brand-home main .hi-kpis article:last-child{padding-right:0;border:0}
+body.brand-home main .hi-kpis article>span{display:block;min-height:25px;color:#aeb8c8!important;font:500 8px/1.45 'DM Mono',monospace;letter-spacing:.045em}
+body.brand-home main .hi-kpis strong{display:block;margin:4px 0;color:#fff!important;font-size:clamp(16px,1.9vw,24px);line-height:1.1;letter-spacing:-.04em;white-space:nowrap}
+body.brand-home main .hi-kpis strong i{font-size:10px;font-style:normal;color:#c5ceda!important}
+body.brand-home main .hi-kpis small{display:block;color:#aeb8c8!important;font-size:9px;line-height:1.4}
+body.brand-home main .hi-chart-panel{padding:18px 0 12px}
+body.brand-home main .hi-chart-head>div>span,body.brand-home main .hi-small-head{font:500 8px/1.5 'DM Mono',monospace;letter-spacing:.09em;color:#b69cff!important}
+body.brand-home main .hi-chart-head>div>strong{display:block;margin-top:5px;color:#fff!important;font-size:15px}
+body.brand-home main .hi-chart-unit{color:#aeb8c8!important;font:500 8px 'DM Mono',monospace}
+body.brand-home main .hi-line-chart{display:block;width:100%;height:auto;margin-top:10px}
+body.brand-home main .hi-grid path{fill:none;stroke:#ffffff20;stroke-width:1;stroke-dasharray:2 5}
+body.brand-home main .hi-grid .hi-axis{stroke:#ffffff60;stroke-dasharray:none}
+body.brand-home main .hi-y-labels text,body.brand-home main .hi-x-labels text{fill:#aeb8c8;font:10px 'IBM Plex Sans',sans-serif;text-anchor:end}
+body.brand-home main .hi-x-labels text{text-anchor:middle}
+body.brand-home main .hi-area{fill:url(#hi-line-fill)}
+body.brand-home main .hi-line{fill:none;stroke:#ff9a3d;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:720;stroke-dashoffset:720;animation:hi-line-reveal 1.5s .25s ease forwards}
+body.brand-home main .hi-points circle{fill:#111722;stroke:#ffb36f;stroke-width:2.2}
+body.brand-home main .hi-value-labels text{fill:#fff;font:600 10px 'IBM Plex Sans',sans-serif;text-anchor:middle}
+body.brand-home main .hi-bottom{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-top:15px;border-top:1px solid #ffffff19}
+body.brand-home main .hi-small-head span:last-child{color:#aeb8c8!important}
+body.brand-home main .hi-segment-content{display:flex;align-items:center;gap:12px;margin-top:8px}
+body.brand-home main .hi-donut{width:clamp(88px,9vw,112px);flex:0 0 auto}
+body.brand-home main .hi-donut circle{fill:none;stroke-width:13}
+body.brand-home main .hi-donut-track{stroke:#697181}
+body.brand-home main .hi-donut-top{stroke:#ff9a3d;stroke-dasharray:32.36 320.44;transform:rotate(-90deg);transform-origin:70px 70px}
+body.brand-home main .hi-donut-high{stroke:#a78bfa;stroke-dasharray:54.17 320.44;stroke-dashoffset:-32.36;transform:rotate(-90deg);transform-origin:70px 70px}
+body.brand-home main .hi-donut-number{fill:#fff;font:700 19px 'IBM Plex Sans',sans-serif;text-anchor:middle}
+body.brand-home main .hi-donut-label{fill:#bfc8d5;font:7px 'DM Mono',monospace;text-anchor:middle}
+body.brand-home main .hi-legend{flex:1;min-width:0}
+body.brand-home main .hi-legend p{display:grid;grid-template-columns:8px minmax(0,1fr) auto;align-items:center;gap:6px;margin:7px 0;color:#dce3ed!important;font-size:9px;white-space:nowrap}
+body.brand-home main .hi-legend i{width:7px;height:7px;border-radius:2px}
+body.brand-home main .hi-key-top{background:#ff9a3d}body.brand-home main .hi-key-high{background:#a78bfa}body.brand-home main .hi-key-other{background:#697181}
+body.brand-home main .hi-legend b{color:#fff!important;font-size:9px}
+body.brand-home main .hi-insight{align-self:stretch;padding:13px 14px;border:1px solid #a78bfa40;border-radius:9px;background:#a78bfa0d}
+body.brand-home main .hi-insight>span{display:block;color:#b69cff!important;font:500 8px 'DM Mono',monospace}
+body.brand-home main .hi-insight strong{display:block;margin:9px 0 6px;color:#fff!important;font-size:15px;line-height:1.2}
+body.brand-home main .hi-insight p{margin:0;color:#cbd5e1!important;font-size:10px;line-height:1.55}
+body.brand-home main .hi-footnote{padding-top:13px;margin-top:13px;border-top:1px solid #ffffff19;color:#9ca8b8!important;font:500 7px/1.5 'DM Mono',monospace;letter-spacing:.05em}
+@keyframes hi-line-reveal{to{stroke-dashoffset:0}}
+@media(max-width:980px){body.brand-home main .brand-hero{grid-template-columns:minmax(0,1fr)!important}body.brand-home main .hero-insights{max-width:720px;margin-inline:auto}}
+@media(max-width:560px){body.brand-home main .hero-insights{padding:15px!important}body.brand-home main .hi-kpis article{padding:0 6px}body.brand-home main .hi-kpis article>span{font-size:7px;min-height:30px}body.brand-home main .hi-kpis strong{font-size:15px}body.brand-home main .hi-kpis small{font-size:8px}body.brand-home main .hi-bottom{grid-template-columns:1fr;gap:13px}body.brand-home main .hi-value-labels text{font-size:9px}body.brand-home main .hi-y-labels text,body.brand-home main .hi-x-labels text{font-size:9px}}
+@media(prefers-reduced-motion:reduce){body.brand-home main .hi-line{animation:none;stroke-dashoffset:0}}
+</style>
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -746,72 +797,27 @@
 </header>
   <main id="main">
     <section class="brand-hero section-shell" aria-labelledby="brand-hero-title">
-    <video class="brand-hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"><source src="/assets/Data_science_video_generation_brief_1080p_optimized%20(3).mp4" type="video/mp4"></video>
-      <div class="brand-hero-copy">
-        <p class="brand-eyebrow"><span></span> CUSTOMER RETENTION &amp; REVENUE ANALYTICS FOR SHOPIFY</p>
-        <h1 id="brand-hero-title">Know what repeat revenue is worth, <em>not just how much it is.</em></h1>
-        <p class="brand-hero-lede">I analyse Shopify customer and order data to show who comes back, when they return and where repeat purchasing creates customer value.</p>
-        <div class="brand-hero-offer" aria-label="Repeat Revenue Diagnostic: 1,000 US dollars fixed fee, typically 7 to 10 business days">
-          <strong>US$1,000</strong><span>Fixed fee</span><i aria-hidden="true"></i><span>7–10 business days</span><i aria-hidden="true"></i><span>Report + walkthrough</span>
-        </div>
-        <div class="brand-hero-actions">
-          <a class="brand-button brand-button-dark" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute fit review <span aria-hidden="true">↗</span></a>
-          <a class="brand-text-link" href="#repeat-revenue-diagnostic">See what’s included <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="brand-hero-nda">An NDA can be signed before you share business data.</p>
-      </div>
-      <div class="growth-dashboard" aria-label="Four animated analytics views covering retention, customer value, repeat revenue and customer segments">
-        <div class="gd-storyline" aria-label="Four analytics views: retention, customer value, repeat revenue and segments">
-          <span class="is-active" aria-current="step">RETENTION</span><i></i><span>LIFETIME VALUE</span><i></i><span>REPEAT REVENUE</span><i></i><span>SEGMENTS</span>
-          <b aria-hidden="true"></b>
-        </div>
-        <div class="gd-main-chart">
-          <div class="gd-chart-heading"><div><span>01 / CUSTOMER RETENTION</span><strong>Which customers keep coming back?</strong></div><em>RETENTION BY COHORT</em></div>
-          <svg class="gd-retention-plot" viewBox="0 0 620 238" role="img" aria-label="Customer retention by cohort across six months">
-            <defs>
-              <linearGradient id="retention-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9142" stop-opacity=".18"/><stop offset="1" stop-color="#ff9142" stop-opacity="0"/></linearGradient>
-            </defs>
-            <g class="gd-grid">
-              <path d="M58 22H600M58 66H600M58 110H600M58 154H600M58 198H600"/>
-              <path class="gd-axis" d="M58 22V198H600"/>
-            </g>
-            <g class="gd-axis-labels">
-              <text x="8" y="26">100%</text><text x="18" y="70">75%</text><text x="18" y="114">50%</text><text x="18" y="158">25%</text><text x="35" y="202">0%</text>
-              <text x="58" y="222" text-anchor="middle">M0</text><text x="166" y="222" text-anchor="middle">M1</text><text x="274" y="222" text-anchor="middle">M2</text><text x="382" y="222" text-anchor="middle">M3</text><text x="490" y="222" text-anchor="middle">M4</text><text x="598" y="222" text-anchor="middle">M5</text>
-            </g>
-            <path class="gd-area" d="M58 22 C95 31 128 45 166 60 S238 83 274 91 S346 111 382 120 S454 139 490 146 S562 159 598 166 L598 198H58Z"/>
-            <path class="gd-line gd-line-a" d="M58 22 C95 31 128 45 166 60 S238 83 274 91 S346 111 382 120 S454 139 490 146 S562 159 598 166"/>
-            <path class="gd-line gd-line-b" d="M58 22 C96 40 130 59 166 77 S238 101 274 113 S346 132 382 142 S454 159 490 166 S562 180 598 184"/>
-            <path class="gd-line gd-line-c" d="M58 22 C96 27 130 37 166 48 S238 66 274 73 S346 88 382 95 S454 108 490 115 S562 127 598 133"/>
-            <g class="gd-data-points gd-points-a"><circle cx="58" cy="22" r="3.2"/><circle cx="166" cy="60" r="3.2"/><circle cx="274" cy="91" r="3.2"/><circle cx="382" cy="120" r="3.2"/><circle cx="490" cy="146" r="3.2"/><circle cx="598" cy="166" r="4.2"/></g>
-            <g class="gd-data-points gd-points-b"><circle cx="58" cy="22" r="2.7"/><circle cx="166" cy="77" r="2.7"/><circle cx="274" cy="113" r="2.7"/><circle cx="382" cy="142" r="2.7"/><circle cx="490" cy="166" r="2.7"/><circle cx="598" cy="184" r="3.8"/></g>
-            <g class="gd-data-points gd-points-c"><circle cx="58" cy="22" r="2.7"/><circle cx="166" cy="48" r="2.7"/><circle cx="274" cy="73" r="2.7"/><circle cx="382" cy="95" r="2.7"/><circle cx="490" cy="115" r="2.7"/><circle cx="598" cy="133" r="3.8"/></g>
-          </svg>
-        </div>
-        <div class="gd-lower">
-          <div class="gd-cohort"><div class="gd-small-head"><span>02 / COHORT ANALYSIS</span><b>MONTHLY RETENTION (%)</b></div>
-            <div class="gd-heatmap" role="img" aria-label="Monthly customer retention by acquisition cohort">
-              <span></span><span>M0</span><span>M1</span><span>M2</span><span>M3</span><span>M4</span>
-              <b>JAN</b><i class="h100">100%</i><i class="h78">78%</i><i class="h60">60%</i><i class="h48">48%</i><i class="h35">35%</i>
-              <b>FEB</b><i class="h100">100%</i><i class="h82">82%</i><i class="h64">64%</i><i class="h50">50%</i><i class="h40">40%</i>
-              <b>MAR</b><i class="h100">100%</i><i class="h72">72%</i><i class="h56">56%</i><i class="h42">42%</i><i class="h30">30%</i>
-              <b>APR</b><i class="h100">100%</i><i class="h86">86%</i><i class="h68">68%</i><i class="h54">54%</i><i class="h44">44%</i>
-            </div>
-          </div>
-          <div class="gd-forecast"><div class="gd-small-head"><span>03 / DEMAND FORECAST</span><b>FORWARD VIEW</b></div>
-            <svg viewBox="0 0 300 122" role="img" aria-label="Historical demand and projected demand trend">
-              <g class="gd-grid"><path d="M8 20H292M8 55H292M8 90H292"/></g>
-              <path class="gd-history" d="M8 86 C31 78 43 91 65 69 S99 74 119 55 S151 67 171 45"/>
-              <path class="gd-forecast-divider" d="M171 10V94"/>
-              <path class="gd-projection" d="M171 45 C197 38 208 51 230 30 S267 22 292 9"/>
-              <path class="gd-forecast-band" d="M171 45 C197 23 208 36 230 15 S267 7 292 0 L292 28 C267 38 250 42 230 47 S197 56 171 45Z"/>
-              <text x="8" y="115">PAST</text><text x="244" y="115">FUTURE →</text>
-            </svg>
-            <div class="gd-forecast-note"><span class="gd-forecast-key-history"></span>HISTORICAL <span class="gd-forecast-key-projection"></span>PROJECTED <span class="gd-forecast-key-range"></span>FORECAST RANGE</div>
-          </div>
-        </div>
-        <div class="gd-footer"><span>CUSTOMER DATA</span><b>→</b><span>CLEAR DECISIONS</span></div>
-      </div>
+    <div class="hero-insights" aria-label="Portfolio analytics dashboard using synthetic educational e-commerce data">
+<div class="hi-topline"><span>REPEAT REVENUE ANALYSIS</span><span class="hi-source">PORTFOLIO DATA · 2023–2025</span></div>
+<div class="hi-kpis">
+<article><span>90-DAY REPEAT PURCHASE</span><strong>35.90%</strong><small>Fully observed customers</small></article>
+<article><span>TIME TO SECOND ORDER</span><strong>137.64 <i>days</i></strong><small>Median among repeat buyers</small></article>
+<article><span>NET COLLECTED</span><strong>$60.07m</strong><small>After recorded refunds</small></article>
+</div>
+<div class="hi-chart-panel"><div class="hi-chart-head"><div><span>01 / REPEAT PURCHASE</span><strong>Customers returning over time</strong></div><span class="hi-chart-unit">REPEAT RATE</span></div>
+<svg class="hi-line-chart" viewBox="0 0 620 230" role="img" aria-label="Repeat purchase rate: 15.74 percent at 30 days, 26.65 percent at 60 days, 35.90 percent at 90 days, 56.64 percent at 180 days and 80.61 percent at 365 days">
+<defs><linearGradient id="hi-line-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a3d" stop-opacity=".22"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></linearGradient></defs>
+<g class="hi-grid"><path d="M54 22H600M54 65H600M54 108H600M54 151H600M54 194H600"/><path class="hi-axis" d="M54 22V194H600"/></g>
+<g class="hi-y-labels"><text x="42" y="26">100%</text><text x="42" y="69">75%</text><text x="42" y="112">50%</text><text x="42" y="155">25%</text><text x="42" y="198">0%</text></g>
+<path class="hi-area" d="M74 167L198 148L322 132L446 96L570 55L570 194H74Z"/><path class="hi-line" d="M74 167L198 148L322 132L446 96L570 55"/>
+<g class="hi-points"><circle cx="74" cy="167" r="4"/><circle cx="198" cy="148" r="4"/><circle cx="322" cy="132" r="4"/><circle cx="446" cy="96" r="4"/><circle cx="570" cy="55" r="4"/></g>
+<g class="hi-x-labels"><text x="74" y="218">30D</text><text x="198" y="218">60D</text><text x="322" y="218">90D</text><text x="446" y="218">180D</text><text x="570" y="218">365D</text></g>
+<g class="hi-value-labels"><text x="74" y="153">15.74%</text><text x="198" y="134">26.65%</text><text x="322" y="118">35.90%</text><text x="446" y="82">56.64%</text><text x="570" y="41">80.61%</text></g></svg></div>
+<div class="hi-bottom"><div class="hi-segment-panel"><div class="hi-small-head"><span>02 / CUSTOMER VALUE</span><span>RFM SNAPSHOT</span></div><div class="hi-segment-content">
+<svg class="hi-donut" viewBox="0 0 140 140" role="img" aria-label="RFM customer value mix: 10.1 percent top tier, 16.9 percent high value, 73 percent other tiers"><circle class="hi-donut-track" cx="70" cy="70" r="51"/><circle class="hi-donut-top" cx="70" cy="70" r="51"/><circle class="hi-donut-high" cx="70" cy="70" r="51"/><text x="70" y="66" class="hi-donut-number">27.0%</text><text x="70" y="82" class="hi-donut-label">TOP VALUE</text></svg>
+<div class="hi-legend"><p><i class="hi-key-top"></i><span>Top tier</span><b>10.1%</b></p><p><i class="hi-key-high"></i><span>High value</span><b>16.9%</b></p><p><i class="hi-key-other"></i><span>Other tiers</span><b>73.0%</b></p></div></div></div>
+<div class="hi-insight"><span>THE COMMERCIAL SIGNAL</span><strong>Understand the full buying cycle.</strong><p>Repeat purchase builds over time. Fixed observation windows make the comparison more meaningful.</p></div></div>
+<div class="hi-footnote">SOURCE: ANALYTICS ENGINEERING · SYNTHETIC EDUCATIONAL DATASET · NOT CLIENT RESULTS</div></div>
     </section>
 
     <section class="credibility-strip" aria-labelledby="credibility-title">
