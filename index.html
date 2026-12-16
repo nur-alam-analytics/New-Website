@@ -1512,11 +1512,19 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
       -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%)}
     body.brand-home .analytics-toolbelt-track{display:flex;width:max-content;animation:analytics-toolbelt-scroll 48s linear infinite}
     body.brand-home .analytics-toolbelt-group{display:flex;align-items:center;flex:0 0 auto;gap:25px;padding:0 13px}
-    body.brand-home .analytics-toolbelt-group span{
-      color:#f5f0ff!important;-webkit-text-fill-color:#f5f0ff!important;
-      font:600 14px/1.5 'DM Sans',sans-serif;letter-spacing:.015em;white-space:nowrap;
+    body.brand-home .analytics-toolbelt-group .analytics-toolbelt-item{
+      display:inline-flex;align-items:center;gap:10px;color:#f5f0ff!important;
+      -webkit-text-fill-color:#f5f0ff!important;font:600 14px/1.5 'DM Sans',sans-serif;
+      letter-spacing:.015em;white-space:nowrap;
     }
-    body.brand-home .analytics-toolbelt-group span:nth-of-type(5n+1){color:#d8c8ff!important;-webkit-text-fill-color:#d8c8ff!important}
+    body.brand-home .analytics-toolbelt-item img{display:block;width:23px;height:23px;object-fit:contain;flex:0 0 23px}
+    body.brand-home .analytics-toolbelt-item b{font:inherit;color:inherit}
+    body.brand-home .analytics-toolbelt-monogram{
+      display:inline-flex;align-items:center;justify-content:center;min-width:23px;height:23px;
+      padding:0 4px;box-sizing:border-box;border:1px solid rgba(196,181,253,.55);
+      border-radius:5px;color:#d8c8ff!important;-webkit-text-fill-color:#d8c8ff!important;
+      font:700 9px/1 'DM Mono',monospace;letter-spacing:-.04em;
+    }
     body.brand-home .analytics-toolbelt-group i{display:block;width:5px;height:5px;flex:0 0 5px;
       border-radius:50%;background:#ed9b5c;box-shadow:0 0 10px rgba(237,155,92,.42)}
     body.brand-home .analytics-toolbelt:hover .analytics-toolbelt-track{animation-play-state:paused}
@@ -1525,7 +1533,8 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
       body.brand-home .analytics-toolbelt{padding:21px 0 23px}
       body.brand-home .analytics-toolbelt-label{font-size:9px;margin-bottom:14px}
       body.brand-home .analytics-toolbelt-group{gap:18px}
-      body.brand-home .analytics-toolbelt-group span{font-size:12px}
+      body.brand-home .analytics-toolbelt-group .analytics-toolbelt-item{font-size:12px;gap:8px}
+      body.brand-home .analytics-toolbelt-item img{width:20px;height:20px;flex-basis:20px}
       body.brand-home .analytics-toolbelt-track{animation-duration:38s}
     }
     @media(prefers-reduced-motion:reduce){
@@ -1576,12 +1585,8 @@ body.brand-home main .hi-footnote{border-color:#344154!important;color:#b7c2d1!i
         <p class="analytics-toolbelt-label">THE ANALYTICS TOOLKIT</p>
         <div class="analytics-toolbelt-window">
           <div class="analytics-toolbelt-track">
-            <div class="analytics-toolbelt-group" aria-hidden="false">
-              <span>Python</span><i></i><span>SQL</span><i></i><span>pandas</span><i></i><span>NumPy</span><i></i><span>scikit-learn</span><i></i><span>XGBoost</span><i></i><span>LightGBM</span><i></i><span>Statistical Analysis</span><i></i><span>Jupyter</span><i></i><span>Power BI</span><i></i><span>SQL Server</span><i></i><span>Streamlit</span><i></i><span>Git &amp; GitHub</span>
-            </div>
-            <div class="analytics-toolbelt-group" aria-hidden="true">
-              <span>Python</span><i></i><span>SQL</span><i></i><span>pandas</span><i></i><span>NumPy</span><i></i><span>scikit-learn</span><i></i><span>XGBoost</span><i></i><span>LightGBM</span><i></i><span>Statistical Analysis</span><i></i><span>Jupyter</span><i></i><span>Power BI</span><i></i><span>SQL Server</span><i></i><span>Streamlit</span><i></i><span>Git &amp; GitHub</span>
-            </div>
+            <div class="analytics-toolbelt-group" aria-hidden="false"><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Python</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><span class="analytics-toolbelt-monogram" aria-hidden="true">SQL</span><b>SQL</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/pandas/150458" alt="" width="23" height="23" loading="lazy" decoding="async"><b>pandas</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/numpy/013243" alt="" width="23" height="23" loading="lazy" decoding="async"><b>NumPy</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="" width="23" height="23" loading="lazy" decoding="async"><b>scikit-learn</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/xgboost/EC6B23" alt="" width="23" height="23" loading="lazy" decoding="async"><b>XGBoost</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><span class="analytics-toolbelt-monogram" aria-hidden="true">LGBM</span><b>LightGBM</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><span class="analytics-toolbelt-monogram" aria-hidden="true">Σ</span><b>Statistical Analysis</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/jupyter/F37626" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Jupyter</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/powerbi/F2C811" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Power BI</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="" width="23" height="23" loading="lazy" decoding="async"><b>SQL Server</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Streamlit</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Git</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" width="23" height="23" loading="lazy" decoding="async"><b>GitHub</b></span></div>
+            <div class="analytics-toolbelt-group" aria-hidden="true"><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Python</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><span class="analytics-toolbelt-monogram" aria-hidden="true">SQL</span><b>SQL</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/pandas/150458" alt="" width="23" height="23" loading="lazy" decoding="async"><b>pandas</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/numpy/013243" alt="" width="23" height="23" loading="lazy" decoding="async"><b>NumPy</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="" width="23" height="23" loading="lazy" decoding="async"><b>scikit-learn</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/xgboost/EC6B23" alt="" width="23" height="23" loading="lazy" decoding="async"><b>XGBoost</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><span class="analytics-toolbelt-monogram" aria-hidden="true">LGBM</span><b>LightGBM</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><span class="analytics-toolbelt-monogram" aria-hidden="true">Σ</span><b>Statistical Analysis</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/jupyter/F37626" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Jupyter</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/powerbi/F2C811" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Power BI</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="" width="23" height="23" loading="lazy" decoding="async"><b>SQL Server</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Streamlit</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="23" height="23" loading="lazy" decoding="async"><b>Git</b></span><i aria-hidden="true"></i><span class="analytics-toolbelt-item"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" width="23" height="23" loading="lazy" decoding="async"><b>GitHub</b></span></div>
           </div>
         </div>
       </div>
