@@ -1,11 +1,11 @@
 -- Channel-level efficiency metrics; source table: campaign_performance
 WITH totals AS (
- SELECT channel, COUNT(*) campaign_months, SUM(impressions) impressions,
+ SELECT channel, COUNT(*) campaign_month_records, SUM(impressions) impressions,
  SUM(clicks) clicks, SUM(spend) spend, SUM(conversions) conversions,
  SUM(revenue) attributed_revenue
  FROM campaign_performance GROUP BY channel
 )
-SELECT channel,campaign_months,impressions,clicks,conversions,spend,attributed_revenue,
+SELECT channel,campaign_month_records,impressions,clicks,conversions,spend,attributed_revenue,
  1.0*clicks/NULLIF(impressions,0) ctr,
  1.0*conversions/NULLIF(clicks,0) conversion_rate,
  1.0*spend/NULLIF(clicks,0) cpc,
