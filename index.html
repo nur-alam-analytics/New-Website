@@ -714,6 +714,17 @@
     @media(max-width:560px){body.brand-home .credibility-metrics,.brand-home .credibility-question-grid{grid-template-columns:1fr}body.brand-home .credibility-metrics{gap:10px}body.brand-home .credibility-metrics article{min-height:0;padding:20px 17px}body.brand-home .credibility-metrics span{font-size:13px}body.brand-home .credibility-question-grid{gap:12px}body.brand-home .credibility-footer>div{flex-direction:column;gap:12px}}
   </style>
 
+
+  <style id="homepage-hero-video-layer">
+    /* The supplied motion asset is a restrained backdrop; the live analytics dashboard stays in front. */
+    body.brand-home main .growth-dashboard{position:relative!important;isolation:isolate!important;overflow:hidden!important;border-radius:18px!important;background:rgba(8,12,20,.72)!important}
+    body.brand-home main .growth-dashboard .gd-background-video{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;z-index:0!important;opacity:.28!important;pointer-events:none!important}
+    body.brand-home main .growth-dashboard:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(110deg,rgba(7,10,16,.78),rgba(7,10,16,.48) 48%,rgba(7,10,16,.7))}
+    body.brand-home main .growth-dashboard>*:not(.gd-background-video){position:relative!important;z-index:2!important}
+    @media(max-width:600px){body.brand-home main .growth-dashboard .gd-background-video{opacity:.18!important}}
+    @media(prefers-reduced-motion:reduce){body.brand-home main .growth-dashboard .gd-background-video{display:none!important}}
+  </style>
+
 </head>
 <body class="home-page brand-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -749,6 +760,7 @@
         <p class="brand-hero-nda">An NDA can be signed before you share business data.</p>
       </div>
       <div class="growth-dashboard" aria-label="Four animated analytics views covering retention, customer value, repeat revenue and customer segments">
+        <video class="gd-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="/assets/Data_science_video_generation_brief_1080p_optimized%20(3).mp4" type="video/mp4"></video>
         <div class="gd-storyline" aria-label="Four analytics views: retention, customer value, repeat revenue and segments">
           <span class="is-active" aria-current="step">RETENTION</span><i></i><span>CUSTOMER VALUE</span><i></i><span>REPEAT REVENUE</span><i></i><span>SEGMENTS</span>
           <b aria-hidden="true"></b>
