@@ -3332,3 +3332,45 @@ footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
     width:180px!important;height:58px!important;max-width:180px!important;max-height:58px!important;
   }
 }
+
+
+/* Brand lockup: cropped orange mark + accessible two-colour wordmark. */
+header.site-header a.brand,
+header.site-header .brand,
+.ds8-header .ds8-brand{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  gap:10px!important;width:230px!important;min-width:230px!important;max-width:230px!important;
+  height:62px!important;min-height:62px!important;flex:0 0 230px!important;
+  padding:5px 12px!important;overflow:hidden!important;border-radius:5px!important;
+  background:#172747!important;box-sizing:border-box!important;
+}
+header.site-header img.brand-logo,
+header.site-header .brand-logo,
+.ds8-header .ds8-brand img{
+  display:block!important;flex:0 0 48px!important;width:48px!important;height:48px!important;
+  min-width:48px!important;max-width:48px!important;min-height:48px!important;max-height:48px!important;
+  object-fit:cover!important;object-position:left center!important;
+}
+header.site-header a.brand::after,
+header.site-header .brand::after,
+.ds8-header .ds8-brand::after{
+  content:"NurAlam Analytics";display:block;white-space:nowrap;
+  font-family:Manrope,Inter,Arial,sans-serif;font-size:16px;font-weight:800;
+  line-height:1.1;letter-spacing:-.045em;
+  background:linear-gradient(90deg,#f16b4b 0 48%,#fff 48% 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+@media(max-width:760px){
+  header.site-header a.brand,header.site-header .brand,.ds8-header .ds8-brand{
+    width:196px!important;min-width:196px!important;max-width:196px!important;
+    height:58px!important;min-height:58px!important;flex-basis:196px!important;
+    gap:8px!important;padding:5px 9px!important;
+  }
+  header.site-header img.brand-logo,header.site-header .brand-logo,.ds8-header .ds8-brand img{
+    width:42px!important;height:42px!important;min-width:42px!important;max-width:42px!important;
+    min-height:42px!important;max-height:42px!important;flex-basis:42px!important;
+  }
+  header.site-header a.brand::after,header.site-header .brand::after,.ds8-header .ds8-brand::after{
+    font-size:14px;
+  }
+}
