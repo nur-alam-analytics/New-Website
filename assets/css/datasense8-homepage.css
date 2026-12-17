@@ -312,3 +312,19 @@ body.ds8-home :where(h1,h2,h3,p,a,span,strong){
   #experience .experience-type{margin-bottom:13px}
   #experience .experience-name{font-size:21px}
 }
+
+
+/* Ensure experience designations override the legacy white principle-grid text rule. */
+body.ds8-home #experience .experience-card > p{
+  color:#40516a!important;
+  font-size:15px!important;
+  line-height:1.6!important;
+  font-weight:600!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+body.ds8-home #experience .experience-type{
+  color:#65748a!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
