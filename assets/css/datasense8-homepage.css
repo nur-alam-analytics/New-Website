@@ -724,3 +724,19 @@ body.ds8-home .insight-list .card-link{font-size:11px}
   body.ds8-home .hero-actions { gap: 12px; }
   body.ds8-home .hero-actions .button-primary { padding-inline: 13px; }
 }
+
+
+/* Align the portrait nameplate flush with the photograph. */
+body.ds8-home .hero-visual-caption {
+  left: 24px;
+  right: 24px;
+  bottom: 0;
+  margin: 0;
+}
+@media (max-width: 640px) {
+  body.ds8-home .hero-visual-caption {
+    left: 18px;
+    right: 18px;
+    bottom: 0;
+  }
+}
