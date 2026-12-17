@@ -863,3 +863,101 @@ body.ds8-home .final-inner .button-primary:hover{
   border-color:#d94a2e!important;
   color:#fff!important;
 }
+
+
+/* Services page — use the homepage design system, while preserving service-specific content. */
+body.ds8-services-page{
+  --ink:#172744;--body:#34445b;--muted:#68778a;--line:#d8dee7;--soft:#f4f6f8;
+  color:var(--ink);font-family:var(--font);
+}
+body.ds8-services-page .ds8-container{width:min(1140px,calc(100% - 48px));margin-inline:auto}
+body.ds8-services-page .ds8-header{box-shadow:0 5px 22px rgba(18,35,59,.045);border-bottom-color:#e5e8ed}
+body.ds8-services-page .ds8-nav>a:not(.ds8-nav-cta){position:relative;min-height:42px;display:inline-flex;align-items:center;font-size:13px;font-weight:600;transition:color .2s ease}
+body.ds8-services-page .ds8-nav>a:not(.ds8-nav-cta):hover,
+body.ds8-services-page .ds8-nav>a[aria-current="page"]{color:var(--orange)}
+body.ds8-services-page .ds8-nav>a:not(.ds8-nav-cta)::after{content:"";position:absolute;left:0;right:0;bottom:5px;height:2px;border-radius:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
+body.ds8-services-page .ds8-nav>a:not(.ds8-nav-cta):hover::after,
+body.ds8-services-page .ds8-nav>a[aria-current="page"]::after{transform:scaleX(1)}
+body.ds8-services-page .ds8-nav-cta,
+body.ds8-services-page .button-primary{min-height:45px;padding:12px 19px;background:var(--orange)!important;border:1px solid var(--orange)!important;border-radius:4px;font-size:13px;font-weight:750;box-shadow:0 4px 12px rgba(241,107,75,.16);transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+body.ds8-services-page .ds8-nav-cta:hover,
+body.ds8-services-page .button-primary:hover{background:#d94a2e!important;border-color:#d94a2e!important;transform:translateY(-2px);box-shadow:0 8px 19px rgba(201,82,55,.22)}
+body.ds8-services-page .ds8-services-hero{position:relative;overflow:hidden;padding:66px 0 58px;background:radial-gradient(ellipse at 84% 12%,rgba(86,157,230,.2),transparent 34%),linear-gradient(116deg,#0b1f39 0%,#12385f 56%,#104875 100%);color:#fff}
+body.ds8-services-page .ds8-services-hero:after{content:"";position:absolute;width:430px;height:430px;right:-190px;top:-245px;border:1px solid rgba(255,255,255,.13);border-radius:50%;box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 78px rgba(255,255,255,.018);pointer-events:none}
+body.ds8-services-page .ds8-services-hero .ds8-container{position:relative;z-index:1}
+body.ds8-services-page .ds8-services-hero .eyebrow{color:#c7e0ff!important;font-size:11px;letter-spacing:.16em;font-weight:800}
+body.ds8-services-page .ds8-services-hero h1{max-width:790px;margin:0 0 18px;color:#fff;font-family:var(--display-font);font-size:clamp(42px,5.1vw,60px);line-height:1.075;letter-spacing:-.058em;font-weight:750;text-wrap:balance}
+body.ds8-services-page .ds8-services-hero h1 span{color:#ffb49c}
+body.ds8-services-page .ds8-services-intro{max-width:690px;margin:0;color:#edf4fc;font-size:16px;line-height:1.75}
+body.ds8-services-page .ds8-services-note{max-width:690px;margin:16px 0 0;color:#cbd9e9;font-size:12px;line-height:1.65}
+body.ds8-services-page .ds8-offers{padding:58px 0 64px;background:linear-gradient(180deg,#f3f7fc 0%,#f7f9fc 100%)}
+body.ds8-services-page .ds8-offers>.ds8-container{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+body.ds8-services-page .ds8-offer{display:flex;flex-direction:column;gap:20px;min-width:0;min-height:100%;padding:26px 27px 24px;background:linear-gradient(155deg,#fff 0%,#fafdff 100%);border:1px solid #dce6f1;border-top:3px solid var(--orange);border-radius:6px;box-shadow:0 7px 24px rgba(20,38,65,.065);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+body.ds8-services-page .ds8-offer:hover{transform:translateY(-3px);border-top-color:#d94a2e;box-shadow:0 16px 34px rgba(20,38,65,.12)}
+body.ds8-services-page .ds8-offer-meta{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;color:#68778a;font-size:12px}
+body.ds8-services-page .ds8-offer-meta span:first-child{display:inline-flex;align-items:center;justify-content:center;width:32px;height:28px;border:1px solid #f3d6ce;border-radius:3px;background:#fff4f0;color:#bd654e!important;font-family:var(--display-font);font-weight:800}
+body.ds8-services-page .ds8-offer-content{display:flex;flex:1;flex-direction:column;max-width:none}
+body.ds8-services-page .ds8-offer h2{margin:0 0 10px;color:#172744;font-family:var(--display-font);font-size:22px;line-height:1.25;letter-spacing:-.035em;font-weight:750}
+body.ds8-services-page .ds8-offer-content>p{margin:0 0 15px;color:#5d7086;font-size:14px;line-height:1.65}
+body.ds8-services-page .ds8-offer ul{display:grid;grid-template-columns:1fr;gap:7px;margin:0 0 22px;padding-left:19px}
+body.ds8-services-page .ds8-offer li{padding-left:2px;color:#40546b;font-size:13px;line-height:1.55}
+body.ds8-services-page .ds8-offer-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:16px;border-top:1px solid #edf0f4}
+body.ds8-services-page .ds8-offer-bottom strong{color:#172744;font-size:14px;font-weight:800}
+body.ds8-services-page .ds8-offer-bottom a,
+body.ds8-services-page .ds8-services-applies a{color:#bd654e!important;font-size:12px;font-weight:750}
+body.ds8-services-page .ds8-offer-bottom a:hover,
+body.ds8-services-page .ds8-services-applies a:hover{color:#d94a2e!important}
+body.ds8-services-page .ds8-services-applies{padding:30px 0;background:#fff;border-top:1px solid #e0e8f1;border-bottom:1px solid #e0e8f1}
+body.ds8-services-page .ds8-services-applies .eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:10px;color:#bd654e!important;font-size:10px;font-weight:800;letter-spacing:.17em}
+body.ds8-services-page .ds8-services-applies .eyebrow:before{content:"";width:25px;height:2px;background:var(--orange)}
+body.ds8-services-page .ds8-services-applies p{margin:0;color:#53677f;font-size:14px;line-height:1.7}
+body.ds8-services-page .ds8-services-applies .ds8-service-examples{margin-top:7px;font-size:12px}
+body.ds8-services-page .ds8-services-faq{padding:70px 0;background:#fff}
+body.ds8-services-page .ds8-services-faq .section-heading{max-width:790px;margin-bottom:28px}
+body.ds8-services-page .ds8-services-faq .section-heading .eyebrow{display:flex;align-items:center;gap:10px;color:#bd654e!important;font-size:10px;font-weight:800;letter-spacing:.17em}
+body.ds8-services-page .ds8-services-faq .section-heading .eyebrow:before{content:"";width:25px;height:2px;background:var(--orange)}
+body.ds8-services-page .ds8-services-faq .section-heading h2{margin:0;color:#172744;font-family:var(--display-font);font-size:clamp(34px,3.55vw,44px);line-height:1.12;letter-spacing:-.048em;font-weight:750}
+body.ds8-services-page .ds8-faq-list{border-top:1px solid #dce6f1}
+body.ds8-services-page .ds8-faq-list details{padding:19px 0;border-bottom:1px solid #dce6f1}
+body.ds8-services-page .ds8-faq-list summary{color:#172744;font-size:15px;font-weight:700;line-height:1.5}
+body.ds8-services-page .ds8-faq-list summary:after{color:var(--orange)}
+body.ds8-services-page .ds8-faq-list details p{max-width:800px;margin:12px 0 0;color:#5d7086;font-size:14px;line-height:1.7}
+body.ds8-services-page .ds8-final{margin:0;padding:55px 0;background:radial-gradient(ellipse at 88% 12%,rgba(124,184,255,.2),transparent 34%),linear-gradient(112deg,#102f54 0%,#0756a8 58%,#123f70 100%);border:0;text-align:center}
+body.ds8-services-page .ds8-final .final-inner{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;text-align:center}
+body.ds8-services-page .ds8-final .final-inner>div{max-width:700px}
+body.ds8-services-page .ds8-final .eyebrow{color:#d9e8f8!important}
+body.ds8-services-page .ds8-final .final-inner h2{margin:0 0 10px;color:#fff;font-family:var(--display-font);font-size:clamp(32px,3.8vw,43px);line-height:1.13;letter-spacing:-.045em}
+body.ds8-services-page .ds8-final .final-inner p:not(.eyebrow){margin:0;color:#e3edf8!important;font-size:15px;line-height:1.7}
+body.ds8-services-page .ds8-final .button-primary{min-height:48px;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+body.ds8-services-page .ds8-footer{padding:44px 0 0;background:#f7f9fc;border-top:1px solid #e0e8f1}
+body.ds8-services-page .ds8-footer .footer-grid{grid-template-columns:1.5fr 1fr 1fr;gap:30px;padding-bottom:36px}
+body.ds8-services-page .footer-brand{color:#172744;font-family:var(--display-font);font-size:19px;font-weight:800}
+body.ds8-services-page .footer-grid h3{color:#172744;font-size:13px;font-weight:800}
+body.ds8-services-page .footer-grid p{color:#68778a;font-size:12px;line-height:1.6}
+body.ds8-services-page .footer-grid>div>a:not(.footer-brand){color:#53677f;font-size:12px}
+body.ds8-services-page .ds8-footer a:hover{color:var(--orange)}
+body.ds8-services-page .footer-bottom{border-top:1px solid #e0e8f1;color:#68778a;font-size:11px}
+body.ds8-services-page :where(a,button,summary):focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+@media(max-width:900px){
+ body.ds8-services-page .ds8-container{width:calc(100% - 36px)}
+ body.ds8-services-page .ds8-offers>.ds8-container{gap:15px}
+ body.ds8-services-page .ds8-offer{padding:22px}
+}
+@media(max-width:640px){
+ body.ds8-services-page .ds8-services-hero{padding:44px 0 40px}
+ body.ds8-services-page .ds8-services-hero h1{font-size:clamp(36px,9.2vw,46px);line-height:1.08}
+ body.ds8-services-page .ds8-services-intro{font-size:15px}
+ body.ds8-services-page .ds8-offers{padding:38px 0 44px}
+ body.ds8-services-page .ds8-offers>.ds8-container{grid-template-columns:minmax(0,1fr);gap:15px}
+ body.ds8-services-page .ds8-offer{padding:22px 20px;gap:17px}
+ body.ds8-services-page .ds8-services-faq{padding:50px 0}
+ body.ds8-services-page .ds8-services-faq .section-heading h2{font-size:30px}
+ body.ds8-services-page .ds8-final{padding:44px 0}
+ body.ds8-services-page .ds8-footer .footer-grid{grid-template-columns:1fr 1fr;gap:24px 18px}
+}
+@media(max-width:380px){
+ body.ds8-services-page .ds8-offer-bottom{align-items:flex-start;flex-direction:column;gap:9px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.ds8-services-page .ds8-offer,body.ds8-services-page .ds8-nav>a:not(.ds8-nav-cta),body.ds8-services-page .ds8-nav-cta,body.ds8-services-page .button-primary{transition:none}
+}
