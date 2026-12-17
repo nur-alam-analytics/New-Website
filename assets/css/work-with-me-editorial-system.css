@@ -219,3 +219,37 @@ header.site-header nav#site-navigation>a.nav-cta{
   .hero-meta{flex-direction:column;gap:7px}
   .section-head h2,.fit h2,.final-cta h2{font-size:32px}
 }
+
+/* Exact homepage orange accents: warm CTA buttons and restrained editorial highlights. */
+body.work-with-me-page{
+  --na-home-orange:#f16b4b;
+}
+body.work-with-me-page header.site-header nav#site-navigation>a.nav-cta,
+body.work-with-me-page main a.button{
+  border:1px solid #f16b4b!important;
+  border-radius:3px!important;
+  background:#f16b4b!important;
+  color:#fff!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  font-size:13px!important;
+  font-weight:700!important;
+  box-shadow:none!important;
+  transition:background .18s,border-color .18s,transform .18s;
+}
+body.work-with-me-page header.site-header nav#site-navigation>a.nav-cta:hover,
+body.work-with-me-page main a.button:hover{
+  background:#d94a2e!important;
+  border-color:#d94a2e!important;
+  color:#fff!important;
+  transform:translateY(-1px);
+}
+body.work-with-me-page .mono{
+  color:#bd654e!important;
+}
+body.work-with-me-page .section-head .eyebrow,
+body.work-with-me-page .fit .eyebrow{
+  color:#bd654e!important;
+}
+body.work-with-me-page .hero h1 em{
+  color:#ffb29d!important;
+}
