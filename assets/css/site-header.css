@@ -20,14 +20,8 @@ header.site-header>.nav-shell{
   width:min(1160px,calc(100% - 48px));height:82px;min-height:82px;margin:0 auto;padding:0;gap:20px;
   box-sizing:border-box;
 }
-header.site-header a.brand{
-  display:flex;flex:0 0 64px;width:64px;min-width:64px;height:64px;min-height:64px;
-  align-items:center;justify-content:flex-start;margin:0;padding:0;
-}
-header.site-header img.brand-logo{
-  display:block;width:58px;height:58px;max-width:58px;max-height:58px;object-fit:contain;
-  object-position:center;margin:0;padding:0;
-}
+header.site-header a.brand{display:flex;flex:0 0 190px;width:190px;min-width:190px;height:62px;min-height:62px;align-items:center;justify-content:flex-start;margin:0;padding:0;overflow:visible}
+header.site-header img.brand-logo{display:block;width:180px;height:58px;max-width:180px;max-height:58px;object-fit:contain;object-position:left center;margin:0;padding:0}
 header.site-header nav#site-navigation{
   display:flex;align-items:center;justify-content:flex-end;gap:clamp(14px,1.7vw,24px);
   width:auto;height:auto;min-height:0;margin:0 0 0 auto;padding:0;
@@ -98,8 +92,8 @@ footer.site-footer .brand-logo,footer .brand-logo{width:72px;height:72px;max-wid
 @media(max-width:600px){
   header.site-header{height:74px;min-height:74px}
   header.site-header>.nav-shell{width:calc(100% - 32px);height:74px;min-height:74px;gap:12px}
-  header.site-header a.brand{flex-basis:60px;width:60px;min-width:60px;height:60px;min-height:60px}
-  header.site-header img.brand-logo{width:54px;height:54px;max-width:54px;max-height:54px}
+  header.site-header a.brand{flex-basis:166px;width:166px;min-width:166px;height:56px;min-height:56px}
+  header.site-header img.brand-logo{width:158px;height:52px;max-width:158px;max-height:52px}
   header.site-header nav#site-navigation{padding-right:18px;padding-left:18px}
   header.site-header nav#site-navigation.open{padding:8px 18px 18px}
 }
@@ -124,4 +118,41 @@ body.brand-home header.site-header nav#site-navigation,body.services-page header
  body.brand-home header.site-header>.nav-shell,body.services-page header.site-header>.nav-shell{width:calc(100% - 32px);height:74px;min-height:74px;gap:12px}
  body.brand-home header.site-header a.brand,body.services-page header.site-header a.brand{width:60px;min-width:60px;height:60px;min-height:60px}
  body.brand-home header.site-header img.brand-logo,body.services-page header.site-header img.brand-logo{width:54px;height:54px;max-width:54px;max-height:54px}
+}
+
+
+/* Keep the complete orange symbol + name wordmark intact on every page. */
+/* Shared full-wordmark logo sizing: preserve the orange symbol and the name built into Logo.webp. */
+header.site-header a.brand,
+header.site-header .brand,
+.ds8-header .ds8-brand{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  width:190px!important;min-width:190px!important;max-width:190px!important;
+  height:62px!important;min-height:62px!important;flex:0 0 190px!important;
+  overflow:visible!important;
+}
+header.site-header img.brand-logo,
+header.site-header .brand-logo,
+.ds8-header .ds8-brand img{
+  display:block!important;width:180px!important;height:58px!important;
+  min-width:180px!important;max-width:180px!important;
+  min-height:58px!important;max-height:58px!important;
+  flex:0 0 180px!important;object-fit:contain!important;object-position:left center!important;
+}
+footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
+  display:block!important;width:180px!important;height:58px!important;
+  max-width:180px!important;max-height:58px!important;object-fit:contain!important;object-position:left center!important;
+}
+@media(max-width:760px){
+  header.site-header a.brand,header.site-header .brand,.ds8-header .ds8-brand{
+    width:166px!important;min-width:166px!important;max-width:166px!important;
+    height:56px!important;min-height:56px!important;flex-basis:166px!important;
+  }
+  header.site-header img.brand-logo,header.site-header .brand-logo,.ds8-header .ds8-brand img{
+    width:158px!important;height:52px!important;min-width:158px!important;max-width:158px!important;
+    min-height:52px!important;max-height:52px!important;flex-basis:158px!important;
+  }
+  footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
+    width:158px!important;height:52px!important;max-width:158px!important;max-height:52px!important;
+  }
 }
