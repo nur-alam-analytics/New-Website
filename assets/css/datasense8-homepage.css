@@ -2825,3 +2825,52 @@ body.case-studies-index .cta-section{
 body.case-studies-index .cta-inner .button{
   background:#c94327!important;border-color:#c94327!important;color:#fff!important;
 }
+
+
+/* Final cross-page parity: convert legacy Repeat Revenue reading panels to
+   the same light evidence surfaces used by every other individual study.
+   The hero and final conversion CTA intentionally remain navy. */
+body.story-case-study.rr-case main .rr-section :is(.rr-metrics>div,.rr-callout,.rr-insight,.rr-action-card,.rr-compare>div,.rr-chart){
+  background:#fff!important;
+  border:1px solid #d8dee7!important;
+  border-radius:12px!important;
+  color:#43536a!important;
+  box-shadow:none!important;
+}
+body.story-case-study.rr-case main .rr-section :is(.rr-callout,.rr-insight,.rr-action-card){
+  padding:22px!important;
+}
+body.story-case-study.rr-case main .rr-section :is(.rr-metrics strong,.rr-callout b,.rr-insight b,.rr-action-card strong,.rr-compare strong,.rr-chart figcaption strong){
+  color:#172744!important;
+}
+body.story-case-study.rr-case main .rr-section :is(.rr-metrics span,.rr-callout p,.rr-insight p,.rr-action-card p,.rr-compare span,.rr-chart figcaption span,.rr-pair,.rr-pair small,.rr-pair-legend){
+  color:#43536a!important;
+}
+body.story-case-study.rr-case main .rr-section :is(.rr-table-wrap,.rr-mobile-scroll){
+  background:#fff!important;
+  border-color:#d8dee7!important;
+}
+body.story-case-study.rr-case main .rr-section :is(th,td){
+  border-color:#d8dee7!important;
+}
+body.story-case-study.rr-case main .rr-section th{
+  background:#f1f4f8!important;
+  color:#263a58!important;
+}
+body.story-case-study.rr-case main .rr-section td{
+  background:#fff!important;
+  color:#34445b!important;
+}
+body.story-case-study.rr-case main .rr-section .rr-track{
+  background:#e9eef5!important;
+}
+body.story-case-study.rr-case main .rr-section .rr-fill{
+  background:#aeb9c8!important;
+}
+body.story-case-study.rr-case main .rr-section .rr-fill.accent{
+  background:#c94327!important;
+}
+body.story-case-study.rr-case main .rr-section .rr-highlight,
+body.story-case-study.rr-case main .rr-section a:not(.rr-button){
+  color:#a93620!important;
+}
