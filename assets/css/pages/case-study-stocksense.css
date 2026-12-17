@@ -81,7 +81,7 @@ body{background:#fff;color:#111827;font-family:"IBM Plex Sans",sans-serif}
 .ss-results-table td{color:#374151;font-variant-numeric:tabular-nums}
 .ss-results-table .ss-positive{color:#176b57;font-weight:600}
 .ss-results-table .ss-negative{color:#b45309;font-weight:600}
-.ss-table-note{margin:0;padding:14px 17px;background:#f7f9fc;color:#5f6672;font-size:15px;line-height:1.7}
+.ss-table-note{margin:0;padding:14px 17px;background:#f7f9fc;color:#5f6672;font-size:13px;line-height:1.7}
 .ss-sku-insights{margin-top:18px}
 @media(max-width:760px){.ss-table-wrap{margin-right:-2px}.ss-results-table th,.ss-results-table td{padding:12px}.ss-table-note{font-size:15px}}
 
