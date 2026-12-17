@@ -1608,3 +1608,23 @@ body.case-studies-index main :is(.source,.visual-source,.chart-foot,.metric-note
   font-size:14px!important;
   line-height:1.7!important;
 }
+
+
+/* Contrast pass: orange text is deepened on light surfaces; hero accents stay bright. */
+body.case-studies-index main :is(.eyebrow,.kicker,.overline,.card-top,.accent),
+body.story-case-study main > section:not(:is(.hero,.rr-hero,.case-hero,.study-hero,.cdnow-hero,.ss-hero,.marketlane-hero,.cedar-hero,.cta,.final-cta)) :is(.eyebrow,.kicker,.story-kicker,.overline,.accent,h2 em,h3 em){
+  color:#b93c22!important;
+}
+body.case-studies-index :is(.study-card .card-link,.study-card a:not(.btn)):hover,
+body.story-case-study main > section:not(:is(.hero,.rr-hero,.case-hero,.study-hero,.cdnow-hero,.ss-hero,.marketlane-hero,.cedar-hero,.cta,.final-cta)) a:not(.btn):not(.rr-button):not(.brand){
+  color:#a93620;
+}
+body.story-case-study :is(.rr-button,.button,.btn,.cta a.btn,.final-cta .btn){
+  background:#c94327!important;
+  border-color:#c94327!important;
+  color:#fff!important;
+}
+body.story-case-study :is(.rr-button,.button,.btn,.cta a.btn,.final-cta .btn):hover{
+  background:#a93620!important;
+  border-color:#a93620!important;
+}
