@@ -1,0 +1,131 @@
+/* Nuralam Analytics — editorial homepage system
+   Inspired by the clarity and restraint of DataSense8; original brand implementation. */
+:root{
+  --na-blue:#0F62FE;--na-ink:#17212B;--na-muted:#526170;--na-paper:#fff;
+  --na-soft:#F4F7FB;--na-line:#DCE3EA;--na-radius:12px;
+  --na-width:1160px;--na-font:"IBM Plex Sans",Arial,sans-serif;--na-mono:"DM Mono",monospace;
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body.brand-home{margin:0;background:var(--na-paper)!important;color:var(--na-ink)!important;font-family:var(--na-font)!important}
+body.brand-home :is(h1,h2,h3,h4,p,li,a,span,strong,small){font-family:var(--na-font)}
+body.brand-home .site-header{position:sticky;top:0;z-index:1000;width:100%;background:rgba(255,255,255,.97)!important;border-bottom:1px solid var(--na-line);box-shadow:none!important;backdrop-filter:blur(12px)}
+body.brand-home .site-header .nav{width:min(var(--na-width),calc(100% - 48px));min-height:76px;margin:auto}
+body.brand-home .brand-logo{width:52px;height:52px;object-fit:contain}
+body.brand-home .primary-nav{gap:clamp(16px,2vw,28px)}
+body.brand-home .primary-nav a:not(.nav-cta){color:#263442!important;font-size:14px;font-weight:500;text-decoration:none}
+body.brand-home .primary-nav a:not(.nav-cta):hover{color:var(--na-blue)!important}
+body.brand-home .primary-nav .nav-cta{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border-radius:6px;background:var(--na-blue)!important;color:#fff!important;font-size:13px;font-weight:600;text-decoration:none}
+body.brand-home .menu-toggle span{background:var(--na-ink)}
+body.brand-home main{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;background:#fff!important;color:var(--na-ink)!important}
+body.brand-home main section{box-sizing:border-box}
+body.brand-home main :is(h1,h2,h3,h4){color:var(--na-ink)!important;letter-spacing:-.035em}
+body.brand-home main p{color:var(--na-muted)!important;line-height:1.65}
+body.brand-home main a{transition:color .18s ease,background .18s ease,border-color .18s ease}
+body.brand-home .brand-hero{display:grid!important;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);align-items:center;gap:clamp(42px,7vw,88px);width:min(var(--na-width),calc(100% - 48px))!important;max-width:var(--na-width)!important;margin:0 auto!important;padding:clamp(76px,9vw,118px) 0!important;background:#fff!important;color:var(--na-ink)!important}
+body.brand-home .brand-hero-copy{max-width:620px}
+body.brand-home .brand-hero h1{max-width:650px;margin:0 0 22px;font-size:clamp(42px,5.4vw,68px);font-weight:600;line-height:1.04;letter-spacing:-.055em}
+body.brand-home .brand-hero h1 em{color:var(--na-blue)!important;font-style:normal}
+body.brand-home .brand-hero-lede{max-width:570px;margin:0 0 22px;color:#465665!important;font-size:clamp(17px,1.6vw,20px);line-height:1.55}
+body.brand-home .brand-hero-offer{display:flex;flex-wrap:wrap;align-items:center;gap:9px 13px;margin:0 0 27px;color:#435160}
+body.brand-home .brand-hero-offer strong{color:var(--na-ink);font-size:17px}
+body.brand-home .brand-hero-offer span{font-size:13px}
+body.brand-home .brand-hero-offer i{width:4px;height:4px;border-radius:50%;background:#8b98a5}
+body.brand-home .brand-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+body.brand-home .brand-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border:1px solid var(--na-blue);border-radius:6px;background:var(--na-blue)!important;color:#fff!important;font-size:14px;font-weight:600;text-decoration:none}
+body.brand-home .brand-button:hover{background:#0043CE!important;border-color:#0043CE}
+body.brand-home .brand-text-link{color:var(--na-blue)!important;font-size:14px;font-weight:600;text-decoration:none}
+body.brand-home .brand-text-link:hover{text-decoration:underline}
+body.brand-home .brand-hero-image{width:100%;max-width:500px;margin:0;justify-self:end;padding:12px;border:1px solid var(--na-line);border-radius:var(--na-radius);background:#F4F7FB}
+body.brand-home .brand-hero-video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px;background:#EAF0F7}
+body.brand-home .brand-hero-image figcaption{padding:12px 4px 2px;color:#5E6C79!important;font:500 10px/1.5 var(--na-mono);letter-spacing:.07em;text-transform:uppercase}
+body.brand-home .brands-worked-with{padding:25px 24px;border-top:1px solid var(--na-line);border-bottom:1px solid var(--na-line);background:#FAFBFD}
+body.brand-home .brands-worked-inner{width:min(var(--na-width),100%);margin:auto}
+body.brand-home .brands-worked-kicker,.home-section-kicker{margin:0 0 17px;color:#687786!important;font:500 10px/1.4 var(--na-mono)!important;letter-spacing:.1em;text-transform:uppercase}
+body.brand-home .brands-worked-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;align-items:center}
+body.brand-home .brands-worked-logo{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center}
+body.brand-home .brands-worked-wordmark{color:#263442!important;font-size:19px;font-weight:600;letter-spacing:-.03em}
+body.brand-home .brands-worked-specialism{color:#687786!important;font-size:11px}
+body.brand-home .home-trust-strip{display:grid;grid-template-columns:repeat(4,1fr);width:min(var(--na-width),calc(100% - 48px));margin:auto;padding:24px 0;border-bottom:1px solid var(--na-line)}
+body.brand-home .home-trust-strip div{padding:0 20px;border-right:1px solid var(--na-line)}
+body.brand-home .home-trust-strip div:first-child{padding-left:0}
+body.brand-home .home-trust-strip div:last-child{border:0}
+body.brand-home .home-trust-strip strong{display:block;color:var(--na-ink)!important;font-size:14px;font-weight:600}
+body.brand-home .home-trust-strip span{display:block;margin-top:4px;color:#667482!important;font-size:12px}
+body.brand-home .home-section{padding:clamp(64px,8vw,96px) 24px}
+body.brand-home .home-section-inner{width:min(var(--na-width),100%);margin:auto}
+body.brand-home .home-section-heading{display:grid;grid-template-columns:1fr .72fr;gap:50px;align-items:end;margin-bottom:32px}
+body.brand-home .home-section-heading h2{max-width:620px;margin:0;font-size:clamp(30px,4vw,46px);font-weight:600;line-height:1.1}
+body.brand-home .home-section-heading>p{max-width:470px;margin:0;font-size:15px}
+body.brand-home .home-section-heading h2 em{color:var(--na-blue)!important;font-style:normal}
+body.brand-home .home-services{background:var(--na-soft)}
+body.brand-home .home-service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+body.brand-home .home-service-card{min-height:190px;padding:23px 21px;border:1px solid var(--na-line);border-radius:9px;background:#fff}
+body.brand-home .home-service-number{display:block;margin-bottom:24px;color:var(--na-blue)!important;font:500 11px var(--na-mono)}
+body.brand-home .home-service-card h3{margin:0 0 9px;font-size:18px;font-weight:600;line-height:1.2}
+body.brand-home .home-service-card p{margin:0;font-size:13px;line-height:1.6}
+body.brand-home .home-service-card a{display:inline-block;margin-top:15px;color:var(--na-blue)!important;font-size:13px;font-weight:600;text-decoration:none}
+body.brand-home .home-offer{display:grid;grid-template-columns:1fr .8fr;gap:50px;align-items:center;padding:clamp(28px,4vw,48px);border:1px solid var(--na-line);border-radius:12px;background:#fff}
+body.brand-home .home-offer h2{max-width:540px;margin:0 0 14px;font-size:clamp(30px,3.8vw,43px);line-height:1.1}
+body.brand-home .home-offer-copy>p:not(.home-section-kicker){max-width:540px;margin:0 0 22px;font-size:15px}
+body.brand-home .home-offer-facts{padding:22px 24px;border-left:1px solid var(--na-line);background:#F7F9FC}
+body.brand-home .home-offer-price{display:block;color:var(--na-ink)!important;font-size:36px;font-weight:600;letter-spacing:-.04em}
+body.brand-home .home-offer-facts p{margin:3px 0 15px;font-size:13px}
+body.brand-home .home-offer-facts ul{margin:0;padding:0;list-style:none}
+body.brand-home .home-offer-facts li{padding:8px 0;border-top:1px solid var(--na-line);color:#435160!important;font-size:13px}
+body.brand-home .home-cases{background:var(--na-soft)}
+body.brand-home .home-case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+body.brand-home .home-case-card{display:flex;flex-direction:column;min-height:220px;padding:24px;border:1px solid var(--na-line);border-radius:9px;background:#fff}
+body.brand-home .home-case-card .case-type{color:#687786!important;font:500 10px var(--na-mono);letter-spacing:.08em;text-transform:uppercase}
+body.brand-home .home-case-card h3{margin:15px 0 9px;font-size:20px;line-height:1.2}
+body.brand-home .home-case-card p{margin:0 0 18px;font-size:13px}
+body.brand-home .home-case-card strong{margin-top:auto;color:var(--na-ink)!important;font-size:17px}
+body.brand-home .home-case-card a{display:inline-block;margin-top:15px;color:var(--na-blue)!important;font-size:13px;font-weight:600;text-decoration:none}
+body.brand-home .home-case-note{margin:20px 0 0;font-size:12px}
+body.brand-home .home-why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+body.brand-home .home-why-grid article{padding-top:17px;border-top:2px solid var(--na-blue)}
+body.brand-home .home-why-grid h3{margin:0 0 8px;font-size:18px}
+body.brand-home .home-why-grid p{margin:0;font-size:14px}
+body.brand-home .home-process{background:var(--na-soft)}
+body.brand-home .home-process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+body.brand-home .home-process-card{padding:22px;border:1px solid var(--na-line);border-radius:9px;background:#fff}
+body.brand-home .home-process-card span{color:var(--na-blue)!important;font:500 11px var(--na-mono)}
+body.brand-home .home-process-card h3{margin:13px 0 8px;font-size:19px}
+body.brand-home .home-process-card p{margin:0;font-size:13px}
+body.brand-home .home-final-cta{padding:72px 24px;background:#F1F5FA}
+body.brand-home .home-final-cta-inner{width:min(760px,100%);margin:auto;text-align:center}
+body.brand-home .home-final-cta h2{margin:0 0 13px;font-size:clamp(32px,4.5vw,48px);line-height:1.08}
+body.brand-home .home-final-cta p{max-width:570px;margin:0 auto 24px;font-size:15px}
+body.brand-home .site-footer{background:#fff!important;border-top:1px solid var(--na-line);color:var(--na-ink)!important}
+body.brand-home .site-footer :is(p,small,a,span,.foot-heading){color:#526170!important}
+body.brand-home .site-footer .foot-heading{font-weight:600}
+body.brand-home .site-footer a:hover{color:var(--na-blue)!important}
+body.brand-home .site-footer .brand-logo{width:46px;height:46px}
+body.brand-home .site-footer .foot-note{font-size:12px}
+body.brand-home .site-footer .foot-bottom{border-top:1px solid var(--na-line)}
+@media(max-width:900px){
+ body.brand-home .brand-hero{grid-template-columns:1fr  .8fr;gap:28px}
+ body.brand-home .home-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.brand-home .home-case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.brand-home .brands-worked-logos{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:700px){
+ body.brand-home .site-header .nav{width:calc(100% - 32px);min-height:68px}
+ body.brand-home .brand-hero{grid-template-columns:1fr;width:calc(100% - 40px)!important;padding:58px 0!important;gap:30px}
+ body.brand-home .brand-hero h1{font-size:clamp(39px,10vw,54px)}
+ body.brand-home .brand-hero-image{justify-self:stretch;max-width:none}
+ body.brand-home .home-trust-strip{grid-template-columns:repeat(2,1fr);gap:16px;padding:20px 0}
+ body.brand-home .home-trust-strip div{padding:0 10px;border:0}
+ body.brand-home .home-trust-strip div:nth-child(odd){padding-left:0}
+ body.brand-home .home-section-heading{grid-template-columns:1fr;gap:14px}
+ body.brand-home .home-offer{grid-template-columns:1fr;gap:24px;padding:24px}
+ body.brand-home .home-offer-facts{border-left:0;border-top:1px solid var(--na-line)}
+ body.brand-home .home-why-grid,.home-process-grid{grid-template-columns:1fr}
+ body.brand-home .home-case-grid{grid-template-columns:1fr}
+ body.brand-home .brands-worked-logos{grid-template-columns:repeat(2,1fr);row-gap:20px}
+}
+@media(max-width:420px){
+ body.brand-home .home-service-grid{grid-template-columns:1fr}
+ body.brand-home .brand-hero-offer{gap:8px}
+ body.brand-home .home-trust-strip strong{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){body.brand-home *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
