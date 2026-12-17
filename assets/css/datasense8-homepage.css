@@ -1,5 +1,5 @@
 /* Nuralam Analytics — consolidated homepage styles */
-:root{--navy:#172747;--navy-2:#20395f;--blue:#0756a8;--orange:#f16b4b;--ink:#172744;--body:#34445b;--muted:#68778a;--line:#d8dee7;--soft:#f4f6f8;--content:1140px;--font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+:root{--navy:#172747;--navy-2:#20395f;--blue:#0756a8;--orange:#f16b4b;--ink:#172744;--body:#34445b;--muted:#68778a;--line:#d8dee7;--soft:#f4f6f8;--content:1140px;--font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--display-font:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body.ds8-home{margin:0;background:#fff;color:var(--ink);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased}
@@ -222,4 +222,40 @@ body.ds8-home :where(h1,h2,h3,p,a,span,strong){
 }
 @media(prefers-reduced-motion:reduce){
   .ds8-home *{scroll-behavior:auto}
+}
+
+
+/* Premium editorial typography: Manrope for display, Inter for reading. */
+.ds8-home :where(h1,h2,h3,.ds8-brand,.proof-grid strong,.case-metric,.footer-brand){
+  font-family:var(--display-font);
+  font-optical-sizing:auto;
+}
+.ds8-home :where(h1,h2){
+  font-weight:750;
+  font-feature-settings:"ss01" on;
+}
+.ds8-home .hero-copy h1{
+  letter-spacing:-.058em;
+  line-height:1.04;
+}
+.ds8-home .section-heading h2,
+.ds8-home .final-inner h2{
+  letter-spacing:-.045em;
+}
+.ds8-home :where(h3){
+  font-weight:700;
+  letter-spacing:-.025em;
+}
+.ds8-home .case-metric{
+  font-weight:800;
+  letter-spacing:-.055em;
+  font-variant-numeric:tabular-nums lining-nums;
+}
+.ds8-home .ds8-brand{
+  font-weight:800;
+  letter-spacing:-.05em;
+}
+@media(max-width:640px){
+  .ds8-home .hero-copy h1{letter-spacing:-.05em}
+  .ds8-home .section-heading h2{letter-spacing:-.04em}
 }
