@@ -3226,3 +3226,44 @@ body.ds8-home #experience .experience-card > .experience-card-content > .experie
   letter-spacing:.07em;
   font-variant-numeric:tabular-nums;
 }
+
+
+/* Independent consulting impact metrics */
+body.ds8-home #experience .experience-impact-metrics{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+  margin:19px 0 11px;
+  padding-top:16px;
+  border-top:1px solid #e1e7ef;
+}
+body.ds8-home #experience .experience-impact-metric{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  min-width:0;
+}
+body.ds8-home #experience .experience-impact-metric strong{
+  color:#172747;
+  font:800 clamp(23px,2.5vw,30px)/1 var(--display-font);
+  letter-spacing:-.045em;
+  font-variant-numeric:tabular-nums;
+}
+body.ds8-home #experience .experience-impact-metric:nth-child(2) strong{
+  color:#d94a2e;
+}
+body.ds8-home #experience .experience-impact-metric span{
+  color:#53657d;
+  font:650 11px/1.4 var(--font);
+}
+body.ds8-home #experience .experience-impact-note{
+  margin:0;
+  color:#0756a8;
+  font:700 11px/1.5 var(--font);
+  letter-spacing:.015em;
+}
+@media(max-width:560px){
+  body.ds8-home #experience .experience-impact-metrics{gap:8px}
+  body.ds8-home #experience .experience-impact-metric strong{font-size:23px}
+  body.ds8-home #experience .experience-impact-metric span{font-size:10px}
+}
