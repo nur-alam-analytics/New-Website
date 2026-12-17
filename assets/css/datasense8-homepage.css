@@ -3366,3 +3366,32 @@ footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
     border-bottom-color:#282e36!important;
   }
 }
+
+
+/* Consistent 160 × 160 px brand mark on every compact homepage/services header. */
+.ds8-header{min-height:176px!important}
+.ds8-header .header-inner{min-height:176px!important}
+.ds8-brand{
+  width:170px!important;min-width:170px!important;max-width:170px!important;
+  height:166px!important;min-height:166px!important;flex:0 0 170px!important;
+}
+.ds8-brand img{
+  display:block!important;width:160px!important;height:160px!important;
+  min-width:160px!important;max-width:160px!important;
+  min-height:160px!important;max-height:160px!important;
+  object-fit:contain!important;object-position:left center!important;
+}
+@media(max-width:900px){
+  .ds8-header,.ds8-header .header-inner{min-height:176px!important}
+  .ds8-brand{
+    width:170px!important;min-width:170px!important;max-width:170px!important;
+    height:166px!important;min-height:166px!important;flex-basis:170px!important;
+  }
+  .ds8-brand img{
+    width:160px!important;height:160px!important;min-width:160px!important;max-width:160px!important;
+    min-height:160px!important;max-height:160px!important;
+  }
+}
+@media(max-width:640px){
+  .ds8-header,.ds8-header .header-inner{min-height:170px!important}
+}
