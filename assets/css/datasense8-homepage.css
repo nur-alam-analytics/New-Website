@@ -559,3 +559,36 @@ body.ds8-home .section-footnote{font-size:12px;line-height:1.65}
 @media(max-width:900px){body.ds8-home .hero-copy h1{font-size:clamp(42px,6.2vw,58px)}body.ds8-home .hero-lede{font-size:16px}}
 @media(max-width:640px){body.ds8-home .hero-copy h1{font-size:clamp(38px,9.4vw,48px);line-height:1.08}body.ds8-home .hero-actions{align-items:flex-start;gap:15px;flex-wrap:wrap}body.ds8-home .button-primary{min-height:46px;padding:12px 16px}body.ds8-home .proof-grid>div{padding:15px 12px}body.ds8-home .proof-grid strong{font-size:14px}body.ds8-home .proof-grid span{font-size:11px}}
 @media(prefers-reduced-motion:reduce){body.ds8-home .service-card,body.ds8-home .case-card,body.ds8-home .industry-grid>a,body.ds8-home .principle-grid>article,body.ds8-home .ds8-nav-cta,body.ds8-home .button-primary{transition:none}}
+
+/* Final conversion and layout pass: stronger content rhythm, tablet grids and focus states. */
+body.ds8-home .ds8-hero{padding-top:72px;padding-bottom:68px}
+body.ds8-home .hero-copy h1{max-width:680px}
+body.ds8-home .hero-lede{max-width:585px}
+body.ds8-home .hero-note{font-size:12px;letter-spacing:.005em}
+body.ds8-home .section-heading>p:last-child{margin-top:10px;color:#64748b;font-size:14px;line-height:1.65}
+body.ds8-home #why-us .principle-grid article{padding-top:18px}
+body.ds8-home #why-us .principle-grid h3{font-size:16px;line-height:1.4}
+body.ds8-home #why-us .principle-grid p{max-width:245px;font-size:13px;line-height:1.7}
+body.ds8-home #case-studies .section-footnote{margin-top:22px;color:#64748b;font-size:12px}
+body.ds8-home #case-studies .section-more{margin-top:13px}
+body.ds8-home #experience .experience-card{min-height:166px}
+body.ds8-home .insight-list>a{grid-template-columns:minmax(0,1fr) 130px;padding:19px 0}
+body.ds8-home .insight-list h3{font-size:17px}
+body.ds8-home .final-inner p:not(.eyebrow){font-size:15px;line-height:1.7}
+body.ds8-home .final-inner .button-primary{min-width:205px}
+@media(min-width:901px){
+  body.ds8-home #case-studies .case-card{min-height:315px}
+}
+@media(max-width:900px) and (min-width:641px){
+  body.ds8-home .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.ds8-home .case-card,
+  body.ds8-home .case-card:nth-child(4){grid-column:auto}
+  body.ds8-home .case-card:nth-child(5){grid-column:1/-1}
+  body.ds8-home .hero-copy h1{font-size:clamp(40px,5.5vw,54px)}
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-hero{padding-top:42px;padding-bottom:40px}
+  body.ds8-home .section-heading>p:last-child{font-size:13px}
+  body.ds8-home .insight-list>a{grid-template-columns:1fr;gap:7px;padding:15px 0}
+  body.ds8-home .insight-list h3{font-size:16px}
+}
