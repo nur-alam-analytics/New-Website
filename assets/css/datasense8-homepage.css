@@ -845,3 +845,21 @@ body.ds8-home :where(a,button):focus-visible{outline-color:#0f62fe}
     border-top-color:#0043ce;
   }
 }
+
+
+/* Final brand correction: homepage primary actions use the approved warm orange. */
+:root{--orange:#f16b4b}
+body.ds8-home .ds8-nav-cta,
+body.ds8-home .button-primary,
+body.ds8-home .final-inner .button-primary{
+  background:#f16b4b!important;
+  border-color:#f16b4b!important;
+  color:#fff!important;
+}
+body.ds8-home .ds8-nav-cta:hover,
+body.ds8-home .button-primary:hover,
+body.ds8-home .final-inner .button-primary:hover{
+  background:#d94a2e!important;
+  border-color:#d94a2e!important;
+  color:#fff!important;
+}
