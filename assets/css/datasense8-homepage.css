@@ -1892,3 +1892,49 @@ body.rr-case .rr-cta>a:hover{
 }
 body.rr-case .rr-hero-actions .rr-text-link{color:#fff!important}
 body.rr-case .rr-hero-actions .rr-text-link:hover{color:#ffb29d!important}
+
+
+/* CASE STUDY 01 — fourth audit: eliminate legacy dark-panel text collisions.
+   The original page stylesheet still defines dark cards and muted light-theme
+   variables. Force every reading surface to a light canvas with dark, legible
+   copy; retain the navy hero and final CTA as intentional dark sections. */
+body.rr-case main .rr-section,
+body.rr-case main .rr-metrics{
+  color:#34445b!important;
+}
+body.rr-case main .rr-section :is(p,li,dd,dt,label,small,span){
+  color:#405168;
+}
+body.rr-case main .rr-section :is(h2,h3,h4,strong,b,summary){
+  color:#172744;
+}
+body.rr-case main .rr-section :is(.rr-callout,.rr-action-card,.rr-compare>div,.rr-note,.rr-track){
+  background:#f5f7fa!important;
+  border-color:#dfe5ec!important;
+  color:#34445b!important;
+}
+body.rr-case main .rr-section :is(.rr-callout p,.rr-action-card p,.rr-compare span,.rr-note,.rr-track){
+  color:#405168!important;
+}
+body.rr-case main .rr-section :is(.rr-callout strong,.rr-action-card strong,.rr-compare strong){
+  color:#172744!important;
+}
+body.rr-case main .rr-section a:not(.rr-button){
+  color:#a93620!important;
+}
+body.rr-case main .rr-section .rr-pair-legend,
+body.rr-case main .rr-section .rr-pair,
+body.rr-case main .rr-section .rr-pair small{
+  color:#34445b!important;
+}
+body.rr-case main .rr-section .rr-source{color:#43536a!important}
+body.rr-case main .rr-section details{
+  background:#fff!important;border-color:#dfe5ec!important;
+}
+body.rr-case main .rr-section details summary,
+body.rr-case main .rr-section details p{color:#34445b!important}
+body.rr-case main .rr-section .rr-insight{
+  background:#fff5f1!important;color:#405168!important;
+}
+body.rr-case main .rr-section .rr-insight :is(b,strong){color:#172744!important}
+body.rr-case main .rr-section .rr-insight p{color:#405168!important}
