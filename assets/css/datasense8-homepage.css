@@ -592,3 +592,25 @@ body.ds8-home .final-inner .button-primary{min-width:205px}
   body.ds8-home .insight-list>a{grid-template-columns:1fr;gap:7px;padding:15px 0}
   body.ds8-home .insight-list h3{font-size:16px}
 }
+
+
+/* Make professional designations the clearest secondary signal in experience cards. */
+body.ds8-home #experience .experience-card > .experience-role{
+  margin:0;
+  color:#0756a8!important;
+  font-size:16px!important;
+  line-height:1.45!important;
+  font-weight:750!important;
+  letter-spacing:-.015em;
+}
+body.ds8-home #experience .section-heading > p:last-child{
+  margin-top:10px;
+  color:#5b6b80!important;
+  font-size:14px;
+  line-height:1.65;
+}
+@media(max-width:640px){
+  body.ds8-home #experience .experience-card > .experience-role{
+    font-size:15px!important;
+  }
+}
