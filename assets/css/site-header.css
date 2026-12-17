@@ -247,3 +247,32 @@ header.site-header .brand-logo{
     min-height:88px!important;max-height:88px!important;
   }
 }
+
+
+/* Restore the original compact header proportions used before the logo enlargement. */
+header.site-header{height:82px!important;min-height:82px!important}
+header.site-header>.nav-shell{height:82px!important;min-height:82px!important}
+header.site-header a.brand,header.site-header .brand{
+  width:190px!important;min-width:190px!important;max-width:190px!important;
+  height:62px!important;min-height:62px!important;flex:0 0 190px!important;
+}
+header.site-header img.brand-logo,header.site-header .brand-logo{
+  width:180px!important;height:58px!important;min-width:180px!important;max-width:180px!important;
+  min-height:58px!important;max-height:58px!important;object-fit:contain!important;object-position:left center!important;
+}
+@media(max-width:1050px){
+  header.site-header{height:82px!important;min-height:82px!important}
+  header.site-header>.nav-shell{height:82px!important;min-height:82px!important}
+}
+@media(max-width:600px){
+  header.site-header{height:74px!important;min-height:74px!important}
+  header.site-header>.nav-shell{height:74px!important;min-height:74px!important}
+  header.site-header a.brand,header.site-header .brand{
+    width:166px!important;min-width:166px!important;max-width:166px!important;
+    height:56px!important;min-height:56px!important;flex-basis:166px!important;
+  }
+  header.site-header img.brand-logo,header.site-header .brand-logo{
+    width:158px!important;height:52px!important;min-width:158px!important;max-width:158px!important;
+    min-height:52px!important;max-height:52px!important;
+  }
+}
