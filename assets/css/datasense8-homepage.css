@@ -328,3 +328,96 @@ body.ds8-home #experience .experience-type{
   opacity:1!important;
   visibility:visible!important;
 }
+
+
+/* Premium homepage finish: restrained orange navigation interaction and refined surfaces. */
+body.ds8-home .ds8-header{
+  border-bottom-color:#e5e8ed;
+  box-shadow:0 5px 22px rgba(18,35,59,.045);
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  min-height:42px;
+  color:#27364b;
+  transition:color .2s ease;
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta)::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:5px;
+  height:2px;
+  border-radius:2px;
+  background:var(--orange);
+  transform:scaleX(0);
+  transform-origin:left center;
+  transition:transform .22s ease;
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible{
+  color:var(--orange);
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover::after,
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible::after{
+  transform:scaleX(1);
+}
+body.ds8-home .ds8-nav-cta{
+  border-radius:4px;
+  box-shadow:0 4px 12px rgba(241,107,75,.16);
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+body.ds8-home .ds8-nav-cta:hover,
+body.ds8-home .button-primary:hover{
+  background:#df593b;
+  border-color:#df593b;
+  transform:translateY(-2px);
+  box-shadow:0 8px 19px rgba(201,82,55,.22);
+}
+body.ds8-home .ds8-hero{
+  background-image:linear-gradient(112deg,rgba(10,28,53,.985) 0%,rgba(20,49,83,.97) 58%,rgba(7,48,91,.96) 100%);
+}
+body.ds8-home .hero-copy h1 span{color:#ffad92}
+body.ds8-home .hero-visual{
+  border-color:rgba(255,255,255,.28);
+  box-shadow:0 26px 65px rgba(0,0,0,.28),0 0 0 7px rgba(255,255,255,.035);
+}
+body.ds8-home .service-card,
+body.ds8-home .case-card,
+body.ds8-home #experience .experience-card{
+  border-radius:6px;
+  box-shadow:0 7px 24px rgba(20,38,65,.065);
+}
+body.ds8-home .service-card:hover,
+body.ds8-home .case-card:hover,
+body.ds8-home #experience .experience-card:hover{
+  box-shadow:0 16px 34px rgba(20,38,65,.12);
+}
+body.ds8-home .service-card{border-top-width:3px}
+body.ds8-home .case-card{border-top-width:3px}
+body.ds8-home .section-heading h2{max-width:760px}
+body.ds8-home .ds8-section{padding-top:74px;padding-bottom:74px}
+body.ds8-home .ds8-muted{background:#f5f7fa}
+body.ds8-home .ds8-proof{
+  background:#f6f7f9;
+  border-top:1px solid #e8ebf0;
+  border-bottom:1px solid #e8ebf0;
+}
+body.ds8-home .proof-grid>div{border-top-color:var(--orange)}
+body.ds8-home .ds8-final{
+  background:linear-gradient(112deg,#103f78 0%,#0756a8 58%,#164477 100%);
+}
+body.ds8-home .ds8-footer{background:#fbfcfd}
+@media(max-width:900px){
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){min-height:44px}
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta)::after{bottom:3px;right:auto;width:42px}
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-section{padding-top:50px;padding-bottom:50px}
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){min-height:43px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta)::after{transition:none}
+}
