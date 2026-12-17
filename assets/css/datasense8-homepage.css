@@ -1840,3 +1840,40 @@ body.rr-case :is(a,button,summary):focus-visible{outline:3px solid #f16b4b!impor
   body.rr-case .rr-cta>a{width:100%!important;text-align:center!important}
 }
 @media(prefers-reduced-motion:reduce){body.rr-case *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* CASE STUDY 01 — second audit refinements: remove inset banding and
+   strengthen chart-bar reading, labels and source-note legibility. */
+body.rr-case .rr-section,
+body.rr-case .rr-section:nth-of-type(even){
+  background:#fff!important;
+}
+body.rr-case .rr-kicker,
+body.rr-case .rr-overline{font-size:13px!important;line-height:1.55!important}
+body.rr-case .rr-meta span{font-size:13px!important;line-height:1.5!important}
+body.rr-case .rr-source{font-size:14px!important;line-height:1.6!important;color:#43536a!important}
+body.rr-case .rr-pair>div{
+  min-height:24px!important;padding:3px 7px!important;gap:8px!important;
+  background:#edf1f6!important;border-radius:3px!important;
+}
+body.rr-case .rr-pair i{height:10px!important;border-radius:2px!important}
+body.rr-case .rr-pair small{
+  color:#26364d!important;font-size:13px!important;font-weight:700!important;
+  font-variant-numeric:tabular-nums;
+}
+body.rr-case .rr-pair-legend{font-size:12px!important;line-height:1.45!important}
+body.rr-case .rr-insight{box-shadow:0 4px 14px rgba(23,39,68,.035)!important}
+body.rr-case .rr-chart{padding:0!important}
+body.rr-case .rr-chart .rr-bar-visual{padding:20px!important}
+body.rr-case .rr-chart figcaption{padding:15px 18px!important}
+body.rr-case .rr-table-wrap:focus-visible{outline:3px solid #f16b4b!important;outline-offset:3px!important}
+@media(max-width:680px){
+  body.rr-case .rr-chart .rr-bar-visual{padding:14px!important}
+  body.rr-case .rr-pair-legend,body.rr-case .rr-pair{
+    grid-template-columns:78px minmax(0,1fr) minmax(0,1fr)!important;
+    gap:6px!important;
+  }
+  body.rr-case .rr-pair{font-size:12px!important}
+  body.rr-case .rr-pair>div{padding:3px 4px!important;gap:4px!important}
+  body.rr-case .rr-pair small{font-size:12px!important}
+}
