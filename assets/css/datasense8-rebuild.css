@@ -41,3 +41,32 @@ body.ds8-home a:focus-visible,body.ds8-home button:focus-visible{outline:3px sol
 .ds8-price-faq-list details[open] summary:after{content:"−"}
 .ds8-price-faq-list details p{max-width:800px;margin:11px 0 0;font-size:14px}
 @media(max-width:760px){.ds8-pricing-hero{padding:48px 0 28px}.ds8-pricing-intro{font-size:16px}.ds8-pricing-steps{grid-template-columns:1fr;gap:20px;padding:22px 0 32px}.ds8-price-row{grid-template-columns:1fr;gap:11px;padding:24px 0}.ds8-price-content h3{font-size:22px}.ds8-price-content ul{grid-template-columns:1fr;gap:6px}.ds8-price-faq{padding:52px 0}}
+
+
+/* Services and pricing use the homepage's orange brand accents. */
+body.ds8-services-page,body.ds8-pricing-page{--d8-orange:#f16b4b;--d8-orange-hover:#d94a2e}
+body.ds8-services-page .ds8-nav>a:not(.ds8-nav-cta):hover,
+body.ds8-pricing-page .ds8-nav>a:not(.ds8-nav-cta):hover{color:#f16b4b}
+body.ds8-services-page .ds8-nav-cta,body.ds8-services-page .button-primary,
+body.ds8-pricing-page .ds8-nav-cta,body.ds8-pricing-page .button-primary{
+ background:#f16b4b;border-color:#f16b4b;color:#fff!important
+}
+body.ds8-services-page .ds8-nav-cta:hover,body.ds8-services-page .button-primary:hover,
+body.ds8-pricing-page .ds8-nav-cta:hover,body.ds8-pricing-page .button-primary:hover{
+ background:#d94a2e;border-color:#d94a2e;color:#fff!important
+}
+body.ds8-services-page .eyebrow,body.ds8-pricing-page .eyebrow,
+body.ds8-services-page .ds8-offer-meta span:first-child,
+body.ds8-pricing-page .ds8-price-meta strong{color:#bd654e!important}
+body.ds8-services-page .ds8-services-hero h1 span,
+body.ds8-pricing-page .ds8-pricing-hero h1 span{color:#f16b4b}
+body.ds8-services-page .card-number,body.ds8-services-page .ds8-offer-bottom a,
+body.ds8-services-page .ds8-services-applies a,
+body.ds8-pricing-page .ds8-price-bottom a{color:#bd654e!important}
+body.ds8-services-page .ds8-pricing-steps article,
+body.ds8-pricing-page .ds8-pricing-steps article{border-top-color:#f16b4b}
+body.ds8-services-page .ds8-pricing-steps b,
+body.ds8-pricing-page .ds8-pricing-steps b{color:#bd654e}
+body.ds8-services-page .ds8-faq-list summary:after,
+body.ds8-pricing-page .ds8-price-faq-list summary:after{color:#f16b4b}
+body.ds8-services-page :focus-visible,body.ds8-pricing-page :focus-visible{outline-color:rgba(241,107,75,.55)}
