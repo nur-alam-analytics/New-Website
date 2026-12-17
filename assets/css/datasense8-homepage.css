@@ -1543,3 +1543,47 @@ body.story-case-study td{
     font-size:13px!important;
   }
 }
+
+
+/* Second readability pass: remove micro-type across every case-study component. */
+body.case-studies-index :is(.card-top,.metrics span,.footer-bottom,.study-card>p:not(.insight)),
+body.story-case-study :is(.card-top,.metrics span,.metric span,.bar-row,.chart-foot,.source,.visual-source,.metric-notes,.foot small,.foot-links a,.detail-status,.detail-kicker,.evidence-stat span,.detail-question,.detail-answer,.walkthrough-disclaimer,.walkthrough-tab>span:first-child,.walkthrough-tab b,.walkthrough-tab small,.rail-note,.ss-table-note,.tradeoff-metric>p,.tradeoff-visual-note,.rr-pair,.rr-pair small,.rr-kicker,.tags span,.meta span,.diagnostic-table small,.cdnow-figure figcaption span,.evidence-table th){
+  font-size:13px!important;
+  line-height:1.6!important;
+}
+body.case-studies-index :is(.card-top,.metrics span,.footer-bottom),
+body.story-case-study :is(.card-top,.detail-status,.detail-kicker,.evidence-stat span,.detail-question,.rail-note,.rr-kicker,.eyebrow,.story-kicker,.overline){
+  letter-spacing:.035em!important;
+}
+body.story-case-study :is(.analysis-walkthrough,.analysis-walkthrough .walkthrough-rail,.analysis-walkthrough .walkthrough-detail){
+  color:#f0f5f2!important;
+}
+body.story-case-study .analysis-walkthrough :is(.walkthrough-tab,.walkthrough-tab small,.walkthrough-tab>span:first-child,.rail-note,.rail-note span,.detail-kicker,.detail-status,.detail-copy,.evidence-stat span,.detail-question,.detail-answer,.walkthrough-disclaimer){
+  color:#e2eee9!important;
+}
+body.story-case-study .analysis-walkthrough .walkthrough-tab.active{
+  color:#fff!important;
+}
+body.story-case-study .analysis-walkthrough .walkthrough-disclaimer{
+  font-size:13px!important;
+  line-height:1.65!important;
+}
+body.story-case-study :is(.rr-pair small,.ss-results-table small,.diagnostic-table small,th small){
+  display:inline!important;
+  color:#43536a!important;
+  font-size:13px!important;
+  font-weight:600!important;
+}
+body.story-case-study :is(.rr-source,.source,.visual-source,.chart-foot,.metric-notes,.ss-table-note,.ss-note,.portfolio-note,.disclaimer,.walkthrough-disclaimer){
+  color:#43536a!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.story-case-study :is(.hero,.rr-hero,.case-hero,.study-hero,.cdnow-hero,.ss-hero,.marketlane-hero,.cedar-hero) :is(.eyebrow,.kicker,.story-kicker,.overline){
+  color:#ffb29d!important;
+  font-size:13px!important;
+}
+@media(max-width:420px){
+  body.story-case-study .analysis-walkthrough .walkthrough-tab b{font-size:13px!important}
+  body.story-case-study .analysis-walkthrough .walkthrough-tab{min-width:0}
+}
