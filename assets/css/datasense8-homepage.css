@@ -2874,3 +2874,107 @@ body.story-case-study.rr-case main .rr-section .rr-highlight,
 body.story-case-study.rr-case main .rr-section a:not(.rr-button){
   color:#a93620!important;
 }
+
+
+/* Experience and education — fuller context, using the homepage brand system. */
+body.ds8-home #experience .experience-card{
+  min-height:250px;
+  padding:23px 22px 22px;
+  border:1px solid #dce6f1;
+  border-top:3px solid #f16b4b;
+  background:linear-gradient(155deg,#fff 0%,#fafdff 100%);
+}
+body.ds8-home #experience .experience-type{
+  margin-bottom:15px;
+  color:#8a5a4c!important;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.11em;
+}
+body.ds8-home #experience .experience-name{
+  margin-bottom:8px;
+  color:#142b45!important;
+  font-size:23px;
+}
+body.ds8-home #experience .experience-card > .experience-role{
+  margin:0 0 12px;
+  color:#0756a8!important;
+  font-size:15px!important;
+  font-weight:750!important;
+  line-height:1.45!important;
+}
+body.ds8-home #experience .experience-card > .experience-description{
+  margin:0;
+  color:#4d5d72!important;
+  font-size:13px!important;
+  font-weight:450!important;
+  line-height:1.68!important;
+}
+body.ds8-home #experience .academic-foundation{
+  margin-top:22px;
+  padding:22px 24px 23px;
+  border:1px solid #e1e6ec;
+  border-left:3px solid #f16b4b;
+  border-radius:5px;
+  background:linear-gradient(105deg,#fff4f0 0%,#f8fafc 58%,#fff 100%);
+}
+body.ds8-home #experience .academic-heading{
+  display:flex;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:7px 18px;
+  margin-bottom:17px;
+}
+body.ds8-home #experience .academic-heading > span{
+  color:#9e523e;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.11em;
+}
+body.ds8-home #experience .academic-heading > p{
+  margin:0;
+  color:#5b6b80!important;
+  font-size:13px;
+  line-height:1.55;
+}
+body.ds8-home #experience .academic-credentials{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px;
+}
+body.ds8-home #experience .academic-credentials article{
+  min-width:0;
+  padding-top:13px;
+  border-top:1px solid #e7cfc8;
+}
+body.ds8-home #experience .academic-credentials h3{
+  margin:0 0 7px;
+  color:#142b45!important;
+  font-size:17px!important;
+  line-height:1.35!important;
+  font-weight:750!important;
+}
+body.ds8-home #experience .academic-credentials article p{
+  margin:0;
+  color:#4d5d72!important;
+  font-size:13px!important;
+  line-height:1.65!important;
+}
+body.ds8-home #experience .experience-proof{
+  margin-top:16px;
+}
+@media(max-width:640px){
+  body.ds8-home #experience .experience-card{min-height:0;padding:20px}
+  body.ds8-home #experience .academic-foundation{padding:19px 17px}
+  body.ds8-home #experience .academic-credentials{grid-template-columns:1fr;gap:15px}
+  body.ds8-home #experience .academic-credentials h3{font-size:16px!important}
+}
+
+/* Keep every homepage primary action on the same orange hover state. */
+body.ds8-home .ds8-nav-cta:hover,
+body.ds8-home .button-primary:hover,
+body.ds8-home .final-inner .button-primary:hover{
+  background:#d94a2e!important;
+  border-color:#d94a2e!important;
+  color:#fff!important;
+}
