@@ -534,3 +534,28 @@ body.ds8-home .footer-brand{
   body.ds8-home .section-heading .eyebrow::before{width:19px;flex-basis:19px}
   body.ds8-home .case-card{padding:20px}
 }
+
+/* Conversion-led refinement: clearer hierarchy, stronger readability and accessible interactions. */
+body.ds8-home .ds8-hero{background-image:radial-gradient(circle at 78% 18%,rgba(83,139,196,.18),transparent 31%),linear-gradient(112deg,#0d203c 0%,#17385f 58%,#123e6c 100%)}
+body.ds8-home .hero-copy{max-width:650px}
+body.ds8-home .hero-copy .eyebrow{color:#d4e3f4;font-size:11px;letter-spacing:.16em;font-weight:800}
+body.ds8-home .hero-copy h1{max-width:660px;font-size:clamp(43px,5.15vw,64px);line-height:1.075;letter-spacing:-.058em;text-wrap:balance}
+body.ds8-home .hero-copy h1 span{color:#ffb49c}
+body.ds8-home .hero-lede{max-width:560px;color:#e1e9f3;font-size:17px;line-height:1.75}
+body.ds8-home .hero-note{color:#c5d3e3;font-size:13px}
+body.ds8-home .hero-actions{gap:22px}
+body.ds8-home .button-primary{min-height:48px;padding:13px 20px;font-size:13px;letter-spacing:.005em}
+body.ds8-home .text-link{color:#fff;font-size:13px;font-weight:700}
+body.ds8-home .proof-grid>div{padding:21px 17px}
+body.ds8-home .proof-grid strong{font-size:15px;line-height:1.35}
+body.ds8-home .proof-grid span{max-width:230px;font-size:12px;line-height:1.55}
+body.ds8-home .section-heading{max-width:790px}
+body.ds8-home .section-heading h2{font-size:clamp(34px,3.45vw,43px);line-height:1.13;text-wrap:balance}
+body.ds8-home .service-card,body.ds8-home .case-card,body.ds8-home .industry-grid>a,body.ds8-home .principle-grid>article{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+body.ds8-home :where(a,button):focus-visible{outline:3px solid #f16b4b;outline-offset:4px}
+body.ds8-home .ds8-nav-cta:focus-visible,body.ds8-home .button-primary:focus-visible{outline-color:#fff;outline-offset:3px}
+body.ds8-home .case-card .metric-caption{max-width:290px}
+body.ds8-home .section-footnote{font-size:12px;line-height:1.65}
+@media(max-width:900px){body.ds8-home .hero-copy h1{font-size:clamp(42px,6.2vw,58px)}body.ds8-home .hero-lede{font-size:16px}}
+@media(max-width:640px){body.ds8-home .hero-copy h1{font-size:clamp(38px,9.4vw,48px);line-height:1.08}body.ds8-home .hero-actions{align-items:flex-start;gap:15px;flex-wrap:wrap}body.ds8-home .button-primary{min-height:46px;padding:12px 16px}body.ds8-home .proof-grid>div{padding:15px 12px}body.ds8-home .proof-grid strong{font-size:14px}body.ds8-home .proof-grid span{font-size:11px}}
+@media(prefers-reduced-motion:reduce){body.ds8-home .service-card,body.ds8-home .case-card,body.ds8-home .industry-grid>a,body.ds8-home .principle-grid>article,body.ds8-home .ds8-nav-cta,body.ds8-home .button-primary{transition:none}}
