@@ -80,3 +80,21 @@ footer{background:#102f32;color:#d5e4df;padding:28px 0}.foot{display:flex;justif
 .diagnostic-section .diagnostic-table small{font-size:12px}
 .analysis-walkthrough{display:none}
 @media(max-width:600px){.head p,.mini p,.step p,.callout p,.limit p,.chart-foot,.hero-card p,.cta p{font-size:14px}.cdnow-figure figcaption span{font-size:13px}}
+
+
+/* Conversion layer: clear enquiry paths at the start and end of the evidence. */
+.cdnow-case .hero-actions{display:flex;align-items:center;gap:13px 20px;flex-wrap:wrap;margin:22px 0 18px}
+.cdnow-case .hero-actions .btn{margin:0}
+.cdnow-case .hero-consult-link{display:inline-flex;align-items:center;min-height:44px;color:#174ea6;text-decoration:none;font-weight:600;border-bottom:1px solid #9bb8e8}
+.cdnow-case .hero-consult-link:hover{color:#0f62fe;border-color:#0f62fe}
+.cdnow-case .cta-actions{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;margin-top:20px}
+.cdnow-case .cta-actions .btn{margin:0}
+.cdnow-case .cta-secondary-link{font-weight:600;color:#174ea6;text-decoration:none;border-bottom:1px solid #9bb8e8;padding:10px 0}
+.cdnow-case .cta-secondary-link:hover{color:#0f62fe;border-color:#0f62fe}
+.cdnow-case .cta p+p{margin-top:12px}
+.cdnow-case .cta p strong{color:#102f32}
+@media(max-width:600px){
+ .cdnow-case .hero-actions,.cdnow-case .cta-actions{align-items:stretch;flex-direction:column;gap:10px}
+ .cdnow-case .hero-actions .btn,.cdnow-case .hero-consult-link,.cdnow-case .cta-actions .btn,.cdnow-case .cta-secondary-link{width:100%;justify-content:center;text-align:center}
+ .cdnow-case .hero-consult-link,.cdnow-case .cta-secondary-link{border:1px solid #c8d5e7;border-radius:4px;padding:11px}
+}
