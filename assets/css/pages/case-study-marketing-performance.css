@@ -10,3 +10,46 @@ body.story-case-study .steps{display:grid;grid-template-columns:repeat(3,minmax(
 body.story-case-study .artifact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}body.story-case-study .artifact-grid a{display:block;padding:17px;background:#142237;border:1px solid #30445d;border-radius:8px;color:#fff;text-decoration:none}body.story-case-study .artifact-grid a:hover{border-color:#0f62fe}body.story-case-study .artifact-grid small{display:block;color:#9eacbd;margin-top:7px}
 body.story-case-study .cta{padding:28px;display:flex;justify-content:space-between;align-items:center;gap:22px;margin:52px auto}body.story-case-study .cta .btn{display:inline-flex;padding:14px 20px;background:#0f62fe;color:#fff;text-decoration:none;border-radius:5px;font-weight:600;white-space:nowrap}
 @media(max-width:760px){body.story-case-study .hero{grid-template-columns:1fr;padding:44px 0}body.story-case-study .story-grid,body.story-case-study .columns,body.story-case-study .steps{grid-template-columns:1fr}body.story-case-study .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}body.story-case-study .artifact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.story-case-study .cta{display:block}body.story-case-study .cta .btn{margin-top:16px}body.story-case-study .bar-row{grid-template-columns:100px 1fr 46px;gap:8px}}
+
+
+/* Client-facing readability pass — December 2026 */
+body.story-case-study .hero-card p,
+body.story-case-study .head > p,
+body.story-case-study .mini p,
+body.story-case-study .story-item p,
+body.story-case-study .step p,
+body.story-case-study .chart-foot,
+body.story-case-study .source,
+body.story-case-study .marketing-visual figcaption span {
+  font-size: 15px;
+  line-height: 1.7;
+}
+body.story-case-study .eyebrow,
+body.story-case-study .story-kicker,
+body.story-case-study .step > b,
+body.story-case-study .chart-title > span {
+  font-size: 12px;
+  letter-spacing: .09em;
+}
+body.story-case-study .evidence-table th,
+body.story-case-study .evidence-table td {
+  font-size: 14px;
+  line-height: 1.55;
+}
+body.story-case-study .artifact-grid small {
+  font-size: 13px;
+  line-height: 1.55;
+}
+body.story-case-study .marketing-visual-grid {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 900px;
+}
+body.story-case-study .marketing-visual {
+  max-width: 100%;
+}
+@media (max-width: 760px) {
+  body.story-case-study .section { padding: 38px 0; }
+  body.story-case-study .hero { gap: 24px; }
+  body.story-case-study .evidence-table th,
+  body.story-case-study .evidence-table td { padding: 10px; }
+}
