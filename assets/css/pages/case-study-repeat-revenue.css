@@ -82,3 +82,13 @@
 .rr-case .rr-metrics span,.rr-case .rr-small{font-size:14px;line-height:1.55}
 .rr-case details p{font-size:15px;line-height:1.65}
 .rr-case .rr-note{font-size:14px;line-height:1.6}
+
+
+/* Conversion layer: make the next step visible without interrupting the evidence. */
+.rr-case .rr-hero-actions{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;margin-top:28px}
+.rr-case .rr-hero-actions .rr-button{margin-top:0;min-height:46px}
+.rr-case .rr-hero-actions .rr-text-link{display:inline-flex;align-items:center;min-height:44px;color:#c8d9f5;text-decoration:none;font-weight:600;border-bottom:1px solid #526c91}
+.rr-case .rr-hero-actions .rr-text-link:hover{color:#fff;border-color:#0f62fe}
+.rr-case .rr-cta p+p{margin-top:12px}
+.rr-case .rr-cta p strong{color:#fff}
+@media(max-width:600px){.rr-case .rr-hero-actions{align-items:stretch;flex-direction:column;gap:10px}.rr-case .rr-hero-actions .rr-button,.rr-case .rr-hero-actions .rr-text-link{width:100%;justify-content:center}.rr-case .rr-hero-actions .rr-text-link{border:1px solid #526c91;border-radius:4px;padding:10px}}
