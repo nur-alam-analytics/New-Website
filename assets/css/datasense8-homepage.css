@@ -616,28 +616,28 @@ body.ds8-home #experience .section-heading > p:last-child{
 }
 
 
-/* 2026-12-17 strategic polish: restrained Carbon-blue accents and consistent focus states. */
-:root{--blue:#0f62fe;--orange:#0f62fe}
+/* Brand theme: warm orange accents with navy and blue structural surfaces. */
+:root{--blue:#0f62fe;--orange:#f16b4b}
 body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
-body.ds8-home .ds8-footer a:hover{color:#0f62fe}
+body.ds8-home .ds8-footer a:hover{color:#f16b4b}
 body.ds8-home .ds8-nav-cta,
 body.ds8-home .button-primary{background:#0f62fe;border-color:#0f62fe;color:#fff!important}
 body.ds8-home .ds8-nav-cta:hover,
-body.ds8-home .button-primary:hover{background:#0043ce;border-color:#0043ce}
+body.ds8-home .button-primary:hover{background:#d94a2e;border-color:#d94a2e}
 body.ds8-home .hero-copy .eyebrow{color:#b8d4ff!important}
 body.ds8-home .hero-copy h1 span{color:#8db8ff}
-body.ds8-home .hero-visual-caption{border-left-color:#0f62fe}
-body.ds8-home .proof-grid>div{border-top-color:#0f62fe}
+body.ds8-home .hero-visual-caption{border-left-color:#f16b4b}
+body.ds8-home .proof-grid>div{border-top-color:#f16b4b}
 body.ds8-home .service-card:hover,
-body.ds8-home #experience .experience-card:hover{border-top-color:#0f62fe}
+body.ds8-home #experience .experience-card:hover{border-top-color:#f16b4b}
 body.ds8-home .case-card,
 body.ds8-home .case-card:nth-child(2),
-body.ds8-home .case-card:nth-child(3){border-top-color:#0f62fe}
-body.ds8-home .industry-grid>a>span{color:#0f62fe}
-body.ds8-home :where(a,button):focus-visible{outline-color:#0f62fe}
+body.ds8-home .case-card:nth-child(3){border-top-color:#f16b4b}
+body.ds8-home .industry-grid>a>span{color:#f16b4b}
+body.ds8-home :where(a,button):focus-visible{outline-color:#f16b4b}
 body.ds8-home .ds8-nav-cta:focus-visible,
 body.ds8-home .button-primary:focus-visible{outline-color:#fff}
-body.ds8-home .experience-role{color:#0f62fe!important}
+body.ds8-home .experience-role{color:#bd654e!important}
 body.ds8-home .final-inner .button-primary{background:#0f62fe;border-color:#0f62fe}
 body.ds8-home .final-inner .button-primary:hover{background:#0043ce;border-color:#0043ce}
 @media(hover:hover){
@@ -760,7 +760,7 @@ body.ds8-home .experience-proof{
   gap:8px 16px;
   margin-top:20px;
   padding:15px 18px;
-  border-left:3px solid #0f62fe;
+  border-left:3px solid #f16b4b;
   background:#f5f7fa;
 }
 body.ds8-home .experience-proof strong{
@@ -786,7 +786,7 @@ body.ds8-home{
   --navy:#102a43;
   --navy-2:#173f67;
   --blue:#0f62fe;
-  --orange:#0f62fe;
+  --orange:#f16b4b;
   --ink:#142b45;
   --body:#344b63;
   --muted:#5d7086;
@@ -802,8 +802,8 @@ body.ds8-home .hero-copy h1 span{color:#a9d0ff}
 body.ds8-home .hero-copy .eyebrow{color:#c7e0ff!important}
 body.ds8-home .hero-lede{color:#edf4fc}
 body.ds8-home .hero-note{color:#cbd9e9}
-body.ds8-home .section-heading .eyebrow{color:#0f62fe!important}
-body.ds8-home .section-heading .eyebrow::before{background:#0f62fe}
+body.ds8-home .section-heading .eyebrow{color:#bd654e!important}
+body.ds8-home .section-heading .eyebrow::before{background:#f16b4b}
 body.ds8-home .ds8-muted{background:linear-gradient(180deg,#f2f6fb 0%,#f7f9fc 100%)}
 body.ds8-home .service-card,
 body.ds8-home .case-card,
@@ -811,21 +811,21 @@ body.ds8-home #experience .experience-card{
   border-color:#dce6f1;
   background:linear-gradient(155deg,#fff 0%,#fafdff 100%);
 }
-body.ds8-home .service-card{border-top-color:#0f62fe}
-body.ds8-home .case-card{border-top-color:#0f62fe}
+body.ds8-home .service-card{border-top-color:#f16b4b}
+body.ds8-home .case-card{border-top-color:#f16b4b}
 body.ds8-home .service-card .card-number,
 body.ds8-home .case-card .case-label{
-  border-color:#d8e6f8;
-  background:#f0f6ff;
-  color:#1456a0;
+  border-color:#f3d6ce;
+  background:#fff4f0;
+  color:#bd654e;
 }
 body.ds8-home .case-context{color:#536b86}
 body.ds8-home .case-card .case-metric{color:#123b67}
 body.ds8-home .experience-proof{
-  border-left-color:#0f62fe;
-  background:linear-gradient(100deg,#edf4ff 0%,#f5f8fc 100%);
+  border-left-color:#f16b4b;
+  background:linear-gradient(100deg,#fff3ee 0%,#f8f9fb 100%);
 }
-body.ds8-home .experience-proof strong{color:#24517e}
+body.ds8-home .experience-proof strong{color:#9e523e}
 body.ds8-home .experience-proof span{color:#263f5a}
 body.ds8-home .ds8-final{
   background:
@@ -834,15 +834,15 @@ body.ds8-home .ds8-final{
 }
 body.ds8-home .ds8-footer{background:#f7f9fc;border-top-color:#e0e8f1}
 body.ds8-home .ds8-nav-cta,
-body.ds8-home .button-primary{background:#0f62fe;border-color:#0f62fe}
+body.ds8-home .button-primary{background:#f16b4b;border-color:#f16b4b}
 body.ds8-home .ds8-nav-cta:hover,
 body.ds8-home .button-primary:hover{background:#0043ce;border-color:#0043ce}
-body.ds8-home :where(a,button):focus-visible{outline-color:#0f62fe}
+body.ds8-home :where(a,button):focus-visible{outline-color:#f16b4b}
 @media(hover:hover){
   body.ds8-home .service-card:hover,
   body.ds8-home .case-card:hover,
   body.ds8-home #experience .experience-card:hover{
-    border-top-color:#0043ce;
+    border-top-color:#d94a2e;
   }
 }
 
