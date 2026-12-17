@@ -1,8 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap");
+
 /* Nuralam Analytics — shared editorial typography
    Reference direction: restrained sans-serif hierarchy, compact navigation,
    readable 16px body copy and small mono section labels. */
 :root{
-  --na-font-sans:"IBM Plex Sans",Arial,sans-serif;
+  --na-font-sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --na-font-display:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
   --na-font-mono:"DM Mono",ui-monospace,monospace;
   --na-type-body:16px;
   --na-type-nav:14px;
@@ -101,3 +104,77 @@ body :is(.home-section-kicker,.service-kicker,.eyebrow,.kicker,.section-kicker){
   body.contact-page .contact-bottom h2{font-size:30px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* === Homepage design language: shared across every interior page === */
+:root{
+  --na-home-navy:#172747;--na-home-navy-2:#20395f;--na-home-blue:#0756a8;
+  --na-home-orange:#f16b4b;--na-home-ink:#172744;--na-home-body:#34445b;
+  --na-home-muted:#68778a;--na-home-line:#d8dee7;--na-home-soft:#f4f6f8;
+}
+body:not(.ds8-home){background:#fff!important;color:var(--na-home-ink)!important;font-family:var(--na-font-sans)!important;font-size:15px!important;line-height:1.6!important;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body :is(h1,h2,h3,h4,h5,h6){font-family:var(--na-font-display)!important;font-synthesis:none;text-wrap:pretty}
+body:not(.ds8-home) main :is(h1,h2,h3,h4,h5,h6){color:var(--na-home-ink);font-weight:700;letter-spacing:-.035em}
+body:not(.ds8-home) main h1{font-size:clamp(40px,5.1vw,62px)!important;line-height:1.05!important;letter-spacing:-.05em!important}
+body:not(.ds8-home) main h2{font-size:clamp(30px,3.5vw,41px)!important;line-height:1.1!important;letter-spacing:-.045em!important}
+body:not(.ds8-home) main h3{font-size:18px!important;line-height:1.3!important;letter-spacing:-.02em!important}
+body:not(.ds8-home) main :is(p,li,dd,blockquote){color:var(--na-home-muted)}
+body:not(.ds8-home) main :is(.eyebrow,.kicker,.section-kicker,.card-index,.case-label,.card-top){
+ color:#bd654e!important;font-family:var(--na-font-sans)!important;font-size:10px!important;
+ font-weight:750!important;line-height:1.45!important;letter-spacing:.13em!important;text-transform:uppercase
+}
+/* Shared top strip and navigation mirror the homepage's light, compact chrome. */
+body:not(.ds8-home) .topbar{display:block;background:#f7f8fa!important;border-bottom:1px solid var(--na-home-line)!important;color:#596572!important;font:11px/1.4 var(--na-font-sans)!important}
+body:not(.ds8-home) .topbar-inner{min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+body:not(.ds8-home) .topbar a{color:var(--na-home-ink)!important}
+body:not(.ds8-home) header.site-header{position:sticky!important;top:0;z-index:1000;height:72px!important;min-height:72px!important;padding:0!important;background:rgba(255,255,255,.97)!important;border-bottom:1px solid var(--na-home-line)!important;backdrop-filter:blur(12px)}
+body:not(.ds8-home) header.site-header>.nav-shell{width:min(1140px,calc(100% - 48px))!important;height:72px!important;min-height:72px!important;margin:0 auto!important;display:flex;align-items:center;justify-content:space-between;gap:20px}
+body:not(.ds8-home) header.site-header a.brand{display:flex;flex:0 1 auto;width:auto;min-width:0;height:auto;min-height:0;align-items:center;gap:10px;white-space:nowrap;color:var(--na-home-ink)!important;font:750 17px/1.2 var(--na-font-display)!important;letter-spacing:-.035em}
+body:not(.ds8-home) header.site-header img.brand-logo{width:38px!important;height:38px!important;max-width:38px!important;max-height:38px!important;object-fit:contain}
+body:not(.ds8-home) header.site-header nav#site-navigation{gap:clamp(12px,1.6vw,22px)}
+body:not(.ds8-home) header.site-header nav#site-navigation>a:not(.nav-cta){color:#303b46!important;font:550 13px/1.4 var(--na-font-sans)!important}
+body:not(.ds8-home) header.site-header nav#site-navigation>a:not(.nav-cta):hover,
+body:not(.ds8-home) header.site-header nav#site-navigation>a[aria-current="page"]:not(.nav-cta){color:var(--na-home-blue)!important}
+body:not(.ds8-home) header.site-header nav#site-navigation>a.nav-cta{min-height:42px;padding:10px 16px!important;border:1px solid var(--na-home-orange)!important;border-radius:3px!important;background:var(--na-home-orange)!important;color:#fff!important;font:700 12px/1.3 var(--na-font-sans)!important}
+body:not(.ds8-home) header.site-header nav#site-navigation>a.nav-cta:hover{background:#d94a2e!important;border-color:#d94a2e!important;transform:translateY(-1px)}
+body:not(.ds8-home) header.site-header button.menu-toggle{border-radius:3px!important}
+/* Primary actions share the homepage's warm orange treatment. */
+body:not(.ds8-home) :is(.button,.btn,a.button,a.btn,.contact-btn,.contact-submit,.primary-button,.button-primary){
+ border:1px solid var(--na-home-orange)!important;border-radius:3px!important;background:var(--na-home-orange)!important;color:#fff!important;
+ font-family:var(--na-font-sans)!important;font-size:13px!important;font-weight:700!important;box-shadow:none;
+ transition:background .18s,border-color .18s,transform .18s
+}
+body:not(.ds8-home) :is(.button,.btn,a.button,a.btn,.contact-btn,.contact-submit,.primary-button,.button-primary):hover{background:#d94a2e!important;border-color:#d94a2e!important;color:#fff!important;transform:translateY(-1px)}
+/* Match the homepage's navy hero on key conversion pages; preserve each page's layout. */
+body.work-with-me-page .hero,body.contact-page .contact-hero,body.case-studies-index .hero{
+ background:linear-gradient(112deg,#142542 0%,#172d50 60%,#10213d 100%)!important;color:#fff!important
+}
+body.work-with-me-page .hero :is(h1,h2),body.contact-page .contact-hero :is(h1,h2),body.case-studies-index .hero :is(h1,h2){color:#fff!important}
+body.work-with-me-page .hero h1 em,body.contact-page .contact-hero h1 em,body.case-studies-index .hero h1 em{color:#ffb29d!important;font-style:normal}
+body.work-with-me-page .hero :is(.hero-lead,.hero-copy>p:not(.eyebrow)),body.contact-page .contact-hero .lead,body.case-studies-index .hero .lead{color:#e8edf5!important}
+body.work-with-me-page .hero .eyebrow,body.contact-page .contact-hero .eyebrow,body.case-studies-index .hero .eyebrow{color:#ff9b80!important}
+body.work-with-me-page .hero-meta{border-color:rgba(255,255,255,.24)!important}
+body.work-with-me-page .hero-meta span{color:#d5deea!important}
+/* Shared cards and reading surfaces use the homepage's clean borders and soft shadow. */
+body:not(.ds8-home) main :is(.contact-card,.study-card,.case-card,.service-card,.offer,.price-card,.focus,.deliverable,.sample-card,.tool-card,.evidence-card,.contact-form-card){
+ border-color:#e1e6ec!important;border-radius:4px!important;box-shadow:0 5px 18px rgba(20,38,65,.055)
+}
+body:not(.ds8-home) main :is(.soft,.section.soft,.muted-section,.diagnostic,.booking-card){background:var(--na-home-soft)!important}
+body:not(.ds8-home) main a:not(.button):not(.btn):not(.nav-cta){text-underline-offset:4px}
+body:not(.ds8-home) main a:not(.button):not(.btn):not(.nav-cta):hover{color:var(--na-home-blue)}
+body:not(.ds8-home) footer.site-footer,body:not(.ds8-home) footer{background:#f4f6f8!important;color:var(--na-home-ink)!important;border-top:1px solid var(--na-home-line)!important}
+body:not(.ds8-home) footer :is(a,p,small,span){color:#596572}
+body:not(.ds8-home) footer a:hover{color:var(--na-home-blue)!important}
+body:not(.ds8-home) :focus-visible{outline:3px solid rgba(7,86,168,.42);outline-offset:3px}
+@media(max-width:1050px){body:not(.ds8-home) header.site-header>.nav-shell{width:calc(100% - 44px)!important}body:not(.ds8-home) header.site-header nav#site-navigation>a:not(.nav-cta){font-size:14px!important}}
+@media(max-width:760px){
+ body:not(.ds8-home) main h1{font-size:clamp(37px,9.5vw,48px)!important;line-height:1.08!important}
+ body:not(.ds8-home) main h2{font-size:30px!important}
+ body:not(.ds8-home) .topbar-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:6px 0;gap:2px}
+ body:not(.ds8-home) header.site-header{height:66px!important;min-height:66px!important}
+ body:not(.ds8-home) header.site-header>.nav-shell{width:calc(100% - 36px)!important;height:66px!important;min-height:66px!important}
+ body:not(.ds8-home) header.site-header a.brand{font-size:15px!important}
+ body:not(.ds8-home) header.site-header img.brand-logo{width:34px!important;height:34px!important}
+ body:not(.ds8-home) main :is(.contact-card,.study-card,.case-card,.service-card,.offer,.price-card,.focus){padding:20px!important}
+}
+@media(max-width:600px){body:not(.ds8-home) header.site-header{height:64px!important;min-height:64px!important}body:not(.ds8-home) header.site-header>.nav-shell{width:calc(100% - 32px)!important;height:64px!important;min-height:64px!important}}
