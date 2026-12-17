@@ -646,3 +646,27 @@ body.ds8-home .final-inner .button-primary:hover{background:#0043ce;border-color
   body.ds8-home .industry-grid>a:hover,
   body.ds8-home #experience .experience-card:hover{transform:translateY(-3px)}
 }
+
+
+/* Excellence pass — readable mobile type, clear focus and consistent interactive states. */
+body.ds8-home .proof-grid span{font-size:12px;line-height:1.6}
+body.ds8-home .hero-note{font-size:13px;line-height:1.6}
+body.ds8-home .hero-visual-caption span{font-size:12px;line-height:1.45}
+body.ds8-home .topbar{font-size:12px}
+body.ds8-home .section-footnote{font-size:12px;line-height:1.65}
+body.ds8-home .insight-list>a{grid-template-columns:minmax(0,1fr) 130px;gap:22px;padding:21px 0}
+body.ds8-home .insight-list h3{font-size:18px;line-height:1.45}
+body.ds8-home .insight-list .card-link{font-size:11px}
+@media(max-width:640px){
+  body.ds8-home .proof-grid span{font-size:12px;line-height:1.55}
+  body.ds8-home .proof-grid strong{font-size:15px}
+  body.ds8-home .hero-note{font-size:13px}
+  body.ds8-home .topbar{font-size:12px}
+  body.ds8-home .insight-list>a{grid-template-columns:1fr;gap:7px;padding:17px 0}
+  body.ds8-home .insight-list h3{font-size:17px}
+  body.ds8-home .insight-list .card-link{justify-self:start}
+}
+@media(hover:hover){
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+  body.ds8-home .ds8-footer a:hover{color:#0f62fe}
+}
