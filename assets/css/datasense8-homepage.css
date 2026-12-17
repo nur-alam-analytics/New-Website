@@ -2978,3 +2978,235 @@ body.ds8-home .final-inner .button-primary:hover{
   border-color:#d94a2e!important;
   color:#fff!important;
 }
+
+
+/* Experience showcase — editorial timeline with clear professional and academic hierarchy. */
+body.ds8-home .experience-showcase{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(180deg,#f8fafc 0%,#fff 100%);
+}
+body.ds8-home .experience-showcase:before{
+  content:"";
+  position:absolute;
+  width:420px;height:420px;
+  top:-245px;right:-155px;
+  border:1px solid rgba(7,86,168,.08);
+  border-radius:50%;
+  box-shadow:0 0 0 42px rgba(7,86,168,.025),0 0 0 86px rgba(241,107,75,.025);
+  pointer-events:none;
+}
+body.ds8-home #experience .experience-intro,
+body.ds8-home #experience .experience-journey,
+body.ds8-home #experience .academic-foundation,
+body.ds8-home #experience .experience-proof{position:relative;z-index:1}
+body.ds8-home #experience .experience-intro{max-width:790px}
+body.ds8-home #experience .experience-intro h2{max-width:720px}
+body.ds8-home #experience .experience-journey{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:34px;
+  align-items:stretch;
+}
+body.ds8-home #experience .experience-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  min-height:295px;
+  overflow:hidden;
+  padding:24px 21px 22px;
+  border:1px solid #dce4ed;
+  border-top:3px solid #f16b4b;
+  border-radius:7px;
+  background:#fff;
+  box-shadow:0 7px 24px rgba(23,39,68,.045);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+body.ds8-home #experience .experience-card:hover{
+  transform:translateY(-5px);
+  border-color:#f0b4a6;
+  box-shadow:0 15px 34px rgba(23,39,68,.09);
+}
+body.ds8-home #experience .experience-index{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;height:30px;
+  margin-bottom:19px;
+  border-radius:4px;
+  background:#fff1ec;
+  color:#bd523b;
+  font:800 12px/1 var(--font);
+  letter-spacing:.04em;
+}
+body.ds8-home #experience .experience-type{
+  display:block;
+  margin:0 0 10px;
+  color:#8b5a4d!important;
+  font-size:9px;
+  line-height:1.4;
+  font-weight:800;
+  letter-spacing:.13em;
+}
+body.ds8-home #experience .experience-name{
+  margin:0 0 5px;
+  color:#172744!important;
+  font-family:var(--display-font);
+  font-size:clamp(20px,2vw,25px);
+  line-height:1.2;
+  letter-spacing:-.035em;
+  font-weight:800;
+}
+body.ds8-home #experience .experience-card > .experience-card-content > .experience-role{
+  margin:0 0 14px;
+  color:#0756a8!important;
+  font-size:14px!important;
+  line-height:1.45!important;
+  font-weight:750!important;
+}
+body.ds8-home #experience .experience-card > .experience-card-content > .experience-description{
+  margin:0;
+  color:#4d5d72!important;
+  font-size:13px!important;
+  line-height:1.72!important;
+}
+body.ds8-home #experience .experience-card-mark{
+  position:absolute;
+  right:17px;bottom:9px;
+  color:rgba(7,86,168,.055);
+  font:800 48px/1 var(--display-font);
+  letter-spacing:-.08em;
+  pointer-events:none;
+}
+body.ds8-home #experience .experience-card-current{
+  border-top-color:#0756a8;
+  background:linear-gradient(155deg,#fff 0%,#f5f9ff 100%);
+}
+body.ds8-home #experience .experience-card-current .experience-index{
+  background:#eaf1ff;color:#0756a8;
+}
+body.ds8-home #experience .academic-foundation{
+  display:grid;
+  grid-template-columns:minmax(210px,.72fr) minmax(0,1.8fr);
+  gap:26px 34px;
+  margin-top:22px;
+  padding:27px 28px 22px;
+  border:1px solid #e0e5eb;
+  border-left:4px solid #f16b4b;
+  border-radius:7px;
+  background:linear-gradient(110deg,#fff5f1 0%,#fff 48%,#f7faff 100%);
+  box-shadow:0 8px 24px rgba(23,39,68,.035);
+}
+body.ds8-home #experience .academic-heading{align-self:start}
+body.ds8-home #experience .academic-heading > span{
+  display:block;
+  margin:0 0 12px;
+  color:#a04f3b;
+  font-size:9px;
+  line-height:1.4;
+  font-weight:850;
+  letter-spacing:.14em;
+}
+body.ds8-home #experience .academic-heading h3{
+  margin:0 0 9px;
+  color:#172744!important;
+  font:800 23px/1.2 var(--display-font);
+  letter-spacing:-.04em;
+}
+body.ds8-home #experience .academic-heading > p{
+  margin:0;
+  color:#5b6b80!important;
+  font-size:13px;
+  line-height:1.65;
+}
+body.ds8-home #experience .academic-credentials{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+}
+body.ds8-home #experience .academic-credential{
+  display:grid;
+  grid-template-columns:48px minmax(0,1fr);
+  align-items:start;
+  gap:13px;
+  min-width:0;
+  padding:2px 0 0;
+}
+body.ds8-home #experience .academic-abbreviation{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:46px;height:46px;
+  border:1px solid #f0c4b8;
+  border-radius:6px;
+  background:#fff;
+  color:#bd523b;
+  font:800 13px/1 var(--display-font);
+}
+body.ds8-home #experience .academic-level{
+  display:block;
+  margin:1px 0 7px;
+  color:#8b5a4d;
+  font-size:8px;
+  font-weight:800;
+  letter-spacing:.12em;
+}
+body.ds8-home #experience .academic-credential h4{
+  margin:0 0 7px;
+  color:#172744!important;
+  font:800 16px/1.35 var(--display-font);
+  letter-spacing:-.02em;
+}
+body.ds8-home #experience .academic-credential p{
+  margin:0;
+  color:#4d5d72!important;
+  font-size:12px!important;
+  line-height:1.65!important;
+}
+body.ds8-home #experience .academic-takeaway{
+  grid-column:1/-1;
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding-top:15px;
+  border-top:1px solid #eadbd6;
+}
+body.ds8-home #experience .academic-takeaway > span{
+  flex:0 0 auto;
+  color:#f16b4b;
+  font-size:19px;
+  font-weight:800;
+  line-height:1;
+}
+body.ds8-home #experience .academic-takeaway p{
+  margin:0;
+  color:#43536a!important;
+  font-size:12px!important;
+  line-height:1.6!important;
+}
+body.ds8-home #experience .academic-takeaway strong{color:#172744}
+body.ds8-home #experience .experience-proof{
+  margin-top:17px;
+  padding-top:13px;
+  border-top:1px solid #e4e9ef;
+}
+@media(max-width:900px){
+  body.ds8-home #experience .experience-journey{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.ds8-home #experience .experience-card:last-child{grid-column:1/-1;min-height:0}
+  body.ds8-home #experience .academic-foundation{grid-template-columns:1fr;gap:20px}
+}
+@media(max-width:600px){
+  body.ds8-home #experience .experience-journey{grid-template-columns:1fr;gap:12px;margin-top:25px}
+  body.ds8-home #experience .experience-card,
+  body.ds8-home #experience .experience-card:last-child{grid-column:auto;min-height:0;padding:20px}
+  body.ds8-home #experience .academic-foundation{padding:21px 17px;gap:18px}
+  body.ds8-home #experience .academic-credentials{grid-template-columns:1fr;gap:19px}
+  body.ds8-home #experience .academic-credential{grid-template-columns:43px minmax(0,1fr);gap:11px}
+  body.ds8-home #experience .academic-abbreviation{width:41px;height:41px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home #experience .experience-card{transition:none}
+  body.ds8-home #experience .experience-card:hover{transform:none}
+}
