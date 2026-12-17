@@ -172,7 +172,7 @@
       button.type = "button";
       button.textContent = label;
       button.addEventListener("click", () => {
-        if (label === "Discuss a project") { showLeadForm(); return; }
+        if (label === "Discuss a project with Nur") { showLeadForm(); return; }
         input.value = label;
         form.requestSubmit();
       });
