@@ -609,3 +609,40 @@ body.services-page main .service-card-partner{
   body.services-page main .service-card{transition:none}
   body.services-page main .service-card:hover{transform:none}
 }
+
+
+/* 2026-12-17 — Services page final reading-hierarchy pass.
+   Keep compact metadata and chart annotations; improve the actual service explanations. */
+body.services-page main .service-card>p{
+  font-size:15px!important;
+  line-height:1.72!important;
+}
+body.services-page main .service-card li{
+  font-size:15px!important;
+  line-height:1.65!important;
+}
+body.services-page main .deliverables li p,
+body.services-page main .process-grid p,
+body.services-page main .data-points p,
+body.services-page main .pricing-note p{
+  font-size:15px!important;
+  line-height:1.72!important;
+}
+body.services-page main .fine-print{
+  font-size:12px!important;
+  line-height:1.7!important;
+}
+body.services-page main .hero-note{
+  font-size:13px!important;
+  line-height:1.65!important;
+}
+@media(max-width:600px){
+  body.services-page main .service-card>p,
+  body.services-page main .service-card li,
+  body.services-page main .deliverables li p,
+  body.services-page main .process-grid p,
+  body.services-page main .data-points p,
+  body.services-page main .pricing-note p{
+    font-size:15px!important;
+  }
+}
