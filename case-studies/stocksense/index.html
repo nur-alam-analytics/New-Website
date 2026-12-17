@@ -5,19 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://nuralamanalytics.com/case-studies/stocksense/">
-<meta name="theme-color" content="#08090d">
+<meta name="theme-color" content="#080d16">
 <title>Retail Inventory Planning &amp; Demand Forecasting Case Study | Nur A Alam</title>
-<meta name="description" content="Explore a retail inventory planning case study comparing SKU-level demand forecasts, reorder rules, stockout exposure and excess inventory using public data.">
+<meta name="description" content="Retail inventory planning case study comparing Prophet forecasts with a simple demand baseline across 10 products, including stockout and excess-stock trade-offs using public UCI data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/pages/case-study-stocksense.css?v=20261214-layout2">
-  <link rel="stylesheet" href="/assets/css/pages/case-study-brand-system.css?v=20261214-cleanup2">
-<link rel="stylesheet" href="/assets/css/pages/case-study-unified-system.css?v=20261216-unified1">
+  <link rel="stylesheet" href="/assets/css/pages/case-study-unified-system.css?v=20261216-unified1">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="Retail Inventory Planning &amp; Demand Forecasting Case Study | Nur A Alam">
-<meta property="og:description" content="An illustrative retail demand-planning analysis comparing SKU-level Prophet forecasts with a simple baseline and evaluating stockout and excess-inventory trade-offs.">
-<meta property="og:type" content="website">
+<meta property="og:description" content="A portfolio analysis using public UCI Online Retail data to compare SKU-level Prophet forecasts, a simple baseline and simulated inventory trade-offs.">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://nuralamanalytics.com/case-studies/stocksense/">
 <meta property="og:site_name" content="Nuralam Analytics">
 
@@ -72,7 +71,7 @@
 </header>
 <main id="main-content">
 <section class="wrap hero">
-<div><p class="eyebrow">HARBOR &amp; PINE · PORTFOLIO ANALYSIS / 03 · DEMAND PLANNING</p><h1>Harbor &amp; Pine: how much stock should a small retailer hold?</h1><p class="lead">Too much stock ties up working capital; too little risks missed sales. This SKU-level backtest compares a Prophet forecast and interval-based reorder rule with a 28-day sales average plus a fixed buffer. It tests forecast accuracy and the inventory outcomes of a one-time 21-day stock allocation.</p><div class="meta"><span>UCI ONLINE RETAIL DATA</span><span>10 HIGH-ACTIVITY PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div><p class="portfolio-note">Evidence base: 541,909 transactions in the UCI Online Retail dataset (December 2010–December 2011). Ten products were selected by distinct selling days. The dataset has no verified inventory ledger.</p></div>
+<div><p class="eyebrow">HARBOR &amp; PINE · PORTFOLIO ANALYSIS / 03 · DEMAND PLANNING</p><h1>Harbor &amp; Pine: how much stock should a small retailer hold?</h1><p class="lead">Too much stock ties up working capital; too little risks missed sales. This SKU-level backtest compares a Prophet forecast and interval-based reorder rule with a 28-day sales average plus a fixed buffer. It tests forecast accuracy and the inventory outcomes of a one-time 21-day stock allocation.</p><div class="meta"><span>UCI ONLINE RETAIL DATA</span><span>10 HIGH-ACTIVITY PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div><p class="portfolio-note">Evidence base: 541,909 transactions in the UCI Online Retail dataset (December 2010–December 2011). Ten products were selected by distinct selling days. Harbor &amp; Pine is an illustrative retailer name; the dataset contains no verified inventory ledger.</p></div>
 <aside class="hero-card"><p class="eyebrow">FORECAST ACCURACY</p><div class="big">−9.9%</div><p>Reported mean SKU-level WAPE reduction versus the last-month-average baseline, across ten products and three expanding-history, non-overlapping 21-day test windows per SKU.</p><div class="rule"><p>Forecast error improved on <strong>9 of 10</strong> tested products.</p></div></aside>
 </section>
 <section class="wrap story-context" aria-labelledby="story-context-title"><p class="story-kicker">THE INVENTORY DECISION</p><h2 id="story-context-title">Keep popular products available without tying up cash in slow-moving stock.</h2><p class="story-lead">Harbor &amp; Pine must balance product availability against cash tied up in unsold stock. This analysis compares two demand estimates and shows how each affects that trade-off.</p><div class="story-grid"><div class="story-item"><b>The planning question</b><p>How much should the retailer reorder for each product?</p></div><div class="story-item"><b>The comparison</b><p>The Prophet-based reorder rule is tested against a recent-sales average with a fixed buffer.</p></div><div class="story-item"><b>The commercial trade-off</b><p>Lower estimated lost sales came with more excess stock. The better policy depends on product margin, supplier lead time and the cost of holding inventory.</p></div></div></section><section class="wrap metrics" aria-label="Backtest results">
@@ -80,6 +79,16 @@
 <div class="metric"><strong>9/10</strong><span>SKUs with improved forecast error</span></div>
 <div class="metric"><strong>30</strong><span>SKU-window evaluations</span></div>
 <div class="metric"><strong>541,909</strong><span>Source transactions in the dataset</span></div>
+</section>
+<section class="section stocksense-detail" aria-labelledby="executive-summary-title">
+<div class="wrap">
+<div class="section-head"><div><p class="eyebrow">EXECUTIVE SUMMARY</p><h2 id="executive-summary-title">Forecast accuracy improved. The stock trade-off still needs a business decision.</h2></div><p>The backtest shows a measurable reduction in forecast error, alongside a simulated reduction in unmet demand and an increase in leftover stock value. It does not establish a profit or working-capital improvement.</p></div>
+<div class="limits">
+<article class="limit"><strong>01 / FORECAST ACCURACY</strong><div class="big">−9.9%</div><p>Mean SKU-level WAPE reduction versus the 28-day average baseline. Nine of ten products improved; one product performed worse.</p></article>
+<article class="limit"><strong>02 / ESTIMATED LOST SALES</strong><div class="big">−38.5%</div><p>Simulated lost-sales value fell from £7,972 to £4,899 across the tested SKU-window averages.</p></article>
+<article class="limit"><strong>03 / LEFTOVER STOCK VALUE</strong><div class="big">+18.6%</div><p>Simulated leftover-stock value rose from £10,047 to £11,914. Both inventory values use historical selling prices as proxies, not cost or profit.</p></article>
+</div>
+</div>
 </section>
 <section class="section stocksense-detail">
 <div class="wrap">
