@@ -7,3 +7,37 @@
 body.ds8-home a:focus-visible,body.ds8-home button:focus-visible{outline:3px solid #155eef;outline-offset:3px;border-radius:2px}
 @media(hover:hover){.service-card:hover,.industry-grid>a:hover{background:#fbfcfd}.industry-grid>a:hover h3,.service-card:hover h3{color:var(--d8-blue)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* DataSense8-aligned pricing page */
+.ds8-pricing-hero{padding:66px 0 38px}
+.ds8-pricing-hero h1{max-width:850px;margin:0 0 16px;font-size:clamp(38px,4.7vw,56px);line-height:1.1;letter-spacing:-.05em}
+.ds8-pricing-intro{max-width:780px;margin:0;font-size:18px;line-height:1.65}
+.ds8-pricing-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding:30px 0 48px;border-top:1px solid var(--d8-line);border-bottom:1px solid var(--d8-line)}
+.ds8-pricing-steps article{padding-top:14px;border-top:2px solid var(--d8-blue)}
+.ds8-pricing-steps b{color:var(--d8-blue);font-size:12px}
+.ds8-pricing-steps h3{margin:8px 0;font-size:19px}
+.ds8-pricing-steps p{margin:0;font-size:14px}
+.ds8-pricing-packages{padding:70px 0}
+.ds8-price-row{display:grid;grid-template-columns:210px minmax(0,1fr);gap:42px;padding:30px 0;border-top:1px solid var(--d8-line)}
+.ds8-price-row:last-child{border-bottom:1px solid var(--d8-line)}
+.ds8-price-meta{display:flex;flex-direction:column;gap:7px;color:var(--d8-muted);font-size:13px}
+.ds8-price-meta strong{color:var(--d8-blue);font-size:14px}
+.ds8-price-content{max-width:790px}
+.ds8-price-content h3{margin:0 0 8px;font-size:25px;line-height:1.2;letter-spacing:-.03em}
+.ds8-price-content>p{margin:0 0 13px;font-size:14px}
+.ds8-price-content ul{display:grid;grid-template-columns:1fr 1fr;gap:7px 30px;margin:0 0 16px;padding-left:19px}
+.ds8-price-content li{font-size:14px;color:#45515d}
+.ds8-price-bottom{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.ds8-price-bottom strong{font-size:15px}
+.ds8-price-bottom a{color:var(--d8-blue);font-size:13px;font-weight:700}
+.ds8-price-note{margin:12px 0 0;font-size:12px}
+.ds8-price-faq{padding:68px 0}
+.ds8-price-faq-list{border-top:1px solid var(--d8-line)}
+.ds8-price-faq-list details{padding:17px 0;border-bottom:1px solid var(--d8-line)}
+.ds8-price-faq-list summary{cursor:pointer;list-style:none;font-size:16px;font-weight:600}
+.ds8-price-faq-list summary::-webkit-details-marker{display:none}
+.ds8-price-faq-list summary:after{content:"+";float:right;color:var(--d8-blue);font-size:20px}
+.ds8-price-faq-list details[open] summary:after{content:"−"}
+.ds8-price-faq-list details p{max-width:800px;margin:11px 0 0;font-size:14px}
+@media(max-width:760px){.ds8-pricing-hero{padding:48px 0 28px}.ds8-pricing-intro{font-size:16px}.ds8-pricing-steps{grid-template-columns:1fr;gap:20px;padding:22px 0 32px}.ds8-price-row{grid-template-columns:1fr;gap:11px;padding:24px 0}.ds8-price-content h3{font-size:22px}.ds8-price-content ul{grid-template-columns:1fr;gap:6px}.ds8-price-faq{padding:52px 0}}
