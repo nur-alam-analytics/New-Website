@@ -14,8 +14,8 @@ body.ds8-home p{color:var(--muted)}
 .topbar a{color:var(--ink)}
 .ds8-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
 .header-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.ds8-brand{display:flex;align-items:center;justify-content:flex-start;gap:0;width:64px;height:64px;flex:0 0 64px;white-space:nowrap}
-.ds8-brand img{display:block;width:58px;height:58px;object-fit:contain}
+.ds8-brand{display:flex;align-items:center;justify-content:flex-start;gap:0;width:190px;height:62px;flex:0 0 190px;white-space:nowrap;overflow:visible}
+.ds8-brand img{display:block;width:180px;height:58px;max-width:180px;max-height:58px;object-fit:contain;object-position:left center}
 .ds8-nav{display:flex;align-items:center;gap:clamp(13px,1.7vw,23px)}
 .ds8-nav>a:not(.ds8-nav-cta){font-size:13px;font-weight:550;color:#303b46;white-space:nowrap}
 .ds8-nav>a:not(.ds8-nav-cta):hover,.ds8-footer a:hover{color:var(--blue)}
@@ -3266,4 +3266,41 @@ body.ds8-home #experience .experience-impact-note{
   body.ds8-home #experience .experience-impact-metrics{gap:8px}
   body.ds8-home #experience .experience-impact-metric strong{font-size:23px}
   body.ds8-home #experience .experience-impact-metric span{font-size:10px}
+}
+
+
+/* Full orange brand wordmark, including the name within the supplied logo asset. */
+/* Shared full-wordmark logo sizing: preserve the orange symbol and the name built into Logo.webp. */
+header.site-header a.brand,
+header.site-header .brand,
+.ds8-header .ds8-brand{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  width:190px!important;min-width:190px!important;max-width:190px!important;
+  height:62px!important;min-height:62px!important;flex:0 0 190px!important;
+  overflow:visible!important;
+}
+header.site-header img.brand-logo,
+header.site-header .brand-logo,
+.ds8-header .ds8-brand img{
+  display:block!important;width:180px!important;height:58px!important;
+  min-width:180px!important;max-width:180px!important;
+  min-height:58px!important;max-height:58px!important;
+  flex:0 0 180px!important;object-fit:contain!important;object-position:left center!important;
+}
+footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
+  display:block!important;width:180px!important;height:58px!important;
+  max-width:180px!important;max-height:58px!important;object-fit:contain!important;object-position:left center!important;
+}
+@media(max-width:760px){
+  header.site-header a.brand,header.site-header .brand,.ds8-header .ds8-brand{
+    width:166px!important;min-width:166px!important;max-width:166px!important;
+    height:56px!important;min-height:56px!important;flex-basis:166px!important;
+  }
+  header.site-header img.brand-logo,header.site-header .brand-logo,.ds8-header .ds8-brand img{
+    width:158px!important;height:52px!important;min-width:158px!important;max-width:158px!important;
+    min-height:52px!important;max-height:52px!important;flex-basis:158px!important;
+  }
+  footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
+    width:158px!important;height:52px!important;max-width:158px!important;max-height:52px!important;
+  }
 }
