@@ -1,10 +1,14 @@
-/* Nuralam Analytics — shared brand tokens
-   Carbon Blue is the single interface accent. Analytical chart palettes remain page-specific. */
+/* Nuralam Analytics — shared brand tokens.
+   Warm orange is the action/highlight colour; navy and blue provide structure.
+   Chart and data-visualisation colours remain semantically distinct. */
 :root{
-  --na-brand-blue:#0f62fe;
-  --na-brand-blue-hover:#0043ce;
+  --na-brand-blue:#0756a8;
+  --na-brand-blue-hover:#06457f;
   --na-brand-blue-soft:#eaf1ff;
-  --na-brand-ink:#17212b;
+  --na-brand-orange:#f16b4b;
+  --na-brand-orange-hover:#d94a2e;
+  --na-brand-orange-soft:#fff3ee;
+  --na-brand-ink:#172744;
   --na-brand-muted:#526170;
   --na-brand-paper:#ffffff;
   --na-brand-soft:#f4f7fb;
@@ -12,32 +16,29 @@
   --na-brand-radius:6px;
   --na-content-width:1160px;
 
-  /* Legacy semantic aliases retained to avoid breaking older page components. */
-  --na-brand-violet:var(--na-brand-blue);
-  --na-brand-violet-bright:var(--na-brand-blue);
-  --na-brand-violet-deep:#0043ce;
-  --na-brand-orange:var(--na-brand-blue);
-  --na-brand-orange-soft:#78a9ff;
-  --na-brand-accent-line:rgba(15,98,254,.18);
-  --primary:var(--na-brand-blue);
-  --electric:var(--na-brand-blue);
+  --na-brand-violet:var(--na-brand-orange);
+  --na-brand-violet-bright:var(--na-brand-orange);
+  --na-brand-violet-deep:var(--na-brand-orange-hover);
+  --na-brand-accent-line:rgba(241,107,75,.2);
+  --primary:var(--na-brand-orange);
+  --electric:var(--na-brand-orange);
   --blue:var(--na-brand-blue);
-  --green:var(--na-brand-blue);
-  --site-primary:var(--na-brand-blue);
-  --site-accent:var(--na-brand-blue);
-  --cs-violet:var(--na-brand-blue);
-  --cs-orange:var(--na-brand-blue);
-  --cs-amber:#78a9ff;
+  --green:#27835b;
+  --site-primary:var(--na-brand-orange);
+  --site-accent:var(--na-brand-orange);
+  --cs-violet:var(--na-brand-orange);
+  --cs-orange:var(--na-brand-orange);
+  --cs-amber:#c89a4b;
   --cyan:var(--na-brand-blue);
-  --violet:var(--na-brand-blue);
-  --orange:var(--na-brand-blue);
-  --amber:#78a9ff;
-  --brand-violet:var(--na-brand-blue);
-  --brand-violet-soft:rgba(15,98,254,.08);
-  --brand-violet-line:rgba(15,98,254,.24);
+  --violet:#7664a8;
+  --orange:var(--na-brand-orange);
+  --amber:#c89a4b;
+  --brand-violet:var(--na-brand-orange);
+  --brand-violet-soft:rgba(241,107,75,.08);
+  --brand-violet-line:rgba(241,107,75,.24);
 }
-body.home-page{--primary:var(--na-brand-blue);--electric:var(--na-brand-blue)}
-body:not(.case-studies-index):not(.story-case-study){--site-primary:var(--na-brand-blue);--site-accent:var(--na-brand-blue)}
+body.home-page{--primary:var(--na-brand-orange);--electric:var(--na-brand-orange)}
+body:not(.case-studies-index):not(.story-case-study){--site-primary:var(--na-brand-orange);--site-accent:var(--na-brand-orange)}
 :where(a,button,input,select,textarea,[tabindex]):focus-visible{
-  outline:2px solid var(--na-brand-blue);outline-offset:3px;
+  outline:2px solid var(--na-brand-orange);outline-offset:3px;
 }
