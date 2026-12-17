@@ -108,3 +108,28 @@ footer{background:#102f32;color:#d5e4df;padding:28px 0}.foot{display:flex;justif
 .cdnow-case .cdnow-conversion-bridge .eyebrow{margin:0;color:#9bbcff;font-size:11px;letter-spacing:.12em}
 .cdnow-case .cdnow-conversion-bridge .btn{flex:0 0 auto;white-space:nowrap}
 @media(max-width:700px){.cdnow-case .cdnow-conversion-bridge{align-items:stretch;flex-direction:column;gap:16px}.cdnow-case .cdnow-conversion-bridge .btn{width:100%;justify-content:center;text-align:center;white-space:normal}}
+
+
+/* Case Study 2 — make the fixed-scope diagnostic easy to evaluate at a glance. */
+.cdnow-case .cta{display:block;padding:clamp(25px,4vw,44px)}
+.cdnow-case .diagnostic-offer{width:100%;max-width:1000px;margin-inline:auto}
+.cdnow-case .diagnostic-offer>.eyebrow{color:#ffb29f}
+.cdnow-case .diagnostic-offer h2{max-width:760px;margin:0 0 12px;color:#fff}
+.cdnow-case .diagnostic-intro{max-width:760px;color:#e0e7ef;font-size:16px;line-height:1.7;margin:0 0 24px}
+.cdnow-case .diagnostic-offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 16px}
+.cdnow-case .offer-card{min-width:0;padding:20px 22px;border:1px solid rgba(255,255,255,.2);border-radius:10px;background:rgba(255,255,255,.07)}
+.cdnow-case .offer-card h3{margin:0 0 10px;color:#fff;font-size:17px}
+.cdnow-case .offer-card ul{margin:0;padding-left:19px;color:#e0e7ef;font-size:14px;line-height:1.75}
+.cdnow-case .offer-card li+li{margin-top:4px}
+.cdnow-case .diagnostic-price-row{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;padding:17px 20px;margin:0 0 12px;border-radius:9px;background:#fff;color:#172744}
+.cdnow-case .diagnostic-price-row strong{font-size:21px;letter-spacing:-.02em}
+.cdnow-case .diagnostic-price-row span{font-size:14px;color:#40516a}
+.cdnow-case .diagnostic-boundary{max-width:940px;color:#e0e7ef;font-size:13px;line-height:1.7;margin:0}
+.cdnow-case .cta-actions{margin-top:20px}
+@media(max-width:640px){
+ .cdnow-case .diagnostic-offer-grid{grid-template-columns:1fr}
+ .cdnow-case .offer-card{padding:17px}
+ .cdnow-case .diagnostic-price-row{align-items:flex-start;flex-direction:column;gap:3px;padding:15px 16px}
+ .cdnow-case .diagnostic-price-row strong{font-size:19px}
+ .cdnow-case .diagnostic-intro{font-size:15px}
+}
