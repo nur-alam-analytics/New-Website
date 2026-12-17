@@ -8,13 +8,6 @@ body.story-case-study h1,body.story-case-study h2,body.story-case-study h3,body.
 body.story-case-study p,body.story-case-study li{color:var(--cs-copy)}
 body.story-case-study a{text-underline-offset:4px}
 body.story-case-study .wrap{width:min(var(--cs-width),calc(100% - 48px));margin-inline:auto}
-body.story-case-study header,body.story-case-study .site-header{position:relative;background:rgba(8,13,22,.97)!important;border-bottom:1px solid var(--cs-line)!important;color:#fff!important}
-body.story-case-study header .nav,body.story-case-study .site-header .wrap.nav{min-height:78px}
-body.story-case-study .brand,body.story-case-study .brand-name,body.story-case-study .brand-name b{color:#fff!important}
-body.story-case-study header nav a,body.story-case-study .navlinks a:not(.nav-cta),body.story-case-study nav.links a{color:#dbe4ef!important}
-body.story-case-study header nav a:hover,body.story-case-study .navlinks a:hover,body.story-case-study nav.links a:hover{color:var(--cs-blue-soft)!important}
-body.story-case-study .nav-cta,body.story-case-study header .navlinks .nav-cta{background:var(--cs-blue)!important;color:#fff!important;border:1px solid var(--cs-blue)!important;border-radius:5px}
-body.story-case-study .menu{background:var(--cs-panel)!important;color:#fff!important;border:1px solid var(--cs-line)!important}
 body.story-case-study .topline{height:3px;background:var(--cs-blue)!important}
 body.story-case-study main{background:var(--cs-bg)!important;color:var(--cs-copy)}
 /* Hero treatments across the different page structures */
