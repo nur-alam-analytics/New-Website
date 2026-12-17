@@ -2596,3 +2596,232 @@ body.story-case-study.stocksense-case footer.site-footer .foot-note{
  color:#43536a!important;-webkit-text-fill-color:#43536a!important;
  font-size:14px!important;line-height:1.65!important;
 }
+
+
+/* CASE STUDY DESIGN SYSTEM — shared type scale, palette, surfaces and actions.
+   Applies to every individual study so page-specific layouts retain their
+   evidence and structure while the visual language stays consistent. */
+body.story-case-study{
+  --case-ink:#172744;
+  --case-body:#43536a;
+  --case-muted:#53647a;
+  --case-line:#d8dee7;
+  --case-soft:#f4f6f8;
+  --case-navy:#172747;
+  --case-orange:#c94327;
+  --case-orange-hover:#a93620;
+  background:#fff!important;
+  color:var(--case-ink)!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  font-size:16px!important;
+  line-height:1.7!important;
+  -webkit-font-smoothing:antialiased;
+}
+body.story-case-study :is(h1,h2,h3,h4){
+  font-family:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  color:var(--case-ink)!important;
+  letter-spacing:-.035em;
+}
+body.story-case-study h1{
+  font-size:clamp(38px,5.2vw,58px)!important;
+  line-height:1.08!important;
+  font-weight:800!important;
+}
+body.story-case-study :is(.head h2,.section-head h2,.section-heading h2,.story-context h2,.rr-section h2){
+  font-size:clamp(28px,3.2vw,38px)!important;
+  line-height:1.15!important;
+  font-weight:750!important;
+}
+body.story-case-study :is(h3,.mini h3,.step h3,.limit h3,.story-item h3){
+  font-size:19px!important;
+  line-height:1.3!important;
+  font-weight:700!important;
+}
+body.story-case-study :is(p,li,.lead,.head>p,.section-head>p,.mini p,.step p,.limit p,.story-item p,.chart-foot,.source,.visual-source,.rr-source){
+  color:var(--case-body)!important;
+  font-size:15px!important;
+  line-height:1.7!important;
+}
+body.story-case-study :is(.eyebrow,.story-kicker,.step>b,.validation>span,.limit>span,.chart-title>span){
+  font-family:"DM Mono",ui-monospace,monospace!important;
+  color:#b9432b!important;
+  font-size:12px!important;
+  line-height:1.5!important;
+  font-weight:600!important;
+  letter-spacing:.09em!important;
+}
+body.story-case-study :is(.metric strong,.metrics .metric strong,.metrics strong){
+  color:var(--case-navy)!important;
+  font-family:Manrope,Inter,sans-serif!important;
+  font-size:clamp(27px,3vw,38px)!important;
+  line-height:1.1!important;
+  font-weight:800!important;
+}
+body.story-case-study :is(.metric span,.metrics .metric span,.metrics span){
+  color:var(--case-muted)!important;
+  font-size:14px!important;
+  line-height:1.55!important;
+}
+body.story-case-study :is(.panel,.mini,.step,.limit,.validation,.story-item,.visual-card,.chart,.marketing-visual,.ss-insight,.ss-detail-panel,.ss-data-grid>div,.rr-card,.rr-panel){
+  background:#fff!important;
+  color:var(--case-body)!important;
+  border:1px solid var(--case-line)!important;
+  border-radius:12px!important;
+  box-shadow:none!important;
+}
+body.story-case-study :is(.panel,.mini,.step,.limit,.validation,.story-item,.visual-card,.chart,.marketing-visual){
+  padding:22px!important;
+}
+body.story-case-study :is(.callout,.ss-note,.rr-note,.portfolio-note,.inline-callout){
+  background:#fff5f1!important;
+  color:var(--case-body)!important;
+  border:1px solid #f1d3c9!important;
+  border-left:3px solid var(--case-orange)!important;
+  border-radius:8px!important;
+}
+body.story-case-study :is(.callout,.ss-note,.rr-note,.portfolio-note,.inline-callout) :is(strong,b,h3){
+  color:var(--case-ink)!important;
+}
+body.story-case-study :is(table,.evidence-table,.diagnostic-table,.ss-results-table){
+  background:#fff!important;
+  color:var(--case-body)!important;
+  border-color:var(--case-line)!important;
+  font-size:14px!important;
+}
+body.story-case-study :is(th,thead th){
+  background:#f1f4f8!important;
+  color:#263a58!important;
+  border-color:var(--case-line)!important;
+  font-size:12px!important;
+  line-height:1.5!important;
+}
+body.story-case-study :is(td,tbody th){
+  color:#34445b!important;
+  border-color:var(--case-line)!important;
+  font-size:14px!important;
+  line-height:1.6!important;
+}
+body.story-case-study :is(figure,.visual-card,.marketing-visual,.chart){
+  overflow:hidden;
+}
+body.story-case-study :is(figcaption,.chart-foot,.visual-source){
+  color:var(--case-muted)!important;
+  font-size:14px!important;
+  line-height:1.65!important;
+}
+body.story-case-study :is(.hero-card,.tradeoff-visual,.rr-hero-card){
+  background:var(--case-navy)!important;
+  color:#f2f5fa!important;
+  border:1px solid #30466b!important;
+  border-radius:14px!important;
+}
+body.story-case-study :is(.hero-card,.tradeoff-visual,.rr-hero-card) :is(p,span,li){
+  color:#f2f5fa!important;
+}
+body.story-case-study :is(.hero-card,.tradeoff-visual,.rr-hero-card) :is(.eyebrow,.story-kicker){
+  color:#ffc0ad!important;
+}
+body.story-case-study :is(.hero-card .big,.hero-card .big-num,.rr-hero-card .big){
+  color:#ffad91!important;
+  font-family:Manrope,Inter,sans-serif!important;
+  font-weight:800!important;
+}
+body.story-case-study :is(.cta,.final-cta,.rr-cta){
+  background:linear-gradient(115deg,#172747,#20395f)!important;
+  color:#f2f5fa!important;
+  border:1px solid #30466b!important;
+  border-radius:14px!important;
+}
+body.story-case-study :is(.cta,.final-cta,.rr-cta) :is(h2,h3,p,li,strong){
+  color:#f2f5fa!important;
+}
+body.story-case-study :is(.cta,.final-cta,.rr-cta) :is(.eyebrow,.story-kicker){
+  color:#ffc0ad!important;
+}
+body.story-case-study :is(.btn,.button,.rr-button,.cta a.btn,.final-cta a){
+  background:var(--case-orange)!important;
+  border:1px solid var(--case-orange)!important;
+  color:#fff!important;
+  border-radius:6px!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  font-size:14px!important;
+  font-weight:700!important;
+  line-height:1.35!important;
+  text-decoration:none!important;
+}
+body.story-case-study :is(.btn,.button,.rr-button,.cta a.btn,.final-cta a):hover{
+  background:var(--case-orange-hover)!important;
+  border-color:var(--case-orange-hover)!important;
+  color:#fff!important;
+}
+body.story-case-study :is(a:not(.btn):not(.button):not(.rr-button)):focus-visible,
+body.story-case-study :is(button,summary):focus-visible{
+  outline:3px solid var(--case-orange)!important;
+  outline-offset:4px!important;
+}
+body.story-case-study footer.site-footer,
+body.story-case-study footer:not(.rr-footer){
+  background:#f5f7fa!important;
+  color:var(--case-ink)!important;
+  border-top:1px solid var(--case-line)!important;
+}
+body.story-case-study footer.site-footer :is(.foot-heading,.foot-note,small,.foot-bottom,.footer-column a),
+body.story-case-study footer:not(.rr-footer) :is(a,small,p){
+  color:var(--case-muted)!important;
+  opacity:1!important;
+}
+body.story-case-study footer.site-footer .foot-heading{
+  color:var(--case-ink)!important;
+}
+body.story-case-study footer.site-footer a:hover,
+body.story-case-study footer:not(.rr-footer) a:hover{
+  color:var(--case-orange-hover)!important;
+}
+@media(max-width:760px){
+  body.story-case-study h1{font-size:clamp(34px,8vw,44px)!important}
+  body.story-case-study :is(.head h2,.section-head h2,.section-heading h2,.story-context h2,.rr-section h2){
+    font-size:clamp(27px,6.5vw,33px)!important;
+  }
+  body.story-case-study :is(p,li,.lead,.head>p,.section-head>p,.mini p,.step p,.limit p,.story-item p){
+    font-size:15px!important;
+  }
+  body.story-case-study :is(.panel,.mini,.step,.limit,.validation,.story-item,.visual-card,.chart,.marketing-visual){
+    padding:18px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.story-case-study *,body.story-case-study *::before,body.story-case-study *::after{
+    scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important;
+  }
+}
+/* Case-study index shares the same type and coral/navy brand language. */
+body.case-studies-index{
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  color:#172744!important;
+}
+body.case-studies-index :is(h1,h2,h3){
+  font-family:Manrope,Inter,sans-serif!important;
+  color:#172744!important;
+}
+body.case-studies-index :is(.eyebrow,.card-top){
+  color:#b9432b!important;
+}
+body.case-studies-index .study-card{
+  border-color:#d8dee7!important;
+  border-radius:12px!important;
+}
+body.case-studies-index .study-card.featured{
+  border-top-color:#c94327!important;
+}
+body.case-studies-index .metrics strong{
+  color:#172747!important;
+}
+body.case-studies-index .card-link{
+  color:#b9432b!important;
+}
+body.case-studies-index .cta-section{
+  background:linear-gradient(115deg,#172747,#20395f)!important;
+}
+body.case-studies-index .cta-inner .button{
+  background:#c94327!important;border-color:#c94327!important;color:#fff!important;
+}
