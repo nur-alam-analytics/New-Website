@@ -1587,3 +1587,24 @@ body.story-case-study :is(.hero,.rr-hero,.case-hero,.study-hero,.cdnow-hero,.ss-
   body.story-case-study .analysis-walkthrough .walkthrough-tab b{font-size:13px!important}
   body.story-case-study .analysis-walkthrough .walkthrough-tab{min-width:0}
 }
+
+
+/* Final type floor: no readable page copy is rendered as micro-print. */
+body.case-studies-index :is(p,span,small,a,li,th,td,figcaption,label,button,summary,strong,b,em),
+body.story-case-study :is(p,span,small,a,li,th,td,figcaption,label,button,summary,strong,b,em){
+  font-size:max(13px,1em)!important;
+}
+body.case-studies-index :is(p,li,figcaption),
+body.story-case-study :is(p,li,figcaption){
+  line-height:1.65!important;
+}
+body.case-studies-index :is(.eyebrow,.kicker,.overline,.card-top,.metrics span),
+body.story-case-study :is(.eyebrow,.kicker,.overline,.card-top,.metrics span,.metric span,.bar-label,.bar-val,.chart-title span,.detail-status,.detail-kicker,.evidence-stat span,.detail-question,.rail-note,.rr-kicker,.tags span,.meta span){
+  font-size:13px!important;
+}
+body.story-case-study main :is(.source,.visual-source,.chart-foot,.metric-notes,.ss-table-note,.ss-note,.rr-source,.portfolio-note,.disclaimer,.walkthrough-disclaimer),
+body.case-studies-index main :is(.source,.visual-source,.chart-foot,.metric-notes,.ss-table-note,.ss-note,.rr-source,.portfolio-note,.disclaimer){
+  color:#43536a!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+}
