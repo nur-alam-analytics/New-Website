@@ -3210,3 +3210,19 @@ body.ds8-home #experience .experience-proof{
   body.ds8-home #experience .experience-card{transition:none}
   body.ds8-home #experience .experience-card:hover{transform:none}
 }
+
+
+/* Clear, restrained date ranges for professional experience. */
+body.ds8-home #experience .experience-card > .experience-card-content > .experience-period{
+  display:inline-flex;
+  align-items:center;
+  margin:2px 0 0;
+  padding:5px 9px;
+  border:1px solid #e3e9f1;
+  border-radius:3px;
+  background:#f5f8fc;
+  color:#53657d!important;
+  font:700 11px/1.2 var(--font);
+  letter-spacing:.07em;
+  font-variant-numeric:tabular-nums;
+}
