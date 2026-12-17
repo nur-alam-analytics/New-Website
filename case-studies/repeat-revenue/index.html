@@ -48,7 +48,14 @@
 .rr-case td{color:#d8dee8}.rr-case tr:last-child td{border-bottom:0}
 .rr-case .rr-highlight{color:#72a7ff;font-weight:600}
 .rr-case .rr-bar-visual{display:grid;gap:13px;margin-top:18px}
-.rr-case .rr-bar-row{display:grid;grid-template-columns:120px 1fr 76px;gap:12px;align-items:center;font-size:12px;color:#c4ccd8}
+.rr-case .rr-pair-legend,.rr-case .rr-pair{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center}
+.rr-case .rr-pair-legend{font:500 10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:#94a0b2}
+.rr-case .rr-pair{font-size:12px;color:#c4ccd8;margin-top:12px}
+.rr-case .rr-pair>div{display:flex;align-items:center;gap:8px;min-width:0}
+.rr-case .rr-pair i{display:block;flex:0 0 auto;width:var(--bar,100%);max-width:calc(100% - 42px);height:10px;background:#596477;border-radius:2px}
+.rr-case .rr-pair i.accent{background:#0f62fe}
+.rr-case .rr-pair small{font-size:11px;color:#bfc8d5;white-space:nowrap}
+.rr-case .rr-pair>div i{width:clamp(4px,calc(var(--value,10)*1%),100%)}
 .rr-case .rr-track{height:12px;background:#262d39;border-radius:2px;overflow:hidden}
 .rr-case .rr-fill{height:100%;background:#596477;border-radius:2px}
 .rr-case .rr-fill.accent{background:#0f62fe}
@@ -70,7 +77,7 @@
 .rr-case .rr-inline-cta a{color:#8db7ff;font-weight:600}
 .rr-case .rr-note{border-left:3px solid var(--rr-accent);padding:12px 16px;background:#111722;color:#c4ccd8}
 .rr-case .rr-mobile-scroll{overflow-x:auto}
-@media(max-width:760px){.rr-case .rr-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rr-case .rr-two-col,.rr-case .rr-compare{grid-template-columns:1fr}.rr-case .rr-section{padding-top:40px;padding-bottom:40px}.rr-case .rr-bar-row{grid-template-columns:94px minmax(90px,1fr) 66px;gap:8px}.rr-case .rr-hero{padding-top:54px}}
+@media(max-width:760px){.rr-case .rr-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rr-case .rr-two-col,.rr-case .rr-compare{grid-template-columns:1fr}.rr-case .rr-section{padding-top:40px;padding-bottom:40px}.rr-case .rr-pair-legend,.rr-case .rr-pair{grid-template-columns:88px minmax(0,1fr) minmax(0,1fr);gap:7px}.rr-case .rr-pair{font-size:11px}.rr-case .rr-hero{padding-top:54px}}
 @media(max-width:420px){.rr-case .rr-metrics{gap:8px}.rr-case .rr-metrics>div{padding:14px}.rr-case .rr-metrics strong{font-size:25px}.rr-case .rr-chart{padding:12px}.rr-case .rr-kicker{font-size:10px}}
 </style>
 </head>
@@ -91,12 +98,13 @@
 <div class="rr-compare" role="img" aria-label="Median time to second paid order is 137.64 days; mean is 195.58 days. A customer-level distribution chart is pending source-level interval data."><div><strong>137.64 days</strong><span>Median time to second paid order</span></div><div><strong>195.58 days</strong><span>Mean time to second paid order</span></div></div>
 <p class="rr-note">The customer-level interval file needed to plot the full distribution was not present in the supplied project materials. I have shown the verified summary statistics rather than inventing histogram bins or a distribution shape.</p></section>
 <section class="wrap rr-section"><div class="rr-section-heading"><p class="rr-overline">03 / CUSTOMER VALUE</p><h2>27% of customers account for 44.2% of net collected value.</h2><p>RFM snapshot as of 1 January 2026. The paired bars compare each tier’s share of paying customers with its share of net collected value.</p></div>
-<figure class="rr-chart rr-chart-wide"><div class="rr-bar-visual" role="img" aria-label="RFM customer share and net collected share: At risk low 18.5 and 7.2 percent; Developing 25.6 and 17.9; Established 28.8 and 30.7; High value 16.9 and 25.1; Top tier 10.1 and 19.1.">
-<div class="rr-bar-row"><span>At risk / low</span><div class="rr-track"><div class="rr-fill" style="width:18.5%"></div></div><b>18.5% customers</b></div><div class="rr-bar-row"><span>Value share</span><div class="rr-track"><div class="rr-fill" style="width:7.2%"></div></div><b>7.2% value</b></div>
-<div class="rr-bar-row"><span>Developing</span><div class="rr-track"><div class="rr-fill" style="width:25.6%"></div></div><b>25.6% customers</b></div><div class="rr-bar-row"><span>Value share</span><div class="rr-track"><div class="rr-fill" style="width:17.9%"></div></div><b>17.9% value</b></div>
-<div class="rr-bar-row"><span>Established</span><div class="rr-track"><div class="rr-fill" style="width:28.8%"></div></div><b>28.8% customers</b></div><div class="rr-bar-row"><span>Value share</span><div class="rr-track"><div class="rr-fill" style="width:30.7%"></div></div><b>30.7% value</b></div>
-<div class="rr-bar-row"><span>High value</span><div class="rr-track"><div class="rr-fill accent" style="width:16.9%"></div></div><b>16.9% customers</b></div><div class="rr-bar-row"><span>Value share</span><div class="rr-track"><div class="rr-fill accent" style="width:25.1%"></div></div><b>25.1% value</b></div>
-<div class="rr-bar-row"><span>Top tier</span><div class="rr-track"><div class="rr-fill accent" style="width:10.1%"></div></div><b>10.1% customers</b></div><div class="rr-bar-row"><span>Value share</span><div class="rr-track"><div class="rr-fill accent" style="width:19.1%"></div></div><b>19.1% value</b></div></div>
+<figure class="rr-chart rr-chart-wide"><div class="rr-bar-visual" role="img" aria-label="Paired comparison of customer share and net collected value share by RFM tier.">
+<div class="rr-pair-legend"><span>Customer share</span><span>Net collected share</span></div>
+<div class="rr-pair"><b>At risk / low</b><div><i style="width:18.5%"></i><small>18.5%</small></div><div><i style="width:7.2%"></i><small>7.2%</small></div></div>
+<div class="rr-pair"><b>Developing</b><div><i style="width:25.6%"></i><small>25.6%</small></div><div><i style="width:17.9%"></i><small>17.9%</small></div></div>
+<div class="rr-pair"><b>Established</b><div><i style="width:28.8%"></i><small>28.8%</small></div><div><i style="width:30.7%"></i><small>30.7%</small></div></div>
+<div class="rr-pair"><b>High value</b><div><i class="accent" style="width:16.9%"></i><small>16.9%</small></div><div><i class="accent" style="width:25.1%"></i><small>25.1%</small></div></div>
+<div class="rr-pair"><b>Top tier</b><div><i class="accent" style="width:10.1%"></i><small>10.1%</small></div><div><i class="accent" style="width:19.1%"></i><small>19.1%</small></div></div></div>
 <figcaption><strong>High-value and top-tier customers contribute more than their share of the customer base</strong><span>Blue highlights the two tiers with the clearest value concentration; neutral bars show the remaining groups.</span></figcaption><p class="rr-source">Source: Nuralam Analytics analysis of the Ecommerce Sales &amp; Returns Dataset v1.0.1.</p></figure>
 <div class="rr-table-wrap" role="region" aria-label="RFM segment summary" tabindex="0"><table><thead><tr><th>RFM tier</th><th>Customers</th><th>Customer share</th><th>Net collected</th><th>Value share</th><th>Avg. per customer</th></tr></thead><tbody><tr><td>At risk / low</td><td>3,682</td><td>18.5%</td><td>$4.35m</td><td>7.2%</td><td>$1,182</td></tr><tr><td>Developing</td><td>5,085</td><td>25.6%</td><td>$10.74m</td><td>17.9%</td><td>$2,111</td></tr><tr><td>Established</td><td>5,715</td><td>28.8%</td><td>$18.44m</td><td>30.7%</td><td>$3,226</td></tr><tr><td>High value</td><td>3,359</td><td>16.9%</td><td>$15.10m</td><td>25.1%</td><td>$4,496</td></tr><tr><td>Top tier</td><td>2,009</td><td>10.1%</td><td>$11.45m</td><td>19.1%</td><td>$5,697</td></tr></tbody></table></div>
 <div class="rr-two-col"><div class="rr-insight"><b>Protect high-value relationships</b><p>Review changes in purchase gaps, product experience and service history. Test a tailored service or early-access message with a holdout group before scaling.</p></div><div class="rr-insight"><b>Win back at-risk customers</b><p>Start with the at-risk / low tier: test a relevance-led product reminder or feedback request, then measure incremental reactivation against a holdout—not opens or clicks alone.</p></div></div></section>
