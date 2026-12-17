@@ -71,3 +71,14 @@
 .rr-case .rr-mobile-scroll{overflow-x:auto}
 @media(max-width:760px){.rr-case .rr-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rr-case .rr-two-col,.rr-case .rr-compare{grid-template-columns:1fr}.rr-case .rr-section{padding-top:40px;padding-bottom:40px}.rr-case .rr-pair-legend,.rr-case .rr-pair{grid-template-columns:88px minmax(0,1fr) minmax(0,1fr);gap:7px}.rr-case .rr-pair{font-size:11px}.rr-case .rr-hero{padding-top:54px}}
 @media(max-width:420px){.rr-case .rr-metrics{gap:8px}.rr-case .rr-metrics>div{padding:14px}.rr-case .rr-metrics strong{font-size:25px}.rr-case .rr-chart{padding:12px}.rr-case .rr-kicker{font-size:11px}}
+
+
+/* Final readability pass: keep evidence legible without increasing visual noise. */
+.rr-case .rr-source{font-size:13px;line-height:1.55;color:#b4c0cf}
+.rr-case table{font-size:14px}
+.rr-case th{font-size:13px;line-height:1.4}
+.rr-case td{font-size:14px;line-height:1.5}
+.rr-case .rr-chart figcaption span{font-size:14px;line-height:1.6}
+.rr-case .rr-metrics span,.rr-case .rr-small{font-size:14px;line-height:1.55}
+.rr-case details p{font-size:15px;line-height:1.65}
+.rr-case .rr-note{font-size:14px;line-height:1.6}
