@@ -141,3 +141,73 @@ body.story-case-study .foot-note,body.story-case-study .foot-bottom,body.story-c
 :is(body.repeat-revenue-case,body.story-case-study) :is(a,button,.btn):focus-visible{
   outline:2px solid #9bbcff!important;outline-offset:3px!important;
 }
+
+/* Case Study 02 — align typography and spacing with the Repeat Revenue page. */
+body.story-case-study.cdnow-case .hero{
+  padding-top:clamp(64px,9vw,112px);
+  padding-bottom:52px;
+  gap:36px;
+}
+body.story-case-study.cdnow-case .hero h1{
+  max-width:900px;
+  font-size:clamp(42px,6.3vw,76px);
+  line-height:1.02;
+  letter-spacing:-.055em;
+  margin:26px 0 18px;
+}
+body.story-case-study.cdnow-case .hero .lead{
+  max-width:760px;
+  font-size:clamp(18px,2vw,22px);
+  line-height:1.55;
+}
+body.story-case-study.cdnow-case .tags span{
+  font-size:11px;
+  line-height:1.5;
+  padding:8px 10px;
+}
+body.story-case-study.cdnow-case .head h2{
+  font-size:clamp(27px,3.4vw,42px);
+  line-height:1.12;
+  letter-spacing:-.035em;
+}
+body.story-case-study.cdnow-case .head p,
+body.story-case-study.cdnow-case .mini p,
+body.story-case-study.cdnow-case .step p,
+body.story-case-study.cdnow-case .callout p,
+body.story-case-study.cdnow-case .limit p,
+body.story-case-study.cdnow-case .chart-foot,
+body.story-case-study.cdnow-case .hero-card p,
+body.story-case-study.cdnow-case .cta p{
+  font-size:15px;
+  line-height:1.7;
+}
+body.story-case-study.cdnow-case .metric span{
+  font-size:14px;
+  line-height:1.55;
+}
+body.story-case-study.cdnow-case .cdnow-figure figcaption strong{
+  font-size:15px;
+}
+body.story-case-study.cdnow-case .cdnow-figure figcaption span{
+  font-size:14px;
+  line-height:1.65;
+}
+@media(max-width:760px){
+  body.story-case-study.cdnow-case .hero{
+    padding-top:52px;
+    padding-bottom:44px;
+  }
+}
+@media(max-width:600px){
+  body.story-case-study.cdnow-case .hero h1{font-size:clamp(34px,8vw,44px)}
+  body.story-case-study.cdnow-case .hero .lead{font-size:16px}
+  body.story-case-study.cdnow-case .head p,
+  body.story-case-study.cdnow-case .mini p,
+  body.story-case-study.cdnow-case .step p,
+  body.story-case-study.cdnow-case .callout p,
+  body.story-case-study.cdnow-case .limit p,
+  body.story-case-study.cdnow-case .chart-foot,
+  body.story-case-study.cdnow-case .hero-card p,
+  body.story-case-study.cdnow-case .cta p{font-size:14px}
+  body.story-case-study.cdnow-case .cdnow-figure figcaption span{font-size:13px}
+}
