@@ -252,3 +252,94 @@ body.ds8-home{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--
  .ds8-section{padding:48px 0}
  .ds8-final{padding:48px 0}
 }
+
+
+/* Premium homepage refinement — visual hierarchy, clarity and interaction */
+.ds8-hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 84% 42%,rgba(35,104,174,.30),transparent 36%),
+    linear-gradient(112deg,#142542 0%,#172d50 58%,#10213d 100%);
+}
+.ds8-hero:before{
+  content:"";
+  position:absolute;
+  width:440px;height:440px;right:-170px;top:-220px;
+  border:1px solid rgba(255,255,255,.12);border-radius:50%;
+  box-shadow:0 0 0 42px rgba(255,255,255,.025),0 0 0 84px rgba(255,255,255,.02);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1.12fr) minmax(260px,.72fr);
+  align-items:center;
+  gap:clamp(30px,5vw,70px);
+}
+.hero-copy{position:relative;z-index:1;max-width:720px}
+.hero-copy h1{font-size:clamp(43px,5.1vw,64px);line-height:1.035;letter-spacing:-.052em}
+.hero-copy h1 span{color:#ffb29d}
+.hero-lede{font-size:16px;line-height:1.72;color:#e8edf5!important}
+.hero-actions .button-primary{min-height:46px;padding:12px 20px;box-shadow:0 7px 20px rgba(0,0,0,.16)}
+.hero-actions .text-link{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:3px}
+.hero-inner:after{
+  content:"CUSTOMER VALUE     ·     CHANNEL PERFORMANCE     ·     PRODUCT DEMAND";
+  display:flex;align-items:flex-end;justify-content:center;
+  min-height:260px;padding:0 20px 20px;
+  color:#dce8f8;font-size:9px;font-weight:700;letter-spacing:.12em;text-align:center;
+  border:1px solid rgba(255,255,255,.18);border-radius:8px;
+  background:
+    linear-gradient(180deg,transparent 0 69%,rgba(9,23,44,.76) 100%),
+    linear-gradient(90deg,transparent 0 8%,rgba(99,166,226,.12) 8% 9%,transparent 9% 24%,rgba(99,166,226,.12) 24% 25%,transparent 25% 41%,rgba(99,166,226,.12) 41% 42%,transparent 42% 58%,rgba(99,166,226,.12) 58% 59%,transparent 59% 75%,rgba(99,166,226,.12) 75% 76%,transparent 76%),
+    linear-gradient(0deg,transparent 0 24%,rgba(99,166,226,.13) 24% 24.5%,transparent 24.5% 49%,rgba(99,166,226,.13) 49% 49.5%,transparent 49.5% 74%,rgba(99,166,226,.13) 74% 74.5%,transparent 74.5%),
+    linear-gradient(135deg,rgba(255,255,255,.05),rgba(255,255,255,.015));
+  box-shadow:0 22px 55px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.1);
+  position:relative;
+}
+.ds8-proof{background:#f4f5f6}
+.proof-grid>div{border-top-color:#f16b4b}
+.proof-grid strong{font-size:19px;letter-spacing:-.025em}
+.ds8-section{padding-top:72px;padding-bottom:72px}
+.section-heading{margin-bottom:34px}
+.section-heading h2{max-width:760px}
+.service-card,.case-card{
+  border-radius:5px;
+  box-shadow:0 5px 20px rgba(20,38,65,.075);
+}
+.service-card{position:relative;overflow:hidden}
+.service-card:before{
+  content:"";position:absolute;left:0;top:0;width:100%;height:3px;
+  background:linear-gradient(90deg,#0756a8,#4e8bc6);
+}
+.service-card:hover,.case-card:hover{box-shadow:0 14px 32px rgba(20,38,65,.13)}
+.service-card h3{font-size:17px;line-height:1.35}
+.industry-grid{gap:2px!important;background:#d7dfe9!important}
+#industries .industry-grid>a{
+  position:relative;transition:background .2s ease,transform .2s ease;
+}
+#industries .industry-grid>a:hover{background:#20395f;transform:translateY(-2px)}
+#industries .industry-grid>a>span{font-weight:700}
+.case-card{border-radius:5px;min-height:300px}
+.case-metric{font-size:38px}
+.insight-list>a{transition:padding .18s ease,background .18s ease}
+.insight-list>a:hover{padding-left:12px;background:#f8fafc}
+.ds8-final{background:linear-gradient(110deg,#0756a8,#123d78)}
+.ds8-final .button-primary{box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.ds8-footer{background:#fff}
+.footer-brand{letter-spacing:-.025em}
+@media(max-width:900px){
+ .hero-inner{grid-template-columns:1fr;gap:28px}
+ .hero-inner:after{min-height:190px;max-width:560px}
+ .ds8-section{padding-top:58px;padding-bottom:58px}
+}
+@media(max-width:560px){
+ .hero-inner{gap:22px}
+ .hero-inner:after{min-height:150px;font-size:8px;padding:0 10px 14px}
+ .hero-copy h1{font-size:clamp(37px,10vw,49px)}
+ .hero-actions{align-items:flex-start}
+ .ds8-section{padding-top:48px;padding-bottom:48px}
+}
+@media(prefers-reduced-motion:reduce){
+ .industry-grid>a,.insight-list>a{transition:none}
+}
