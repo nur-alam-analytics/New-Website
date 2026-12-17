@@ -72,7 +72,7 @@
 </header>
 <main id="main-content">
 <section class="wrap hero">
-<div><p class="eyebrow">HARBOR &amp; PINE · CASE STUDY 03 · INVENTORY &amp; DEMAND PLANNING</p><h1>Know what to replenish—and where stock risk is building.</h1><p class="lead">A retailer needs more than a sales forecast. It needs to know which products deserve attention, where demand is uncertain and what the cost of over- or under-stocking could be. This analysis tests SKU-level forecasts against a simple baseline, then examines the inventory trade-off.</p><div class="meta"><span>UCI ONLINE RETAIL DATA</span><span>10 HIGH-ACTIVITY PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div><p class="portfolio-note">Evidence base: 541,909 transactions in the UCI Online Retail dataset (December 2010–December 2011). Ten products were selected by distinct selling days. Harbor &amp; Pine is an illustrative retailer name; the dataset contains no verified inventory ledger.</p></div>
+<div><p class="eyebrow">HARBOR &amp; PINE · CASE STUDY 03 · INVENTORY &amp; DEMAND PLANNING</p><h1>Know what to replenish—and where stock risk is building.</h1><p class="lead">A retailer needs more than a sales forecast. It needs to know which products deserve attention, where demand is uncertain and what the cost of over- or under-stocking could be. This analysis compares Prophet SKU-level forecasts with a 28-day average baseline, then examines the inventory trade-off.</p><div class="meta"><span>UCI ONLINE RETAIL DATA</span><span>10 HIGH-ACTIVITY PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div><p class="portfolio-note">Evidence base: 541,909 transactions in the UCI Online Retail dataset (December 2010–December 2011). Ten products were selected by distinct selling days. Harbor &amp; Pine is an illustrative retailer name; the dataset contains no verified inventory ledger.</p></div>
 <aside class="hero-card"><p class="eyebrow">MEAN PER-SKU WAPE REDUCTION</p><div class="big">−9.9%</div><p>Average relative reduction in WAPE across ten products, calculated by comparing each product’s mean WAPE with its 28-day average baseline across three historical test windows.</p><div class="rule"><p><strong>9 of 10 products</strong> improved; one performed worse.</p></div></aside>
 </section>
 <section class="wrap metrics" aria-label="Backtest results">
@@ -83,7 +83,7 @@
 </section>
 <section class="section stocksense-detail" aria-labelledby="executive-summary-title">
 <div class="wrap">
-<div class="section-head"><div><p class="eyebrow">EXECUTIVE SUMMARY</p><h2 id="executive-summary-title">Better forecasts reduced simulated missed sales—but increased leftover stock.</h2></div><p>The result is a decision trade-off, not a savings claim. Forecast error improved, while the inventory simulation shows why stock policy must be judged against service, margin and holding costs together.</p></div>
+<div class="section-head"><div><p class="eyebrow">EXECUTIVE SUMMARY</p><h2 id="executive-summary-title">Prophet forecasts reduced simulated missed sales—but increased leftover stock.</h2></div><p>The result is a decision trade-off, not a savings claim. Forecast error improved, while the inventory simulation shows why stock policy must be judged against service, margin and holding costs together.</p></div>
 <div class="limits">
 <article class="limit"><strong>01 / FORECAST ACCURACY</strong><div class="big">−9.9%</div><p>Mean relative reduction in each SKU’s WAPE versus its 28-day average baseline. The 9.9% figure is the unweighted average of the ten SKU-level percentage changes, not a pooled portfolio WAPE. Nine of ten products improved; one product performed worse.</p></article>
 <article class="limit"><strong>02 / ESTIMATED LOST SALES</strong><div class="big">−38.5%</div><p>Simulated lost-sales value fell from £7,972 to £4,899 across the tested SKU-window averages.</p></article>
@@ -96,7 +96,7 @@
 <div class="ss-table-wrap" role="region" aria-label="Scrollable data table" tabindex="0">
 <table class="ss-results-table">
 <caption>SKU-level WAPE comparison · mean across three 21-day windows per product</caption>
-<thead><tr><th scope="col">Product</th><th scope="col">Baseline WAPE</th><th scope="col">Forecast-led WAPE</th><th scope="col">Relative change</th></tr></thead>
+<thead><tr><th scope="col">Product</th><th scope="col">Baseline WAPE</th><th scope="col">Prophet WAPE</th><th scope="col">Relative change</th></tr></thead>
 <tbody>
 <tr><th scope="row">White Hanging Heart T-Light Holder <small>85123A</small></th><td>82.6%</td><td>77.5%</td><td class="ss-positive">6.2% lower</td></tr>
 <tr><th scope="row">Regency Cakestand 3 Tier <small>22423</small></th><td>68.8%</td><td>52.3%</td><td class="ss-positive">23.5% lower</td></tr>
@@ -128,7 +128,7 @@
 
 <section class="section stocksense-detail alt">
 <div class="wrap">
-<div class="section-head"><div><p class="eyebrow">RECOMMENDED ACTIONS</p><h2>Turn SKU forecasts into practical stock priorities.</h2></div><p>The useful output is a SKU-level view of expected demand, uncertainty, required stock and the cost of over- or under-ordering—not just a model score.</p></div>
+<div class="section-head"><div><p class="eyebrow">RECOMMENDED ACTIONS</p><h2>Turn SKU forecasts into practical stock priorities.</h2></div><p>The useful output is a SKU-level view of expected demand, uncertainty, required stock and the cost of over- or under-ordering—not just a Prophet forecast score.</p></div>
 <div class="ss-decision-list">
 <article><span>HIGHER, STEADIER DEMAND</span><div><h3>Protect availability.</h3><p>Prioritise reliable replenishment for products with consistent demand, meaningful sales and long recovery lead times.</p></div></article>
 <article><span>LOW-VOLUME OR SPIKY DEMAND</span><div><h3>Challenge the forecast before increasing stock.</h3><p>SKU 47566 shows why portfolio averages are insufficient. For intermittent or seasonal products, compare simple baselines and inspect event timing before automating orders.</p></div></article>
