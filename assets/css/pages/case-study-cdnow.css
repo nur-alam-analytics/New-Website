@@ -98,3 +98,13 @@ footer{background:#102f32;color:#d5e4df;padding:28px 0}.foot{display:flex;justif
  .cdnow-case .hero-actions .btn,.cdnow-case .hero-consult-link,.cdnow-case .cta-actions .btn,.cdnow-case .cta-secondary-link{width:100%;justify-content:center;text-align:center}
  .cdnow-case .hero-consult-link,.cdnow-case .cta-secondary-link{border:1px solid #c8d5e7;border-radius:4px;padding:11px}
 }
+
+
+/* Mid-page conversion bridge: connect analytical proof to a practical next step. */
+.cdnow-case .cdnow-conversion-bridge{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:28px;margin-bottom:34px;padding:clamp(22px,3vw,34px);border:1px solid #34465e;border-radius:14px;background:linear-gradient(120deg,#101d30 0%,#0b111b 100%);box-shadow:0 16px 36px rgba(0,0,0,.12)}
+.cdnow-case .cdnow-conversion-bridge>div{max-width:700px}
+.cdnow-case .cdnow-conversion-bridge h2{margin:7px 0 9px;color:#fff;font-size:clamp(22px,2.5vw,30px);line-height:1.2;letter-spacing:-.03em}
+.cdnow-case .cdnow-conversion-bridge p:not(.eyebrow){margin:0;color:#c4cfdd;font-size:15px;line-height:1.7}
+.cdnow-case .cdnow-conversion-bridge .eyebrow{margin:0;color:#9bbcff;font-size:11px;letter-spacing:.12em}
+.cdnow-case .cdnow-conversion-bridge .btn{flex:0 0 auto;white-space:nowrap}
+@media(max-width:700px){.cdnow-case .cdnow-conversion-bridge{align-items:stretch;flex-direction:column;gap:16px}.cdnow-case .cdnow-conversion-bridge .btn{width:100%;justify-content:center;text-align:center;white-space:normal}}
