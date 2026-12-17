@@ -740,3 +740,42 @@ body.ds8-home .hero-visual-caption {
     bottom: 0;
   }
 }
+
+
+/* Homepage refinement: make portfolio provenance and technical practice easy to scan. */
+body.ds8-home .case-context{
+  display:block;
+  margin:7px 0 12px;
+  color:#52647a;
+  font-size:10px;
+  font-weight:700;
+  line-height:1.45;
+  letter-spacing:.075em;
+  text-transform:uppercase;
+}
+body.ds8-home .experience-proof{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:8px 16px;
+  margin-top:20px;
+  padding:15px 18px;
+  border-left:3px solid #0f62fe;
+  background:#f5f7fa;
+}
+body.ds8-home .experience-proof strong{
+  color:#40516a;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.09em;
+}
+body.ds8-home .experience-proof span{
+  color:#26384f;
+  font-size:13px;
+  line-height:1.65;
+}
+@media(max-width:640px){
+  body.ds8-home .case-context{font-size:9px;margin:6px 0 10px}
+  body.ds8-home .experience-proof{display:block;padding:14px 15px}
+  body.ds8-home .experience-proof span{display:block;margin-top:5px;font-size:12px}
+}
