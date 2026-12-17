@@ -670,3 +670,57 @@ body.ds8-home .insight-list .card-link{font-size:11px}
   body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
   body.ds8-home .ds8-footer a:hover{color:#0f62fe}
 }
+
+
+/* Mobile quality guard: preserve readable cards and a deliberate content hierarchy. */
+@media (max-width: 640px) {
+  body.ds8-home .ds8-container { width: calc(100% - 36px); }
+  body.ds8-home .proof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px 14px;
+    padding: 20px 0 22px;
+  }
+  body.ds8-home .proof-grid > div,
+  body.ds8-home .proof-grid > div:first-child {
+    min-width: 0;
+    padding: 10px 0 0;
+  }
+  body.ds8-home .proof-grid strong { font-size: 14px; }
+  body.ds8-home .proof-grid span { font-size: 12px; line-height: 1.5; }
+  body.ds8-home .service-grid,
+  body.ds8-home .industry-grid,
+  body.ds8-home .case-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  body.ds8-home .service-card,
+  body.ds8-home .case-card {
+    grid-column: auto !important;
+    min-height: 0;
+    padding: 21px;
+  }
+  body.ds8-home .hero-inner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 25px;
+  }
+  body.ds8-home .hero-copy h1 {
+    max-width: 15ch;
+    font-size: clamp(36px, 9.2vw, 46px);
+    line-height: 1.08;
+  }
+  body.ds8-home .hero-lede { max-width: 58ch; }
+  body.ds8-home .hero-visual {
+    justify-self: center;
+    width: min(100%, 340px);
+    height: 300px;
+  }
+  body.ds8-home .hero-actions { align-items: center; }
+  body.ds8-home .service-card h3,
+  body.ds8-home .case-card h3 { font-size: 18px; }
+  body.ds8-home .service-card p,
+  body.ds8-home .case-card > p { font-size: 14px; }
+}
+@media (max-width: 380px) {
+  body.ds8-home .hero-copy h1 { font-size: 35px; }
+  body.ds8-home .hero-actions { gap: 12px; }
+  body.ds8-home .hero-actions .button-primary { padding-inline: 13px; }
+}
