@@ -80,17 +80,17 @@ body.case-studies-index .brand{display:inline-flex;align-items:center;gap:11px;f
 body.case-studies-index .brand-mark{
   display:grid;place-items:center;width:35px;height:35px;border-radius:9px;
   background:var(--cs-orange)!important;color:#08090d!important;
-  font-size:20px;font-weight:750;letter-spacing:-.08em;
+  font-size:20px;font-weight:700;letter-spacing:-.08em;
 }
 body.case-studies-index .brand-mark span{color:#08090d!important}
-body.case-studies-index .brand-name{color:#fff!important;font-size:12px;font-weight:650;letter-spacing:.13em}
+body.case-studies-index .brand-name{color:#fff!important;font-size:12px;font-weight:600;letter-spacing:.13em}
 body.case-studies-index .brand-name b{color:#fff!important;font-weight:450}
 body.case-studies-index .primary-nav{
   display:flex;align-items:center;justify-content:flex-end;gap:clamp(14px,2vw,28px);
   margin-left:auto;
 }
 body.case-studies-index .primary-nav>a:not(.nav-cta){
-  color:#e2e8f0!important;font-size:13px!important;font-weight:550!important;
+  color:#e2e8f0!important;font-size:13px!important;font-weight:500!important;
   text-decoration:none;white-space:nowrap;transition:color .2s ease;
 }
 body.case-studies-index .primary-nav>a:not(.nav-cta):hover,
@@ -125,7 +125,7 @@ body.case-studies-index .hero .note{
 }
 body.case-studies-index .hero .note a,
 body.case-studies-index .actions a,
-body.case-studies-index .section-head>a{color:var(--cs-orange)!important;font-weight:650;text-decoration:none}
+body.case-studies-index .section-head>a{color:var(--cs-orange)!important;font-weight:600;text-decoration:none}
 body.case-studies-index .hero-foot{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
 body.case-studies-index .hero-foot span{
   padding:8px 10px;border:1px solid var(--cs-line);border-radius:4px;
@@ -163,7 +163,7 @@ body.case-studies-index .stat{min-width:0;padding:22px 24px;border-right:1px sol
 body.case-studies-index .stat:last-child{border-right:0!important}
 body.case-studies-index .stat strong{
   display:block;color:var(--cs-orange)!important;font-size:clamp(1.65rem,2.5vw,2rem);
-  line-height:1.12;font-weight:650;font-variant-numeric:tabular-nums;
+  line-height:1.12;font-weight:600;font-variant-numeric:tabular-nums;
 }
 body.case-studies-index .stat span{display:block;margin-top:8px;color:var(--cs-muted)!important;font-size:12px;line-height:1.5}
 body.case-studies-index .section-head{
@@ -215,13 +215,13 @@ body.case-studies-index .study .metric-row{
 }
 body.case-studies-index .study .metric{flex:1 1 120px;min-width:0;padding:0 13px 0 0;margin-right:13px;border-right:1px solid var(--cs-line)}
 body.case-studies-index .study .metric:last-child{margin-right:0;border-right:0}
-body.case-studies-index .study .metric strong{display:block;color:var(--cs-orange)!important;font-size:clamp(1.4rem,2vw,1.7rem);line-height:1.15;font-weight:650;font-variant-numeric:tabular-nums}
+body.case-studies-index .study .metric strong{display:block;color:var(--cs-orange)!important;font-size:clamp(1.4rem,2vw,1.7rem);line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums}
 body.case-studies-index .study .metric span{display:block;margin-top:6px;color:var(--cs-muted)!important;font-size:11px;line-height:1.5}
 body.case-studies-index .study .takeaway{margin:17px 0 0;color:var(--cs-copy)!important;font-size:13px;line-height:1.7}
 body.case-studies-index .study .takeaway b{color:#fff!important}
 body.case-studies-index .study .note{margin:10px 0 0;color:#bfc9d6!important;font-size:12px;line-height:1.65}
 body.case-studies-index .study .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:19px}
-body.case-studies-index .study .actions a{color:var(--cs-orange)!important;font-size:13px;font-weight:650;text-decoration:none}
+body.case-studies-index .study .actions a{color:var(--cs-orange)!important;font-size:13px;font-weight:600;text-decoration:none}
 body.case-studies-index .study .actions a:hover,
 body.case-studies-index .hero .note a:hover{color:#ffc247!important;text-decoration:underline}
 body.case-studies-index .disclaimer{
@@ -577,7 +577,7 @@ body.case-studies-index .portfolio-data-note p{
   margin:0;color:#dbe3ee;font-size:13px;line-height:1.75;
 }
 body.case-studies-index .portfolio-data-note strong{
-  color:#fff;font-weight:650;
+  color:#fff;font-weight:600;
 }
 @media(max-width:520px){
   body.case-studies-index .portfolio-data-note{padding:17px 18px;margin-top:21px}
@@ -693,7 +693,7 @@ body.case-studies-index main .study .takeaway b{color:#fff!important}
 body.case-studies-index main .study .actions{margin-top:auto;padding-top:17px}
 body.case-studies-index main .study .actions a{
   display:inline-flex;align-items:center;gap:7px;
-  padding:9px 0;color:#a6c8ff!important;font-size:12px;font-weight:650;
+  padding:9px 0;color:#a6c8ff!important;font-size:12px;font-weight:600;
 }
 body.case-studies-index main .study .actions a:hover{color:#fff!important}
 body.case-studies-index main .section-head:last-child{
@@ -902,4 +902,38 @@ body.case-studies-index main .study .metric-row{
 body.case-studies-index main .study .takeaway{margin-top:14px!important}
 @media(max-width:560px){
   body.case-studies-index main .study{padding:20px!important}
+}
+
+
+/* 2026-12-17 — final portfolio overview reading-size pass.
+   Keep compact technical labels, but make explanatory copy and actions easier to read. */
+body.case-studies-index main .study .question{
+  font-size:15px!important;
+  line-height:1.7!important;
+}
+body.case-studies-index main .study .takeaway{
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.case-studies-index main .study .metric span{
+  font-size:11px!important;
+  line-height:1.5!important;
+}
+body.case-studies-index main .study .actions a{
+  font-size:14px!important;
+}
+body.case-studies-index main .portfolio-data-note p{
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.case-studies-index main .section-head p{
+  font-size:15px!important;
+  line-height:1.7!important;
+}
+@media(max-width:560px){
+  body.case-studies-index main .study .question,
+  body.case-studies-index main .study .takeaway,
+  body.case-studies-index main .portfolio-data-note p{
+    font-size:14px!important;
+  }
 }
