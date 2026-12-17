@@ -200,3 +200,23 @@ body.brand-home :is(a,button):focus-visible{
 @media(prefers-reduced-motion:reduce){
   body.brand-home :is(.home-service-card,.home-case-card,.home-process-card){transition:none}
 }
+
+
+/* Balance the five-card case-study grid at desktop and tablet widths. */
+@media(min-width:901px){
+  body.brand-home .home-case-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  body.brand-home .home-case-card{grid-column:span 2}
+  body.brand-home .home-case-card:nth-child(4){grid-column:2 / span 2}
+  body.brand-home .home-case-card:nth-child(5){grid-column:4 / span 2}
+}
+@media(min-width:701px) and (max-width:900px){
+  body.brand-home .home-case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.brand-home .home-case-card:nth-child(5){grid-column:1 / -1;width:calc(50% - 8px);justify-self:center}
+}
+@media(max-width:700px){
+  body.brand-home .home-case-grid{grid-template-columns:1fr}
+  body.brand-home .home-case-card:nth-child(5){grid-column:auto;width:auto}
+}
+body.brand-home .client-logos-note{
+  max-width:760px;margin:14px auto 0;color:#687786;font-size:12px;line-height:1.55;text-align:center;
+}
