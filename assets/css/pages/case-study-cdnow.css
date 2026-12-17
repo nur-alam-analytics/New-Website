@@ -68,3 +68,15 @@ footer{background:#102f32;color:#d5e4df;padding:28px 0}.foot{display:flex;justif
 .cdnow-figure figcaption span{font-size:13px;line-height:1.65;color:#667085;max-width:950px}
 @media(max-width:600px){.cdnow-figure{margin:17px 0 21px;padding:7px 7px 0;border-radius:11px}.cdnow-figure figcaption{margin:8px -7px 0;padding:12px 13px 14px}.cdnow-figure figcaption strong{font-size:13px}.cdnow-figure figcaption span{font-size:12px}}
 
+
+
+/* Client-readability finish: preserve compact layouts while improving supporting evidence. */
+.head p,.mini p,.step p,.callout p,.limit p,.chart-foot,.hero-card p,.cta p{font-size:15px;line-height:1.7}
+.metric span{font-size:14px;line-height:1.5}
+.cdnow-figure figcaption strong{font-size:15px}
+.cdnow-figure figcaption span{font-size:14px;line-height:1.65}
+.diagnostic-section .diagnostic-table{font-size:14px}
+.diagnostic-section .diagnostic-table thead th{font-size:12px;line-height:1.45}
+.diagnostic-section .diagnostic-table small{font-size:12px}
+.analysis-walkthrough{display:none}
+@media(max-width:600px){.head p,.mini p,.step p,.callout p,.limit p,.chart-foot,.hero-card p,.cta p{font-size:14px}.cdnow-figure figcaption span{font-size:13px}}
