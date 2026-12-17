@@ -71,3 +71,38 @@ body.ds8-pricing-page .ds8-pricing-steps b{color:#bd654e}
 body.ds8-services-page .ds8-faq-list summary:after,
 body.ds8-pricing-page .ds8-price-faq-list summary:after{color:#f16b4b}
 body.ds8-services-page :focus-visible,body.ds8-pricing-page :focus-visible{outline-color:rgba(241,107,75,.55)}
+
+
+/* Services page: align primary actions and closing section with the homepage brand. */
+.ds8-services-page .ds8-nav-cta,
+.ds8-services-page .button-primary{
+  background:#f16b4b;
+  border-color:#f16b4b;
+  border-radius:3px;
+  color:#fff!important;
+  font-weight:700;
+}
+.ds8-services-page .ds8-nav-cta:hover,
+.ds8-services-page .button-primary:hover{
+  background:#d94a2e;
+  border-color:#d94a2e;
+}
+.ds8-services-page .ds8-services-hero h1 span{color:#f16b4b}
+.ds8-services-page .ds8-final{
+  padding:55px 0;
+  background:linear-gradient(110deg,#0756a8,#123d78);
+  text-align:center;
+  border-top:0;
+}
+.ds8-services-page .final-inner{
+  justify-content:center;
+  flex-direction:column;
+  gap:20px;
+  text-align:center;
+}
+.ds8-services-page .final-inner>div{max-width:700px}
+.ds8-services-page .final-inner .eyebrow{color:#d9e8f8!important}
+.ds8-services-page .final-inner h2{color:#fff}
+.ds8-services-page .final-inner p:not(.eyebrow){color:#e3edf8!important}
+.ds8-services-page .ds8-final .button-primary{box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.ds8-services-page .footer-grid{grid-template-columns:1.5fr 1fr 1fr;gap:30px}
