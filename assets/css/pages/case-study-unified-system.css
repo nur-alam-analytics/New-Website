@@ -310,3 +310,88 @@ body.story-case-study.marketlane-case .visual-card figcaption span{
     font-size:13px;
   }
 }
+
+
+/* Case Study 05 — Cedar & Coast: align hierarchy and readability with Studies 01–04. */
+body.story-case-study.cedarcoast-case .hero{
+  padding-top:clamp(64px,9vw,112px);
+  padding-bottom:52px;
+  gap:36px;
+}
+body.story-case-study.cedarcoast-case .hero h1{
+  max-width:900px;
+  font-size:clamp(42px,6.3vw,76px);
+  line-height:1.02;
+  letter-spacing:-.055em;
+}
+body.story-case-study.cedarcoast-case .hero .lead{
+  max-width:760px;
+  font-size:clamp(18px,2vw,22px);
+  line-height:1.55;
+}
+body.story-case-study.cedarcoast-case .head h2{
+  font-size:clamp(27px,3.4vw,42px);
+  line-height:1.12;
+  letter-spacing:-.035em;
+}
+body.story-case-study.cedarcoast-case .head p,
+body.story-case-study.cedarcoast-case .mini p,
+body.story-case-study.cedarcoast-case .step p,
+body.story-case-study.cedarcoast-case .hero-card p,
+body.story-case-study.cedarcoast-case .chart-foot,
+body.story-case-study.cedarcoast-case .source,
+body.story-case-study.cedarcoast-case .cta p{
+  font-size:15px;
+  line-height:1.7;
+}
+body.story-case-study.cedarcoast-case .metric span{
+  font-size:14px;
+  line-height:1.55;
+}
+body.story-case-study.cedarcoast-case .evidence-table{
+  font-size:14px;
+}
+body.story-case-study.cedarcoast-case .evidence-table th{
+  font-size:12px;
+  line-height:1.45;
+}
+body.story-case-study.cedarcoast-case .artifact-grid small{
+  font-size:13px;
+  line-height:1.55;
+}
+body.story-case-study.cedarcoast-case .marketing-visual figcaption strong{
+  font-size:15px;
+}
+body.story-case-study.cedarcoast-case .marketing-visual figcaption span{
+  font-size:14px;
+  line-height:1.65;
+}
+@media(max-width:760px){
+  body.story-case-study.cedarcoast-case .hero{
+    padding-top:52px;
+    padding-bottom:44px;
+  }
+}
+@media(max-width:600px){
+  body.story-case-study.cedarcoast-case .hero h1{
+    font-size:clamp(34px,8vw,44px);
+  }
+  body.story-case-study.cedarcoast-case .hero .lead{
+    font-size:16px;
+  }
+  body.story-case-study.cedarcoast-case .head p,
+  body.story-case-study.cedarcoast-case .mini p,
+  body.story-case-study.cedarcoast-case .step p,
+  body.story-case-study.cedarcoast-case .hero-card p,
+  body.story-case-study.cedarcoast-case .chart-foot,
+  body.story-case-study.cedarcoast-case .source,
+  body.story-case-study.cedarcoast-case .cta p{
+    font-size:14px;
+  }
+  body.story-case-study.cedarcoast-case .evidence-table{
+    font-size:13px;
+  }
+  body.story-case-study.cedarcoast-case .marketing-visual figcaption span{
+    font-size:13px;
+  }
+}
