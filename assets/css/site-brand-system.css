@@ -1,57 +1,43 @@
-/* Nuralam Analytics shared brand tokens
-   Loaded after page stylesheets. Keeps each page's light/dark surface treatment
-   while aligning the accent system across the site. */
+/* Nuralam Analytics — shared brand tokens
+   Carbon Blue is the single interface accent. Analytical chart palettes remain page-specific. */
 :root{
-  --na-brand-violet:#7652df;
-  --na-brand-violet-bright:#a78bfa;
-  --na-brand-violet-deep:#39206f;
-  --na-brand-orange:#ff9a3d;
-  --na-brand-orange-soft:#ffb36d;
-  --na-brand-ink:#11121a;
-  --na-brand-paper:#f7f7fa;
-  --na-brand-line:rgba(118,82,223,.22);
+  --na-brand-blue:#0f62fe;
+  --na-brand-blue-hover:#0043ce;
+  --na-brand-blue-soft:#eaf1ff;
+  --na-brand-ink:#17212b;
+  --na-brand-muted:#526170;
+  --na-brand-paper:#ffffff;
+  --na-brand-soft:#f4f7fb;
+  --na-brand-line:#dce3ea;
+  --na-brand-radius:6px;
+  --na-content-width:1160px;
 
-  /* Legacy page tokens mapped to the shared brand palette. */
-  --primary:var(--na-brand-violet);
-  --electric:var(--na-brand-violet-bright);
-  --blue:var(--na-brand-violet);
-  --green:var(--na-brand-violet-bright);
-  --site-primary:var(--na-brand-violet);
-  --site-accent:var(--na-brand-orange);
-  --cs-violet:var(--na-brand-violet-bright);
-  --cs-orange:var(--na-brand-orange);
-  --cs-amber:var(--na-brand-orange-soft);
-  --cyan:var(--na-brand-violet-bright);
-  --violet:var(--na-brand-violet-bright);
-  --orange:var(--na-brand-orange);
-  --amber:var(--na-brand-orange-soft);
-  --brand-violet:var(--na-brand-violet);
-  --brand-violet-soft:rgba(118,82,223,.14);
-  --brand-violet-line:rgba(118,82,223,.34);
+  /* Legacy semantic aliases retained to avoid breaking older page components. */
+  --na-brand-violet:var(--na-brand-blue);
+  --na-brand-violet-bright:var(--na-brand-blue);
+  --na-brand-violet-deep:#0043ce;
+  --na-brand-orange:var(--na-brand-blue);
+  --na-brand-orange-soft:#78a9ff;
+  --na-brand-line:rgba(15,98,254,.18);
+  --primary:var(--na-brand-blue);
+  --electric:var(--na-brand-blue);
+  --blue:var(--na-brand-blue);
+  --green:var(--na-brand-blue);
+  --site-primary:var(--na-brand-blue);
+  --site-accent:var(--na-brand-blue);
+  --cs-violet:var(--na-brand-blue);
+  --cs-orange:var(--na-brand-blue);
+  --cs-amber:#78a9ff;
+  --cyan:var(--na-brand-blue);
+  --violet:var(--na-brand-blue);
+  --orange:var(--na-brand-blue);
+  --amber:#78a9ff;
+  --brand-violet:var(--na-brand-blue);
+  --brand-violet-soft:rgba(15,98,254,.08);
+  --brand-violet-line:rgba(15,98,254,.24);
 }
-
-/* The homepage and older light-theme pages use these semantic aliases. */
-body.home-page{
-  --primary:var(--na-brand-violet);
-  --electric:var(--na-brand-violet-bright);
-}
-body:not(.case-studies-index):not(.story-case-study){
-  --site-primary:var(--na-brand-violet);
-  --site-accent:var(--na-brand-orange);
-}
-
-/* Services: remove the cyan glow without changing chart series or data colours. */
-.services-hero{
-  background-image:
-    radial-gradient(ellipse at 82% 18%,rgba(255,154,61,.13),transparent 34%),
-    radial-gradient(ellipse at 12% 82%,rgba(167,139,250,.09),transparent 30%);
-}
-.data-section{
-  background-image:radial-gradient(ellipse at 5% 50%,rgba(167,139,250,.07),transparent 32%);
-}
-
-/* Consistent focus treatment and accessible keyboard visibility. */
+body.home-page{--primary:var(--na-brand-blue);--electric:var(--na-brand-blue)}
+body:not(.case-studies-index):not(.story-case-study){--site-primary:var(--na-brand-blue);--site-accent:var(--na-brand-blue)}
 :where(a,button,input,select,textarea,[tabindex]):focus-visible{
-  outline:2px solid var(--na-brand-orange);
-  outline-offset:3px;
+  outline:2px solid var(--na-brand-blue);outline-offset:3px;
 }
