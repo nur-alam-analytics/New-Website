@@ -614,3 +614,35 @@ body.ds8-home #experience .section-heading > p:last-child{
     font-size:15px!important;
   }
 }
+
+
+/* 2026-12-17 strategic polish: restrained Carbon-blue accents and consistent focus states. */
+:root{--blue:#0f62fe;--orange:#0f62fe}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+body.ds8-home .ds8-footer a:hover{color:#0f62fe}
+body.ds8-home .ds8-nav-cta,
+body.ds8-home .button-primary{background:#0f62fe;border-color:#0f62fe;color:#fff!important}
+body.ds8-home .ds8-nav-cta:hover,
+body.ds8-home .button-primary:hover{background:#0043ce;border-color:#0043ce}
+body.ds8-home .hero-copy .eyebrow{color:#b8d4ff!important}
+body.ds8-home .hero-copy h1 span{color:#8db8ff}
+body.ds8-home .hero-visual-caption{border-left-color:#0f62fe}
+body.ds8-home .proof-grid>div{border-top-color:#0f62fe}
+body.ds8-home .service-card:hover,
+body.ds8-home #experience .experience-card:hover{border-top-color:#0f62fe}
+body.ds8-home .case-card,
+body.ds8-home .case-card:nth-child(2),
+body.ds8-home .case-card:nth-child(3){border-top-color:#0f62fe}
+body.ds8-home .industry-grid>a>span{color:#a8c7ff}
+body.ds8-home :where(a,button):focus-visible{outline-color:#0f62fe}
+body.ds8-home .ds8-nav-cta:focus-visible,
+body.ds8-home .button-primary:focus-visible{outline-color:#fff}
+body.ds8-home .experience-role{color:#0f62fe!important}
+body.ds8-home .final-inner .button-primary{background:#0f62fe;border-color:#0f62fe}
+body.ds8-home .final-inner .button-primary:hover{background:#0043ce;border-color:#0043ce}
+@media(hover:hover){
+  body.ds8-home .service-card:hover,
+  body.ds8-home .case-card:hover,
+  body.ds8-home .industry-grid>a:hover,
+  body.ds8-home #experience .experience-card:hover{transform:translateY(-3px)}
+}
