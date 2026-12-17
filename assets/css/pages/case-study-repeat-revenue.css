@@ -205,3 +205,38 @@ body.repeat-revenue-case{
 @media(prefers-reduced-motion:reduce){
   .repeat-revenue-case *,.repeat-revenue-case *::before,.repeat-revenue-case *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+/* Reading refinement — improve explanatory copy while preserving the established layout. */
+.repeat-revenue-case .rr-two-col p,
+.repeat-revenue-case .rr-callout p,
+.repeat-revenue-case .rr-insight p,
+.repeat-revenue-case .rr-insight li,
+.repeat-revenue-case .rr-delivery p {
+  font-size:15px;
+  line-height:1.75;
+}
+.repeat-revenue-case .rr-metrics span,
+.repeat-revenue-case .rr-check-grid span {
+  font-size:13px;
+  line-height:1.6;
+}
+.repeat-revenue-case .rr-figure figcaption span,
+.repeat-revenue-case .rr-chart figcaption span {
+  font-size:13px;
+  line-height:1.7;
+}
+.repeat-revenue-case .rr-table-wrap table {
+  font-size:14px;
+}
+.repeat-revenue-case .rr-table-wrap th {
+  font-size:10px;
+}
+@media(max-width:560px) {
+  .repeat-revenue-case .rr-metrics span,
+  .repeat-revenue-case .rr-check-grid span {
+    font-size:12px;
+  }
+  .repeat-revenue-case .rr-table-wrap table {
+    font-size:13px;
+  }
+}
