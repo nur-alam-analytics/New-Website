@@ -197,7 +197,7 @@ body.ds8-home :where(h1,h2,h3,p,a,span,strong){
   .ds8-home .hero-lede{font-size:16px}
 }
 @media(max-width:640px){
-  .ds8-home body{font-size:15px}
+  body.ds8-home{font-size:15px}
   .ds8-home .hero-copy h1{font-size:clamp(38px,10vw,49px);line-height:1.06}
   .ds8-home .hero-lede{font-size:15px;line-height:1.65}
   .ds8-home .hero-note{font-size:12px}
