@@ -1,34 +1,103 @@
-/* Nuralam Analytics — global typography
-   IBM Plex Sans is the site-wide family. DM Mono is reserved for data labels.
-   Intentional employer wordmarks/logotypes retain their own brand lettering. */
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
-
+/* Nuralam Analytics — shared editorial typography
+   Reference direction: restrained sans-serif hierarchy, compact navigation,
+   readable 16px body copy and small mono section labels. */
 :root{
   --na-font-sans:"IBM Plex Sans",Arial,sans-serif;
   --na-font-mono:"DM Mono",ui-monospace,monospace;
-  --na-body-size:16px;
-  --na-body-leading:1.68;
+  --na-type-body:16px;
+  --na-type-nav:14px;
+  --na-type-button:14px;
+  --na-type-label:11px;
+  --na-type-card:20px;
+  --na-type-section:36px;
+  --na-type-hero:56px;
+  --na-leading-body:1.65;
+  --na-leading-heading:1.14;
 }
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{
   font-family:var(--na-font-sans)!important;
-  font-synthesis:none;
-  font-kerning:normal;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
+  font-size:var(--na-type-body);
+  line-height:var(--na-leading-body);
+  font-synthesis:none;font-kerning:normal;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
 body :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,a,button,input,select,textarea,label,summary,figcaption,caption,th,td,span,strong,em,small){
   font-family:var(--na-font-sans)!important;
 }
-body :is(h1,h2,h3,h4,h5,h6){
-  font-synthesis:none;
-  text-wrap:pretty;
-}
-body main :is(p,li,dd,blockquote){line-height:var(--na-body-leading)}
-body header :is(nav a,.navlinks a,.primary-nav a){font-weight:500!important}
-body :is(button,.button,.btn,.nav-cta,.contact-btn,input[type=submit]){font-weight:600!important}
+body :is(h1,h2,h3,h4,h5,h6){font-synthesis:none;text-wrap:pretty}
+body main :is(p,li,dd,blockquote){line-height:var(--na-leading-body)}
+body header :is(nav a,.navlinks a,.primary-nav a){font-size:var(--na-type-nav)!important;font-weight:500!important}
+body :is(button,.button,.btn,.nav-cta,.contact-btn,input[type=submit]){font-size:var(--na-type-button)!important;font-weight:600!important}
 body :is(code,pre,kbd,samp,.mono,.data-mono,.eyebrow,.kicker,.section-kicker,.case-label,.metric-label,.chart-label,.data-label,.visual-label,.panel-label,.tagline,.card-index,.work-type,.signal-value,.visual-topline,.visual-foot,.chart-caption,.art-kicker){
   font-family:var(--na-font-mono)!important;
 }
 body :is(.brands-worked-logo span,.brand-wordmark,.company-wordmark){font-family:inherit}
+
+/* Main page headings — same restrained scale across the core conversion journey. */
+body.brand-home .brand-hero h1,
+body.services-page .service-hero h1,
+body.work-with-me-page .hero h1,
+body.contact-page .contact-hero h1{
+  font-size:clamp(38px,4.7vw,var(--na-type-hero));
+  line-height:1.08;letter-spacing:-.045em;font-weight:600;
+}
+body.brand-home .home-section-heading h2,
+body.brand-home .home-offer h2,
+body.brand-home .home-final-cta h2,
+body.services-page .service-feature h2,
+body.services-page .service-heading h2,
+body.services-page .service-data h2,
+body.services-page .service-cta h2,
+body.work-with-me-page .section-head h2,
+body.work-with-me-page .fit h2,
+body.work-with-me-page .final-cta h2,
+body.contact-page .contact-main h2,
+body.contact-page .contact-bottom h2{
+  font-size:clamp(28px,3.1vw,var(--na-type-section));
+  line-height:1.18;letter-spacing:-.035em;font-weight:600;
+}
+body.brand-home .home-service-card h3,
+body.brand-home .home-case-card h3,
+body.brand-home .home-why-grid h3,
+body.brand-home .home-process-card h3,
+body.services-page .service-card h3,
+body.services-page .service-process-grid h3,
+body.work-with-me-page .service-grid h3,
+body.work-with-me-page .steps h3,
+body.contact-page .contact-card h3{
+  font-size:var(--na-type-card);line-height:1.25;font-weight:600;letter-spacing:-.02em;
+}
+body.brand-home :is(.brand-hero-lede,.home-section-heading>p,.home-offer-copy>p:not(.home-section-kicker),.home-final-cta p),
+body.services-page :is(.service-lede,.service-feature-copy>p:not(.service-kicker),.service-heading>p,.service-cta p:not(.service-kicker)),
+body.work-with-me-page :is(.hero-lead,.section p,.fit p,.final-cta p),
+body.contact-page :is(.contact-hero .lead,.contact-main p){
+  font-size:16px;line-height:1.65;
+}
+body.brand-home :is(.home-service-card p,.home-case-card p,.home-why-grid p,.home-process-card p),
+body.services-page :is(.service-card p,.service-process-grid p,.service-data-grid>div>p:last-child),
+body.work-with-me-page .service-grid p,
+body.contact-page .contact-card p{font-size:14px;line-height:1.6}
+body :is(.home-section-kicker,.service-kicker,.eyebrow,.kicker,.section-kicker){
+  font-size:11px;line-height:1.45;letter-spacing:.09em;
+}
+@media(max-width:760px){
+  :root{--na-type-hero:42px;--na-type-section:30px;--na-type-card:18px}
+  body.brand-home .brand-hero h1,
+  body.services-page .service-hero h1,
+  body.work-with-me-page .hero h1,
+  body.contact-page .contact-hero h1{font-size:clamp(36px,9.5vw,42px);line-height:1.1}
+  body.brand-home .home-section-heading h2,
+  body.brand-home .home-offer h2,
+  body.brand-home .home-final-cta h2,
+  body.services-page .service-feature h2,
+  body.services-page .service-heading h2,
+  body.services-page .service-data h2,
+  body.services-page .service-cta h2,
+  body.work-with-me-page .section-head h2,
+  body.work-with-me-page .fit h2,
+  body.work-with-me-page .final-cta h2,
+  body.contact-page .contact-main h2,
+  body.contact-page .contact-bottom h2{font-size:30px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
