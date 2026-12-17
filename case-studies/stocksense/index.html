@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/pages/case-study-stocksense.css?v=20261217-standard-align1">
+<link rel="stylesheet" href="/assets/css/pages/case-study-stocksense.css?v=20261217-standard-align2">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="Retail Demand Forecasting &amp; Inventory Planning Case Study | Nur A Alam">
 <meta property="og:description" content="A retail demand-planning portfolio analysis comparing SKU-level forecasts, a simple baseline and simulated inventory trade-offs.">
@@ -50,7 +50,7 @@
 <meta property="og:image" content="https://nuralamanalytics.com/assets/images/case-studies/stocksense/forecast_vs_actual.png"><meta property="og:image:alt" content="Harbor & Pine — Inventory & Demand Planning portfolio case study visual"><meta name="twitter:image" content="https://nuralamanalytics.com/assets/images/case-studies/stocksense/forecast_vs_actual.png"><meta name="twitter:image:alt" content="Harbor & Pine — Inventory & Demand Planning portfolio case study visual">
 <link rel="stylesheet" href="/assets/css/pages/case-study-unified-system.css?v=20261217-type2">
 <link rel="stylesheet" href="/assets/css/typography-system.css?v=20261217-orange-system1">
-<link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=20261217-case-studies-readable6">
+<link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=20261217-stocksense-theme1">
 </head>
 <body class="story-case-study stocksense-case"><a class="skip-link" href="#main-content">Skip to content</a>
 <div class="topline"></div>
@@ -73,7 +73,7 @@
 <main id="main-content">
 <section class="wrap hero">
 <div><p class="eyebrow">HARBOR &amp; PINE · CASE STUDY 03 · INVENTORY &amp; DEMAND PLANNING</p><h1>Know what to replenish—and where stock risk is building.</h1><p class="lead">A retailer needs more than a sales forecast. It needs to know which products deserve attention, where demand is uncertain and what the cost of over- or under-stocking could be. This analysis tests SKU-level forecasts against a simple baseline, then examines the inventory trade-off.</p><div class="meta"><span>UCI ONLINE RETAIL DATA</span><span>10 HIGH-ACTIVITY PRODUCTS</span><span>30 SKU-WINDOW TESTS</span></div><p class="portfolio-note">Evidence base: 541,909 transactions in the UCI Online Retail dataset (December 2010–December 2011). Ten products were selected by distinct selling days. Harbor &amp; Pine is an illustrative retailer name; the dataset contains no verified inventory ledger.</p></div>
-<aside class="hero-card"><p class="eyebrow">MEAN FORECAST ERROR</p><div class="big">−9.9%</div><p>Lower mean SKU-level WAPE than the 28-day average baseline across ten products and three historical test windows.</p><div class="rule"><p><strong>9 of 10 products</strong> improved; one performed worse.</p></div></aside>
+<aside class="hero-card"><p class="eyebrow">MEAN SKU-LEVEL WAPE CHANGE</p><div class="big">−9.9%</div><p>Lower mean SKU-level WAPE than the 28-day average baseline across ten products and three historical test windows.</p><div class="rule"><p><strong>9 of 10 products</strong> improved; one performed worse.</p></div></aside>
 </section>
 <section class="wrap metrics" aria-label="Backtest results">
 <div class="metric"><strong>−9.9%</strong><span>Mean SKU-level WAPE versus baseline</span></div>
@@ -109,7 +109,7 @@
 <tr><th scope="row">Party Bunting <small>47566</small></th><td>97.7%</td><td>109.6%</td><td class="ss-negative">10.0% higher</td></tr>
 <tr><th scope="row">Small Popcorn Holder <small>22197</small></th><td>77.0%</td><td>74.3%</td><td class="ss-positive">3.7% lower</td></tr>
 </tbody></table>
-<p class="ss-table-note">Relative change is measured against each SKU’s baseline WAPE. WAPE can exceed 100% when absolute error exceeds actual demand. Values are SKU-level averages across three windows, not pooled daily results.</p>
+<p class="ss-table-note">Relative change is measured against each SKU’s baseline WAPE. WAPE (weighted absolute percentage error) compares total absolute forecast error with total actual demand. It can exceed 100% when error exceeds demand. Values are SKU-level averages across three windows, not pooled daily results.</p>
 </div>
 <div class="ss-insight-grid ss-sku-insights">
 <article class="ss-insight"><span>STRONGEST RELATIVE ERROR REDUCTION</span><strong>23.5%</strong><p>Regency Cakestand 3 Tier had the largest relative WAPE reduction, from 68.8% to 52.3%.</p></article>
