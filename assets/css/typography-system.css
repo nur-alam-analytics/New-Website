@@ -228,3 +228,25 @@ body:not(.ds8-home) main :is(.tag,.badge,.category-pill,.case-label,.post-catego
   border-color:#f1d4cc;
   background:var(--na-home-orange-soft);
 }
+
+
+/* Legacy editorial and case-study components: retain their layouts while
+   replacing leftover teal/Carbon-blue brand accents with the site orange. */
+body:not(.ds8-home) main :is(.hero-meta span:before,.feature-aside .kicker,.card .question b,.principle,.topline,.portfolio-note,.inventory-reading>p,.ss-note){
+  border-color:var(--na-home-orange)!important;
+}
+body:not(.ds8-home) main :is(.principle,.topline){border-top-color:var(--na-home-orange)!important}
+body:not(.ds8-home) main :is(.hero-meta span:before){background:var(--na-home-orange)!important}
+body:not(.ds8-home) main :is(.feature-aside .kicker,.card .question b,.metric strong,.step span,.ss-insight>span,.ss-method>span,.ss-simulation-grid article>span,.ss-formula strong,.ss-decision-list article>span,.hero-card .eyebrow){
+  color:#ffb29d!important;
+}
+body:not(.ds8-home) main :is(.topline){background:var(--na-home-orange)!important}
+body:not(.ds8-home) main :is(.hero h1 em,.article-hero h1 em,.contact-hero h1 em){color:var(--na-home-orange)!important}
+body:not(.ds8-home) main :is(.feature-aside,.cta,.walkthrough-shell,.walkthrough-rail,.walkthrough-detail,.tradeoff-visual,.hero-card,.ss-equation){
+  background-color:#172747!important;
+}
+body:not(.ds8-home) main :is(.cta,.feature-aside,.walkthrough-shell,.walkthrough-rail,.walkthrough-detail,.tradeoff-visual,.hero-card,.ss-equation){
+  border-color:rgba(255,255,255,.16)!important;
+}
+body:not(.ds8-home) main :is(.text-link,.card-link,.section-more,.source a,.article-body a,.article-sidebar a){text-decoration-color:var(--na-home-orange)}
+body:not(.ds8-home) main :is(.feature-aside .kicker,.hero-card .eyebrow){color:#ffb29d!important}
