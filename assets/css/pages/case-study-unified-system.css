@@ -74,3 +74,70 @@ body.story-case-study .foot-heading{color:var(--cs-blue-soft)!important}
 body.story-case-study .foot-note,body.story-case-study .foot-bottom,body.story-case-study footer small{color:#aebdce!important}
 @media(max-width:760px){body.story-case-study .wrap{width:calc(100% - 40px)}body.story-case-study .hero{padding-top:52px;padding-bottom:44px}body.story-case-study .hero h1{font-size:clamp(2.15rem,8vw,2.8rem)}body.story-case-study .cta{gap:20px}body.story-case-study .cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){body.story-case-study *,body.story-case-study *::before,body.story-case-study *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Canonical finish: remove legacy accent drift and keep every case study on
+   one graphite/navy + Carbon-blue visual system. This layer loads last. */
+:is(body.repeat-revenue-case,body.story-case-study){
+  --cs-blue:#0f62fe;
+  --cs-blue-soft:#9bbcff;
+  --cs-line:#30445d;
+  --cs-copy:#d1dae6;
+  --cs-muted:#9eacbd;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.eyebrow,.kicker,.story-kicker,.rr-kicker,.rr-overline,.detail-kicker,.chart-title,.foot-heading,.step>b,.validation>span,.limit>span){
+  color:#9bbcff!important;
+  font-family:"DM Mono",monospace!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(h1 em,h2 em,h3 em,.accent,.highlight){
+  color:#9bbcff!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.navlinks a:hover,.primary-nav a:hover,.navlinks a[aria-current=page]){
+  color:#9bbcff!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) .nav-cta{
+  background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.metric strong,.stat strong,.big,.result-number,.rr-metrics strong){
+  color:#fff!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.cta,.final-cta){
+  background:linear-gradient(145deg,#142237,#101a29)!important;
+  border:1px solid #30445d!important;border-left:3px solid #0f62fe!important;
+  border-radius:8px!important;color:#d1dae6!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.cta h2,.cta h3,.cta p,.final-cta h2,.final-cta p){
+  color:#f4f7fb!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.cta .btn,.cta>a.btn,.final-cta .btn){
+  background:#0f62fe!important;border:1px solid #0f62fe!important;color:#fff!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(figure,.visual-card,.cdnow-figure,.chart){
+  background:#111e2e!important;border:1px solid #30445d!important;
+  border-radius:8px!important;box-shadow:0 10px 28px rgba(0,0,0,.16)!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(figure img,.visual-card img,.cdnow-figure img,.chart img){
+  background:#fff!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(figcaption,.chart-foot,.visual-source,.rr-figure figcaption){
+  background:#111e2e!important;border-top:1px solid #30445d!important;
+  color:#c1ccda!important;padding:14px 16px!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) figcaption :is(strong,b){
+  color:#f4f7fb!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) figcaption span{
+  color:#b8c5d6!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-chart,.rr-compare>div,.rr-insight,.rr-callout,.rr-action-card,.rr-cta){
+  background:#111e2e!important;border:1px solid #30445d!important;color:#d1dae6!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-chart figcaption,.rr-chart figcaption strong,.rr-chart figcaption span){
+  background:transparent!important;color:#f4f7fb!important;border:0!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(.rr-source,.source,.visual-source){
+  color:#9eacbd!important;
+}
+:is(body.repeat-revenue-case,body.story-case-study) :is(a,button,.btn):focus-visible{
+  outline:2px solid #9bbcff!important;outline-offset:3px!important;
+}
