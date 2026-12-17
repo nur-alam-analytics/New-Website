@@ -1,16 +1,16 @@
 /* Nuralam Analytics shared header: one canonical responsive system. */
-:root{--na-header-bg:rgba(8,9,13,.97);--na-header-line:rgba(255,255,255,.12);--na-header-panel:#0d1118;--na-violet:#0f62fe;--na-orange:#0f62fe}
+:root{--na-header-bg:rgba(255,255,255,.97);--na-header-line:#dce3ea;--na-header-panel:#f7f9fc;--na-violet:#0f62fe;--na-orange:#0f62fe}
 header.site-header{
- position:sticky;top:0;z-index:100;width:100%;height:128px;min-height:128px;
+ position:sticky;top:0;z-index:100;width:100%;height:82px;min-height:82px;
  box-sizing:border-box;background:var(--na-header-bg);border-bottom:1px solid var(--na-header-line);
  box-shadow:0 8px 28px rgba(0,0,0,.16);backdrop-filter:blur(16px) saturate(125%)
 }
 header.site-header>.nav-shell{
  position:relative;display:flex;flex-flow:row nowrap;align-items:center;justify-content:space-between;
- width:min(1320px,calc(100% - 64px));height:128px;min-height:128px;margin:0 auto;padding:0;gap:0;box-sizing:border-box
+ width:min(1200px,calc(100% - 48px));height:82px;min-height:82px;margin:0 auto;padding:0;gap:0;box-sizing:border-box
 }
 header.site-header a.brand{
- display:flex;flex:0 0 116px;width:116px;min-width:116px;height:116px;min-height:116px;
+ display:flex;flex:0 0 64px;width:64px;min-width:64px;height:64px;min-height:64px;
  align-items:center;justify-content:flex-start;margin:0;padding:0;overflow:visible
 }
 header.site-header img.brand-logo{
@@ -38,7 +38,7 @@ header.site-header nav#site-navigation>a:not(.nav-cta){
 }
 header.site-header nav#site-navigation>a:not(.nav-cta)::after{
  content:"";position:absolute;left:0;right:0;bottom:5px;width:100%;height:2px;border-radius:2px;
- background:linear-gradient(90deg,var(--na-violet),var(--na-orange));transform:scaleX(0);
+ background:#0f62fe;transform:scaleX(0);
  transform-origin:left center;transition:transform .28s cubic-bezier(.2,.7,.2,1)
 }
 header.site-header nav#site-navigation>a:not(.nav-cta):hover,
@@ -72,14 +72,14 @@ footer.site-footer .brand-logo,footer .brand-logo{width:84px;height:84px;max-wid
 
 /* Tablet: compact masthead with the accessible collapsible navigation. */
 @media(min-width:761px) and (max-width:1050px){
- header.site-header{height:96px;min-height:96px}
- header.site-header>.nav-shell{width:calc(100% - 44px);height:96px;min-height:96px;gap:16px}
- header.site-header a.brand{flex-basis:84px;width:84px;min-width:84px;height:84px;min-height:84px}
- header.site-header img.brand-logo{flex-basis:80px;width:80px;height:80px;min-width:80px;min-height:80px;max-width:80px;max-height:80px}
+ header.site-header{height:82px;min-height:82px}
+ header.site-header>.nav-shell{width:calc(100% - 44px);height:82px;min-height:82px;gap:16px}
+ header.site-header a.brand{flex-basis:64px;width:64px;min-width:64px;height:64px;min-height:64px}
+ header.site-header img.brand-logo{flex-basis:58px;width:58px;height:58px;min-width:58px;min-height:58px;max-width:58px;max-height:58px}
  header.site-header button.menu-toggle{display:flex}
- header.site-header nav#site-navigation{position:absolute;top:100%;left:0;right:0;z-index:110;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;width:100%;height:auto;min-height:0;max-height:0;margin:0;padding:0 24px;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);background:#08090d;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.12);border-radius:0;box-shadow:0 18px 30px rgba(0,0,0,.28);transition:max-height .36s ease,opacity .22s ease,transform .25s ease,padding .25s ease,visibility .25s ease}
+ header.site-header nav#site-navigation{position:absolute;top:100%;left:0;right:0;z-index:110;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;width:100%;height:auto;min-height:0;max-height:0;margin:0;padding:0 24px;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);background:#fff;border-top:1px solid #e1e6ec;border-bottom:1px solid #dce3ea;border-radius:0;box-shadow:0 18px 30px rgba(22,27,34,.10);transition:max-height .36s ease,opacity .22s ease,transform .25s ease,padding .25s ease,visibility .25s ease}
  header.site-header nav#site-navigation.open{max-height:min(78svh,620px);height:auto;padding:12px 24px 22px;overflow-y:auto;opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0);overscroll-behavior:contain}
- header.site-header nav#site-navigation>a:not(.nav-cta){display:flex;justify-content:flex-start;min-height:48px;padding:12px 2px;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+ header.site-header nav#site-navigation>a:not(.nav-cta){display:flex;justify-content:flex-start;min-height:48px;padding:12px 2px;border-bottom:1px solid #e8edf2;font-size:15px}
  header.site-header nav#site-navigation>a.nav-cta{position:static;align-self:stretch;min-height:48px;margin-top:14px;padding:12px 16px;transform:none;font-size:14px}
  header.site-header nav#site-navigation>a.nav-cta:hover{transform:translateY(-1px)}
 }
@@ -91,9 +91,9 @@ footer.site-footer .brand-logo,footer .brand-logo{width:84px;height:84px;max-wid
  header.site-header a.brand{flex-basis:66px;width:66px;min-width:66px;height:66px;min-height:66px}
  header.site-header img.brand-logo{flex-basis:62px;width:62px;height:62px;min-width:62px;min-height:62px;max-width:62px;max-height:62px}
  header.site-header button.menu-toggle{display:flex;width:42px;height:42px;flex-basis:42px}
- header.site-header nav#site-navigation{position:absolute;top:100%;left:0;right:0;z-index:110;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;width:100%;height:auto;min-height:0;max-height:0;margin:0;padding:0 20px;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);background:#08090d;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.12);border-radius:0;box-shadow:0 18px 30px rgba(0,0,0,.28);transition:max-height .36s ease,opacity .22s ease,transform .25s ease,padding .25s ease,visibility .25s ease}
+ header.site-header nav#site-navigation{position:absolute;top:100%;left:0;right:0;z-index:110;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;width:100%;height:auto;min-height:0;max-height:0;margin:0;padding:0 20px;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);background:#fff;border-top:1px solid #e1e6ec;border-bottom:1px solid #dce3ea;border-radius:0;box-shadow:0 18px 30px rgba(0,0,0,.28);transition:max-height .36s ease,opacity .22s ease,transform .25s ease,padding .25s ease,visibility .25s ease}
  header.site-header nav#site-navigation.open{max-height:min(78svh,620px);height:auto;padding:10px 20px 20px;overflow-y:auto;opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
- header.site-header nav#site-navigation>a:not(.nav-cta){display:flex;justify-content:flex-start;min-height:48px;padding:12px 2px;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+ header.site-header nav#site-navigation>a:not(.nav-cta){display:flex;justify-content:flex-start;min-height:48px;padding:12px 2px;border-bottom:1px solid #e8edf2;font-size:15px}
  header.site-header nav#site-navigation>a.nav-cta{position:static;align-self:stretch;min-height:48px;margin-top:14px;padding:12px 16px;transform:none;font-size:14px}
  header.site-header nav#site-navigation>a.nav-cta:hover{transform:translateY(-1px)}
  footer.site-footer .brand-logo,footer .brand-logo{width:72px;height:72px;max-width:72px}
