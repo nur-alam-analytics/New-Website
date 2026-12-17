@@ -276,3 +276,20 @@ header.site-header img.brand-logo,header.site-header .brand-logo{
     min-height:52px!important;max-height:52px!important;
   }
 }
+
+
+/* Final cross-page alignment: match the homepage/services content container exactly. */
+header.site-header>.nav-shell{
+  width:min(1140px,calc(100% - 48px))!important;
+  margin-inline:auto!important;
+}
+@media(max-width:900px){
+  header.site-header>.nav-shell{
+    width:calc(100% - 36px)!important;
+  }
+}
+@media(max-width:640px){
+  header.site-header>.nav-shell{
+    width:calc(100% - 36px)!important;
+  }
+}
