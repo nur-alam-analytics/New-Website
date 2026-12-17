@@ -2572,3 +2572,27 @@ body.story-case-study.stocksense-case footer.site-footer :is(.foot-heading,.foot
   body.story-case-study.stocksense-case main .ss-results-table th,
   body.story-case-study.stocksense-case main .ss-results-table td{font-size:14px!important}
 }
+
+
+/* StockSense clean-copy pass: no microcopy or footnote-sized text. */
+body.story-case-study.stocksense-case main .sku-id{
+ display:inline!important;margin-left:7px!important;
+ color:#53647a!important;-webkit-text-fill-color:#53647a!important;
+ font:500 13px/1.5 "IBM Plex Sans",sans-serif!important;letter-spacing:.02em!important;
+}
+body.story-case-study.stocksense-case main .inventory-reading-detail{
+ display:block!important;margin:7px 0 0!important;
+ color:#43536a!important;-webkit-text-fill-color:#43536a!important;
+ font:500 15px/1.6 "IBM Plex Sans",sans-serif!important;
+}
+body.story-case-study.stocksense-case main .source{
+ margin-top:20px!important;color:#43536a!important;
+ font-size:15px!important;line-height:1.7!important;
+}
+body.story-case-study.stocksense-case main .ss-note{
+ font-size:15px!important;line-height:1.75!important;
+}
+body.story-case-study.stocksense-case footer.site-footer .foot-note{
+ color:#43536a!important;-webkit-text-fill-color:#43536a!important;
+ font-size:14px!important;line-height:1.65!important;
+}
