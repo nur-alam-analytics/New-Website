@@ -1633,3 +1633,6 @@
 @media(prefers-reduced-motion:reduce){
   #growth-chat-launcher,#growth-chat-panel.is-open{animation:none!important;transition:none!important}
 }
+/* Keyboard focus for the clickable assistant greeting. */
+.growth-chat-greeting[role="button"]{cursor:pointer}
+.growth-chat-greeting[role="button"]:focus-visible{outline:3px solid #0F62FE;outline-offset:4px}
