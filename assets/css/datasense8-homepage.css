@@ -2348,3 +2348,27 @@ body.story-case-study.cdnow-case footer.site-footer .foot-bottom{
     gap:6px!important;
   }
 }
+
+
+/* CDNOW hero-card: force the random-selection comparison to render clearly. */
+body.story-case-study.cdnow-case main aside.hero-card .rule,
+body.story-case-study.cdnow-case main aside.hero-card .rule p {
+  display:block!important;
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  opacity:1!important;
+  visibility:visible!important;
+  background:transparent!important;
+  font-size:16px!important;
+  line-height:1.75!important;
+}
+body.story-case-study.cdnow-case main aside.hero-card .rule p strong {
+  display:inline!important;
+  color:#ffd0c1!important;
+  -webkit-text-fill-color:#ffd0c1!important;
+  opacity:1!important;
+  visibility:visible!important;
+  font-weight:800!important;
+  text-shadow:none!important;
+  background:none!important;
+}
