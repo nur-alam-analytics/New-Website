@@ -391,12 +391,6 @@ body.story-case-study.cedarcoast-case .marketing-visual figcaption span{
 :is(body.story-case-study,body.repeat-revenue-case) :is(h1,h2,h3,h4){font-family:"IBM Plex Sans",Arial,sans-serif!important;color:#111827!important;font-weight:650;letter-spacing:-.035em;line-height:1.16}
 :is(body.story-case-study,body.repeat-revenue-case) :is(p,li){color:#475467}
 :is(body.story-case-study,body.repeat-revenue-case) .wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
-:is(body.story-case-study,body.repeat-revenue-case) :is(header,.site-header){background:#fff!important;border-bottom:1px solid #e5eaf1!important;color:#111827!important}
-:is(body.story-case-study,body.repeat-revenue-case) :is(.brand,.brand-name,.brand-name b){color:#111827!important}
-:is(body.story-case-study,body.repeat-revenue-case) :is(header nav a,.navlinks a:not(.nav-cta),nav.links a){color:#344054!important}
-:is(body.story-case-study,body.repeat-revenue-case) :is(header nav a:hover,.navlinks a:hover,nav.links a:hover){color:#0f62fe!important}
-:is(body.story-case-study,body.repeat-revenue-case) .nav-cta{background:#0f62fe!important;color:#fff!important;border:1px solid #0f62fe!important;border-radius:5px}
-:is(body.story-case-study,body.repeat-revenue-case) .menu{background:#fff!important;color:#111827!important;border:1px solid #d0d5dd!important}
 :is(body.story-case-study,body.repeat-revenue-case) .topline{background:#0f62fe!important}
 :is(body.story-case-study,body.repeat-revenue-case) main{background:#fff!important;color:#374151!important}
 :is(body.story-case-study,body.repeat-revenue-case) :is(.hero,.rr-hero){background:#fff!important;border-bottom:1px solid #e5eaf1!important;color:#475467!important}
