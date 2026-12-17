@@ -779,3 +779,69 @@ body.ds8-home .experience-proof span{
   body.ds8-home .experience-proof{display:block;padding:14px 15px}
   body.ds8-home .experience-proof span{display:block;margin-top:5px;font-size:12px}
 }
+
+
+/* Refined brand colour system — confident navy, clear Carbon blue and cool editorial surfaces. */
+body.ds8-home{
+  --navy:#102a43;
+  --navy-2:#173f67;
+  --blue:#0f62fe;
+  --orange:#0f62fe;
+  --ink:#142b45;
+  --body:#344b63;
+  --muted:#5d7086;
+  --line:#dce6f1;
+  --soft:#f3f7fc;
+}
+body.ds8-home .ds8-hero{
+  background-image:
+    radial-gradient(ellipse at 82% 14%,rgba(86,157,230,.22),transparent 34%),
+    linear-gradient(116deg,#0b1f39 0%,#12385f 56%,#104875 100%);
+}
+body.ds8-home .hero-copy h1 span{color:#a9d0ff}
+body.ds8-home .hero-copy .eyebrow{color:#c7e0ff!important}
+body.ds8-home .hero-lede{color:#edf4fc}
+body.ds8-home .hero-note{color:#cbd9e9}
+body.ds8-home .section-heading .eyebrow{color:#0f62fe!important}
+body.ds8-home .section-heading .eyebrow::before{background:#0f62fe}
+body.ds8-home .ds8-muted{background:linear-gradient(180deg,#f2f6fb 0%,#f7f9fc 100%)}
+body.ds8-home .service-card,
+body.ds8-home .case-card,
+body.ds8-home #experience .experience-card{
+  border-color:#dce6f1;
+  background:linear-gradient(155deg,#fff 0%,#fafdff 100%);
+}
+body.ds8-home .service-card{border-top-color:#0f62fe}
+body.ds8-home .case-card{border-top-color:#0f62fe}
+body.ds8-home .service-card .card-number,
+body.ds8-home .case-card .case-label{
+  border-color:#d8e6f8;
+  background:#f0f6ff;
+  color:#1456a0;
+}
+body.ds8-home .case-context{color:#536b86}
+body.ds8-home .case-card .case-metric{color:#123b67}
+body.ds8-home .experience-proof{
+  border-left-color:#0f62fe;
+  background:linear-gradient(100deg,#edf4ff 0%,#f5f8fc 100%);
+}
+body.ds8-home .experience-proof strong{color:#24517e}
+body.ds8-home .experience-proof span{color:#263f5a}
+body.ds8-home .ds8-final{
+  background:
+    radial-gradient(ellipse at 88% 12%,rgba(124,184,255,.2),transparent 34%),
+    linear-gradient(112deg,#102f54 0%,#0756a8 58%,#123f70 100%);
+}
+body.ds8-home .ds8-footer{background:#f7f9fc;border-top-color:#e0e8f1}
+body.ds8-home .ds8-nav-cta,
+body.ds8-home .button-primary{background:#0f62fe;border-color:#0f62fe}
+body.ds8-home .ds8-nav-cta:hover,
+body.ds8-home .button-primary:hover{background:#0043ce;border-color:#0043ce}
+body.ds8-home :where(a,button):focus-visible{outline-color:#0f62fe}
+@media(hover:hover){
+  body.ds8-home .service-card:hover,
+  body.ds8-home .case-card:hover,
+  body.ds8-home #experience .experience-card:hover{
+    border-top-color:#0043ce;
+  }
+}
