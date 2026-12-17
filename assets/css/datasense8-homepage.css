@@ -3392,3 +3392,29 @@ footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
     min-height:88px!important;max-height:88px!important;
   }
 }
+
+
+/* Restore original homepage/services header proportions before logo enlargement. */
+.ds8-header{min-height:72px!important}
+.ds8-header .header-inner{min-height:72px!important}
+.ds8-brand{
+  width:190px!important;min-width:190px!important;max-width:190px!important;
+  height:62px!important;min-height:62px!important;flex:0 0 190px!important;
+}
+.ds8-brand img{
+  width:180px!important;height:58px!important;min-width:180px!important;max-width:180px!important;
+  min-height:58px!important;max-height:58px!important;object-fit:contain!important;object-position:left center!important;
+}
+@media(max-width:900px){
+  .ds8-header,.ds8-header .header-inner{min-height:66px!important}
+}
+@media(max-width:760px){
+  .ds8-brand{
+    width:166px!important;min-width:166px!important;max-width:166px!important;
+    height:56px!important;min-height:56px!important;flex-basis:166px!important;
+  }
+  .ds8-brand img{
+    width:158px!important;height:52px!important;min-width:158px!important;max-width:158px!important;
+    min-height:52px!important;max-height:52px!important;
+  }
+}
