@@ -48,36 +48,6 @@ footer{background:#102f32;color:#d5e4df;padding:28px 0}.foot{display:flex;justif
 }
 
 
-/* Homepage-aligned finish: white canvas, black typography and royal-blue accents. */
-body{background:#fff;color:#111827;font-family:"IBM Plex Sans",sans-serif}
-:root{--ink:#111827;--blue:#0f62fe;--green:#0f62fe;--muted:#5f6672;--line:#e3e7ed;--paper:#fff;--sans:"IBM Plex Sans",sans-serif}
-.hero h1,.head h2,.mini h3,.cta h2{color:#111827}
-.lead,.head p,.mini p,.callout p,.limit p,.chart-foot,.cta p{color:#5f6672}
-.eyebrow,.mini .big-num,.limit span{color:#0f62fe}
-.tags span{background:#f1f6ff;color:#263247;border:1px solid #e3eaf5}
-.panel,.metric,.mini,.limit,.metrics{border-color:#e3e7ed}
-.track{background:#edf2fa}
-.fill,.fill.green{background:#0f62fe}
-.fill.alt{background:#9bbcff}
-.callout{background:#f1f6ff;border:1px solid #e3eaf5}
-.hero-card{background:#102f32}
-.hero-card .eyebrow{color:#b9d0ff}
-.cta{background:#102f32}
-.btn{background:#0f62fe;color:#fff;border:1px solid #0f62fe}
-.btn:hover{background:#0b4fc4}
-.analysis-walkthrough .walkthrough-rail{background:linear-gradient(155deg,#173b70,#102f32)}
-.analysis-walkthrough .walkthrough-tab.active{background:rgba(15,98,254,.22);border-color:rgba(155,188,255,.4)}
-.analysis-walkthrough .walkthrough-tab:focus-visible{outline-color:#9bbcff}
-.analysis-walkthrough .detail-status i{background:#9bbcff}
-.analysis-walkthrough .evidence-visual{background:#f3f6fb!important;border-color:#dce5f4!important}
-.analysis-walkthrough .evidence-stat strong{color:#111827!important}
-.analysis-walkthrough .evidence-stat span{color:#263247!important}
-.analysis-walkthrough .evidence-divider{background:#cbd6e8!important}
-.portfolio-note{max-width:700px;margin:22px 0 0;padding:14px 17px;background:#f5f7fa;border:1px solid #e3e7ed;border-left:3px solid #0f62fe;border-radius:9px;color:#5f6672;font-size:13px;line-height:1.65}
-.portfolio-note strong{color:#111827}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.analysis-walkthrough .walkthrough-tab{transition:none!important}.analysis-walkthrough .walkthrough-detail.is-changing{animation:none!important}}
-
-
 /* Out-of-sample customer segment diagnostics */
 .diagnostic-section .table-wrap{width:100%;overflow-x:auto}
 .diagnostic-section .diagnostic-table{width:100%;border-collapse:collapse;text-align:left;font-size:13px;min-width:700px}
