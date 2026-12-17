@@ -16,7 +16,9 @@
   launcher.innerHTML = '<span class="growth-chat-standard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" focusable="false" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.8-3.2A7.5 7.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 11.5h7M8.5 14.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="growth-chat-sr-only">Open chat</span>';
   const greeting = document.createElement("aside");
   greeting.className = "growth-chat-greeting";
-  greeting.setAttribute("aria-label", "AI assistant introduction");
+  greeting.setAttribute("role", "button");
+  greeting.setAttribute("tabindex", "0");
+  greeting.setAttribute("aria-label", "Open analytics assistant");
   greeting.innerHTML = '<span class="growth-chat-greeting-label">AI</span>';
   const launcherDismiss = greeting.querySelector(".growth-chat-greeting-close");
 
@@ -61,6 +63,12 @@
     greetingTimer = window.setTimeout(expandGreeting, 12000);
   }
   greeting.addEventListener("click", openChat);
+  greeting.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openChat();
+    }
+  });
 
   const messagesEl = panel.querySelector(".growth-chat-messages");
   const form = panel.querySelector("form");
