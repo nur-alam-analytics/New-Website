@@ -1877,3 +1877,18 @@ body.rr-case .rr-table-wrap:focus-visible{outline:3px solid #f16b4b!important;ou
   body.rr-case .rr-pair>div{padding:3px 4px!important;gap:4px!important}
   body.rr-case .rr-pair small{font-size:12px!important}
 }
+
+
+/* CASE STUDY 01 — third audit: accessible orange action contrast.
+   Keep the bright brand orange for accents; use its darker brand shade for
+   white-text buttons to meet WCAG AA contrast for normal-sized text. */
+body.rr-case .rr-button,
+body.rr-case .rr-cta>a{
+  background:#c94327!important;border-color:#c94327!important;color:#fff!important;
+}
+body.rr-case .rr-button:hover,
+body.rr-case .rr-cta>a:hover{
+  background:#a93620!important;border-color:#a93620!important;color:#fff!important;
+}
+body.rr-case .rr-hero-actions .rr-text-link{color:#fff!important}
+body.rr-case .rr-hero-actions .rr-text-link:hover{color:#ffb29d!important}
