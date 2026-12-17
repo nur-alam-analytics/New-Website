@@ -178,3 +178,53 @@ body:not(.ds8-home) :focus-visible{outline:3px solid rgba(7,86,168,.42);outline-
  body:not(.ds8-home) main :is(.contact-card,.study-card,.case-card,.service-card,.offer,.price-card,.focus){padding:20px!important}
 }
 @media(max-width:600px){body:not(.ds8-home) header.site-header{height:64px!important;min-height:64px!important}body:not(.ds8-home) header.site-header>.nav-shell{width:calc(100% - 32px)!important;height:64px!important;min-height:64px!important}}
+
+
+/* --------------------------------------------------------------------------
+   Site-wide brand alignment — homepage is the visual reference.
+   Orange is the brand highlight/action colour; navy remains the structural
+   colour. Blue/green chart series and analytical data visualisations stay
+   page-specific and are intentionally not recoloured.
+--------------------------------------------------------------------------- */
+:root{
+  --na-home-orange:#f16b4b;
+  --na-home-orange-hover:#d94a2e;
+  --na-home-orange-soft:#fff3ee;
+}
+body:not(.ds8-home) header.site-header :is(nav#site-navigation,.navlinks,.primary-nav) > a:not(.nav-cta):hover,
+body:not(.ds8-home) header.site-header :is(nav#site-navigation,.navlinks,.primary-nav) > a[aria-current="page"]:not(.nav-cta){
+  color:var(--na-home-orange)!important;
+}
+body:not(.ds8-home) header.site-header :is(.nav-cta,a.nav-cta){
+  background:var(--na-home-orange)!important;
+  border-color:var(--na-home-orange)!important;
+  color:#fff!important;
+}
+body:not(.ds8-home) header.site-header :is(.nav-cta,a.nav-cta):hover{
+  background:var(--na-home-orange-hover)!important;
+  border-color:var(--na-home-orange-hover)!important;
+  color:#fff!important;
+}
+body:not(.ds8-home) main :is(h1 em,h2 em,.eyebrow,.kicker,.section-kicker,.case-label,.card-index,.card-top,.work-type,.art-kicker,.case-kicker,.cs-kicker,.article-kicker,.blog-kicker,.post-category,.blog-category,.article-category,.card-category){
+  color:#bd654e!important;
+}
+body:not(.ds8-home) main :is(.section-heading .eyebrow,.section-head .eyebrow,.section-kicker)::before{
+  background:var(--na-home-orange)!important;
+}
+body:not(.ds8-home) main :is(.featured,.study-card.featured,.email-card,.case-card.featured,.service-card.featured,.offer.featured,.featured-card){
+  border-top-color:var(--na-home-orange)!important;
+}
+body:not(.ds8-home) main :is(.study-card:hover,.case-card:hover,.service-card:hover,.article-card:hover,.blog-card:hover){
+  border-color:#f0c9be!important;
+}
+body:not(.ds8-home) main a:not(.button):not(.btn):not(.nav-cta):hover,
+body:not(.ds8-home) footer a:hover{
+  color:var(--na-home-orange-hover)!important;
+}
+body:not(.ds8-home) :focus-visible{
+  outline-color:rgba(241,107,75,.55)!important;
+}
+body:not(.ds8-home) main :is(.tag,.badge,.category-pill,.case-label,.post-category){
+  border-color:#f1d4cc;
+  background:var(--na-home-orange-soft);
+}
