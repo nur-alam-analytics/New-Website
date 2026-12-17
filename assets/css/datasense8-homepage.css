@@ -2499,3 +2499,76 @@ body.story-case-study.stocksense-case :is(a,button,summary):focus-visible{outlin
  }
 }
 @media(prefers-reduced-motion:reduce){body.story-case-study.stocksense-case *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* StockSense final text-contrast pass: explicit readable colors on every content surface. */
+body.story-case-study.stocksense-case main .hero h1,
+body.story-case-study.stocksense-case main .section-head h2,
+body.story-case-study.stocksense-case main .ss-data-grid h3,
+body.story-case-study.stocksense-case main .ss-detail-panel h3,
+body.story-case-study.stocksense-case main .ss-decision-list h3,
+body.story-case-study.stocksense-case main .metrics .metric strong,
+body.story-case-study.stocksense-case main .limit .big,
+body.story-case-study.stocksense-case main .ss-insight>strong,
+body.story-case-study.stocksense-case main .inventory-reading strong{
+  color:#172747!important;
+  -webkit-text-fill-color:#172747!important;
+  opacity:1!important;
+}
+body.story-case-study.stocksense-case main :is(.lead,.section-head>p,.limit p,.ss-insight p,.ss-decision-list p,.ss-data-grid ul,.ss-detail-panel p,.portfolio-note,.rr-source,.source,.ss-table-note,.inventory-reading small){
+  color:#43536a!important;
+  -webkit-text-fill-color:#43536a!important;
+  opacity:1!important;
+}
+body.story-case-study.stocksense-case main .hero-card{
+  background:#172747!important;
+  color:#fff!important;
+}
+body.story-case-study.stocksense-case main .hero-card :is(.eyebrow,p){
+  color:#f2f5fa!important;
+  -webkit-text-fill-color:#f2f5fa!important;
+  opacity:1!important;
+}
+body.story-case-study.stocksense-case main .hero-card .big{
+  color:#ffad91!important;
+  -webkit-text-fill-color:#ffad91!important;
+}
+body.story-case-study.stocksense-case main .hero-card .rule strong{
+  color:#ffd0c1!important;
+  -webkit-text-fill-color:#ffd0c1!important;
+}
+body.story-case-study.stocksense-case main .ss-results-table :is(caption,thead th,tbody th,td),
+body.story-case-study.stocksense-case main .ss-results-table tbody th small{
+  opacity:1!important;
+  -webkit-text-fill-color:currentColor!important;
+}
+body.story-case-study.stocksense-case main .ss-results-table tbody th small{color:#53647a!important}
+body.story-case-study.stocksense-case main .ss-results-table .ss-positive{color:#176b57!important}
+body.story-case-study.stocksense-case main .ss-results-table .ss-negative{color:#a93620!important}
+body.story-case-study.stocksense-case main .chart figcaption,
+body.story-case-study.stocksense-case main .inventory-reading span{
+  color:#43536a!important;
+  -webkit-text-fill-color:#43536a!important;
+  opacity:1!important;
+}
+body.story-case-study.stocksense-case main .cta :is(h2,p){
+  color:#f5f7fb!important;
+  -webkit-text-fill-color:#f5f7fb!important;
+  opacity:1!important;
+}
+body.story-case-study.stocksense-case main .cta .eyebrow,
+body.story-case-study.stocksense-case main .cta .text-link{
+  color:#ffd0c1!important;
+  -webkit-text-fill-color:#ffd0c1!important;
+}
+body.story-case-study.stocksense-case footer.site-footer :is(.foot-heading,.foot-note,small,.foot-bottom,.footer-column a){
+  color:#43536a!important;
+  -webkit-text-fill-color:#43536a!important;
+  opacity:1!important;
+}
+@media(max-width:560px){
+  body.story-case-study.stocksense-case main .hero h1{font-size:clamp(36px,10vw,46px)!important;line-height:1.08!important}
+  body.story-case-study.stocksense-case main .section-head h2{font-size:clamp(27px,7vw,34px)!important;line-height:1.16!important}
+  body.story-case-study.stocksense-case main .ss-results-table th,
+  body.story-case-study.stocksense-case main .ss-results-table td{font-size:14px!important}
+}
