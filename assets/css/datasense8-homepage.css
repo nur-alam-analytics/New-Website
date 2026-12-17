@@ -113,57 +113,110 @@ body.ds8-home a:focus-visible,body.ds8-home button:focus-visible{outline:3px sol
 @media(max-width:640px){.topbar-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:6px 0;gap:0}.topbar-inner>div{flex-wrap:wrap;gap:6px 9px}.topbar-separator{display:none}.ds8-brand{font-size:15px}.ds8-brand img{width:34px;height:34px}.ds8-hero{padding:42px 0 38px}.hero-inner{grid-template-columns:1fr;gap:24px}.hero-copy h1{font-size:clamp(37px,10vw,48px)}.hero-lede{font-size:14px}.hero-actions{gap:15px;margin-top:22px}.hero-actions .button-primary{min-height:42px}.hero-visual{justify-self:center;width:min(100%,360px);height:310px}.proof-grid{gap:12px}.proof-grid>div,.proof-grid>div:first-child{padding:8px 9px 0}.proof-grid strong{font-size:15px}.proof-grid span{font-size:10px}.ds8-section{padding:46px 0}.section-heading{margin-bottom:24px}.section-heading h2{font-size:30px}.service-grid,.industry-grid{grid-template-columns:1fr;gap:11px;background:transparent;border:0}.service-card{min-height:0;padding:20px}.industry-grid>a{min-height:0;padding:19px}.principle-grid{grid-template-columns:1fr;gap:17px}.principle-grid article{min-height:0}.case-card{padding:20px}.insight-list>a{grid-template-columns:1fr;gap:6px}.insight-list .card-link{justify-self:start}.ds8-final{padding:45px 0}.footer-grid{grid-template-columns:1fr 1fr;gap:22px 16px}.footer-bottom{flex-direction:column;gap:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 
+/* Refined homepage type system */
+body.ds8-home{
+  font-size:16px;
+  line-height:1.65;
+  font-kerning:normal;
+  text-rendering:optimizeLegibility;
+}
+body.ds8-home :where(h1,h2,h3,p,a,span,strong){
+  overflow-wrap:break-word;
+}
+.ds8-home .topbar{font-size:12px;line-height:1.45}
+.ds8-home .ds8-brand{font-size:18px;letter-spacing:-.045em}
+.ds8-home .ds8-nav>a:not(.ds8-nav-cta){font-size:14px;font-weight:600;letter-spacing:-.012em}
+.ds8-home .ds8-nav-cta,
+.ds8-home .button-primary{font-size:13px;font-weight:700;letter-spacing:.005em}
+.ds8-home .hero-copy .eyebrow,
+.ds8-home .eyebrow{font-size:11px;line-height:1.4;letter-spacing:.15em}
+.ds8-home .hero-copy h1{
+  max-width:690px;
+  font-size:clamp(46px,5.25vw,66px);
+  line-height:1.045;
+  letter-spacing:-.055em;
+  font-weight:750;
+  text-wrap:balance;
+}
+.ds8-home .hero-lede{
+  max-width:610px;
+  font-size:18px;
+  line-height:1.68;
+  letter-spacing:-.012em;
+}
+.ds8-home .hero-note{font-size:13px;line-height:1.6}
+.ds8-home .hero-actions .text-link{font-size:14px}
+.ds8-home .hero-visual-caption strong{font-size:15px;line-height:1.35}
+.ds8-home .hero-visual-caption span{font-size:12px;line-height:1.45}
+.ds8-home .proof-grid strong{font-size:18px;line-height:1.3;letter-spacing:-.025em}
+.ds8-home .proof-grid span{font-size:13px;line-height:1.55}
+.ds8-home .section-heading{max-width:790px}
+.ds8-home .section-heading .eyebrow{margin-bottom:11px}
+.ds8-home .section-heading h2{
+  max-width:790px;
+  font-size:clamp(34px,3.55vw,44px);
+  line-height:1.12;
+  letter-spacing:-.048em;
+  text-wrap:balance;
+}
+.ds8-home .section-heading>p:last-child{font-size:15px;line-height:1.7}
+.ds8-home .service-card h3,
+.ds8-home .industry-grid h3{font-size:18px;line-height:1.35;letter-spacing:-.025em}
+.ds8-home .service-card p,
+.ds8-home .industry-grid p{font-size:14px;line-height:1.7}
+.ds8-home .service-card p strong{font-weight:700;color:var(--ink)}
+.ds8-home .card-number{font-size:12px;letter-spacing:.06em}
+.ds8-home .card-link,
+.ds8-home .section-more{font-size:12px;line-height:1.5;letter-spacing:.045em}
+.ds8-home .section-footnote{font-size:13px;line-height:1.65}
+.ds8-home .principle-grid h3{font-size:18px;line-height:1.35;letter-spacing:-.02em}
+.ds8-home .principle-grid p{font-size:14px;line-height:1.7}
+.ds8-home .industry-grid>a>span{font-size:12px}
+.ds8-home .case-label{font-size:11px;line-height:1.5;letter-spacing:.075em}
+.ds8-home .case-card h3{font-size:18px;line-height:1.35;letter-spacing:-.025em}
+.ds8-home .case-card>p{font-size:14px;line-height:1.7}
+.ds8-home .case-metric{font-size:clamp(36px,3.2vw,42px);line-height:1.08;letter-spacing:-.05em}
+.ds8-home .metric-caption{font-size:13px;line-height:1.55}
+.ds8-home .insight-list h3{font-size:18px;line-height:1.45;letter-spacing:-.02em}
+.ds8-home .insight-list .card-link{font-size:11px}
+.ds8-home .final-inner h2{font-size:clamp(34px,3.8vw,45px);line-height:1.12;letter-spacing:-.05em;text-wrap:balance}
+.ds8-home .final-inner p:not(.eyebrow){font-size:15px;line-height:1.65}
+.ds8-home .footer-brand{font-size:19px;letter-spacing:-.035em}
+.ds8-home .footer-grid h3{font-size:14px;line-height:1.4}
+.ds8-home .footer-grid p,
+.ds8-home .footer-grid>div>a:not(.footer-brand){font-size:13px;line-height:1.65}
+.ds8-home .footer-location{font-size:12px;line-height:1.5}
+.ds8-home .footer-bottom{font-size:11px;line-height:1.5}
 
-/* Homepage typography refinement — improve readability without changing layout */
-body.ds8-home{font-size:16px;line-height:1.65}
-.topbar{font-size:12px}
-.eyebrow{font-size:11px}
-.ds8-nav>a:not(.ds8-nav-cta){font-size:14px}
-.ds8-nav-cta,.button-primary{font-size:13px}
-.hero-copy h1{font-size:clamp(44px,5.2vw,64px)}
-.hero-lede{font-size:17px;line-height:1.7}
-.hero-note{font-size:13px;line-height:1.6}
-.hero-actions .text-link{font-size:14px}
-.hero-visual-caption strong{font-size:15px}
-.hero-visual-caption span{font-size:12px}
-.proof-grid strong{font-size:18px}
-.proof-grid span{font-size:13px;line-height:1.55}
-.section-heading h2{font-size:clamp(32px,3.6vw,43px)}
-.section-heading>p:last-child{font-size:15px}
-.service-card h3,.industry-grid h3{font-size:18px}
-.service-card p,.industry-grid p{font-size:14px;line-height:1.65}
-.card-number{font-size:12px}
-.card-link,.section-more{font-size:12px}
-.section-footnote{font-size:13px;line-height:1.6}
-.principle-grid h3{font-size:18px}
-.principle-grid p{font-size:14px;line-height:1.7}
-.case-label{font-size:11px}
-.case-card h3{font-size:17px}
-.case-card>p{font-size:14px;line-height:1.65}
-.case-metric{font-size:40px}
-.metric-caption{font-size:13px;line-height:1.55}
-.insight-list h3{font-size:17px}
-.insight-list .card-link{font-size:11px}
-.final-inner p:not(.eyebrow){font-size:15px}
-.footer-grid p,.footer-grid>div>a:not(.footer-brand){font-size:13px}
-.footer-grid h3{font-size:14px}
-.footer-location{font-size:12px}
-.footer-bottom{font-size:11px}
+@media(max-width:1050px){
+  .ds8-home .ds8-nav>a:not(.ds8-nav-cta){font-size:13px}
+}
 @media(max-width:900px){
-  .ds8-nav>a:not(.ds8-nav-cta){font-size:15px}
-  .hero-lede{font-size:16px}
+  .ds8-home .ds8-nav>a:not(.ds8-nav-cta){font-size:15px}
+  .ds8-home .hero-copy h1{font-size:clamp(40px,5.8vw,56px)}
+  .ds8-home .hero-lede{font-size:16px}
 }
 @media(max-width:640px){
-  body.ds8-home{font-size:15px}
-  .hero-copy h1{font-size:clamp(38px,10vw,49px)}
-  .hero-lede{font-size:15px}
-  .hero-note{font-size:12px}
-  .proof-grid strong{font-size:16px}
-  .proof-grid span{font-size:12px}
-  .section-heading h2{font-size:clamp(29px,8vw,33px)}
-  .service-card h3,.industry-grid h3{font-size:17px}
-  .service-card p,.industry-grid p,.principle-grid p,.case-card>p{font-size:13px}
-  .case-metric{font-size:37px}
-  .metric-caption{font-size:12px}
-  .insight-list h3{font-size:16px}
+  .ds8-home body{font-size:15px}
+  .ds8-home .hero-copy h1{font-size:clamp(38px,10vw,49px);line-height:1.06}
+  .ds8-home .hero-lede{font-size:15px;line-height:1.65}
+  .ds8-home .hero-note{font-size:12px}
+  .ds8-home .proof-grid strong{font-size:16px}
+  .ds8-home .proof-grid span{font-size:12px}
+  .ds8-home .section-heading h2{font-size:clamp(30px,8vw,34px);line-height:1.14}
+  .ds8-home .service-card h3,
+  .ds8-home .industry-grid h3,
+  .ds8-home .principle-grid h3,
+  .ds8-home .case-card h3{font-size:17px}
+  .ds8-home .service-card p,
+  .ds8-home .industry-grid p,
+  .ds8-home .principle-grid p,
+  .ds8-home .case-card>p{font-size:13px}
+  .ds8-home .case-metric{font-size:38px}
+  .ds8-home .metric-caption{font-size:12px}
+  .ds8-home .insight-list h3{font-size:16px}
+  .ds8-home .final-inner h2{font-size:clamp(30px,8vw,36px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .ds8-home *{scroll-behavior:auto}
 }
