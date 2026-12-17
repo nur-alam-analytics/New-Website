@@ -2,7 +2,7 @@
    Inspired by the clarity and restraint of DataSense8; original brand implementation. */
 :root{
   --na-blue:#0F62FE;--na-ink:#17212B;--na-muted:#526170;--na-paper:#fff;
-  --na-soft:#F4F7FB;--na-line:#DCE3EA;--na-radius:12px;
+  --na-soft:#F4F7FB;--na-line:#DCE3EA;--na-radius:8px;
   --na-width:1160px;--na-font:"IBM Plex Sans",Arial,sans-serif;--na-mono:"DM Mono",monospace;
 }
 html{scroll-behavior:smooth;scroll-padding-top:88px}
@@ -59,12 +59,12 @@ body.brand-home .home-section-heading>p{max-width:470px;margin:0;font-size:15px}
 body.brand-home .home-section-heading h2 em{color:var(--na-blue)!important;font-style:normal}
 body.brand-home .home-services{background:var(--na-soft)}
 body.brand-home .home-service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-body.brand-home .home-service-card{min-height:190px;padding:23px 21px;border:1px solid var(--na-line);border-radius:9px;background:#fff}
+body.brand-home .home-service-card{min-height:190px;padding:23px 21px;border:1px solid var(--na-line);border-radius:8px;background:#fff}
 body.brand-home .home-service-number{display:block;margin-bottom:24px;color:var(--na-blue)!important;font:500 11px var(--na-mono)}
 body.brand-home .home-service-card h3{margin:0 0 9px;font-size:18px;font-weight:600;line-height:1.2}
 body.brand-home .home-service-card p{margin:0;font-size:13px;line-height:1.6}
 body.brand-home .home-service-card a{display:inline-block;margin-top:15px;color:var(--na-blue)!important;font-size:13px;font-weight:600;text-decoration:none}
-body.brand-home .home-offer{display:grid;grid-template-columns:1fr .8fr;gap:50px;align-items:center;padding:clamp(28px,4vw,48px);border:1px solid var(--na-line);border-radius:12px;background:#fff}
+body.brand-home .home-offer{display:grid;grid-template-columns:1fr .8fr;gap:50px;align-items:center;padding:clamp(28px,4vw,48px);border:1px solid var(--na-line);border-radius:8px;background:#fff}
 body.brand-home .home-offer h2{max-width:540px;margin:0 0 14px;font-size:clamp(30px,3.8vw,43px);line-height:1.1}
 body.brand-home .home-offer-copy>p:not(.home-section-kicker){max-width:540px;margin:0 0 22px;font-size:15px}
 body.brand-home .home-offer-facts{padding:22px 24px;border-left:1px solid var(--na-line);background:#F7F9FC}
@@ -166,4 +166,37 @@ body.brand-home footer.site-footer .foot-bottom{display:flex;justify-content:spa
  body.brand-home footer.site-footer .site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
  body.brand-home footer.site-footer .foot-brand-block{grid-column:1/-1}
  body.brand-home footer.site-footer .foot-bottom{flex-direction:column;gap:6px}
+}
+
+
+/* Final homepage alignment: match the shared editorial system without adding
+   another stylesheet or overriding the shared navigation. */
+body.brand-home :is(.home-section-kicker,.brands-worked-kicker,.home-case-card .case-type,.home-service-number,.home-process-card span,.brand-hero-image figcaption){
+  font-family:var(--na-mono)!important;
+  font-weight:500;
+}
+body.brand-home .home-service-card,
+body.brand-home .home-case-card,
+body.brand-home .home-process-card{
+  border-radius:8px;
+  border-color:var(--na-line);
+  box-shadow:none;
+}
+body.brand-home :is(.home-service-card,.home-case-card,.home-process-card){
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+body.brand-home :is(.home-service-card,.home-case-card,.home-process-card):hover{
+  border-color:#b7c9e3;
+  box-shadow:0 5px 18px rgba(23,33,43,.045);
+}
+body.brand-home :is(a,button):focus-visible{
+  outline:2px solid var(--na-blue);
+  outline-offset:3px;
+}
+@media(max-width:700px){
+  body.brand-home .brand-hero-image{padding:9px}
+  body.brand-home .brand-hero-image figcaption{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.brand-home :is(.home-service-card,.home-case-card,.home-process-card){transition:none}
 }
