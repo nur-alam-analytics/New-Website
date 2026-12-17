@@ -3,7 +3,7 @@
    case-study-unified-system.css, loaded after this file. */
 .rr-case{--rr-accent:#0f62fe;--rr-bg:#080d16;--rr-panel:#121e2d;--rr-line:#30445d;--rr-muted:#9eacbd;color:#f4f6fa}
 .rr-case .rr-hero{padding-top:clamp(64px,9vw,112px);padding-bottom:52px;max-width:1120px}
-.rr-case .rr-kicker,.rr-case .rr-overline,.rr-case .rr-source,.rr-case .rr-meta{font:500 11px/1.6 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9da9bc}
+.rr-case .rr-kicker,.rr-case .rr-overline,.rr-case .rr-meta{font:500 12px/1.6 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#9da9bc}
 .rr-case .rr-kicker{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 .rr-case h1{font-size:clamp(42px,6.3vw,76px);line-height:1.02;letter-spacing:-.055em;max-width:900px;margin:26px 0 18px}
 .rr-case .rr-intro{font-size:clamp(18px,2vw,22px);line-height:1.55;color:#c5ccd7;max-width:760px}
@@ -28,21 +28,21 @@
 .rr-case .rr-chart figcaption{display:grid;gap:5px;margin-top:14px}
 .rr-case .rr-chart figcaption strong{font-size:15px;color:#f6f8fb}
 .rr-case .rr-chart figcaption span{font-size:13px;line-height:1.55;color:#aeb7c5}
-.rr-case .rr-source{font-size:10px;letter-spacing:.02em;text-transform:none;margin:10px 2px 0;color:#8d98aa}
+.rr-case .rr-source{font:400 12px/1.5 'IBM Plex Sans',Arial,sans-serif;letter-spacing:0;text-transform:none;margin:10px 2px 0;color:#aeb9c8}
 .rr-case .rr-table-wrap{overflow-x:auto;border:1px solid var(--rr-line);border-radius:8px;margin:20px 0}
 .rr-case table{width:100%;border-collapse:collapse;min-width:620px;font-size:13px}
 .rr-case th,.rr-case td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--rr-line);white-space:nowrap}
-.rr-case th{font:500 10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:#aab4c3;background:#172538}
+.rr-case th{font:500 12px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:#aab4c3;background:#172538}
 .rr-case td{color:#d8dee8}.rr-case tr:last-child td{border-bottom:0}
 .rr-case .rr-highlight{color:#72a7ff;font-weight:600}
 .rr-case .rr-bar-visual{display:grid;gap:13px;margin-top:18px}
 .rr-case .rr-pair-legend,.rr-case .rr-pair{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center}
-.rr-case .rr-pair-legend{font:500 10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:#94a0b2}
-.rr-case .rr-pair{font-size:12px;color:#c4ccd8;margin-top:12px}
+.rr-case .rr-pair-legend{font:500 12px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.04em;color:#94a0b2}
+.rr-case .rr-pair{font-size:13px;color:#c4ccd8;margin-top:12px}
 .rr-case .rr-pair>div{display:flex;align-items:center;gap:8px;min-width:0}
 .rr-case .rr-pair i{display:block;flex:0 0 auto;width:var(--bar,100%);max-width:calc(100% - 42px);height:10px;background:#596477;border-radius:2px}
 .rr-case .rr-pair i.accent{background:#0f62fe}
-.rr-case .rr-pair small{font-size:11px;color:#bfc8d5;white-space:nowrap}
+.rr-case .rr-pair small{font-size:12px;color:#bfc8d5;white-space:nowrap}
 .rr-case .rr-pair-legend span:nth-child(2),.rr-case .rr-pair-legend span:nth-child(3){padding-left:2px}
 .rr-case .rr-actions a{color:#9fc1ff;text-decoration:none;border-bottom:1px solid #526c91;padding-bottom:3px}
 .rr-case .rr-actions a:hover{color:#fff;border-color:#0f62fe}
@@ -54,7 +54,7 @@
 .rr-case .rr-compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
 .rr-case .rr-compare>div{background:#0e1118;border:1px solid var(--rr-line);border-radius:8px;padding:18px}
 .rr-case .rr-compare strong{font-size:28px;color:#fff}
-.rr-case .rr-compare span{display:block;color:var(--rr-muted);font-size:12px;margin-top:6px}
+.rr-case .rr-compare span{display:block;color:var(--rr-muted);font-size:14px;margin-top:6px}
 .rr-case .rr-actions-list{list-style:none;padding:0;margin:24px 0;counter-reset:rrstep}
 .rr-case .rr-actions-list li{counter-increment:rrstep;display:grid;grid-template-columns:42px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--rr-line);color:#c4ccd8;line-height:1.65}
 .rr-case .rr-actions-list li:before{content:counter(rrstep,decimal-leading-zero);font:500 12px 'DM Mono',monospace;color:#72a7ff;padding-top:4px}
@@ -70,4 +70,4 @@
 .rr-case .rr-note{border-left:3px solid var(--rr-accent);padding:12px 16px;background:#111722;color:#c4ccd8}
 .rr-case .rr-mobile-scroll{overflow-x:auto}
 @media(max-width:760px){.rr-case .rr-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.rr-case .rr-two-col,.rr-case .rr-compare{grid-template-columns:1fr}.rr-case .rr-section{padding-top:40px;padding-bottom:40px}.rr-case .rr-pair-legend,.rr-case .rr-pair{grid-template-columns:88px minmax(0,1fr) minmax(0,1fr);gap:7px}.rr-case .rr-pair{font-size:11px}.rr-case .rr-hero{padding-top:54px}}
-@media(max-width:420px){.rr-case .rr-metrics{gap:8px}.rr-case .rr-metrics>div{padding:14px}.rr-case .rr-metrics strong{font-size:25px}.rr-case .rr-chart{padding:12px}.rr-case .rr-kicker{font-size:10px}}
+@media(max-width:420px){.rr-case .rr-metrics{gap:8px}.rr-case .rr-metrics>div{padding:14px}.rr-case .rr-metrics strong{font-size:25px}.rr-case .rr-chart{padding:12px}.rr-case .rr-kicker{font-size:11px}}
