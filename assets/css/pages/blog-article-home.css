@@ -47,3 +47,14 @@ body.ds8-article-page{margin:0;background:#fff;color:var(--ink);font-family:var(
 .ds8-article-page .article-body .eyebrow{font-family:"DM Mono",monospace}
 @media(max-width:900px){.ds8-article-page .article-layout{grid-template-columns:minmax(0,1fr);gap:30px}.ds8-article-page .article-sidebar{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.ds8-article-page .wrap,.ds8-article-page .ds8-container{width:calc(100% - 36px)}.ds8-article-page .article-hero{padding:52px 0 40px}.ds8-article-page .article-layout{padding-top:36px;padding-bottom:52px}.ds8-article-page .article-meta{gap:8px 14px;font-size:.65rem}.ds8-article-page .article-metric-grid,.ds8-article-page .article-sidebar{grid-template-columns:1fr}.ds8-article-page .formula-card,.ds8-article-page .article-callout,.ds8-article-page .article-next{padding:20px}.ds8-article-page .article-body{font-size:1rem}}
+
+
+/* Final article-page refinements: inherit the homepage system without legacy blog overrides. */
+.ds8-article-page .skip-link{position:absolute;top:-60px;left:16px;z-index:1000;padding:10px 14px;background:var(--blue);color:#fff;text-decoration:none}
+.ds8-article-page .skip-link:focus{top:10px}
+.ds8-article-page .article-next .btn{background:var(--orange);border-color:var(--orange);color:#fff}
+.ds8-article-page .article-next .btn:hover{background:#d94a2e;border-color:#d94a2e}
+.ds8-article-page .cta .btn{background:var(--orange);border-color:var(--orange)}
+.ds8-article-page .cta .btn:hover{background:#d94a2e;border-color:#d94a2e}
+.ds8-article-page .ds8-header{z-index:100}
+@media(prefers-reduced-motion:reduce){.ds8-article-page *,.ds8-article-page *::before,.ds8-article-page *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
