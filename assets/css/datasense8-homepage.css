@@ -1475,3 +1475,71 @@ body.story-case-study table{min-width:640px}
   body.story-case-study .metrics>.metric:nth-of-type(even){border-right:0!important}
   body.story-case-study .metrics>.eyebrow{grid-column:1/-1}
 }
+
+
+/* Readability pass: eliminate tiny-print treatment and enforce clear text contrast. */
+body.case-studies-index,
+body.story-case-study{
+  --case-muted:#4b5b70;
+  --case-body:#26364b;
+  --case-ink:#172744;
+}
+body.case-studies-index :is(p,li,a,span,label,summary),
+body.story-case-study :is(p,li,a,span,label,summary){
+  text-rendering:optimizeLegibility;
+}
+body.case-studies-index :is(.eyebrow,.kicker,.overline,.meta,.tags),
+body.story-case-study :is(.eyebrow,.kicker,.overline,.meta,.tags){
+  font-size:13px!important;
+  line-height:1.5!important;
+  letter-spacing:.045em!important;
+}
+body.case-studies-index :is(small,figcaption,.source,.visual-source,.chart-foot,.metric-notes,.ss-table-note,.ss-note,.rr-source,.portfolio-note,.disclaimer),
+body.story-case-study :is(small,figcaption,.source,.visual-source,.chart-foot,.metric-notes,.ss-table-note,.ss-note,.rr-source,.portfolio-note,.disclaimer){
+  color:#43536a!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.case-studies-index :is(.study-card p,.study-card li,.study-card span),
+body.story-case-study :is(.panel p,.panel li,.mini p,.step p,.limit p,.validation p,.story-item p,.callout p,.inline-callout p,.ss-note p,.ss-table-note,.rr-insight p){
+  color:#26364b!important;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+body.case-studies-index .hero :is(p,.lead),
+body.story-case-study :is(.hero,.rr-hero,.case-hero,.study-hero,.cdnow-hero,.ss-hero,.marketlane-hero,.cedar-hero) :is(p,.lead,.rr-intro){
+  color:#f0f4fa!important;
+  font-size:17px!important;
+  line-height:1.75!important;
+}
+body.case-studies-index :is(.section-heading p,.study-card .meta),
+body.story-case-study :is(.section-heading p,.head p,.section-head p,.rr-section-heading p){
+  color:#43536a!important;
+}
+body.story-case-study :is(.chart-title span,.bar-label,.bar-val,.metrics .metric span,.rr-meta span,.tags span){
+  font-size:13px!important;
+  line-height:1.6!important;
+}
+body.story-case-study .hero :is(.portfolio-note,.hero-card p,.hero-card li,.hero-card span){
+  color:#f0f4fa!important;
+}
+body.story-case-study :is(.cta,.final-cta) :is(p,li,span,small){
+  color:#f0f4fa!important;
+}
+body.case-studies-index .site-footer :is(p,a,small,.foot-note,.foot-bottom),
+body.story-case-study .site-footer :is(p,a,small,.foot-note,.foot-bottom){
+  color:#43536a!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.story-case-study th,
+body.story-case-study td{
+  font-size:14px!important;
+  line-height:1.6!important;
+}
+@media(max-width:680px){
+  body.case-studies-index :is(small,figcaption,.source,.visual-source,.chart-foot,.metric-notes,.ss-table-note,.ss-note,.rr-source,.portfolio-note,.disclaimer),
+  body.story-case-study :is(small,figcaption,.source,.visual-source,.chart-foot,.metric-notes,.ss-table-note,.ss-note,.rr-source,.portfolio-note,.disclaimer){
+    font-size:13px!important;
+  }
+}
