@@ -3334,36 +3334,36 @@ footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
 }
 
 
-/* Global dark navigation finish for the compact homepage/services header. */
+/* White navigation finish for the compact homepage/services header. */
 .ds8-header{
-  background:#090b0e!important;
-  border-bottom:1px solid #242a31!important;
-  box-shadow:0 8px 24px rgba(0,0,0,.18)!important;
+  background:#fff!important;
+  border-bottom:1px solid #e1e6ec!important;
+  box-shadow:0 5px 20px rgba(22,27,34,.06)!important;
 }
-.ds8-nav{background:#090b0e!important}
+.ds8-nav{background:#fff!important}
 .ds8-nav>a:not(.ds8-nav-cta){
-  color:#f4f6f8!important;
+  color:#26364a!important;
 }
 .ds8-nav>a:not(.ds8-nav-cta):hover,
 .ds8-nav>a:not(.ds8-nav-cta):focus-visible,
 .ds8-nav>a[aria-current="page"]{
-  color:#ff987c!important;
+  color:#f16b4b!important;
 }
 .ds8-menu-toggle{
-  background:#171b20!important;
-  border-color:#515b66!important;
+  background:#fff!important;
+  border-color:#d8dee7!important;
 }
-.ds8-menu-toggle span{background:#fff!important}
+.ds8-menu-toggle span{background:#26364a!important}
 @media(max-width:900px){
   .ds8-nav{
-    background:#090b0e!important;
-    border-top:1px solid #242a31!important;
-    border-bottom:1px solid #343b44!important;
-    box-shadow:0 18px 32px rgba(0,0,0,.3)!important;
+    background:#fff!important;
+    border-top:1px solid #e1e6ec!important;
+    border-bottom:1px solid #d8dee7!important;
+    box-shadow:0 16px 28px rgba(22,27,34,.08)!important;
   }
   .ds8-nav>a:not(.ds8-nav-cta){
-    color:#f4f6f8!important;
-    border-bottom-color:#282e36!important;
+    color:#26364a!important;
+    border-bottom-color:#e1e6ec!important;
   }
 }
 
