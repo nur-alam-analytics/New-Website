@@ -276,3 +276,9 @@ body.work-with-me-page .deliverables li>b,
 body.work-with-me-page .service-grid article>span{
   color:#bd654e;
 }
+
+
+/* Keep the closing call-to-action heading readable on its dark background. */
+body.work-with-me-page .final-cta h2{
+  color:#fff!important;
+}
