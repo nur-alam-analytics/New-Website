@@ -419,3 +419,32 @@ body.story-case-study :is(.disclosure,.callout,.inline-callout,.portfolio-note,.
   background:#fff!important;
   background-image:none!important;
 }
+
+
+/* PURE-WHITE PASS 2
+   The homepage and service stylesheets define their own late, tinted surfaces.
+   These selectors intentionally run last and reset the full background shorthand. */
+html body.ds8-home :is(.topbar,.ds8-proof,.ds8-muted,.experience-proof,.ds8-footer),
+html body.ds8-home :is(.service-card,.case-card,#experience .experience-card),
+html body.ds8-services-page :is(.topbar,.ds8-offers,.ds8-offer,.ds8-services-applies,.ds8-services-faq,.ds8-footer),
+html body.work-with-me-page main :is(.soft,.section.soft,.muted-section,.diagnostic,.booking-card,.process,.fit),
+html body:not(.case-studies-index):not(.story-case-study) main :is(.card,.panel,.tile,.feature-card,.service-card,.case-card,.offer,.step-card,.metric-card,.stat-card,.insight-card,.faq-item,.diagnostic-card,.process-card,.content-card,.scope-note,.formula-card,.article-callout,.blog-feature,.blog-question-card,.blog-principles article){
+  background:#fff!important;
+  background-color:#fff!important;
+  background-image:none!important;
+}
+html body.ds8-home .ds8-muted,
+html body.ds8-home .ds8-proof,
+html body.ds8-home .experience-proof,
+html body.ds8-services-page .ds8-offers,
+html body.ds8-services-page .ds8-offer{
+  background:#fff!important;
+  background-color:#fff!important;
+  background-image:none!important;
+}
+html body:not(.case-studies-index):not(.story-case-study) main>section:not(.hero):not(.ds8-hero):not(.ds8-services-hero):not(.final-cta):not(.ds8-final):not(.cta-section):not(.final-section):not(.dark-section):not(.dark):not(#why-us):not([class*="dark"]):not([class*="navy"]),
+html body:not(.case-studies-index):not(.story-case-study) main>div:not(.hero):not(.ds8-hero):not(.ds8-services-hero):not(.final-cta):not(.ds8-final):not(.cta-section):not(.final-section):not(.dark-section):not(.dark):not([class*="dark"]):not([class*="navy"]){
+  background:#fff!important;
+  background-color:#fff!important;
+  background-image:none!important;
+}
