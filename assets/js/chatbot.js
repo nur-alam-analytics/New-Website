@@ -33,7 +33,7 @@
   panel.innerHTML = `
     <header class="growth-chat-header">
       <div class="growth-chat-avatar" aria-hidden="true">N.A</div>
-      <div class="growth-chat-heading"><strong>Nur A Alam</strong><span>AI assistant · Data science &amp; analytics</span></div>
+      <div class="growth-chat-heading"><strong>Nur A Alam</strong><span>AI assistant · E-commerce &amp; retail analytics</span></div>
       <button class="growth-chat-close" type="button" aria-label="Close chat">×</button>
     </header>
     <div class="growth-chat-messages" aria-live="polite" aria-relevant="additions"></div>
