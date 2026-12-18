@@ -704,3 +704,26 @@ html body :is(.site-footer,.closing-section,.services-final-cta,.home-final-cta,
   color:var(--na-accent-orange-dark)!important;
   -webkit-text-fill-color:var(--na-accent-orange-dark)!important;
 }
+
+/* FINAL ACCENT COLOUR NORMALISATION
+   One orange for highlighted text across all page templates.
+   Keep normal body text, white text on dark surfaces, and chart series unchanged. */
+:root{
+  --na-unified-accent:#C65D00;
+  --d8-blue:var(--na-unified-accent);
+  --d8-accent:var(--na-unified-accent);
+  --brand-accent:var(--na-unified-accent);
+}
+html body main :is(
+  h1 span,h2 span,h3 span,h4 span,
+  h1 em,h2 em,h3 em,h4 em,
+  .eyebrow,.kicker,.section-kicker,.case-label,.num,.number,
+  .panel-label,.tag,.metric-label,.chart-label,.visual-kicker,
+  .visual-label,.visual-key,.dashboard-kicker,.dashboard-mark,
+  .signal-value,.visual-topline,.card-index,.work-type,
+  .art-kicker,.tagline,.accent-text,.text-accent,.text-orange,
+  .highlight-text,.orange-label
+){
+  color:var(--na-unified-accent)!important;
+  -webkit-text-fill-color:var(--na-unified-accent)!important;
+}
