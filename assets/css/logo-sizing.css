@@ -86,3 +86,6 @@ footer.site-footer .brand-logo,footer .brand-logo,.ds8-footer .footer-brand img{
   width:76px!important;height:76px!important;max-width:76px!important;max-height:76px!important;
   object-fit:contain!important;object-position:center!important;
 }
+
+/* Preserve the square proportions of the transparent NAlam mark in every footer. */
+footer img[alt="Nuralam Analytics"]{width:76px!important;height:76px!important;max-width:76px!important;max-height:76px!important;object-fit:contain!important;object-position:center!important;}
