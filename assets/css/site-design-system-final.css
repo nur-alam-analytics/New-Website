@@ -128,3 +128,35 @@ footer.site-footer .brand-logo,footer.ds8-footer .brand-logo{object-fit:contain!
   footer.ds8-footer .footer-grid{grid-template-columns:1fr!important}
   footer.ds8-footer .footer-intro{grid-column:auto}
 }
+
+/* Explicit mobile menu states: preserve the existing accessible toggle controllers. */
+@media(max-width:1050px){
+  header.site-header nav#site-navigation{
+    position:absolute!important;top:100%!important;left:0!important;right:0!important;z-index:110!important;
+    display:none!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
+    gap:0!important;width:100%!important;height:auto!important;max-height:78svh!important;
+    margin:0!important;padding:10px 24px 20px!important;overflow-y:auto!important;
+    background:#fff!important;border-bottom:1px solid var(--na-brand-line)!important;
+    box-shadow:0 12px 24px rgba(16,36,58,.10)!important;
+  }
+  header.site-header nav#site-navigation.open{display:flex!important}
+  header.ds8-header nav.ds8-nav{
+    position:absolute!important;top:100%!important;left:0!important;right:0!important;z-index:110!important;
+    display:none!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
+    gap:0!important;width:100%!important;height:auto!important;max-height:78svh!important;
+    margin:0!important;padding:10px 24px 20px!important;overflow-y:auto!important;
+    background:#fff!important;border-bottom:1px solid var(--na-brand-line)!important;
+    box-shadow:0 12px 24px rgba(16,36,58,.10)!important;
+  }
+  header.ds8-header nav.ds8-nav.is-open{display:flex!important}
+  header.site-header nav#site-navigation>a:not(.nav-cta),
+  header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta){
+    display:flex!important;justify-content:flex-start!important;min-height:48px!important;
+    padding:12px 2px!important;border-bottom:1px solid #E8EDF2!important;font-size:15px!important;
+  }
+  header.site-header nav#site-navigation>a.nav-cta,
+  header.ds8-header nav.ds8-nav>a.ds8-nav-cta{
+    align-self:stretch!important;min-height:48px!important;margin-top:14px!important;
+    justify-content:center!important;
+  }
+}
