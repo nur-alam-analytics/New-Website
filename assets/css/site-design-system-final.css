@@ -474,3 +474,63 @@ html body.ds8-home #why-us .principle-grid p{
   color:#d5deea!important;
   -webkit-text-fill-color:#d5deea!important;
 }
+
+
+/* Targeted contrast repair: Work With Me and Contact conversion sections.
+   Keep the navy surfaces dark so their light typography remains readable. */
+html body.work-with-me-page main>.hero,
+html body.contact-page main>.contact-hero{
+  background:linear-gradient(112deg,#142542 0%,#172d50 60%,#10213d 100%)!important;
+  background-color:#142542!important;
+  background-image:linear-gradient(112deg,#142542 0%,#172d50 60%,#10213d 100%)!important;
+  color:#ffffff!important;
+}
+html body.work-with-me-page main>.hero :is(h1,h2),
+html body.contact-page main>.contact-hero :is(h1,h2){
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+}
+html body.work-with-me-page main>.hero h1 em,
+html body.contact-page main>.contact-hero h1 em{
+  color:#ffb29d!important;
+  -webkit-text-fill-color:#ffb29d!important;
+}
+html body.work-with-me-page main>.hero :is(.hero-lead,.hero-copy>p:not(.eyebrow)),
+html body.contact-page main>.contact-hero .lead{
+  color:#e8edf5!important;
+  -webkit-text-fill-color:#e8edf5!important;
+}
+html body.work-with-me-page main>.hero .eyebrow,
+html body.contact-page main>.contact-hero .eyebrow{
+  color:#ff9b80!important;
+  -webkit-text-fill-color:#ff9b80!important;
+}
+html body.work-with-me-page main>.hero .hero-meta{
+  border-color:rgba(255,255,255,.24)!important;
+}
+html body.work-with-me-page main>.hero .hero-meta span{
+  color:#d5deea!important;
+  -webkit-text-fill-color:#d5deea!important;
+}
+html body.contact-page main>.contact-bottom{
+  background:#101820!important;
+  background-color:#101820!important;
+  background-image:none!important;
+  color:#ffffff!important;
+}
+html body.contact-page main>.contact-bottom h2{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+}
+html body.contact-page main>.contact-bottom p:not(.eyebrow){
+  color:#c4ccd5!important;
+  -webkit-text-fill-color:#c4ccd5!important;
+}
+html body.contact-page main>.contact-bottom .eyebrow{
+  color:#9dbfff!important;
+  -webkit-text-fill-color:#9dbfff!important;
+}
+html body.contact-page main>.contact-bottom .secondary-link{
+  color:#c6d8ff!important;
+  -webkit-text-fill-color:#c6d8ff!important;
+}
