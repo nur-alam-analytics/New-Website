@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  // Prevent duplicate widgets if both the page and shared header loader include this file.
+  if (document.getElementById("growth-chat-launcher")) return;
+
   // Replace this value after deploying the Cloudflare Worker.
   const CHATBOT_API = "https://nur-growth-analytics-chatbot.nurmithuanalytics.workers.dev";
   const configured = /^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev$/i.test(CHATBOT_API)
