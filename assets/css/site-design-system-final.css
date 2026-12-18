@@ -534,3 +534,86 @@ html body.contact-page main>.contact-bottom .secondary-link{
   color:#c6d8ff!important;
   -webkit-text-fill-color:#c6d8ff!important;
 }
+
+
+/* CONTACT PAGE FINAL CASCADE FIX
+   The high-specificity neutral-surface rules above were overriding the earlier
+   hero and CTA repairs. Anchor these rules to #main-content so the intended
+   navy sections and their light text win the cascade. */
+html body.contact-page main#main-content>section.contact-hero{
+  background:linear-gradient(112deg,#142542 0%,#172d50 60%,#10213d 100%)!important;
+  background-color:#142542!important;
+  background-image:linear-gradient(112deg,#142542 0%,#172d50 60%,#10213d 100%)!important;
+  color:#ffffff!important;
+}
+html body.contact-page main#main-content>section.contact-hero h1{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+}
+html body.contact-page main#main-content>section.contact-hero h1 em{
+  color:#ffb29d!important;
+  -webkit-text-fill-color:#ffb29d!important;
+}
+html body.contact-page main#main-content>section.contact-hero .lead{
+  color:#e8edf5!important;
+  -webkit-text-fill-color:#e8edf5!important;
+}
+html body.contact-page main#main-content>section.contact-hero .eyebrow{
+  color:#ff9b80!important;
+  -webkit-text-fill-color:#ff9b80!important;
+}
+html body.contact-page main#main-content>section.contact-main{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  background-image:none!important;
+  color:#172744!important;
+}
+html body.contact-page main#main-content>section.contact-main :is(h2,h3){
+  color:#172744!important;
+  -webkit-text-fill-color:#172744!important;
+}
+html body.contact-page main#main-content>section.contact-main :is(p,li){
+  color:#526170!important;
+  -webkit-text-fill-color:#526170!important;
+}
+html body.contact-page main#main-content>section.contact-main :is(.eyebrow,.card-index){
+  color:#bd654e!important;
+  -webkit-text-fill-color:#bd654e!important;
+}
+html body.contact-page main#main-content>section.contact-main a.email-link,
+html body.contact-page main#main-content>section.contact-main .aside-block a{
+  color:#0756a8!important;
+  -webkit-text-fill-color:#0756a8!important;
+}
+html body.contact-page main#main-content>section.contact-main article.contact-card{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  color:#172744!important;
+  border-color:#dce3ea!important;
+}
+html body.contact-page main#main-content>section.contact-main article.booking-card{
+  background:#f7f7f8!important;
+  background-color:#f7f7f8!important;
+}
+html body.contact-page main#main-content>section.contact-bottom{
+  background:#101820!important;
+  background-color:#101820!important;
+  background-image:none!important;
+  color:#ffffff!important;
+}
+html body.contact-page main#main-content>section.contact-bottom h2{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+}
+html body.contact-page main#main-content>section.contact-bottom p:not(.eyebrow){
+  color:#c4ccd5!important;
+  -webkit-text-fill-color:#c4ccd5!important;
+}
+html body.contact-page main#main-content>section.contact-bottom .eyebrow{
+  color:#9dbfff!important;
+  -webkit-text-fill-color:#9dbfff!important;
+}
+html body.contact-page main#main-content>section.contact-bottom .secondary-link{
+  color:#c6d8ff!important;
+  -webkit-text-fill-color:#c6d8ff!important;
+}
