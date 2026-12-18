@@ -322,3 +322,61 @@ html body footer.na-footer .na-footer-bottom span{
   --na-soft:#f7f7f8;
 }
 html,body{background-color:#ffffff;}
+
+/* FINAL WHITE-SURFACE OVERRIDES
+   Keep intended dark/brand sections intact; make neutral page surfaces genuinely white. */
+:root{
+  --site-paper:#fff!important;
+  --site-surface:#fff!important;
+  --site-soft:#fff!important;
+  --na-soft:#fff!important;
+  --na-brand-paper:#fff!important;
+  --na-brand-soft:#fff!important;
+  --d8-soft:#fff!important;
+  --na-home-soft:#fff!important;
+  --case-soft:#fff!important;
+  --paper:#fff!important;
+  --soft:#fff!important;
+}
+body{
+  --site-paper:#fff!important;
+  --site-surface:#fff!important;
+  --site-soft:#fff!important;
+  --na-soft:#fff!important;
+  --na-brand-paper:#fff!important;
+  --na-brand-soft:#fff!important;
+  --d8-soft:#fff!important;
+  --na-home-soft:#fff!important;
+  --case-soft:#fff!important;
+  --paper:#fff!important;
+  --soft:#fff!important;
+}
+html,body{background:#fff!important}
+body.ds8-home .topbar,
+body.ds8-home .ds8-proof,
+body.ds8-home .ds8-muted,
+body.ds8-home .experience-proof,
+body.ds8-home .ds8-footer,
+body.ds8-services-page .ds8-offers,
+body.ds8-services-page .ds8-footer,
+body.work-with-me-page .topbar,
+body.work-with-me-page .hero,
+body.work-with-me-page .diagnostic,
+body.work-with-me-page .process,
+body.work-with-me-page .site-footer,
+body:not(.case-studies-index):not(.story-case-study) main :is(.soft,.section.soft,.muted-section,.diagnostic,.booking-card){
+  background:#fff!important;
+  background-image:none!important;
+}
+body.ds8-home :is(.service-card,.case-card,#experience .experience-card),
+body.ds8-services-page .ds8-offer,
+body.work-with-me-page :is(.offer,.service-grid article,.steps article,.portrait){
+  background:#fff!important;
+  background-image:none!important;
+}
+body:not(.case-studies-index):not(.story-case-study) header.site-header,
+body:not(.case-studies-index):not(.story-case-study) header.ds8-header,
+body:not(.case-studies-index):not(.story-case-study) .ds8-header{
+  background:#fff!important;
+  backdrop-filter:none!important;
+}
