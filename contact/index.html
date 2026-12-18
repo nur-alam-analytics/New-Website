@@ -24,27 +24,35 @@
 <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=contact-readable-20261219-8">
   <link rel="stylesheet" href="/assets/css/chatbot.css?v=20261218-restore1">
   <style id="contact-contrast-final">
-    /* Loaded last on this page to override conflicting shared theme rules. */
-    body.contact-page #main-content .contact-hero,
-    body.contact-page #main-content .contact-bottom{
-      background:#fff!important;background-image:none!important;color:#172744!important;
+    /* Match the specificity of the conflicting shared rules and load last. */
+    html body.contact-page main#main-content>section.contact-hero{
+      background:#fff!important;background-color:#fff!important;background-image:none!important;color:#172744!important;
     }
-    body.contact-page #main-content .contact-hero h1,
-    body.contact-page #main-content .contact-bottom h2{
+    html body.contact-page main#main-content>section.contact-hero h1{
       color:#172744!important;-webkit-text-fill-color:#172744!important;opacity:1!important;
     }
-    body.contact-page #main-content .contact-hero h1 em{
+    html body.contact-page main#main-content>section.contact-hero h1 em{
       color:#a94732!important;-webkit-text-fill-color:#a94732!important;font-style:normal!important;opacity:1!important;
     }
-    body.contact-page #main-content .contact-hero .lead,
-    body.contact-page #main-content .contact-bottom p:not(.eyebrow){
+    html body.contact-page main#main-content>section.contact-hero .lead{
       color:#46566a!important;-webkit-text-fill-color:#46566a!important;opacity:1!important;
     }
-    body.contact-page #main-content .contact-hero .eyebrow,
-    body.contact-page #main-content .contact-bottom .eyebrow{
+    html body.contact-page main#main-content>section.contact-hero .eyebrow{
       color:#a94732!important;-webkit-text-fill-color:#a94732!important;opacity:1!important;
     }
-    body.contact-page #main-content .contact-bottom .secondary-link{
+    html body.contact-page main#main-content>section.contact-bottom{
+      background:#fff!important;background-color:#fff!important;background-image:none!important;color:#172744!important;
+    }
+    html body.contact-page main#main-content>section.contact-bottom h2{
+      color:#172744!important;-webkit-text-fill-color:#172744!important;opacity:1!important;
+    }
+    html body.contact-page main#main-content>section.contact-bottom p:not(.eyebrow){
+      color:#46566a!important;-webkit-text-fill-color:#46566a!important;opacity:1!important;
+    }
+    html body.contact-page main#main-content>section.contact-bottom .eyebrow{
+      color:#a94732!important;-webkit-text-fill-color:#a94732!important;opacity:1!important;
+    }
+    html body.contact-page main#main-content>section.contact-bottom .secondary-link{
       color:#0756a8!important;-webkit-text-fill-color:#0756a8!important;opacity:1!important;
     }
   </style>
