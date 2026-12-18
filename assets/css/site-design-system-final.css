@@ -617,3 +617,55 @@ html body.contact-page main#main-content>section.contact-bottom .secondary-link{
   color:#c6d8ff!important;
   -webkit-text-fill-color:#c6d8ff!important;
 }
+
+
+/* Contact page readability: retain the clean white layout and use dark,
+   high-contrast typography. Avoid white text on white surfaces. */
+html body.contact-page #main-content>section.contact-hero{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  background-image:none!important;
+  color:#172744!important;
+}
+html body.contact-page #main-content>section.contact-hero h1{
+  color:#172744!important;
+  -webkit-text-fill-color:#172744!important;
+}
+html body.contact-page #main-content>section.contact-hero h1 em{
+  color:#bd563d!important;
+  -webkit-text-fill-color:#bd563d!important;
+}
+html body.contact-page #main-content>section.contact-hero .lead{
+  color:#526170!important;
+  -webkit-text-fill-color:#526170!important;
+  opacity:1!important;
+}
+html body.contact-page #main-content>section.contact-hero .eyebrow{
+  color:#a84e38!important;
+  -webkit-text-fill-color:#a84e38!important;
+  opacity:1!important;
+}
+html body.contact-page #main-content>section.contact-bottom{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  background-image:none!important;
+  color:#172744!important;
+}
+html body.contact-page #main-content>section.contact-bottom h2{
+  color:#172744!important;
+  -webkit-text-fill-color:#172744!important;
+}
+html body.contact-page #main-content>section.contact-bottom p:not(.eyebrow){
+  color:#526170!important;
+  -webkit-text-fill-color:#526170!important;
+  opacity:1!important;
+}
+html body.contact-page #main-content>section.contact-bottom .eyebrow{
+  color:#a84e38!important;
+  -webkit-text-fill-color:#a84e38!important;
+  opacity:1!important;
+}
+html body.contact-page #main-content>section.contact-bottom .secondary-link{
+  color:#0756a8!important;
+  -webkit-text-fill-color:#0756a8!important;
+}
