@@ -21,10 +21,10 @@ main p,main li{line-height:1.7}
 header.site-header,header.ds8-header{
   position:sticky!important;top:0!important;z-index:1000!important;
   height:82px!important;min-height:82px!important;
-  box-sizing:border-box!important;background:rgba(255,255,255,.97)!important;
+  box-sizing:border-box!important;background:#fff!important;
   border-bottom:1px solid var(--na-brand-line)!important;
-  box-shadow:0 4px 18px rgba(16,36,58,.045)!important;
-  backdrop-filter:blur(12px) saturate(120%)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
 }
 header.site-header>.nav-shell,header.ds8-header>.header-inner{
   width:min(1160px,calc(100% - 48px))!important;
@@ -136,8 +136,8 @@ footer.site-footer .brand-logo,footer.ds8-footer .brand-logo{object-fit:contain!
     display:none!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
     gap:0!important;width:100%!important;height:auto!important;max-height:78svh!important;
     margin:0!important;padding:10px 24px 20px!important;overflow-y:auto!important;
-    background:#fff!important;border-bottom:1px solid var(--na-brand-line)!important;
-    box-shadow:0 12px 24px rgba(16,36,58,.10)!important;
+    background:#fff!important;border-top:1px solid var(--na-brand-line)!important;
+    border-bottom:1px solid var(--na-brand-line)!important;box-shadow:none!important;
   }
   header.site-header nav#site-navigation.open{display:flex!important}
   header.ds8-header nav.ds8-nav{
@@ -177,8 +177,8 @@ footer.site-footer .brand-logo,footer.ds8-footer .brand-logo{object-fit:contain!
     position:absolute!important;top:100%!important;left:0!important;right:0!important;
     display:none!important;flex-direction:column!important;align-items:stretch!important;
     width:100%!important;max-height:78svh!important;margin:0!important;padding:10px 24px 20px!important;
-    overflow-y:auto!important;background:#fff!important;border-bottom:1px solid var(--na-brand-line)!important;
-    box-shadow:0 12px 24px rgba(16,36,58,.10)!important;
+    overflow-y:auto!important;background:#fff!important;border-top:1px solid var(--na-brand-line)!important;
+    border-bottom:1px solid var(--na-brand-line)!important;box-shadow:none!important;
   }
   header.ds8-header nav.ds8-nav.is-open{display:flex!important}
   header.ds8-header button.ds8-menu-toggle{display:flex!important}
