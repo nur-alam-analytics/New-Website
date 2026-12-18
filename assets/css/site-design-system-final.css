@@ -669,3 +669,38 @@ html body.contact-page #main-content>section.contact-bottom .secondary-link{
   color:#0756a8!important;
   -webkit-text-fill-color:#0756a8!important;
 }
+
+
+/* SITE-WIDE ACCENT TEXT STANDARD
+   Replace red, coral and pink accent text with one consistent orange hue.
+   Use a deeper orange on light surfaces and a brighter orange on dark surfaces
+   to preserve legibility. This changes accent text only, not body copy or charts. */
+:root{
+  --na-accent-orange:#C65D00;
+  --na-accent-orange-dark:#FF9A3D;
+}
+html body main :is(
+  h1 em,h2 em,h3 em,h4 em,
+  .eyebrow,.kicker,.section-kicker,.case-label,.panel-label,
+  .metric-label,.chart-label,.visual-kicker,.visual-label,.visual-key,
+  .dashboard-kicker,.dashboard-mark,.card-index,.work-type,
+  .art-kicker,.tagline,.accent-text,.text-accent,.text-orange,
+  .highlight-text,.orange-label
+){
+  color:var(--na-accent-orange)!important;
+  -webkit-text-fill-color:var(--na-accent-orange)!important;
+}
+html body main a:not(.button):not(.btn):not(.contact-btn):not(.nav-cta):hover{
+  color:var(--na-accent-orange)!important;
+}
+html body :is(.site-footer,.closing-section,.services-final-cta,.home-final-cta,[data-theme="dark"],[data-color-scheme="dark"]) :is(
+  h1 em,h2 em,h3 em,h4 em,
+  .eyebrow,.kicker,.section-kicker,.case-label,.panel-label,
+  .metric-label,.chart-label,.visual-kicker,.visual-label,.visual-key,
+  .dashboard-kicker,.dashboard-mark,.card-index,.work-type,
+  .art-kicker,.tagline,.accent-text,.text-accent,.text-orange,
+  .highlight-text,.orange-label
+){
+  color:var(--na-accent-orange-dark)!important;
+  -webkit-text-fill-color:var(--na-accent-orange-dark)!important;
+}
