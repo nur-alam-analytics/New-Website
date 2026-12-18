@@ -402,3 +402,20 @@ body.story-case-study th{
   background-color:#fff!important;
   background-image:none!important;
 }
+
+
+/* Final neutral utility surfaces: headers, footers, article panels and disclosure notes. */
+body:not(.case-studies-index):not(.story-case-study) :is(.topbar,.site-footer,.ds8-footer,footer.site-footer,footer),
+body.case-studies-index :is(.topbar,.site-footer,footer.site-footer,footer),
+body.story-case-study :is(.topbar,.site-footer,footer.site-footer,footer){
+  background:#fff!important;
+  background-image:none!important;
+}
+body:not(.case-studies-index):not(.story-case-study) main :is(.contact-hero,.contact-bottom,.blog-feature,.blog-question-card,.blog-principles article,.formula-card,.article-callout,.article-hero,.privacy-hero,.privacy-content>p:last-child,.scope-note,.booking-card,.diagnostic,.process,.fit){
+  background:#fff!important;
+  background-image:none!important;
+}
+body.story-case-study :is(.disclosure,.callout,.inline-callout,.portfolio-note,.ss-note,.disclaimer,.insight,.metrics,.metric-grid,.stats,.study-card .metrics>div){
+  background:#fff!important;
+  background-image:none!important;
+}
