@@ -380,3 +380,25 @@ body:not(.case-studies-index):not(.story-case-study) .ds8-header{
   background:#fff!important;
   backdrop-filter:none!important;
 }
+
+
+/* Site-wide neutral surface normalization. Brand-dark/hero/conversion sections are intentionally excluded. */
+body:not(.case-studies-index):not(.story-case-study) main section:not(.hero):not(.ds8-hero):not(.ds8-services-hero):not(.final-cta):not(.ds8-final):not(.cta-section):not(.final-section):not(.dark-section):not(.dark):not(#why-us):not([class*="dark"]):not([class*="navy"]){
+  background-color:#fff!important;
+  background-image:none!important;
+}
+body:not(.case-studies-index):not(.story-case-study) main :is(article,.card,.panel,.tile,.feature-card,.service-card,.case-card,.offer,.step-card,.metric-card,.stat-card,.insight-card,.faq-item,.diagnostic-card,.process-card,.content-card){
+  background-color:#fff!important;
+  background-image:none!important;
+}
+body.case-studies-index main>section:not(.hero):not(.cta-section),
+body.story-case-study main>section:not(:is(.rr-hero,.hero,.case-hero,.study-hero,.cdnow-hero,.ss-hero,.marketlane-hero,.cedar-hero,.final-cta,.cta,.cta-section)){
+  background-color:#fff!important;
+  background-image:none!important;
+}
+body.story-case-study :is(.rr-metrics,.metrics,.metric-grid,.stats),
+body.story-case-study :is(.callout,.inline-callout,.disclosure,.portfolio-note,.ss-note,.disclaimer),
+body.story-case-study th{
+  background-color:#fff!important;
+  background-image:none!important;
+}
