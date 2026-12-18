@@ -310,3 +310,15 @@ html body footer.na-footer .na-footer-bottom span{
   html body footer.na-footer .na-footer-column a,
   html body footer.na-footer .na-footer-bottom a{transition:none!important}
 }
+
+
+/* Neutral white surface system: remove warm/coloured casts from light page areas. */
+:root{
+  --site-paper:#ffffff;
+  --site-surface:#ffffff;
+  --site-soft:#f7f7f8;
+  --paper:#ffffff;
+  --soft:#f7f7f8;
+  --na-soft:#f7f7f8;
+}
+html,body{background-color:#ffffff;}
