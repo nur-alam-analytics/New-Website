@@ -1,0 +1,130 @@
+/* Nuralam Analytics — shared visual system
+   One consistent brand layer for navigation, typography, controls and footer.
+   Page-specific layouts and analytical visualisations remain untouched. */
+:root{
+  --na-brand-blue:#0F62FE;
+  --na-brand-blue-hover:#0043CE;
+  --na-brand-orange:#F16B4B;
+  --na-brand-orange-hover:#D94A2E;
+  --na-brand-ink:#172B4D;
+  --na-brand-muted:#586779;
+  --na-brand-line:#E2E8F0;
+  --na-brand-footer:#10243A;
+}
+html{scroll-behavior:smooth}
+body{color:var(--na-brand-ink)}
+main{font-family:Inter,"IBM Plex Sans",Arial,sans-serif}
+main :is(h1,h2,h3,h4){font-family:Manrope,"IBM Plex Sans",Arial,sans-serif;letter-spacing:-.025em}
+main p,main li{line-height:1.7}
+
+/* Unified desktop header geometry */
+header.site-header,header.ds8-header{
+  position:sticky!important;top:0!important;z-index:1000!important;
+  height:82px!important;min-height:82px!important;
+  box-sizing:border-box!important;background:rgba(255,255,255,.97)!important;
+  border-bottom:1px solid var(--na-brand-line)!important;
+  box-shadow:0 4px 18px rgba(16,36,58,.045)!important;
+  backdrop-filter:blur(12px) saturate(120%)!important;
+}
+header.site-header>.nav-shell,header.ds8-header>.header-inner{
+  width:min(1160px,calc(100% - 48px))!important;
+  height:82px!important;min-height:82px!important;margin:0 auto!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:20px!important;box-sizing:border-box!important;
+}
+header.site-header a.brand,header.ds8-header a.ds8-brand{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  flex:0 0 190px!important;width:190px!important;min-width:190px!important;
+  height:62px!important;min-height:62px!important;margin:0!important;padding:0!important;
+}
+header.site-header img.brand-logo,header.ds8-header a.ds8-brand img{
+  display:block!important;width:180px!important;height:58px!important;
+  min-width:180px!important;max-width:180px!important;min-height:58px!important;max-height:58px!important;
+  object-fit:contain!important;object-position:left center!important;
+}
+header.site-header nav#site-navigation,header.ds8-header nav.ds8-nav{
+  display:flex;align-items:center;justify-content:flex-end;gap:clamp(13px,1.55vw,22px);
+  margin:0 0 0 auto;padding:0;background:transparent;border:0;box-shadow:none;
+}
+header.site-header nav#site-navigation>a:not(.nav-cta),
+header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta){
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:0;color:#34445B!important;font-family:Inter,"IBM Plex Sans",Arial,sans-serif!important;
+  font-size:13px!important;font-weight:600!important;line-height:1.4!important;
+  text-decoration:none;white-space:nowrap;transition:color .18s ease;
+}
+header.site-header nav#site-navigation>a:not(.nav-cta):hover,
+header.site-header nav#site-navigation>a:not(.nav-cta):focus-visible,
+header.site-header nav#site-navigation>a[aria-current=page]:not(.nav-cta),
+header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta):hover,
+header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta):focus-visible,
+header.ds8-header nav.ds8-nav>a[aria-current=page]:not(.ds8-nav-cta){
+  color:var(--na-brand-blue)!important;
+}
+header.site-header nav#site-navigation>a.nav-cta,
+header.ds8-header nav.ds8-nav>a.ds8-nav-cta{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;margin:0;padding:10px 16px;border:1px solid var(--na-brand-orange)!important;
+  border-radius:4px!important;background:var(--na-brand-orange)!important;color:#fff!important;
+  font-family:Inter,"IBM Plex Sans",Arial,sans-serif!important;font-size:13px!important;
+  font-weight:700!important;line-height:1.3!important;text-decoration:none;white-space:nowrap;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;
+}
+header.site-header nav#site-navigation>a.nav-cta:hover,
+header.ds8-header nav.ds8-nav>a.ds8-nav-cta:hover{
+  background:var(--na-brand-orange-hover)!important;border-color:var(--na-brand-orange-hover)!important;
+  color:#fff!important;transform:translateY(-1px);
+}
+header.site-header :is(a,button):focus-visible,header.ds8-header :is(a,button):focus-visible{
+  outline:2px solid var(--na-brand-blue)!important;outline-offset:3px!important;
+}
+
+/* Consistent menu controls; existing navigation scripts and responsive behaviour retained. */
+header.site-header button.menu-toggle,header.ds8-header button.ds8-menu-toggle{
+  border:1px solid #CBD5E1!important;border-radius:4px!important;background:#fff!important;color:var(--na-brand-ink)!important;
+}
+header.site-header button.menu-toggle span,header.ds8-header button.ds8-menu-toggle span{background:var(--na-brand-ink)!important}
+
+/* Shared footer colour, typography and link behaviour across both footer templates. */
+footer.site-footer,footer.ds8-footer{
+  background:var(--na-brand-footer)!important;color:#F4F7FB!important;
+  border-top:3px solid var(--na-brand-blue)!important;
+}
+footer.site-footer :is(p,small,span,h2,h3,.foot-heading),
+footer.ds8-footer :is(p,small,span,h2,h3){color:#D7E1EE!important}
+footer.site-footer :is(a,.brand),footer.ds8-footer :is(a,.footer-brand){color:#F4F7FB!important}
+footer.site-footer a:hover,footer.site-footer a:focus-visible,
+footer.ds8-footer a:hover,footer.ds8-footer a:focus-visible{
+  color:#9FC1FF!important;text-decoration:underline;text-underline-offset:3px;
+}
+footer.site-footer .foot-heading{color:#9FC1FF!important}
+footer.ds8-footer .footer-bottom,footer.site-footer .foot-bottom{
+  border-top:1px solid rgba(215,225,238,.2)!important;color:#C3D0DF!important;
+}
+footer.ds8-footer .footer-bottom span,footer.site-footer .foot-bottom span{color:#C3D0DF!important}
+footer.site-footer .brand-logo,footer.ds8-footer .brand-logo{object-fit:contain!important;object-position:left center!important}
+
+/* Shared responsive geometry. Mobile menu visibility/animation stays with each existing controller. */
+@media(max-width:1050px){
+  header.site-header,header.ds8-header{height:74px!important;min-height:74px!important}
+  header.site-header>.nav-shell,header.ds8-header>.header-inner{
+    width:calc(100% - 36px)!important;height:74px!important;min-height:74px!important;
+  }
+  header.site-header a.brand,header.ds8-header a.ds8-brand{
+    flex:0 0 166px!important;width:166px!important;min-width:166px!important;height:56px!important;min-height:56px!important;
+  }
+  header.site-header img.brand-logo,header.ds8-header a.ds8-brand img{
+    width:158px!important;height:52px!important;min-width:158px!important;max-width:158px!important;
+    min-height:52px!important;max-height:52px!important;
+  }
+}
+@media(max-width:760px){
+  footer.site-footer .site-footer-grid{grid-template-columns:1fr!important;gap:22px!important}
+  footer.site-footer .foot-brand-block{grid-column:auto!important}
+  footer.ds8-footer .footer-grid{grid-template-columns:1fr 1fr!important;gap:24px 18px!important}
+  footer.ds8-footer .footer-intro{grid-column:1/-1}
+}
+@media(max-width:420px){
+  footer.ds8-footer .footer-grid{grid-template-columns:1fr!important}
+  footer.ds8-footer .footer-intro{grid-column:auto}
+}
