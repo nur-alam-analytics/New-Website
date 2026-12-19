@@ -2099,3 +2099,127 @@ body.story-case-study :is(a,button,summary):focus-visible{
 @media(prefers-reduced-motion:reduce){
   body.story-case-study *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+
+/* FIVE-CASE-STUDY CONSISTENCY AUDIT — STAGE 14
+   Final cross-page polish. Keep each study's unique analytical components and content intact. */
+body.story-case-study{
+  background:#fff!important;color:#202329!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  --case-ink:#202329;--case-body:#424A53;--case-muted:#626A73;
+  --case-line:#E5E7EB;--case-paper:#fff;--case-surface:#F7F8FA;
+  --case-orange:#C65D00;--case-orange-dark:#A94F00;
+}
+body.story-case-study :is(h1,h2,h3,h4){
+  font-family:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+}
+body.story-case-study :is(.hero,.rr-hero) h1{
+  color:#202329!important;font-weight:800!important;
+  letter-spacing:-.05em!important;text-wrap:balance;
+}
+body.story-case-study :is(.hero,.rr-hero) :is(.lead,.rr-intro){
+  color:#424A53!important;
+}
+body.story-case-study :is(.section,.rr-section){
+  border-color:#E5E7EB!important;
+}
+body.story-case-study :is(.rr-overline,.rr-kicker,.rr-meta,.story-kicker,.eyebrow){
+  color:#A94F00!important;
+}
+body.story-case-study :is(.rr-chart,.rr-figure,.rr-compare>div,.rr-callout,.rr-action-card){
+  background:#fff!important;border-color:#E5E7EB!important;
+  border-radius:7px!important;color:#424A53!important;
+  box-shadow:0 5px 18px rgba(32,35,41,.035)!important;
+}
+body.story-case-study .rr-chart{
+  padding:16px!important;
+}
+body.story-case-study .rr-chart figcaption :is(strong,b){
+  color:#202329!important;font-weight:800!important;
+}
+body.story-case-study .rr-chart figcaption span,
+body.story-case-study .rr-chart .rr-source{
+  color:#626A73!important;
+}
+body.story-case-study .rr-compare>div{
+  border-top:3px solid #C65D00!important;padding:19px!important;
+}
+body.story-case-study .rr-compare strong{
+  color:#A94F00!important;font-variant-numeric:tabular-nums;
+}
+body.story-case-study .rr-compare span{
+  color:#626A73!important;
+}
+body.story-case-study .rr-pair,
+body.story-case-study .rr-pair small{
+  color:#424A53!important;
+}
+body.story-case-study .rr-pair-legend{
+  color:#626A73!important;
+}
+body.story-case-study .rr-pair i{
+  background:#D6DCE2!important;border-radius:2px!important;
+}
+body.story-case-study .rr-pair i.accent{
+  background:#C65D00!important;
+}
+body.story-case-study .rr-actions-list li{
+  color:#424A53!important;border-color:#E5E7EB!important;
+}
+body.story-case-study .rr-actions-list li:before{
+  color:#A94F00!important;
+}
+body.story-case-study .rr-actions-list strong,
+body.story-case-study .rr-callout b,
+body.story-case-study .rr-insight b{
+  color:#202329!important;
+}
+body.story-case-study details{
+  border-color:#E5E7EB!important;
+}
+body.story-case-study summary{
+  color:#202329!important;
+}
+body.story-case-study details p{
+  color:#535C65!important;
+}
+body.story-case-study .rr-actions a,
+body.story-case-study .rr-inline-cta a{
+  color:#A94F00!important;border-color:#E9D4C5!important;
+}
+body.story-case-study .rr-highlight{
+  color:#A94F00!important;
+}
+body.story-case-study :is(.rr-table-wrap,.rr-mobile-scroll){
+  border-color:#E5E7EB!important;background:#fff!important;
+}
+body.story-case-study :is(.rr-table-wrap,.table-wrap,.ss-table-wrap){
+  scrollbar-color:#C7CDD4 #F7F8FA;
+}
+body.story-case-study :is(.hero-card,.rr-hero-card,.metric,.rr-metrics>div,.metric-card){
+  color:#202329!important;
+}
+body.story-case-study :is(.hero-card,.rr-hero-card) :is(.eyebrow,.big){
+  color:#A94F00!important;
+}
+body.story-case-study :is(.metric,.rr-metrics>div,.metric-card) strong{
+  color:#A94F00!important;
+}
+body.story-case-study :is(.site-footer,footer){
+  background:#202329!important;color:#fff!important;
+}
+body.story-case-study :is(.site-footer a,footer a){color:#F3F4F6!important}
+body.story-case-study :is(.site-footer a:hover,footer a:hover){color:#F0A36F!important}
+body.story-case-study :is(a,button,summary,[tabindex]):focus-visible{
+  outline:3px solid rgba(198,93,0,.42)!important;outline-offset:3px!important;
+}
+@media(max-width:760px){
+  body.story-case-study :is(.rr-two-col,.rr-compare){grid-template-columns:1fr!important}
+  body.story-case-study .rr-pair-legend,
+  body.story-case-study .rr-pair{grid-template-columns:88px minmax(0,1fr) minmax(0,1fr)!important;gap:7px!important}
+  body.story-case-study .rr-pair{font-size:11px!important}
+}
+@media(max-width:540px){
+  body.story-case-study .rr-pair-legend,
+  body.story-case-study .rr-pair{grid-template-columns:76px minmax(0,1fr) minmax(0,1fr)!important}
+}
