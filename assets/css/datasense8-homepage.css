@@ -4719,3 +4719,177 @@ body.ds8-home #case-studies .section-more:hover:after{
 @media(prefers-reduced-motion:reduce){
   body.ds8-home #case-studies .section-more:after{transition:none}
 }
+
+
+/* HOMEPAGE INSIGHTS + FAQ FINISH — STAGE 3B
+   Finish the existing guide and FAQ components with the same editorial system.
+   Existing wording, section order, destinations and interactions are preserved. */
+body.ds8-home .ds8-section{
+  padding-block:clamp(62px,7vw,88px);
+}
+body.ds8-home .section-heading{
+  max-width:790px;
+  margin-bottom:30px;
+}
+body.ds8-home .section-heading .eyebrow{
+  color:#A94F00!important;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.14em;
+  line-height:1.5;
+}
+body.ds8-home .section-heading h2{
+  max-width:19ch;
+  color:#202329!important;
+  font-family:Manrope,Inter,Arial,sans-serif;
+  font-size:clamp(30px,3.6vw,43px);
+  font-weight:800;
+  line-height:1.14;
+  letter-spacing:-.045em;
+  text-wrap:balance;
+}
+body.ds8-home .ds8-muted{
+  background:#F7F8FA!important;
+}
+body.ds8-home .insight-list{
+  max-width:900px;
+}
+body.ds8-home .insight-list>a{
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(130px,.34fr) minmax(0,1fr) auto;
+  align-items:center;
+  gap:20px;
+  min-height:112px;
+  padding:23px 25px;
+  border:1px solid #E5E7EB;
+  border-left:3px solid #C65D00;
+  border-radius:7px;
+  background:#fff;
+  box-shadow:0 5px 18px rgba(25,32,40,.045);
+  text-decoration:none;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+body.ds8-home .insight-list>a:hover{
+  transform:translateY(-3px);
+  border-color:#D9DDE2;
+  border-left-color:#A94F00;
+  box-shadow:0 13px 28px rgba(25,32,40,.085);
+}
+body.ds8-home .insight-list>a>span:first-child{
+  color:#A94F00!important;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.09em;
+  line-height:1.5;
+  text-transform:uppercase;
+}
+body.ds8-home .insight-list>a h3{
+  margin:0;
+  color:#202329!important;
+  font-family:Manrope,Inter,Arial,sans-serif;
+  font-size:clamp(17px,1.8vw,21px);
+  font-weight:750;
+  line-height:1.35;
+  letter-spacing:-.025em;
+}
+body.ds8-home .insight-list>a .card-link{
+  color:#A94F00!important;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.055em;
+  white-space:nowrap;
+}
+body.ds8-home .ds8-home-faq-list{
+  max-width:900px;
+  border-top:1px solid #DDE1E5;
+}
+body.ds8-home .ds8-home-faq-list details{
+  padding:0;
+  border-bottom:1px solid #DDE1E5;
+  background:transparent;
+}
+body.ds8-home .ds8-home-faq-list summary{
+  position:relative;
+  min-height:68px;
+  padding:21px 48px 20px 2px;
+  color:#202329!important;
+  font-size:15px;
+  font-weight:750;
+  line-height:1.45;
+  cursor:pointer;
+  list-style:none;
+}
+body.ds8-home .ds8-home-faq-list summary::-webkit-details-marker{display:none}
+body.ds8-home .ds8-home-faq-list summary:after{
+  content:"+";
+  position:absolute;
+  top:50%;
+  right:5px;
+  display:grid;
+  width:27px;
+  height:27px;
+  place-items:center;
+  border:1px solid #E9C7AE;
+  border-radius:50%;
+  color:#A94F00!important;
+  font-size:18px;
+  font-weight:500;
+  line-height:1;
+  transform:translateY(-50%);
+  transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+body.ds8-home .ds8-home-faq-list details[open] summary:after{
+  content:"−";
+  background:#FFF4EA;
+  transform:translateY(-50%) rotate(180deg);
+}
+body.ds8-home .ds8-home-faq-list details>p{
+  max-width:780px;
+  margin:0;
+  padding:0 42px 22px 2px;
+  color:#535C65!important;
+  font-size:14px;
+  line-height:1.8;
+}
+body.ds8-home .ds8-home-faq-list a{
+  font-weight:750;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+}
+body.ds8-home .ds8-home-faq-list summary:focus-visible{
+  outline:2px solid #C65D00;
+  outline-offset:3px;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-section{padding-block:54px}
+  body.ds8-home .insight-list>a{
+    grid-template-columns:1fr auto;
+    gap:9px 14px;
+    padding:19px;
+  }
+  body.ds8-home .insight-list>a>span:first-child{grid-column:1/-1}
+  body.ds8-home .insight-list>a h3{grid-column:1}
+  body.ds8-home .insight-list>a .card-link{grid-column:2;grid-row:2}
+}
+@media(max-width:480px){
+  body.ds8-home .section-heading h2{font-size:clamp(28px,8vw,34px)}
+  body.ds8-home .insight-list>a{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+  body.ds8-home .insight-list>a>span:first-child,
+  body.ds8-home .insight-list>a h3,
+  body.ds8-home .insight-list>a .card-link{
+    grid-column:1;
+    grid-row:auto;
+  }
+  body.ds8-home .insight-list>a .card-link{padding-top:7px}
+  body.ds8-home .ds8-home-faq-list summary{padding-right:42px;font-size:14px}
+  body.ds8-home .ds8-home-faq-list details>p{padding-right:4px;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .insight-list>a,
+  body.ds8-home .ds8-home-faq-list summary:after{transition:none}
+  body.ds8-home .insight-list>a:hover{transform:none}
+}
