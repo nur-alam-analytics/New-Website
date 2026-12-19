@@ -1425,3 +1425,96 @@ html body :is(main h1,main h2,main h3,.site-header .brand,.ds8-header .ds8-brand
 html body :is(main p,main li,main label,main input,main textarea,main select,footer){font-family:var(--na-font-body)}
 html body :is(main h1,main h2,main h3){text-wrap:balance}
 html body :is(main p,main li){text-wrap:pretty}
+
+
+/* INNER-PAGE VISUAL CONSISTENCY — STAGE 5
+   Align Services and Case Studies with the established orange/charcoal identity.
+   Preserve page copy, information architecture, layouts and chart series. */
+body.ds8-services-page{
+  --blue:#C65D00;--blue-dark:#A94F00;--orange:#C65D00;
+  --ink:#202329;--muted:#626A73;--line:#E5E7EB;--soft:#F7F8FA;
+  color:#202329;background:#fff;
+}
+body.ds8-services-page .service-card{
+  border-color:#E5E7EB!important;
+  border-top-color:#C65D00!important;
+  border-radius:8px!important;
+  background:#fff!important;
+  box-shadow:0 6px 20px rgba(32,35,41,.05)!important;
+}
+body.ds8-services-page .service-card:hover{
+  border-color:#D9DDE2!important;
+  border-top-color:#A94F00!important;
+  box-shadow:0 14px 28px rgba(32,35,41,.09)!important;
+}
+body.ds8-services-page .service-card h3{color:#202329!important}
+body.ds8-services-page .service-card p{color:#626A73!important}
+body.ds8-services-page .service-card strong{color:#303740!important}
+body.ds8-services-page .service-card a,
+body.ds8-services-page .service-card .card-link,
+body.ds8-services-page main a:not(.button-primary):not(.ds8-nav-cta){color:#A94F00}
+body.ds8-services-page .ds8-nav-cta,
+body.ds8-services-page .button-primary{
+  background:#C65D00!important;border-color:#C65D00!important;color:#fff!important;
+}
+body.ds8-services-page .ds8-nav-cta:hover,
+body.ds8-services-page .button-primary:hover{
+  background:#A94F00!important;border-color:#A94F00!important;
+}
+body.case-studies-index{
+  --blue:#C65D00;--blue-dark:#A94F00;--orange:#C65D00;
+  --ink:#202329;--muted:#626A73;--line:#E5E7EB;--soft:#F7F8FA;
+  color:#202329;background:#fff;
+}
+body.case-studies-index .eyebrow,
+body.case-studies-index .card-top,
+body.case-studies-index .mono{color:#A94F00!important}
+body.case-studies-index .hero h1{color:#202329}
+body.case-studies-index .hero h1 em{color:#C65D00!important}
+body.case-studies-index .hero .lead{color:#626A73}
+body.case-studies-index .button,
+body.case-studies-index .navlinks .nav-cta,
+body.case-studies-index .cta-inner .button{
+  background:#C65D00!important;border-color:#C65D00!important;color:#fff!important;
+}
+body.case-studies-index .button:hover,
+body.case-studies-index .navlinks .nav-cta:hover,
+body.case-studies-index .cta-inner .button:hover{
+  background:#A94F00!important;border-color:#A94F00!important;
+}
+body.case-studies-index .study-card{
+  border-color:#E5E7EB!important;
+  border-top:3px solid #C65D00!important;
+  border-radius:8px!important;
+  background:#fff!important;
+  box-shadow:0 6px 22px rgba(32,35,41,.05)!important;
+}
+body.case-studies-index .study-card:hover{
+  border-color:#D9DDE2!important;
+  border-top-color:#A94F00!important;
+  box-shadow:0 14px 30px rgba(32,35,41,.09)!important;
+}
+body.case-studies-index .study-card h3{color:#202329!important}
+body.case-studies-index .study-card>p:not(.insight){color:#626A73!important}
+body.case-studies-index .metrics strong,
+body.case-studies-index .featured .metrics strong{color:#A94F00!important}
+body.case-studies-index .metrics span,
+body.case-studies-index .featured .metrics span{color:#626A73!important}
+body.case-studies-index .cta-section{background:#202329!important}
+body.case-studies-index .cta-inner .eyebrow{color:#FFAD75!important}
+body.case-studies-index .cta-inner h2{color:#fff!important}
+body.case-studies-index .cta-inner p:not(.eyebrow){color:#E1E4E8!important}
+body.case-studies-index a:focus-visible,
+body.ds8-services-page a:focus-visible,
+body.ds8-services-page button:focus-visible{
+  outline:3px solid rgba(198,93,0,.38)!important;
+  outline-offset:4px!important;
+}
+@media(max-width:760px){
+  body.case-studies-index .study-card{padding:21px!important}
+  body.case-studies-index .cta-inner{gap:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.case-studies-index .study-card,
+  body.ds8-services-page .service-card{transition:none!important}
+}
