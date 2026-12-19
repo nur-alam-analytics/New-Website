@@ -7862,3 +7862,70 @@ body.ds8-home #experience .academic-takeaway p{
   body.ds8-home #experience .academic-credentials{grid-template-columns:1fr!important;gap:10px!important}
 }
 @media(prefers-reduced-motion:reduce){body.ds8-home #experience .experience-card{transition:none!important}}
+
+
+/* STAGE 62 — TOOLS & METHODS: restrained, readable technology credentials */
+body.ds8-home .ds8-tools-strip{
+  padding:17px 0 19px!important;
+  background:#fff!important;
+  border-top:1px solid #eceff1!important;
+  border-bottom:1px solid #e7eaed!important;
+}
+body.ds8-home .ds8-tools-strip .ds8-container{
+  display:flex!important;
+  align-items:center!important;
+  gap:25px!important;
+}
+body.ds8-home .tools-strip-label{
+  flex:0 0 auto!important;
+  margin:0!important;
+  color:#8f4b18!important;
+  font-size:9px!important;
+  font-weight:800!important;
+  letter-spacing:.14em!important;
+  line-height:1.5!important;
+}
+body.ds8-home .tools-strip-list{
+  display:flex!important;
+  align-items:center!important;
+  flex-wrap:wrap!important;
+  gap:8px!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:0!important;
+  list-style:none!important;
+}
+body.ds8-home .tools-strip-list li{
+  display:inline-flex!important;
+  align-items:center!important;
+  min-height:29px!important;
+  padding:5px 11px!important;
+  border:1px solid #e8ebee!important;
+  border-radius:3px!important;
+  background:#f8f9fa!important;
+  color:#303943!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  font-size:11px!important;
+  font-weight:650!important;
+  line-height:1.35!important;
+  white-space:nowrap!important;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-tools-strip{padding:15px 0 16px!important}
+  body.ds8-home .ds8-tools-strip .ds8-container{
+    display:block!important;
+  }
+  body.ds8-home .tools-strip-label{display:block!important;margin-bottom:10px!important}
+  body.ds8-home .tools-strip-list{
+    flex-wrap:nowrap!important;
+    gap:7px!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    padding:1px 1px 7px!important;
+    scrollbar-width:thin!important;
+    scrollbar-color:#c8cdd2 transparent!important;
+    -webkit-overflow-scrolling:touch!important;
+    overscroll-behavior-x:contain!important;
+  }
+  body.ds8-home .tools-strip-list li{flex:0 0 auto!important}
+}
