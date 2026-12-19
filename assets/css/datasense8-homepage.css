@@ -9462,3 +9462,58 @@ body.ds8-home .hero-landscape-bars .bar-e{--bar-height:38px}
 @media(prefers-reduced-motion:reduce){
   body.ds8-home .hero-customer-landscape{animation:none!important}
 }
+
+
+/* STAGE 84B — MAKE THE 3D HERO VISUAL CLEARLY VISIBLE
+   Place the data landscape in a compact, high-contrast overlay above the portrait.
+   Explicit stacking avoids the existing portrait gradient masking the visualization. */
+body.ds8-home .ds8-hero .hero-visual{position:relative!important;isolation:isolate!important}
+body.ds8-home .ds8-hero .hero-visual img{position:relative!important;z-index:1!important}
+body.ds8-home .ds8-hero .hero-visual:after{z-index:2!important;pointer-events:none!important}
+body.ds8-home .ds8-hero .hero-customer-landscape{
+  position:absolute!important;
+  z-index:12!important;
+  top:24px!important;
+  right:17px!important;
+  bottom:auto!important;
+  left:auto!important;
+  width:176px!important;
+  height:153px!important;
+  padding:9px 10px 7px!important;
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:flex-end!important;
+  align-items:flex-start!important;
+  overflow:visible!important;
+  border:1px solid rgba(207,225,243,.28)!important;
+  border-radius:5px!important;
+  background:linear-gradient(145deg,rgba(9,27,49,.96),rgba(15,43,70,.91))!important;
+  box-shadow:0 15px 34px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.08)!important;
+  opacity:1!important;
+  filter:none!important;
+  animation:customerLandscapeFloat 8s ease-in-out infinite!important;
+}
+body.ds8-home .ds8-hero .hero-landscape-label{
+  margin:0 0 2px 2px!important;
+  color:#ffd2b5!important;
+  font-size:8px!important;
+  text-shadow:0 1px 4px rgba(0,0,0,.35)!important;
+}
+body.ds8-home .ds8-hero .hero-landscape-plane{
+  width:143px!important;
+  height:106px!important;
+  margin-left:2px!important;
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-hero .hero-customer-landscape{
+    top:14px!important;
+    right:9px!important;
+    bottom:auto!important;
+    left:auto!important;
+    transform:scale(.84)!important;
+    transform-origin:top right!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .ds8-hero .hero-customer-landscape{animation:none!important}
+}
