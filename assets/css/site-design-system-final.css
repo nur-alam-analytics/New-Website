@@ -1285,3 +1285,67 @@ body.sample-diagnostic-page .foot{color:#626A73}
 body.sample-diagnostic-page a[href="/customer-economics-dashboard/"]{color:#A94F00!important}
 body.sample-diagnostic-page :where(a,button):focus-visible{outline:2px solid #C65D00;outline-offset:3px}
 @media(max-width:760px){body.sample-diagnostic-page .report-hero{padding-top:50px}body.sample-diagnostic-page .section{padding:44px 0}body.sample-diagnostic-page .metrics{gap:9px}}
+
+
+/* CUSTOMER ECONOMICS DASHBOARD + PRIVACY — unified UX refinement, December 2026 */
+body.customer-economics-dashboard{
+ --ink:#202329;--muted:#626A73;--blue:#C65D00;--line:#E5E7EB;--soft:#F7F8FA;
+ --green:#16835d;--sans:"Inter",Arial,sans-serif;--mono:"Inter",Arial,sans-serif;
+ color:#202329;background:#F7F8FA;font-family:Inter,Arial,sans-serif;
+}
+body.customer-economics-dashboard :is(h1,h2,h3,h4){font-family:Manrope,Inter,Arial,sans-serif;letter-spacing:-.03em}
+body.customer-economics-dashboard .hero{padding-top:64px;padding-bottom:30px}
+body.customer-economics-dashboard .eyebrow{color:#A94F00;font-family:Inter,Arial,sans-serif;font-weight:700;letter-spacing:.09em}
+body.customer-economics-dashboard .hero h1{color:#202329;line-height:1.08}
+body.customer-economics-dashboard .hero h1 em{color:#C65D00}
+body.customer-economics-dashboard .hero p{color:#626A73;line-height:1.7}
+body.customer-economics-dashboard .notice{border-color:#E5D4C6;background:#FFF8F2;color:#626A73;border-radius:10px}
+body.customer-economics-dashboard .notice strong{color:#202329}
+body.customer-economics-dashboard .dash{border-color:#E5E7EB;border-radius:12px;box-shadow:0 10px 32px rgba(25,32,40,.055)}
+body.customer-economics-dashboard .dash-top{border-color:#E5E7EB}
+body.customer-economics-dashboard .dash-title strong{color:#202329;font-family:Manrope,Inter,sans-serif}
+body.customer-economics-dashboard :is(.period,.dash-title span){color:#626A73}
+body.customer-economics-dashboard .kpis{border-color:#E5E7EB}
+body.customer-economics-dashboard .kpi{border-color:#E5E7EB}
+body.customer-economics-dashboard .kpi span{color:#626A73;font-family:Inter,Arial,sans-serif}
+body.customer-economics-dashboard .kpi strong{color:#202329}
+body.customer-economics-dashboard :is(.card,.panel){border-color:#E5E7EB;border-radius:10px;background:#fff}
+body.customer-economics-dashboard .card h2{color:#202329;font-family:Manrope,Inter,sans-serif}
+body.customer-economics-dashboard .sub,body.customer-economics-dashboard .bar label{color:#626A73}
+body.customer-economics-dashboard .fill{background:#C65D00}
+body.customer-economics-dashboard .track{background:#EEF0F3}
+body.customer-economics-dashboard .segment-table th{color:#626A73;font-family:Inter,Arial,sans-serif}
+body.customer-economics-dashboard .segment-table :is(th,td){border-color:#E5E7EB}
+body.customer-economics-dashboard .insight{border-left-color:#C65D00;background:#FFF8F2}
+body.customer-economics-dashboard .insight p{color:#626A73}
+body.customer-economics-dashboard .margin-list span{border-color:#E5E7EB}
+body.customer-economics-dashboard .margin-list b{color:#202329}
+body.customer-economics-dashboard .footer-cta h2{color:#202329;font-family:Manrope,Inter,sans-serif}
+body.customer-economics-dashboard .footer-cta p{color:#626A73}
+body.customer-economics-dashboard .btn{background:#C65D00;color:#fff}
+body.customer-economics-dashboard .btn:hover{background:#A94F00}
+body.customer-economics-dashboard .text-link{color:#A94F00}
+body.customer-economics-dashboard :where(a,button):focus-visible{outline:2px solid #C65D00;outline-offset:3px}
+@media(max-width:780px){body.customer-economics-dashboard .hero{padding-top:44px}body.customer-economics-dashboard .dash-grid,body.customer-economics-dashboard .split{gap:10px}body.customer-economics-dashboard .kpi{min-width:0}}
+@media(max-width:480px){body.customer-economics-dashboard .wrap{width:calc(100% - 30px)}body.customer-economics-dashboard .dash-top{padding:15px}body.customer-economics-dashboard .kpi strong{font-size:clamp(21px,7vw,28px)}}
+
+body.privacy-page{
+ --na-brand-orange:#C65D00;--na-brand-orange-hover:#A94F00;
+ --na-brand-ink:#202329;--na-brand-muted:#626A73;--na-brand-line:#E5E7EB;
+ color:#202329;background:#fff;font-family:Inter,Arial,sans-serif;
+}
+body.privacy-page :is(h1,h2,h3,h4){font-family:Manrope,Inter,Arial,sans-serif;letter-spacing:-.025em}
+body.privacy-page .privacy-hero{background:#F7F8FA;border-bottom:1px solid #E5E7EB;padding:68px 0 48px}
+body.privacy-page .privacy-hero .eyebrow{color:#A94F00;font-family:Inter,Arial,sans-serif;font-weight:700;letter-spacing:.09em}
+body.privacy-page .privacy-hero h1{color:#202329;line-height:1.08}
+body.privacy-page .privacy-hero p{max-width:700px;color:#626A73;line-height:1.7}
+body.privacy-page .privacy-date{color:#626A73;font-family:Inter,Arial,sans-serif;letter-spacing:.07em}
+body.privacy-page .privacy-content{max-width:820px;color:#626A73;line-height:1.78}
+body.privacy-page .privacy-content>p:first-child{color:#3D444C}
+body.privacy-page .privacy-content h2{color:#202329;border-color:#E5E7EB;font-family:Manrope,Inter,sans-serif}
+body.privacy-page .privacy-content a{color:#A94F00}
+body.privacy-page .privacy-content a:hover{color:#873F00}
+body.privacy-page .privacy-content strong{color:#202329}
+body.privacy-page .privacy-content>p:last-child{border-left-color:#C65D00;background:#FFF8F2;color:#626A73}
+body.privacy-page :where(a,button):focus-visible{outline:2px solid #C65D00;outline-offset:3px}
+@media(max-width:600px){body.privacy-page .privacy-hero{padding:50px 0 38px}body.privacy-page .privacy-content{padding-top:34px;padding-bottom:54px}}
