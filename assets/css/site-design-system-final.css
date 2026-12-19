@@ -2533,3 +2533,36 @@ body.work-with-me-page main :is(p,li){
     letter-spacing:-.025em;
   }
 }
+
+
+/* STAGE 73 — CONTACT PAGE NATIVE SYSTEM TYPOGRAPHY
+   Bring the final contact step into the same native system typography as the
+   homepage, Services, Case Studies and Work With Me pages. Preserve layout and copy. */
+body.contact-page{
+  --na-font-body:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --na-font-heading:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-family:var(--na-font-body)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+  font-synthesis:none;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.contact-page :is(header,main,footer),
+body.contact-page :is(h1,h2,h3,h4,h5,h6,p,a,li,button,small,strong,span,label,figcaption,th,td,summary){
+  font-family:var(--na-font-body)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+}
+body.contact-page main :is(h1,h2,h3,h4){
+  letter-spacing:-.03em;
+  text-wrap:balance;
+}
+body.contact-page main :is(p,li){
+  line-height:1.7;
+}
+@media(max-width:640px){
+  body.contact-page main :is(h1,h2){
+    letter-spacing:-.025em;
+  }
+}
