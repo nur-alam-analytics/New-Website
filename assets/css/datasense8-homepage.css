@@ -6588,3 +6588,16 @@ body.ds8-home #services .service-card:after{
   border:0!important;
   box-shadow:none!important;
 }
+
+
+/* STAGE 36 — REMOVE REMAINING EXPERIENCE HALF-CIRCLE
+   The legacy experience showcase pseudo-element was outside the Stage 35 selectors. */
+body.ds8-home .experience-showcase:before,
+body.ds8-home #experience .experience-showcase:before,
+body.ds8-home #experience:before{
+  content:none!important;
+  display:none!important;
+  border:0!important;
+  box-shadow:none!important;
+  background-image:none!important;
+}
