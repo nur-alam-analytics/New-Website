@@ -53,28 +53,10 @@ jobs:
                   print(f"Created {output}: {target_width}x{target_height}, {output.stat().st_size:,} bytes")
 
           html = html_path.read_text(encoding="utf-8")
-          pattern = re.compile(
-              r'<img src="/assets/nur-alam-professional-portrait-3507x4035-Photoroom%20\(1\)\.png"'
-              r' alt="Nur A Alam, customer growth and revenue analytics consultant"[^>]*>'
-          )
-          replacement = (
-              '<picture style="display:block;width:100%;height:100%">\n'
-              '          <source type="image/webp" '
-              'srcset="/assets/nur-alam-professional-portrait-480.webp 480w, '
-              '/assets/nur-alam-professional-portrait-768.webp 768w, '
-              '/assets/nur-alam-professional-portrait-1200.webp 1200w" '
-              'sizes="(max-width: 640px) 88vw, 410px">\n'
-              '          <img src="/assets/nur-alam-professional-portrait-3507x4035-Photoroom%20(1).png" '
-              'alt="Nur A Alam, customer growth and revenue analytics consultant" '
-              f'width="{width}" height="{height}" loading="eager" fetchpriority="high" decoding="async">\n'
-              '        </picture>'
-          )
-          updated, count = pattern.subn(lambda _: replacement, html, count=1)
-          if count != 1:
-              raise SystemExit("Could not safely locate the expected homepage portrait markup; no HTML changes made.")
-
-          html_path.write_text(updated, encoding="utf-8")
-          print(f"Updated homepage portrait markup using original dimensions {width}x{height}.")
+          expected = "/assets/nur-alam-professional-portrait-3507x4035-Photoroom%20(1).png"
+          if expected not in html:
+              raise SystemExit(f"Homepage is not using the requested portrait: {expected}")
+          print(f"Confirmed homepage uses the requested portrait. Original dimensions: {width}x{height}.")
           PY
 
       - name: Commit optimised assets and homepage markup
