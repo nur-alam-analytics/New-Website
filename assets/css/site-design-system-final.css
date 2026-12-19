@@ -1397,3 +1397,31 @@ html body main :is(section[id],article[id],div[id]){scroll-margin-top:110px}
     object-fit:contain!important;object-position:left center!important;
   }
 }
+
+
+/* NURALAM ANALYTICS — CANONICAL VISUAL FOUNDATION
+   Shared tokens and typography. Existing layouts, content, chart palettes
+   and section order remain page-specific and unchanged. */
+:root{
+ --na-color-brand:#C65D00;--na-color-brand-hover:#A94F00;
+ --na-color-ink:#202329;--na-color-body:#424A53;--na-color-muted:#626A73;
+ --na-color-line:#E5E7EB;--na-color-paper:#FFFFFF;--na-color-surface:#F7F8FA;
+ --na-color-dark:#202329;--na-color-on-dark:#FFFFFF;
+ --na-font-body:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+ --na-font-heading:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+html body{
+ color:var(--na-color-ink);font-family:var(--na-font-body);
+ --na-brand-orange:var(--na-color-brand);--na-brand-orange-hover:var(--na-color-brand-hover);
+ --na-brand-blue:var(--na-color-brand);--na-brand-blue-hover:var(--na-color-brand-hover);
+ --na-home-orange:var(--na-color-brand);--na-home-orange-hover:var(--na-color-brand-hover);
+ --na-home-orange-soft:#FFF4EA;--na-brand-ink:var(--na-color-ink);
+ --na-brand-muted:var(--na-color-muted);--na-brand-line:var(--na-color-line);
+ --site-primary:var(--na-color-brand);--d8-orange:var(--na-color-brand);
+ --d8-orange-hover:var(--na-color-brand-hover);--d8-blue:var(--na-color-brand);
+ --blue:var(--na-color-brand);--orange:var(--na-color-brand);
+}
+html body :is(main h1,main h2,main h3,.site-header .brand,.ds8-header .ds8-brand){font-family:var(--na-font-heading)}
+html body :is(main p,main li,main label,main input,main textarea,main select,footer){font-family:var(--na-font-body)}
+html body :is(main h1,main h2,main h3){text-wrap:balance}
+html body :is(main p,main li){text-wrap:pretty}
