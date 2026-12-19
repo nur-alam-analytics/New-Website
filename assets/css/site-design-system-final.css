@@ -983,3 +983,196 @@ body.case-studies-index :where(a,button):focus-visible{
   body.case-studies-index .study-card{transition:none!important}
   body.case-studies-index .study-card:hover{transform:none!important}
 }
+
+
+/* INDIVIDUAL CASE STUDIES UX REFINEMENT — DECEMBER 2026
+   Shared presentation layer for all five published analytical studies.
+   Preserves each study's content, structure, evidence and chart data. */
+:is(body.story-case-study,body.rr-case){
+  --portfolio-blue:#C65D00;
+  --portfolio-blue-dark:#A94F00;
+  --portfolio-ink:#202329;
+  --portfolio-muted:#626A73;
+  --portfolio-line:#E5E7EB;
+  --portfolio-soft:#F7F8FA;
+  color:#202329!important;
+  font-family:Inter,Arial,sans-serif!important;
+}
+:is(body.story-case-study,body.rr-case) main{
+  font-family:Inter,Arial,sans-serif!important;
+  color:#202329!important;
+}
+:is(body.story-case-study,body.rr-case) :is(h1,h2,h3,h4){
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+  letter-spacing:-.035em;
+  text-wrap:balance;
+}
+:is(body.story-case-study,body.rr-case) .hero{
+  background:linear-gradient(118deg,#171d25 0%,#202832 100%)!important;
+  color:#fff!important;
+}
+:is(body.story-case-study,body.rr-case) .hero :is(h1,h2,h3){
+  color:#fff!important;
+}
+:is(body.story-case-study,body.rr-case) .hero :is(.eyebrow,.story-kicker){
+  color:#ffbd8a!important;
+}
+:is(body.story-case-study,body.rr-case) .hero :is(.lead,.story-lead,.hero-card p){
+  color:#e4e8ed!important;
+}
+:is(body.story-case-study,body.rr-case) .hero :is(a,.btn,.rr-button){
+  border-color:#C65D00!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.section,section.section){
+  background:#fff!important;
+  color:#202329!important;
+  border-color:#E5E7EB!important;
+}
+:is(body.story-case-study,body.rr-case) main>section:nth-of-type(even),
+:is(body.story-case-study,body.rr-case) .section:nth-of-type(even){
+  background:#F7F8FA!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.head h2,.section-head h2){
+  color:#202329!important;
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+  font-size:clamp(28px,3.1vw,36px)!important;
+  line-height:1.18!important;
+  letter-spacing:-.04em!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.head p,.section-head p){
+  color:#626A73!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.story-kicker,.step>b,.validation>span,.limit>span){
+  color:#A94F00!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-weight:800;
+  letter-spacing:.1em!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.panel,.mini,.step,.validation,.limit,.story-item,.hero-card,.ss-insight,.ss-method,.ss-detail-panel,.ss-deliverables,.ss-data-grid,.ss-formula,.ss-equation,.ss-simulation-grid>*,.walkthrough-shell,.walkthrough-detail,.walkthrough-rail,.story-boundary){
+  background:#fff!important;
+  border:1px solid #E5E7EB!important;
+  border-radius:8px!important;
+  color:#424A53!important;
+  box-shadow:0 4px 16px rgba(25,32,40,.045)!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.mini h3,.step h3,.validation h3,.panel h3){
+  color:#202329!important;
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.mini p,.step p,.validation p,.limit p,.story-item p,.ss-insight p,.ss-method p,.walkthrough-detail p){
+  color:#59616B!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.big-num,.metric strong,.metric .value,.big,.rr-metrics strong,.rr-check-grid strong){
+  color:#A94F00!important;
+  font-variant-numeric:tabular-nums;
+}
+:is(body.story-case-study,body.rr-case) :is(.metric,.metric-card){
+  background:#fff!important;
+  border:1px solid #E5E7EB!important;
+  border-top:3px solid #C65D00!important;
+  border-radius:7px!important;
+  color:#202329!important;
+  box-shadow:0 4px 16px rgba(25,32,40,.04)!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.metric span,.metric p){
+  color:#626A73!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.callout,.inline-callout,.ss-note,.ss-insight-grid,.portfolio-note){
+  background:#FFF7F0!important;
+  border:1px solid #F0D8C6!important;
+  border-left:3px solid #C65D00!important;
+  border-radius:6px!important;
+  color:#424A53!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.callout strong,.inline-callout strong,.portfolio-note strong){
+  color:#202329!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.rule,hr){border-color:#E5E7EB!important}
+:is(body.story-case-study,body.rr-case) :is(.table-wrap,.ss-table-wrap,.rr-table-wrap){
+  background:#fff!important;
+  border:1px solid #E5E7EB!important;
+  border-radius:8px!important;
+  box-shadow:0 4px 16px rgba(25,32,40,.04)!important;
+}
+:is(body.story-case-study,body.rr-case) table{
+  background:#fff!important;
+  color:#424A53!important;
+}
+:is(body.story-case-study,body.rr-case) th{
+  background:#F7F8FA!important;
+  color:#202329!important;
+  border-color:#E5E7EB!important;
+}
+:is(body.story-case-study,body.rr-case) td{
+  background:#fff!important;
+  color:#424A53!important;
+  border-color:#E5E7EB!important;
+}
+:is(body.story-case-study,body.rr-case) tbody tr:nth-child(even){background:#FAFAFB!important}
+:is(body.story-case-study,body.rr-case) :is(.chart-title,.chart-title strong){color:#202329!important}
+:is(body.story-case-study,body.rr-case) :is(.chart-title span,.chart-foot,.metric-notes,.visual-source,.source){color:#626A73!important}
+:is(body.story-case-study,body.rr-case) :is(figure,.visual-card,.cdnow-figure,.chart,.marketing-visual){
+  border-color:#E5E7EB!important;
+  border-radius:8px!important;
+  box-shadow:0 4px 16px rgba(25,32,40,.04)!important;
+}
+:is(body.story-case-study,body.rr-case) :is(figcaption,.chart-foot,.visual-source,.rr-figure figcaption){
+  background:#F7F8FA!important;
+  border-color:#E5E7EB!important;
+  color:#626A73!important;
+}
+:is(body.story-case-study,body.rr-case) :is(figcaption strong,figcaption b){color:#202329!important}
+:is(body.story-case-study,body.rr-case) :is(.cta,.final-cta,.rr-cta){
+  background:#FFF7F0!important;
+  border:1px solid #F0D8C6!important;
+  border-left:3px solid #C65D00!important;
+  border-radius:8px!important;
+  color:#424A53!important;
+  box-shadow:none!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.cta h2,.cta h3,.cta p,.final-cta h2,.final-cta p,.rr-cta h2,.rr-cta p){
+  color:#202329!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.cta .btn,.cta>a.btn,.final-cta .btn,.rr-cta .rr-button,.hero .btn,.hero a.btn){
+  background:#C65D00!important;
+  border:1px solid #C65D00!important;
+  color:#fff!important;
+  border-radius:5px!important;
+  font-weight:750;
+}
+:is(body.story-case-study,body.rr-case) :is(.cta .btn:hover,.cta>a.btn:hover,.final-cta .btn:hover,.rr-cta .rr-button:hover,.hero .btn:hover,.hero a.btn:hover){
+  background:#A94F00!important;
+  border-color:#A94F00!important;
+  color:#fff!important;
+}
+:is(body.story-case-study,body.rr-case) .artifact-grid a{
+  background:#fff!important;
+  border:1px solid #E5E7EB!important;
+  border-radius:7px!important;
+  color:#202329!important;
+}
+:is(body.story-case-study,body.rr-case) .artifact-grid small{color:#626A73!important}
+:is(body.story-case-study,body.rr-case) :is(.site-footer,footer){
+  background:#17202A!important;
+  color:#fff!important;
+  border-top:1px solid #303A45!important;
+}
+:is(body.story-case-study,body.rr-case) :is(.site-footer a,footer a){color:#F1F3F5!important}
+:is(body.story-case-study,body.rr-case) :is(.site-footer a:hover,footer a:hover){color:#FFBD8A!important}
+:is(body.story-case-study,body.rr-case) :is(.foot-heading,.site-footer .eyebrow){color:#FFBD8A!important}
+:is(body.story-case-study,body.rr-case) :is(.foot-note,.foot-bottom,footer small){color:#C8D0D8!important}
+:is(body.story-case-study,body.rr-case) :where(a,button,[role="button"]):focus-visible{
+  outline:2px solid #C65D00!important;
+  outline-offset:3px;
+}
+@media(max-width:760px){
+  :is(body.story-case-study,body.rr-case) .hero{padding-top:48px!important;padding-bottom:42px!important}
+  :is(body.story-case-study,body.rr-case) .hero h1{
+    font-size:clamp(34px,8vw,44px)!important;
+    line-height:1.08!important;
+  }
+  :is(body.story-case-study,body.rr-case) :is(.head p,.section-head p,.mini p,.step p,.callout p,.limit p,.validation p,.chart-foot,.hero-card p,.cta p){
+    font-size:14px!important;
+    line-height:1.65!important;
+  }
+}
