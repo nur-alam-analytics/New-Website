@@ -27,7 +27,7 @@
   <meta name="twitter:title" content="Customer Growth &amp; Revenue Analytics Consultant | Nuralam Analytics">
   <meta name="twitter:description" content="Customer, marketing and inventory analytics for growing e-commerce and retail businesses. Clear analysis and direct collaboration.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/N%20Logo.png?v=20261219-brand-refresh">
-  <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=client-stories-20261219-1">
+  <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=client-stories-motion-20261219-2">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -286,8 +286,10 @@
         <h2 id="client-stories-title">Better decisions start with understanding the customer.</h2>
         <p>Real client experiences across customer retention, value and commercial decision-making.</p>
       </div>
-      <div class="client-story-carousel" data-client-story-carousel>
-        <article class="client-story-slide" data-client-story-slide aria-label="Client story 1 of 2">
+      <div class="client-story-carousel" data-client-story-carousel role="region" aria-roledescription="carousel" aria-label="Client stories">
+        <div class="client-story-viewport" data-client-story-viewport>
+          <div class="client-story-track" data-client-story-track>
+        <article class="client-story-slide is-active" data-client-story-slide aria-label="Client story 1 of 2" aria-hidden="false">
           <div class="client-story-slide-heading">
             <span class="client-story-index">CLIENT STORY / 01</span>
             <h3>Finding where repeat customers were dropping off.</h3>
@@ -307,7 +309,7 @@
             </aside>
           </div>
         </article>
-        <article class="client-story-slide" data-client-story-slide aria-label="Client story 2 of 2" hidden>
+        <article class="client-story-slide" data-client-story-slide aria-label="Client story 2 of 2" aria-hidden="true">
           <div class="client-story-slide-heading">
             <span class="client-story-index">CLIENT STORY / 02</span>
             <h3>Stop treating every inactive customer as equally valuable.</h3>
@@ -327,6 +329,9 @@
             </aside>
           </div>
         </article>
+          </div>
+        </div>
+        <div class="client-story-progress" aria-hidden="true"><span data-client-story-progress></span></div>
         <div class="client-story-controls" aria-label="Client story navigation">
           <button class="client-story-nav" type="button" data-client-story-prev aria-label="Previous client story" disabled>← Previous</button>
           <span class="client-story-count" data-client-story-count aria-live="polite">01 / 02</span>
@@ -550,20 +555,47 @@
 (() => {
   document.querySelectorAll('[data-client-story-carousel]').forEach(carousel => {
     const slides = Array.from(carousel.querySelectorAll('[data-client-story-slide]'));
+    const track = carousel.querySelector('[data-client-story-track]');
+    const viewport = carousel.querySelector('[data-client-story-viewport]');
     const previous = carousel.querySelector('[data-client-story-prev]');
     const next = carousel.querySelector('[data-client-story-next]');
     const count = carousel.querySelector('[data-client-story-count]');
-    if (slides.length < 2 || !previous || !next || !count) return;
+    const progress = carousel.querySelector('[data-client-story-progress]');
+    if (slides.length < 2 || !track || !viewport || !previous || !next || !count) return;
+
     let active = 0;
+    let touchStartX = 0;
+    let touchStartY = 0;
     const show = index => {
       active = Math.max(0, Math.min(slides.length - 1, index));
-      slides.forEach((slide, i) => { slide.hidden = i !== active; });
+      track.style.transform = 'translate3d(-' + (active * 100) + '%, 0, 0)';
+      slides.forEach((slide, i) => {
+        const current = i === active;
+        slide.classList.toggle('is-active', current);
+        slide.setAttribute('aria-hidden', String(!current));
+      });
       previous.disabled = active === 0;
       next.disabled = active === slides.length - 1;
       count.textContent = String(active + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
+      if (progress) progress.style.width = ((active + 1) / slides.length * 100) + '%';
     };
+
     previous.addEventListener('click', () => show(active - 1));
     next.addEventListener('click', () => show(active + 1));
+
+    viewport.addEventListener('touchstart', event => {
+      if (!event.changedTouches.length) return;
+      touchStartX = event.changedTouches[0].clientX;
+      touchStartY = event.changedTouches[0].clientY;
+    }, { passive: true });
+    viewport.addEventListener('touchend', event => {
+      if (!event.changedTouches.length) return;
+      const dx = event.changedTouches[0].clientX - touchStartX;
+      const dy = event.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.25) return;
+      show(active + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+
     show(0);
   });
 })();
