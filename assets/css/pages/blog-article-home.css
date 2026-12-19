@@ -58,3 +58,46 @@ body.ds8-article-page{margin:0;background:#fff;color:var(--ink);font-family:var(
 .ds8-article-page .cta .btn:hover{background:#d94a2e;border-color:#d94a2e}
 .ds8-article-page .ds8-header{z-index:100}
 @media(prefers-reduced-motion:reduce){.ds8-article-page *,.ds8-article-page *::before,.ds8-article-page *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* INSIGHTS ARTICLE UX REFINEMENT — December 2026 */
+body.ds8-article-page{color:#202329;background:#fff}
+.ds8-article-page .article-hero{background:#f7f8fa;border-bottom-color:#e5e7eb}
+.ds8-article-page .article-hero .eyebrow{color:#626a73}
+.ds8-article-page .article-hero h1,
+.ds8-article-page .article-body h2,
+.ds8-article-page .article-body .article-intro,
+.ds8-article-page .formula,
+.ds8-article-page .formula-label,
+.ds8-article-page .article-callout>strong,
+.ds8-article-page .sidebar-card h3,
+.ds8-article-page .cta h2{color:#202329}
+.ds8-article-page .article-hero h1 em{color:#c65d00}
+.ds8-article-page .article-lead,
+.ds8-article-page .article-body,
+.ds8-article-page .article-body p,
+.ds8-article-page .article-body li,
+.ds8-article-page .sidebar-card p,
+.ds8-article-page .cta p{color:#626a73}
+.ds8-article-page .article-meta{color:#626a73}
+.ds8-article-page .article-body a,
+.ds8-article-page .article-sidebar a{color:#a94f00}
+.ds8-article-page .article-body a:hover,
+.ds8-article-page .article-sidebar a:hover{color:#7e3b00}
+.ds8-article-page .formula-card,
+.ds8-article-page .article-callout{border-color:#e5e7eb;border-left-color:#c65d00;background:#f7f8fa}
+.ds8-article-page .article-metric-grid div,
+.ds8-article-page .sidebar-card{border-color:#e5e7eb;border-radius:6px;box-shadow:0 5px 18px rgba(32,35,41,.045)}
+.ds8-article-page .article-metric-grid strong{color:#202329}
+.ds8-article-page .article-metric-grid span{color:#626a73}
+.ds8-article-page .article-next{border-color:#202329;border-radius:6px;background:#202329}
+.ds8-article-page .article-next .eyebrow{color:#ffad75}
+.ds8-article-page .article-next a:not(.btn){color:#ffbf91}
+.ds8-article-page .article-next .btn,
+.ds8-article-page .cta .btn{background:#c65d00;border-color:#c65d00;color:#fff}
+.ds8-article-page .article-next .btn:hover,
+.ds8-article-page .cta .btn:hover{background:#a94f00;border-color:#a94f00}
+.ds8-article-page .cta{background:#f7f8fa;border-top-color:#e5e7eb}
+.ds8-article-page .article-author{border-top-color:#e5e7eb;color:#626a73}
+.ds8-article-page a:focus-visible{outline:3px solid rgba(198,93,0,.35);outline-offset:4px}
+@media(max-width:620px){.ds8-article-page .article-body h2{margin-top:38px}.ds8-article-page .article-lead{font-size:1.05rem}}
