@@ -7959,3 +7959,16 @@ body.ds8-home .ds8-tools-strip .tools-strip-list li.tool-logo-text{
   body.ds8-home .ds8-tools-strip .tools-strip-list li{min-height:44px!important;padding:8px 12px!important}
   body.ds8-home .ds8-tools-strip .tools-strip-list li img{width:23px!important;height:23px!important;flex-basis:23px!important}
 }
+
+
+/* HOMEPAGE FINAL CTA — STAGE 64
+   Remove the leftover network illustration so the closing section matches the restrained
+   visual language used across the rest of the homepage. Preserve CTA content and layout. */
+body.ds8-home .ds8-final:before{
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  background-image:none!important;
+  -webkit-mask-image:none!important;
+  mask-image:none!important;
+}
