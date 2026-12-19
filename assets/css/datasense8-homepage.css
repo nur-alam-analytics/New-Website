@@ -4550,8 +4550,9 @@ body.ds8-home .ds8-hero:after{
 }
 body.ds8-home .ds8-hero:before{
   z-index:0;
-  border-color:rgba(255,255,255,.10);
-  box-shadow:0 0 0 42px rgba(255,255,255,.018),0 0 0 84px rgba(255,255,255,.012);
+  border:0!important;
+  box-shadow:none!important;
+  opacity:.62;
 }
 body.ds8-home .ds8-hero .hero-inner{z-index:1}
 body.ds8-home .hero-copy .eyebrow{
@@ -6353,9 +6354,9 @@ body.ds8-home .ds8-hero .hero-visual-caption span{
 }
 
 
-/* STAGE 27 — CONNECTED DATA SECTION
-   Extend the machine-learning visual language into one supporting section only.
-   Keep the content, card structure and all analytical graphics untouched. */
+/* STAGE 28 — COHESIVE CONNECTED-DATA MOTIF
+   Reuse the hero's exact network geometry in the supporting section.
+   Remove unrelated circular rings so the motif feels intentional, not newly introduced. */
 body.ds8-home #why-us{
   position:relative;
   isolation:isolate;
@@ -6364,18 +6365,19 @@ body.ds8-home #why-us{
 body.ds8-home #why-us:before{
   content:"";
   position:absolute;
-  z-index:-1;
+  z-index:0;
   top:0;
   right:0;
-  width:min(46%,560px);
+  width:min(52%,600px);
   height:100%;
   min-height:290px;
   pointer-events:none;
-  opacity:.16;
-  background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 440' fill='none'><g stroke='%23D8751D' stroke-width='1.2'><path d='M35 70 125 120 205 55 290 115 390 62 510 125M35 70 80 220 175 260 205 55 290 115 330 245 390 62 510 125M80 220 45 360 175 260 245 375 330 245 425 340 510 125M175 260 290 115 330 245 425 340 510 390'/></g><g fill='%23F7F8FA' stroke='%23D8751D' stroke-width='1.5'><circle cx='35' cy='70' r='4'/><circle cx='125' cy='120' r='4'/><circle cx='205' cy='55' r='5'/><circle cx='290' cy='115' r='4'/><circle cx='390' cy='62' r='4'/><circle cx='510' cy='125' r='5'/><circle cx='80' cy='220' r='4'/><circle cx='175' cy='260' r='5'/><circle cx='330' cy='245' r='4'/><circle cx='45' cy='360' r='3'/><circle cx='245' cy='375' r='4'/><circle cx='425' cy='340' r='5'/><circle cx='510' cy='390' r='3'/></g></svg>");
+  opacity:.12;
+  background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 440' fill='none'><g stroke='%23D8751D' stroke-opacity='.48' stroke-width='1.25'><path d='M55 98 150 54 238 112 330 58 426 112 510 62M55 98 98 210 192 188 238 112 292 244 386 206 426 112 510 62M98 210 54 328 156 374 192 188 292 244 330 354 386 206 474 300 510 62M156 374 252 318 330 354 386 206 474 300 530 382M192 188 252 318M292 244 252 318M386 206 474 300'/></g><g fill='%23F7F8FA' fill-opacity='.92' stroke='%23D8751D' stroke-width='1.6'><circle cx='55' cy='98' r='4'/><circle cx='150' cy='54' r='3'/><circle cx='238' cy='112' r='5'/><circle cx='330' cy='58' r='3.5'/><circle cx='426' cy='112' r='5'/><circle cx='510' cy='62' r='4'/><circle cx='98' cy='210' r='4'/><circle cx='192' cy='188' r='5'/><circle cx='292' cy='244' r='4'/><circle cx='386' cy='206' r='5'/><circle cx='54' cy='328' r='3'/><circle cx='156' cy='374' r='4'/><circle cx='252' cy='318' r='5'/><circle cx='330' cy='354' r='3.5'/><circle cx='474' cy='300' r='4'/><circle cx='530' cy='382' r='3'/></g><g fill='%23D8751D' fill-opacity='.8'><circle cx='238' cy='112' r='1.5'/><circle cx='386' cy='206' r='1.5'/><circle cx='252' cy='318' r='1.5'/></g></svg>");
   background-repeat:no-repeat;
   background-position:right center;
   background-size:contain;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 100%);
   mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 100%);
 }
 body.ds8-home #why-us > .ds8-container{
@@ -6385,7 +6387,7 @@ body.ds8-home #why-us > .ds8-container{
 @media(max-width:760px){
   body.ds8-home #why-us:before{
     width:78%;
-    opacity:.09;
+    opacity:.07;
     background-position:right top;
     background-size:auto 75%;
   }
