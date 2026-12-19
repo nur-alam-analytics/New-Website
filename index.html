@@ -283,8 +283,8 @@
     <div class="ds8-container">
       <div class="section-heading client-story-heading">
         <p class="eyebrow">CLIENT STORIES / BUSINESS IMPACT</p>
-        <h2 id="client-stories-title">Better decisions start with understanding the customer.</h2>
-        <p>Real client experiences across customer retention, value and commercial decision-making.</p>
+        <h2 id="client-stories-title">Real client work. Clearer commercial decisions.</h2>
+        <p>Two client experiences showing how customer analysis can sharpen retention priorities.</p>
       </div>
       <div class="client-story-carousel" data-client-story-carousel role="region" aria-roledescription="carousel" aria-label="Client stories">
         <div class="client-story-viewport" data-client-story-viewport>
@@ -573,6 +573,7 @@
         const current = i === active;
         slide.classList.toggle('is-active', current);
         slide.setAttribute('aria-hidden', String(!current));
+        slide.inert = !current;
       });
       previous.disabled = active === 0;
       next.disabled = active === slides.length - 1;
