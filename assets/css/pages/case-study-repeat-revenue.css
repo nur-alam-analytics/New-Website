@@ -92,3 +92,20 @@
 .rr-case .rr-cta p+p{margin-top:12px}
 .rr-case .rr-cta p strong{color:#fff}
 @media(max-width:600px){.rr-case .rr-hero-actions{align-items:stretch;flex-direction:column;gap:10px}.rr-case .rr-hero-actions .rr-button,.rr-case .rr-hero-actions .rr-text-link{width:100%;justify-content:center}.rr-case .rr-hero-actions .rr-text-link{border:1px solid #526c91;border-radius:4px;padding:10px}}
+
+
+/* MOBILE ACCESSIBILITY — make the wide cohort heatmap usable on touch and keyboard. */
+.rr-case .rr-mobile-scroll{
+  max-width:100%;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-inline:contain;
+  scrollbar-width:thin;
+}
+.rr-case .rr-mobile-scroll:focus-visible{
+  outline:3px solid #C65D00;
+  outline-offset:3px;
+}
+@media(max-width:640px){
+  .rr-case .rr-mobile-scroll{border-radius:8px}
+}
