@@ -279,37 +279,59 @@
     </div>
   </section>
 
-  <section class="ds8-section ds8-muted client-story-section" id="client-story-juni" aria-labelledby="client-story-title">
+  <section class="ds8-section ds8-muted client-story-section" id="client-stories" aria-labelledby="client-stories-title">
     <div class="ds8-container">
       <div class="section-heading client-story-heading">
-        <p class="eyebrow">CLIENT STORY / E-COMMERCE RETENTION</p>
-        <h2 id="client-story-title">Finding where repeat customers were dropping off.</h2>
-        <p>JUNI · Customer Retention &amp; Cohort Analysis</p>
+        <p class="eyebrow">CLIENT STORIES / BUSINESS IMPACT</p>
+        <h2 id="client-stories-title">Better decisions start with understanding the customer.</h2>
+        <p>Real client experiences across customer retention, value and commercial decision-making.</p>
       </div>
-      <div class="client-story-layout">
-        <div class="client-story-narrative">
-          <article>
-            <h3>The challenge</h3>
-            <p>Rising acquisition costs made it increasingly important to understand why customers were not returning and which customer groups deserved more attention.</p>
-          </article>
-          <article>
-            <h3>The analysis</h3>
-            <p>Customer cohorts, repeat-purchase timing and customer lifetime value segments were analysed using Python, with holdout validation to assess the findings.</p>
-          </article>
-          <article>
-            <h3>The outcome</h3>
-            <p>Identified the post-purchase drop-off window and highlighted high-value customer cohorts to prioritise retention efforts.</p>
-          </article>
-        </div>
-        <aside class="client-story-quote" aria-label="Testimonial from Ellie Watson">
-          <p class="client-story-quote-label">CLIENT PERSPECTIVE</p>
-          <blockquote>“Nur cut straight through the noise in our order data. He showed us exactly where repeat buyers dropped off and what to prioritize first—giving us real clarity on retention.”</blockquote>
-          <div class="client-story-attribution">
-            <span class="client-story-initials" aria-hidden="true">EW</span>
-            <span><strong>Ellie Watson</strong><small>Business Owner &amp; Creative Director, JUNI</small></span>
+      <div class="client-story-carousel" data-client-story-carousel>
+        <article class="client-story-slide" data-client-story-slide aria-label="Client story 1 of 2">
+          <div class="client-story-slide-heading">
+            <span class="client-story-index">CLIENT STORY / 01</span>
+            <h3>Finding where repeat customers were dropping off.</h3>
+            <p>JUNI · Customer Retention &amp; Cohort Analysis</p>
           </div>
-          <p class="client-story-permission">Client testimonial · Shared with permission</p>
-        </aside>
+          <div class="client-story-layout">
+            <div class="client-story-narrative">
+              <article><h3>The challenge</h3><p>Rising acquisition costs made it increasingly important to understand why customers were not returning and which customer groups deserved more attention.</p></article>
+              <article><h3>The analysis</h3><p>Customer cohorts, repeat-purchase timing and customer lifetime value segments were analysed using Python, with holdout validation to assess the findings.</p></article>
+              <article><h3>The outcome</h3><p>Identified the post-purchase drop-off window and highlighted high-value customer cohorts to prioritise retention efforts.</p></article>
+            </div>
+            <aside class="client-story-quote" aria-label="Testimonial from Ellie Watson">
+              <p class="client-story-quote-label">CLIENT PERSPECTIVE</p>
+              <blockquote>“Nur cut straight through the noise in our order data. He showed us exactly where repeat buyers dropped off and what to prioritize first—giving us real clarity on retention.”</blockquote>
+              <div class="client-story-attribution"><span class="client-story-initials" aria-hidden="true">EW</span><span><strong>Ellie Watson</strong><small>Business Owner &amp; Creative Director, JUNI</small></span></div>
+              <p class="client-story-permission">Client testimonial · Shared with permission</p>
+            </aside>
+          </div>
+        </article>
+        <article class="client-story-slide" data-client-story-slide aria-label="Client story 2 of 2" hidden>
+          <div class="client-story-slide-heading">
+            <span class="client-story-index">CLIENT STORY / 02</span>
+            <h3>Stop treating every inactive customer as equally valuable.</h3>
+            <p>SMILE · E-Commerce Retention · Churn-Risk Ranking &amp; Margin Analysis</p>
+          </div>
+          <div class="client-story-layout">
+            <div class="client-story-narrative">
+              <article><h3>The challenge</h3><p>Retention budgets were spread evenly across inactive buyers, including low-margin customers with little likelihood of returning. This made it difficult to direct spending where it could create the most value.</p></article>
+              <article><h3>The analysis</h3><p>Built a churn-risk ranking model in Python, combining recency, frequency and customer value segments with contribution-margin analysis. Out-of-time validation was used to assess model performance on later customer data.</p></article>
+              <article><h3>The outcome</h3><p>Identified high-value, at-risk customer groups for prioritised outreach, creating a more focused way to test retention spending against contribution margin.</p></article>
+            </div>
+            <aside class="client-story-quote" aria-label="Testimonial from Sarah">
+              <p class="client-story-quote-label">CLIENT PERSPECTIVE</p>
+              <blockquote>“Instead of guessing which dormant buyers were worth winning back, we finally had a ranked list tied to actual margin. It made our retention tests much easier to defend.”</blockquote>
+              <div class="client-story-attribution"><span class="client-story-initials" aria-hidden="true">S</span><span><strong>Sarah</strong><small>Owner, SMILE</small></span></div>
+              <p class="client-story-permission">Client testimonial · Shared with permission</p>
+            </aside>
+          </div>
+        </article>
+        <div class="client-story-controls" aria-label="Client story navigation">
+          <button class="client-story-nav" type="button" data-client-story-prev aria-label="Previous client story" disabled>← Previous</button>
+          <span class="client-story-count" data-client-story-count aria-live="polite">01 / 02</span>
+          <button class="client-story-nav" type="button" data-client-story-next aria-label="Next client story">Next →</button>
+        </div>
       </div>
     </div>
   </section>
@@ -522,6 +544,28 @@
   nav.addEventListener('click', event => { if (event.target.closest('a')) close(); });
   document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
   window.addEventListener('resize', () => { if (window.innerWidth > 900) close(); });
+})();
+</script>
+  <script>
+(() => {
+  document.querySelectorAll('[data-client-story-carousel]').forEach(carousel => {
+    const slides = Array.from(carousel.querySelectorAll('[data-client-story-slide]'));
+    const previous = carousel.querySelector('[data-client-story-prev]');
+    const next = carousel.querySelector('[data-client-story-next]');
+    const count = carousel.querySelector('[data-client-story-count]');
+    if (slides.length < 2 || !previous || !next || !count) return;
+    let active = 0;
+    const show = index => {
+      active = Math.max(0, Math.min(slides.length - 1, index));
+      slides.forEach((slide, i) => { slide.hidden = i !== active; });
+      previous.disabled = active === 0;
+      next.disabled = active === slides.length - 1;
+      count.textContent = String(active + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
+    };
+    previous.addEventListener('click', () => show(active - 1));
+    next.addEventListener('click', () => show(active + 1));
+    show(0);
+  });
 })();
 </script>
   <script src="/assets/js/chatbot.js?v=20261218-restore1" defer></script>
