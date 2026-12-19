@@ -9986,3 +9986,30 @@ html body.ds8-home main #case-studies .portfolio-confidentiality p{
   html body.ds8-home main #case-studies .case-card .case-signal{margin-top:7px!important;padding:8px 0!important}
   html body.ds8-home main #case-studies .case-card>p:not(.case-subtitle){margin-top:7px!important}
 }
+
+/* STAGE 94 — COMPACT, DELIBERATE HOMEPAGE HERO HEADLINE */
+body.ds8-home .ds8-hero .hero-copy h1{
+  max-width:620px;
+  font-size:clamp(44px,4.9vw,62px);
+  line-height:1.055;
+  letter-spacing:-.052em;
+  text-wrap:balance;
+}
+body.ds8-home .ds8-hero .hero-copy h1 span{
+  display:block;
+  margin-top:.04em;
+}
+@media(max-width:900px){
+  body.ds8-home .ds8-hero .hero-copy h1{
+    font-size:clamp(40px,5.5vw,54px);
+    max-width:560px;
+  }
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-hero .hero-copy h1{
+    max-width:100%;
+    font-size:clamp(38px,9.4vw,46px);
+    line-height:1.08;
+    letter-spacing:-.048em;
+  }
+}
