@@ -2223,3 +2223,38 @@ body.story-case-study :is(a,button,summary,[tabindex]):focus-visible{
   body.story-case-study .rr-pair-legend,
   body.story-case-study .rr-pair{grid-template-columns:76px minmax(0,1fr) minmax(0,1fr)!important}
 }
+
+
+/* MAIN-SITE CONSISTENCY AUDIT — shared interaction and typography finish.
+   Scoped to the six primary pages; preserves each page's layout and content. */
+:is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main{
+  color:#202329;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+:is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(h1,h2,h3,h4){
+  font-family:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  text-wrap:balance;
+}
+:is(body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index,body.ds8-services-page) main :is(.text-link,.card-link,.section-more,.email-link,.source a,.secondary-link,.article-body a,.article-sidebar a){
+  color:#A94F00;
+  text-decoration-color:rgba(198,93,0,.45);
+  text-underline-offset:3px;
+}
+:is(body.ds8-home,body.ds8-services-page,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.button-primary,.button,.btn,.nav-cta){
+  border-color:#C65D00;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-weight:700;
+}
+:is(body.ds8-home,body.ds8-services-page,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.button-primary,.button,.btn){
+  background-color:#C65D00;
+  color:#FFFFFF;
+}
+:is(body.ds8-home,body.ds8-services-page,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.button-primary,.button,.btn):hover{
+  background-color:#A94F00;
+  border-color:#A94F00;
+  color:#FFFFFF;
+}
+:is(body.ds8-home,body.ds8-services-page,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) :is(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline:3px solid rgba(198,93,0,.46);
+  outline-offset:3px;
+}
