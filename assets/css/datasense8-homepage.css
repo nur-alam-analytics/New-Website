@@ -5139,3 +5139,313 @@ body.ds8-services-page .ds8-final .button-primary{
   body.ds8-services-page .ds8-offer{transition:none!important}
   body.ds8-services-page .ds8-offer:hover{transform:none}
 }
+
+
+/* HOMEPAGE CARD DESIGN — PREMIUM EDITORIAL PASS
+   Refresh the existing information cards without changing their content,
+   destinations, section order or interactions. */
+body.ds8-home #services .service-card{
+  position:relative;
+  isolation:isolate;
+  min-height:258px;
+  padding:28px 25px 22px!important;
+  overflow:hidden;
+  border:1px solid #E3E6EA!important;
+  border-top:1px solid #E3E6EA!important;
+  border-radius:11px!important;
+  background:
+    radial-gradient(circle at 100% 0%,rgba(198,93,0,.075),transparent 34%),
+    linear-gradient(145deg,#fff 0%,#fff 68%,#FBF8F5 100%)!important;
+  box-shadow:0 8px 24px rgba(32,35,41,.045)!important;
+  transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease,background .24s ease;
+}
+body.ds8-home #services .service-card:before{
+  content:"";
+  position:absolute;
+  inset:0 auto 0 0;
+  width:4px;
+  background:linear-gradient(180deg,#D9792A,#A94F00);
+  opacity:.9;
+}
+body.ds8-home #services .service-card:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  right:-34px;
+  top:-38px;
+  width:112px;
+  height:112px;
+  border:1px solid rgba(198,93,0,.12);
+  border-radius:50%;
+  box-shadow:0 0 0 15px rgba(198,93,0,.025),0 0 0 30px rgba(198,93,0,.018);
+  pointer-events:none;
+}
+body.ds8-home #services .service-card:hover{
+  transform:translateY(-5px);
+  border-color:#D8C4B4!important;
+  border-top-color:#D8C4B4!important;
+  background:
+    radial-gradient(circle at 100% 0%,rgba(198,93,0,.11),transparent 38%),
+    #fff!important;
+  box-shadow:0 18px 38px rgba(32,35,41,.095)!important;
+}
+body.ds8-home #services .service-card h3{
+  position:relative;
+  max-width:19ch;
+  margin:0 0 17px!important;
+  padding-bottom:15px;
+  border-bottom:1px solid #ECE7E2;
+  font-size:clamp(19px,1.55vw,22px)!important;
+  line-height:1.28!important;
+  letter-spacing:-.035em!important;
+}
+body.ds8-home #services .service-card p{
+  font-size:13px!important;
+  line-height:1.68!important;
+}
+body.ds8-home #services .service-card p strong{
+  color:#343A42!important;
+  font-weight:750!important;
+}
+body.ds8-home #services .service-card .card-link{
+  display:inline-flex!important;
+  align-items:center;
+  gap:8px;
+  width:fit-content;
+  margin-top:auto!important;
+  padding:12px 0 0!important;
+  border:0!important;
+  color:#A94F00!important;
+  font-size:10px!important;
+  letter-spacing:.085em!important;
+  text-transform:uppercase;
+}
+body.ds8-home #services .service-card .card-link:after{
+  content:"↗";
+  display:inline-grid;
+  width:23px;
+  height:23px;
+  place-items:center;
+  border:1px solid #E8D6C8;
+  border-radius:50%;
+  font-size:12px;
+  transition:transform .2s ease,background .2s ease,color .2s ease;
+}
+body.ds8-home #services .service-card:hover .card-link:after{
+  transform:translate(2px,-2px);
+  background:#C65D00;
+  border-color:#C65D00;
+  color:#fff;
+}
+
+/* Selected work: make the result the visual anchor, not another paragraph. */
+body.ds8-home #case-studies .case-card{
+  border:1px solid #E1E4E8!important;
+  border-radius:11px!important;
+  background:linear-gradient(155deg,#fff 0%,#fff 62%,#FBF7F3 100%)!important;
+  box-shadow:0 8px 25px rgba(32,35,41,.05)!important;
+  transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease;
+}
+body.ds8-home #case-studies .case-card:before{
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:3px;
+  background:linear-gradient(90deg,#C65D00 0%,#E6A16B 58%,rgba(230,161,107,0) 100%);
+  opacity:.9;
+}
+body.ds8-home #case-studies .case-card:hover{
+  transform:translateY(-5px);
+  border-color:#D7C5B7!important;
+  box-shadow:0 18px 38px rgba(32,35,41,.09)!important;
+}
+body.ds8-home #case-studies .case-card .case-label{
+  color:#A94F00!important;
+  font-size:9px!important;
+  letter-spacing:.11em!important;
+}
+body.ds8-home #case-studies .case-card .case-context{
+  display:inline-flex;
+  width:fit-content;
+  margin:8px 0 15px;
+  padding:5px 8px;
+  border:1px solid #EEE5DE;
+  border-radius:3px;
+  background:#FBF7F3;
+  color:#6C625B!important;
+  font-size:8px!important;
+  letter-spacing:.075em!important;
+}
+body.ds8-home #case-studies .case-card h3{
+  margin-top:0!important;
+  font-size:20px!important;
+  line-height:1.3!important;
+}
+body.ds8-home #case-studies .case-card .case-metric{
+  margin-top:12px!important;
+  padding:17px 22px 6px!important;
+  border-top:1px solid #F0E3D9!important;
+  background:linear-gradient(100deg,#FFF5EC 0%,#FFFCF9 100%)!important;
+  font-size:clamp(34px,3.2vw,43px)!important;
+  letter-spacing:-.055em!important;
+}
+body.ds8-home #case-studies .case-card .metric-caption{
+  padding-bottom:15px!important;
+  background:#FFFCF9!important;
+  font-weight:650;
+}
+body.ds8-home #case-studies .case-card .card-link{
+  display:flex!important;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:auto!important;
+  padding-top:16px!important;
+  border-top:1px solid #ECE7E2!important;
+  font-size:10px!important;
+  letter-spacing:.08em!important;
+  text-transform:uppercase;
+}
+
+/* Experience: quieter, more editorial profile panels. */
+body.ds8-home #experience .experience-card{
+  position:relative;
+  overflow:hidden;
+  border:1px solid #E1E5E9!important;
+  border-top:1px solid #E1E5E9!important;
+  border-radius:10px!important;
+  background:linear-gradient(150deg,#fff 0%,#fff 72%,#F8F6F3 100%)!important;
+  box-shadow:0 7px 22px rgba(32,35,41,.045)!important;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+body.ds8-home #experience .experience-card:before{
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:3px;
+  background:#C65D00;
+}
+body.ds8-home #experience .experience-card:hover{
+  transform:translateY(-4px);
+  border-color:#D8C7B9!important;
+  box-shadow:0 15px 30px rgba(32,35,41,.085)!important;
+}
+body.ds8-home #experience .experience-card-current{
+  background:linear-gradient(145deg,#FFF9F3 0%,#fff 78%)!important;
+  border-color:#E9D7C8!important;
+}
+body.ds8-home #experience .experience-type{
+  color:#A94F00!important;
+  font-size:9px!important;
+  letter-spacing:.12em!important;
+}
+body.ds8-home #experience .experience-name{
+  margin-top:17px!important;
+  font-size:clamp(22px,2vw,27px)!important;
+  letter-spacing:-.045em!important;
+}
+body.ds8-home #experience .experience-period{
+  border-color:#E9D9CD!important;
+  background:#FFF7F0!important;
+  color:#8C4B1D!important;
+}
+
+/* Education and principles: structured, light-touch panels. */
+body.ds8-home #experience .academic-foundation{
+  border:1px solid #E4E2DE!important;
+  border-radius:11px!important;
+  background:linear-gradient(135deg,#F8F8F7 0%,#fff 72%)!important;
+  box-shadow:0 8px 24px rgba(32,35,41,.035)!important;
+}
+body.ds8-home #experience .academic-credential{
+  padding:17px 18px!important;
+  border:1px solid #E7E3DE!important;
+  border-radius:8px!important;
+  background:#fff!important;
+  box-shadow:0 4px 14px rgba(32,35,41,.035);
+}
+body.ds8-home #experience .academic-abbreviation{
+  border:1px solid #EAD7C7!important;
+  background:#FFF5EC!important;
+  color:#A94F00!important;
+}
+body.ds8-home #why-us .principle-grid article{
+  position:relative;
+  overflow:hidden;
+  padding:25px 23px!important;
+  border:1px solid #E3E6E9!important;
+  border-top:3px solid #C65D00!important;
+  border-radius:9px!important;
+  background:linear-gradient(145deg,#fff 0%,#fff 72%,#FBF7F3 100%)!important;
+  box-shadow:0 7px 21px rgba(32,35,41,.04)!important;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+body.ds8-home #why-us .principle-grid article:hover{
+  transform:translateY(-4px);
+  border-color:#D8C7B9!important;
+  box-shadow:0 15px 30px rgba(32,35,41,.08)!important;
+}
+body.ds8-home #why-us .principle-grid article h3{
+  color:#202329!important;
+  font-size:18px!important;
+  line-height:1.35!important;
+}
+body.ds8-home #why-us .principle-grid article p{
+  color:#626A73!important;
+  font-size:13px!important;
+  line-height:1.72!important;
+}
+
+/* Featured insight and FAQ: consistent card edges and readable interaction. */
+body.ds8-home .insight-list>a{
+  border:1px solid #E1E5E9!important;
+  border-left:4px solid #C65D00!important;
+  border-radius:9px!important;
+  background:linear-gradient(100deg,#fff 0%,#fff 76%,#FBF7F3 100%)!important;
+  box-shadow:0 7px 22px rgba(32,35,41,.045)!important;
+}
+body.ds8-home .ds8-home-faq-list details{
+  margin-bottom:10px;
+  overflow:hidden;
+  border:1px solid #E3E6E9!important;
+  border-radius:8px!important;
+  background:#fff!important;
+  box-shadow:0 4px 15px rgba(32,35,41,.03);
+}
+body.ds8-home .ds8-home-faq-list details[open]{
+  border-color:#DCC8B8!important;
+  background:linear-gradient(100deg,#fff 0%,#FFFCF9 100%)!important;
+}
+body.ds8-home .ds8-home-faq-list summary{
+  padding-left:18px!important;
+  color:#252B32!important;
+}
+body.ds8-home .ds8-home-faq-list details>p{
+  padding-left:18px!important;
+  padding-right:48px!important;
+}
+@media(max-width:760px){
+  body.ds8-home #services .service-card{min-height:0;padding:24px 21px 20px!important}
+  body.ds8-home #case-studies .case-card{min-height:0}
+  body.ds8-home #experience .experience-card{min-height:0}
+}
+@media(max-width:540px){
+  body.ds8-home #services .service-card h3{font-size:19px!important}
+  body.ds8-home #case-studies .case-card .case-metric{font-size:36px!important}
+  body.ds8-home #why-us .principle-grid article{padding:21px!important}
+  body.ds8-home .ds8-home-faq-list summary{padding-left:15px!important}
+  body.ds8-home .ds8-home-faq-list details>p{padding-left:15px!important;padding-right:42px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home #services .service-card,
+  body.ds8-home #case-studies .case-card,
+  body.ds8-home #experience .experience-card,
+  body.ds8-home #why-us .principle-grid article,
+  body.ds8-home .insight-list>a{
+    transition:none!important;
+  }
+  body.ds8-home #services .service-card:hover,
+  body.ds8-home #case-studies .case-card:hover,
+  body.ds8-home #experience .experience-card:hover,
+  body.ds8-home #why-us .principle-grid article:hover,
+  body.ds8-home .insight-list>a:hover{transform:none!important}
+}
