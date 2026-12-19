@@ -10458,7 +10458,7 @@ html body.ds8-home main .ds8-hero .hero-visual-caption{
   backdrop-filter:none!important;
 }
 
-/* PORTRAIT CAPTION — WIDER, REFINED CONSULTANT NAMEPLATE */
+/* PORTRAIT CAPTION — ALIGNED NAMEPLATE */
 html body.ds8-home main .ds8-hero .hero-visual-caption{
   position:relative!important;
   inset:auto!important;
@@ -10467,16 +10467,17 @@ html body.ds8-home main .ds8-hero .hero-visual-caption{
   align-items:flex-start!important;
   justify-content:center!important;
   gap:5px!important;
-  width:calc(100% + 28px)!important;
-  max-width:calc(100% + 28px)!important;
+  width:100%!important;
+  max-width:100%!important;
   min-width:0!important;
-  margin:15px 0 0 -14px!important;
-  padding:16px 21px 17px!important;
-  border:1px solid rgba(221,232,245,.18)!important;
+  box-sizing:border-box!important;
+  margin:13px 0 0!important;
+  padding:15px 19px 16px!important;
+  border:1px solid rgba(221,232,245,.16)!important;
   border-left:3px solid #D8751D!important;
-  border-radius:8px!important;
+  border-radius:7px!important;
   background:linear-gradient(112deg,rgba(31,43,57,.98),rgba(22,31,43,.96))!important;
-  box-shadow:0 10px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.035)!important;
+  box-shadow:0 8px 20px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.035)!important;
   -webkit-backdrop-filter:blur(8px)!important;
   backdrop-filter:blur(8px)!important;
   text-align:left!important;
@@ -10503,9 +10504,9 @@ html body.ds8-home main .ds8-hero .hero-visual-caption span{
 }
 @media(max-width:640px){
   html body.ds8-home main .ds8-hero .hero-visual-caption{
-    width:calc(100% + 16px)!important;
-    max-width:calc(100% + 16px)!important;
-    margin:12px 0 0 -8px!important;
-    padding:14px 16px!important;
+    width:100%!important;
+    max-width:100%!important;
+    margin:11px 0 0!important;
+    padding:13px 15px!important;
   }
 }
