@@ -7764,3 +7764,101 @@ body.ds8-home .ds8-insights-section .section-more{margin-top:18px}
   body.ds8-home .ds8-insights-section .insight-featured{padding:21px 19px}
 }
 @media(prefers-reduced-motion:reduce){body.ds8-home .insight-topic{transition:none}}
+
+
+/* STAGE 61 — EXPERIENCE SECTION: unify the professional and academic story with the homepage brand */
+body.ds8-home #experience{
+  background:linear-gradient(180deg,#f7f8f9 0%,#fff 100%)!important;
+}
+body.ds8-home #experience .experience-intro{max-width:760px!important}
+body.ds8-home #experience .experience-journey{
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:17px!important;margin-top:27px!important
+}
+body.ds8-home #experience .experience-card{
+  min-height:250px!important;padding:25px 23px 22px!important;
+  border:1px solid #e4e7ea!important;border-top:3px solid #c65d00!important;
+  border-radius:5px!important;background:#fff!important;
+  box-shadow:0 8px 24px rgba(32,35,41,.045)!important;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease!important
+}
+body.ds8-home #experience .experience-card:hover{
+  transform:translateY(-3px)!important;border-color:#dfc4ae!important;
+  box-shadow:0 14px 30px rgba(32,35,41,.075)!important
+}
+body.ds8-home #experience .experience-card-current{
+  border-top-color:#202329!important;background:linear-gradient(150deg,#fff 0%,#faf7f4 100%)!important
+}
+body.ds8-home #experience .experience-type{
+  margin-bottom:17px!important;color:#a65316!important;
+  font-size:9px!important;font-weight:800!important;letter-spacing:.13em!important
+}
+body.ds8-home #experience .experience-name{
+  margin:0 0 8px!important;color:#202329!important;
+  font-family:Manrope,Inter,sans-serif!important;font-size:25px!important;
+  font-weight:800!important;letter-spacing:-.045em!important;line-height:1.2!important
+}
+body.ds8-home #experience .deel-wordmark{font-size:29px!important}
+body.ds8-home #experience .experience-role{
+  margin:0 0 8px!important;color:#303943!important;
+  font-size:14px!important;font-weight:700!important;line-height:1.5!important
+}
+body.ds8-home #experience .experience-period{
+  margin:0 0 15px!important;color:#8a929a!important;
+  font:500 10px/1.4 "DM Mono",monospace!important;letter-spacing:.035em!important
+}
+body.ds8-home #experience .experience-description{
+  margin:0!important;padding-top:13px!important;border-top:1px solid #edf0f2!important;
+  color:#59636e!important;font-size:12px!important;font-weight:450!important;line-height:1.7!important
+}
+body.ds8-home #experience .academic-foundation{
+  grid-template-columns:minmax(190px,.72fr) minmax(0,1.8fr)!important;
+  gap:25px 34px!important;margin-top:19px!important;padding:25px 27px 22px!important;
+  border:1px solid #e5e7eb!important;border-left:3px solid #c65d00!important;
+  border-radius:5px!important;background:#fff!important;
+  box-shadow:0 8px 22px rgba(32,35,41,.035)!important
+}
+body.ds8-home #experience .academic-heading>span{
+  color:#a65316!important;font-size:9px!important;font-weight:800!important;letter-spacing:.13em!important
+}
+body.ds8-home #experience .academic-heading h3{
+  margin:0!important;color:#202329!important;font-family:Manrope,Inter,sans-serif!important;
+  font-size:21px!important;font-weight:750!important;line-height:1.3!important;letter-spacing:-.025em!important
+}
+body.ds8-home #experience .academic-credentials{gap:20px!important}
+body.ds8-home #experience .academic-credential{
+  display:grid!important;grid-template-columns:46px minmax(0,1fr)!important;
+  align-items:center!important;gap:13px!important;padding:14px 15px!important;
+  border:1px solid #eceef0!important;border-radius:4px!important;background:#fafbfc!important
+}
+body.ds8-home #experience .academic-abbreviation{
+  display:grid!important;place-items:center!important;width:44px!important;height:44px!important;
+  border:1px solid #e7cdb9!important;border-radius:4px!important;
+  background:#fff7f1!important;color:#a65316!important;
+  font:800 12px/1 Manrope,Inter,sans-serif!important
+}
+body.ds8-home #experience .academic-credential h4{
+  margin:0!important;color:#303943!important;font-size:13px!important;
+  font-weight:700!important;line-height:1.5!important
+}
+body.ds8-home #experience .academic-takeaway{
+  margin-top:15px!important;padding:12px 14px!important;
+  border-left:2px solid #c65d00!important;background:#f7f8f9!important
+}
+body.ds8-home #experience .academic-takeaway p{
+  margin:0!important;color:#424a53!important;font-size:12px!important;line-height:1.65!important
+}
+@media(max-width:900px){
+  body.ds8-home #experience .experience-journey{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.ds8-home #experience .experience-card:last-child{grid-column:1/-1!important;min-height:0!important}
+  body.ds8-home #experience .academic-foundation{grid-template-columns:1fr!important;gap:17px!important}
+}
+@media(max-width:600px){
+  body.ds8-home #experience .experience-journey{grid-template-columns:1fr!important;gap:12px!important;margin-top:22px!important}
+  body.ds8-home #experience .experience-card,
+  body.ds8-home #experience .experience-card:last-child{grid-column:auto!important;min-height:0!important;padding:21px 19px!important}
+  body.ds8-home #experience .experience-name{font-size:23px!important}
+  body.ds8-home #experience .academic-foundation{padding:20px 17px!important}
+  body.ds8-home #experience .academic-credentials{grid-template-columns:1fr!important;gap:10px!important}
+}
+@media(prefers-reduced-motion:reduce){body.ds8-home #experience .experience-card{transition:none!important}}
