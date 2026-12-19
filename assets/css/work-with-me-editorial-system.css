@@ -282,3 +282,54 @@ body.work-with-me-page .service-grid article>span{
 body.work-with-me-page .final-cta h2{
   color:#fff!important;
 }
+
+
+/* WORK WITH ME — shared premium UX foundation, December 2026 */
+body.work-with-me-page{
+  --blue:#c65d00;--ink:#202329;--muted:#626a73;--line:#e5e7eb;--soft:#f7f8fa;
+  color:#202329;background:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+body.work-with-me-page .hero{background:#f7f8fa}
+body.work-with-me-page .hero h1,
+body.work-with-me-page .section-head h2,
+body.work-with-me-page .fit h2{color:#202329}
+body.work-with-me-page .hero h1 em{color:#c65d00!important}
+body.work-with-me-page .eyebrow,
+body.work-with-me-page .mono,
+body.work-with-me-page .section-head .eyebrow,
+body.work-with-me-page .fit .eyebrow,
+body.work-with-me-page .deliverables li>b,
+body.work-with-me-page .service-grid article>span,
+body.work-with-me-page .steps b{color:#a94f00!important}
+body.work-with-me-page .hero-copy>p:not(.eyebrow),
+body.work-with-me-page .section-head>p,
+body.work-with-me-page .offer-main>p:not(.mono),
+body.work-with-me-page .service-grid p,
+body.work-with-me-page .steps p,
+body.work-with-me-page .fit-grid>div:last-child>p{color:#626a73}
+body.work-with-me-page .button,
+body.work-with-me-page header.site-header nav#site-navigation>a.nav-cta,
+body.work-with-me-page main a.button{
+  background:#c65d00!important;border-color:#c65d00!important;color:#fff!important;
+}
+body.work-with-me-page .button:hover,
+body.work-with-me-page header.site-header nav#site-navigation>a.nav-cta:hover,
+body.work-with-me-page main a.button:hover{background:#a94f00!important;border-color:#a94f00!important}
+body.work-with-me-page .text-link,
+body.work-with-me-page .service-grid article>a,
+body.work-with-me-page .example-link a,
+body.work-with-me-page .pricing-note a{color:#a94f00}
+body.work-with-me-page .offer,
+body.work-with-me-page .service-grid article,
+body.work-with-me-page .steps article{border-color:#e5e7eb;border-radius:6px}
+body.work-with-me-page .offer{box-shadow:0 8px 26px rgba(32,35,41,.045)}
+body.work-with-me-page .scope-note{background:#f7f8fa;border-left-color:#c65d00}
+body.work-with-me-page .process,
+body.work-with-me-page .diagnostic{background:#f7f8fa!important}
+body.work-with-me-page .service-grid article:hover{border-color:#c65d00;box-shadow:0 10px 24px rgba(32,35,41,.06)}
+body.work-with-me-page .steps article{border-top-color:#c65d00}
+body.work-with-me-page .final-cta{background:#202329}
+body.work-with-me-page .final-cta .eyebrow{color:#ffad75}
+body.work-with-me-page a:focus-visible,
+body.work-with-me-page button:focus-visible{outline:3px solid rgba(198,93,0,.35);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){body.work-with-me-page *{transition:none!important;scroll-behavior:auto!important}}
