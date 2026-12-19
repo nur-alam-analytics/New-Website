@@ -7972,3 +7972,16 @@ body.ds8-home .ds8-final:before{
   -webkit-mask-image:none!important;
   mask-image:none!important;
 }
+
+
+/* HOMEPAGE CARD CONSISTENCY — STAGE 65
+   Align the corner radius of primary content cards across homepage sections.
+   Keep nested data panels and small labels intentionally more compact. */
+body.ds8-home #services .service-card,
+body.ds8-home #case-studies .case-card,
+body.ds8-home #experience .experience-card,
+body.ds8-home .ds8-insights-section .insight-featured,
+body.ds8-home .ds8-insights-section .insight-topic,
+body.ds8-home .ds8-home-faq-list details{
+  border-radius:6px!important;
+}
