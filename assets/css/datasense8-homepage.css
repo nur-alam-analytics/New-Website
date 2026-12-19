@@ -5689,3 +5689,126 @@ body.ds8-home .ds8-hero .hero-visual-caption span{
     padding:11px 13px;
   }
 }
+
+
+/* HOMEPAGE TYPOGRAPHY HIERARCHY — STAGE 20
+   Improve scanning and reading comfort without changing any copy or structure. */
+body.ds8-home .ds8-section .section-heading{
+  max-width:820px;
+}
+body.ds8-home .ds8-section .section-heading .eyebrow{
+  font-size:10px;
+  line-height:1.5;
+  letter-spacing:.16em;
+}
+body.ds8-home .ds8-section .section-heading h2{
+  max-width:19ch;
+  font-size:clamp(32px,3.45vw,44px)!important;
+  line-height:1.12!important;
+  letter-spacing:-.048em!important;
+}
+body.ds8-home .ds8-section .section-heading>p:last-child{
+  max-width:66ch;
+  margin-top:13px;
+  color:#535C65!important;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+body.ds8-home #services .service-card h3{
+  font-size:19px!important;
+  line-height:1.32!important;
+  letter-spacing:-.03em!important;
+}
+body.ds8-home #services .service-card p{
+  color:#555E68!important;
+  font-size:14px!important;
+  line-height:1.72!important;
+}
+body.ds8-home #case-studies .case-card h3{
+  font-size:19px!important;
+  line-height:1.32!important;
+  letter-spacing:-.025em!important;
+}
+body.ds8-home #case-studies .case-card>p{
+  color:#555E68!important;
+  font-size:14px!important;
+  line-height:1.72!important;
+}
+body.ds8-home #case-studies .metric-caption{
+  color:#626A73!important;
+  font-size:12px!important;
+  line-height:1.55!important;
+}
+body.ds8-home #why-us .section-heading>p:last-child{
+  color:#E0E4E8!important;
+}
+body.ds8-home #why-us .principle-grid article h3{
+  font-size:17px!important;
+  line-height:1.35!important;
+  letter-spacing:-.02em;
+}
+body.ds8-home #why-us .principle-grid article p{
+  color:#555E68!important;
+  font-size:13.5px!important;
+  line-height:1.72!important;
+}
+body.ds8-home #experience .experience-card h3{
+  font-size:18px!important;
+  line-height:1.38!important;
+  letter-spacing:-.025em;
+}
+body.ds8-home #experience .experience-card p{
+  color:#555E68!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.ds8-home .insight-list h3{
+  color:#252B32!important;
+  font-size:17px!important;
+  line-height:1.5!important;
+  letter-spacing:-.015em;
+}
+body.ds8-home .ds8-home-faq-list summary{
+  color:#252B32!important;
+  font-size:15px!important;
+  line-height:1.55!important;
+}
+body.ds8-home .ds8-home-faq-list details>p{
+  color:#555E68!important;
+  font-size:14px!important;
+  line-height:1.75!important;
+}
+body.ds8-home .section-footnote,
+body.ds8-home .portfolio-confidentiality p{
+  font-size:12.5px!important;
+  line-height:1.7!important;
+}
+body.ds8-home .ds8-final .final-inner p:not(.eyebrow){
+  max-width:65ch;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-section .section-heading>p:last-child{
+    font-size:14px!important;
+    line-height:1.7!important;
+  }
+  body.ds8-home #services .service-card p,
+  body.ds8-home #case-studies .case-card>p,
+  body.ds8-home #experience .experience-card p{
+    font-size:13.5px!important;
+  }
+}
+@media(max-width:480px){
+  body.ds8-home .ds8-section .section-heading h2{
+    font-size:clamp(28px,8vw,35px)!important;
+    line-height:1.14!important;
+  }
+  body.ds8-home #services .service-card h3,
+  body.ds8-home #case-studies .case-card h3{
+    font-size:18px!important;
+  }
+  body.ds8-home .insight-list h3{
+    font-size:16px!important;
+  }
+}
