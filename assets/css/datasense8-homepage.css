@@ -10711,3 +10711,24 @@ html body.ds8-home main#main > section.ds8-hero{
     padding-top:8px!important;
   }
 }
+
+
+/* HOMEPAGE SECTION RHYTHM — ONE CONSISTENT SPACING SYSTEM
+   Keep ordinary sections evenly spaced without oversized gaps.
+   Hero, capability strip and final CTA retain their own layouts. */
+html body.ds8-home main#main > section.ds8-section{
+  padding-top:56px!important;
+  padding-bottom:56px!important;
+}
+@media(max-width:900px){
+  html body.ds8-home main#main > section.ds8-section{
+    padding-top:48px!important;
+    padding-bottom:48px!important;
+  }
+}
+@media(max-width:640px){
+  html body.ds8-home main#main > section.ds8-section{
+    padding-top:40px!important;
+    padding-bottom:40px!important;
+  }
+}
