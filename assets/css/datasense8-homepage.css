@@ -10406,3 +10406,12 @@ html body.ds8-home main .ds8-hero .hero-visual-caption span{
     padding:0 8px!important;
   }
 }
+
+/* HERO PORTRAIT CLEANUP — REMOVE THE DECORATIVE CIRCULAR HALO */
+html body.ds8-home main .ds8-hero .hero-visual::before{
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  border:0!important;
+  box-shadow:none!important;
+}
