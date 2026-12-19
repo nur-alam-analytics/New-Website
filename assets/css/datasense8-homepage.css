@@ -10657,3 +10657,21 @@ html body.ds8-home main .ds8-hero .hero-visual-caption{
     margin-top:2px!important;
   }
 }
+
+
+/* DESKTOP HERO PORTRAIT BALANCE — NUDGE TOWARD THE COPY */
+@media (min-width: 901px){
+  html body.ds8-home main .ds8-hero .hero-visual{
+    transform:translateX(-16px)!important;
+  }
+}
+@media (min-width:641px) and (max-width:900px){
+  html body.ds8-home main .ds8-hero .hero-visual{
+    transform:translateX(-8px)!important;
+  }
+}
+@media (max-width:640px){
+  html body.ds8-home main .ds8-hero .hero-visual{
+    transform:none!important;
+  }
+}
