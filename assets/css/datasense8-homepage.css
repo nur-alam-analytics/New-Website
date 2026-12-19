@@ -6483,3 +6483,63 @@ body.ds8-home .ds8-home-faq-list details{
     background:#F5F6F7!important;
   }
 }
+
+
+/* STAGE 33 — HOMEPAGE CARD SYSTEM
+   Align shared card geometry, edge treatment and interaction feedback.
+   Preserve each card's existing content, layout, colour treatment and links. */
+body.ds8-home #services .service-card,
+body.ds8-home #case-studies .case-card,
+body.ds8-home #experience .experience-card,
+body.ds8-home #why-us .principle-grid article,
+body.ds8-home .insight-list>a{
+  box-sizing:border-box;
+  border-radius:10px!important;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease!important;
+}
+body.ds8-home #services .service-card,
+body.ds8-home #case-studies .case-card,
+body.ds8-home #experience .experience-card,
+body.ds8-home #why-us .principle-grid article{
+  height:100%;
+}
+body.ds8-home #services .service-card:hover,
+body.ds8-home #case-studies .case-card:hover,
+body.ds8-home #experience .experience-card:hover,
+body.ds8-home #why-us .principle-grid article:hover,
+body.ds8-home .insight-list>a:hover{
+  transform:translateY(-3px)!important;
+  border-color:#D9BBA5!important;
+  box-shadow:0 13px 30px rgba(32,35,41,.09)!important;
+}
+body.ds8-home #services .service-card:focus-visible,
+body.ds8-home #case-studies .case-card:focus-visible,
+body.ds8-home .insight-list>a:focus-visible{
+  outline:3px solid rgba(198,93,0,.42)!important;
+  outline-offset:4px;
+}
+body.ds8-home #why-us .principle-grid article{
+  border-radius:10px!important;
+}
+body.ds8-home .ds8-home-faq-list details{
+  border-radius:8px!important;
+  transition:border-color .18s ease,box-shadow .18s ease!important;
+}
+body.ds8-home .ds8-home-faq-list details[open]{
+  box-shadow:0 7px 20px rgba(32,35,41,.055)!important;
+}
+@media(hover:none){
+  body.ds8-home #services .service-card:hover,
+  body.ds8-home #case-studies .case-card:hover,
+  body.ds8-home #experience .experience-card:hover,
+  body.ds8-home #why-us .principle-grid article:hover,
+  body.ds8-home .insight-list>a:hover{transform:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home #services .service-card,
+  body.ds8-home #case-studies .case-card,
+  body.ds8-home #experience .experience-card,
+  body.ds8-home #why-us .principle-grid article,
+  body.ds8-home .insight-list>a,
+  body.ds8-home .ds8-home-faq-list details{transition:none!important}
+}
