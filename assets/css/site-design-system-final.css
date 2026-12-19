@@ -2307,3 +2307,54 @@ body.story-case-study :is(a,button,summary,[tabindex]):focus-visible{
     white-space:pre-wrap;
   }
 }
+
+
+/* SERVICES PAGE — STAGE 66: RESTORE OFFER SECTION DEPTH
+   Keep the current white-and-charcoal brand language, but restore a subtle
+   surface contrast between the offer area and its individual service panels.
+   No copy, order, pricing, links or interactions are changed. */
+html body.ds8-services-page main .ds8-offers{
+  padding-top:clamp(42px,5.2vw,66px)!important;
+  padding-bottom:clamp(48px,5.8vw,72px)!important;
+  background:#F5F6F8!important;
+  background-color:#F5F6F8!important;
+  background-image:none!important;
+}
+html body.ds8-services-page main .ds8-offers>.ds8-container{
+  align-items:stretch!important;
+  gap:18px!important;
+}
+html body.ds8-services-page main .ds8-offer{
+  background:#FFFFFF!important;
+  background-color:#FFFFFF!important;
+  border:1px solid #E1E5EA!important;
+  border-top:3px solid #C65D00!important;
+  border-radius:6px!important;
+  box-shadow:0 8px 24px rgba(25,35,48,.055)!important;
+}
+html body.ds8-services-page main .ds8-offer:hover{
+  border-color:#D5DAE1!important;
+  border-top-color:#A94F00!important;
+  box-shadow:0 15px 32px rgba(25,35,48,.095)!important;
+}
+html body.ds8-services-page main .ds8-offer-meta{
+  background:#FAFAFB!important;
+  border-bottom:1px solid #ECEEF1!important;
+}
+@media(max-width:760px){
+  html body.ds8-services-page main .ds8-offers{
+    padding-top:34px!important;
+    padding-bottom:42px!important;
+  }
+  html body.ds8-services-page main .ds8-offers>.ds8-container{
+    gap:14px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-services-page main .ds8-offer{
+    transition:none!important;
+  }
+  html body.ds8-services-page main .ds8-offer:hover{
+    transform:none!important;
+  }
+}
