@@ -6448,3 +6448,38 @@ body.ds8-home .ds8-hero .hero-visual{
   border-color:rgba(255,255,255,.24)!important;
   box-shadow:0 26px 65px rgba(0,0,0,.30),0 0 0 7px rgba(255,255,255,.035)!important;
 }
+
+
+/* STAGE 32 — LIGHT-SURFACE TRANSITION SYSTEM
+   Establish a deliberate white / soft-neutral rhythm around the dark sections.
+   Keep all existing section order, content, cards and spacing unchanged. */
+body.ds8-home #services,
+body.ds8-home #experience,
+body.ds8-home #experience + .ds8-section:not(#why-us){
+  background:#FFFFFF!important;
+}
+body.ds8-home #case-studies{
+  background:#F5F6F7!important;
+  border-top:1px solid #E8EBEE!important;
+  border-bottom:1px solid #E8EBEE!important;
+}
+body.ds8-home #experience{
+  border-top:1px solid #F0F1F2;
+}
+body.ds8-home #why-us{
+  border-top:1px solid #343B43!important;
+  border-bottom:1px solid #343B43!important;
+}
+body.ds8-home .ds8-home-faq{
+  background:#F5F6F7!important;
+  border-top:1px solid #E8EBEE!important;
+}
+body.ds8-home .ds8-home-faq-list details{
+  background:#FFFFFF!important;
+}
+@media(max-width:760px){
+  body.ds8-home #case-studies,
+  body.ds8-home .ds8-home-faq{
+    background:#F5F6F7!important;
+  }
+}
