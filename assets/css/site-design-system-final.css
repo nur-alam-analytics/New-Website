@@ -733,3 +733,62 @@ html body.work-with-me-page main>.hero .hero-copy h1 em{
   color:#C65D00!important;
   -webkit-text-fill-color:#C65D00!important;
 }
+
+
+/* ==========================================================
+   NURALAM ANALYTICS — SHARED UX FOUNDATION
+   Consistent brand tokens and accessible interaction states.
+   Layouts, copy and analytical chart palettes remain page-owned.
+   ========================================================== */
+:root{
+  --na-brand-blue:#C65D00;
+  --na-brand-blue-hover:#A94F00;
+  --na-brand-orange:#C65D00;
+  --na-brand-orange-hover:#A94F00;
+  --na-brand-ink:#202329;
+  --na-brand-muted:#626A73;
+  --na-brand-line:#E5E7EB;
+  --na-brand-footer:#17202A;
+  --na-surface:#FFFFFF;
+  --na-surface-soft:#F7F8FA;
+  --na-focus-ring:0 0 0 3px rgba(198,93,0,.24);
+}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  color:var(--na-brand-ink);
+  background-color:var(--na-surface);
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+main{font-family:Inter,"IBM Plex Sans",Arial,sans-serif}
+main :is(h1,h2,h3,h4){
+  font-family:Manrope,"IBM Plex Sans",Arial,sans-serif;
+  letter-spacing:-.025em;
+  text-wrap:balance;
+}
+main :is(p,li){line-height:1.7}
+a,button,[role="button"],input,select,textarea{
+  -webkit-tap-highlight-color:transparent;
+}
+:where(a,button,[role="button"],input,select,textarea):focus-visible{
+  outline:2px solid var(--na-brand-orange);
+  outline-offset:3px;
+  box-shadow:var(--na-focus-ring);
+}
+:where(button,.button,.btn,.nav-cta,.contact-btn){
+  transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+:where(button,.button,.btn,.nav-cta,.contact-btn):active{
+  transform:translateY(1px);
+}
+::selection{background:rgba(198,93,0,.18);color:#202329}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+  }
+}
