@@ -4893,3 +4893,249 @@ body.ds8-home .ds8-home-faq-list summary:focus-visible{
   body.ds8-home .ds8-home-faq-list summary:after{transition:none}
   body.ds8-home .insight-list>a:hover{transform:none}
 }
+
+
+/* SERVICES PAGE FINISH — STAGE 6
+   Refine service offer hierarchy and reading flow without changing any copy,
+   offer order, destinations, prices or existing functionality. */
+body.ds8-services-page .ds8-services-hero{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 82% 24%,rgba(198,93,0,.17),transparent 36%),
+    linear-gradient(118deg,#171d25 0%,#202832 62%,#29323d 100%)!important;
+}
+body.ds8-services-page .ds8-services-hero:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0 0 0 auto;
+  width:min(48%,620px);
+  pointer-events:none;
+  opacity:.22;
+  background-image:
+    linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:38px 38px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 65%);
+  mask-image:linear-gradient(90deg,transparent,#000 65%);
+}
+body.ds8-services-page .ds8-services-hero .ds8-container{position:relative;z-index:1}
+body.ds8-services-page .ds8-services-hero h1{
+  max-width:15ch;
+  font-size:clamp(40px,5.2vw,62px);
+  line-height:1.055;
+  letter-spacing:-.055em;
+  text-wrap:balance;
+}
+body.ds8-services-page .ds8-services-hero h1 span{
+  display:block;
+  margin-top:7px;
+  color:#FFB477!important;
+}
+body.ds8-services-page .ds8-services-intro{
+  max-width:58ch;
+  margin-top:22px;
+  font-size:clamp(17px,1.45vw,19px);
+  line-height:1.7;
+}
+body.ds8-services-page .ds8-services-note{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-top:13px;
+  padding:10px 13px;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:4px;
+  background:rgba(255,255,255,.055);
+}
+body.ds8-services-page .ds8-offers>.ds8-container{align-items:stretch}
+body.ds8-services-page .ds8-offer{
+  position:relative;
+  overflow:hidden;
+  min-height:100%;
+  gap:0;
+  padding:0!important;
+  border-top-width:3px!important;
+  box-shadow:0 7px 24px rgba(32,35,41,.055)!important;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+body.ds8-services-page .ds8-offer:after{
+  content:"";
+  position:absolute;
+  top:0;
+  right:0;
+  width:115px;
+  height:115px;
+  pointer-events:none;
+  background:radial-gradient(circle at 100% 0%,rgba(198,93,0,.09),transparent 72%);
+}
+body.ds8-services-page .ds8-offer:hover{
+  transform:translateY(-4px);
+  border-color:#D9DDE2!important;
+  border-top-color:#A94F00!important;
+  box-shadow:0 16px 34px rgba(32,35,41,.10)!important;
+}
+body.ds8-services-page .ds8-offer-meta{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:9px 12px;
+  min-height:55px;
+  margin:0;
+  padding:13px 25px;
+  border-bottom:1px solid #EEF0F2;
+  background:#FBFCFD;
+  font-size:11px;
+  font-weight:650;
+}
+body.ds8-services-page .ds8-offer-meta span:first-child{
+  display:inline-grid;
+  width:27px;
+  height:27px;
+  place-items:center;
+  padding:0!important;
+  border-radius:4px!important;
+  font-size:11px;
+  font-weight:850;
+  font-variant-numeric:tabular-nums;
+}
+body.ds8-services-page .ds8-offer-meta span:last-child:not(:first-child){
+  margin-left:auto;
+  color:#8B460F!important;
+  font-size:9px;
+  font-weight:850;
+  letter-spacing:.08em;
+}
+body.ds8-services-page .ds8-offer-content{
+  display:flex;
+  flex:1;
+  flex-direction:column;
+  padding:25px 25px 23px;
+}
+body.ds8-services-page .ds8-offer-content h2{
+  max-width:20ch;
+  margin:0 0 12px;
+  font-size:clamp(22px,2vw,26px);
+  line-height:1.2;
+  letter-spacing:-.035em;
+}
+body.ds8-services-page .ds8-offer-content>p{
+  margin:0 0 17px;
+  color:#535C65!important;
+  font-size:14px;
+  line-height:1.72;
+}
+body.ds8-services-page .ds8-offer-content ul{
+  display:grid;
+  gap:9px;
+  margin:0 0 22px;
+  padding-left:19px;
+}
+body.ds8-services-page .ds8-offer-content li{
+  padding-left:3px;
+  color:#535C65!important;
+  font-size:13px;
+  line-height:1.58;
+}
+body.ds8-services-page .ds8-offer-content li::marker{
+  color:#C65D00;
+  font-size:1.05em;
+}
+body.ds8-services-page .ds8-offer-bottom{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px 16px;
+  margin-top:auto;
+  padding-top:17px;
+  border-top:1px solid #E5E7EB!important;
+}
+body.ds8-services-page .ds8-offer-bottom strong{
+  flex:1 1 100%;
+  color:#202329!important;
+  font-size:17px;
+  font-weight:800;
+  letter-spacing:-.02em;
+}
+body.ds8-services-page .ds8-offer-bottom a{
+  display:inline-flex;
+  align-items:center;
+  min-height:34px;
+  font-size:12px;
+  font-weight:800;
+}
+body.ds8-services-page .ds8-offer-bottom a+a{
+  padding-left:15px;
+  border-left:1px solid #E5E7EB;
+}
+body.ds8-services-page .ds8-services-faq .section-heading{
+  max-width:700px;
+  margin-bottom:25px;
+}
+body.ds8-services-page .ds8-services-faq .section-heading h2{
+  max-width:17ch;
+  font-size:clamp(31px,3.6vw,43px);
+  font-weight:800;
+  letter-spacing:-.045em;
+}
+body.ds8-services-page .ds8-faq-list{
+  max-width:900px;
+}
+body.ds8-services-page .ds8-faq-list summary{
+  min-height:66px;
+  padding:20px 48px 19px 2px;
+  font-size:15px;
+  font-weight:750;
+}
+body.ds8-services-page .ds8-faq-list summary:after{
+  display:grid;
+  width:27px;
+  height:27px;
+  place-items:center;
+  border:1px solid #E9C7AE;
+  border-radius:50%;
+  color:#A94F00!important;
+  font-size:18px;
+}
+body.ds8-services-page .ds8-faq-list details p{
+  max-width:780px;
+  padding:0 42px 21px 2px;
+  color:#535C65!important;
+  line-height:1.78;
+}
+body.ds8-services-page .ds8-final{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 88% 20%,rgba(198,93,0,.15),transparent 34%),
+    linear-gradient(118deg,#171d25 0%,#202832 100%)!important;
+}
+body.ds8-services-page .ds8-final .final-inner{
+  align-items:center;
+  gap:32px;
+}
+body.ds8-services-page .ds8-final .final-inner>div{max-width:700px}
+body.ds8-services-page .ds8-final .final-inner h2{
+  max-width:17ch;
+  font-size:clamp(31px,3.6vw,43px);
+  font-weight:800;
+}
+body.ds8-services-page .ds8-final .button-primary{
+  min-height:49px;
+  padding:14px 20px;
+  white-space:nowrap;
+}
+@media(max-width:760px){
+  body.ds8-services-page .ds8-services-hero h1{max-width:14ch}
+  body.ds8-services-page .ds8-offer-meta{padding:12px 20px}
+  body.ds8-services-page .ds8-offer-content{padding:22px 20px}
+  body.ds8-services-page .ds8-offer-bottom a+a{padding-left:0;border-left:0}
+  body.ds8-services-page .ds8-final .final-inner{gap:22px}
+  body.ds8-services-page .ds8-final .button-primary{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-services-page .ds8-offer{transition:none!important}
+  body.ds8-services-page .ds8-offer:hover{transform:none}
+}
