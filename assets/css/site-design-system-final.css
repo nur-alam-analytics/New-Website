@@ -1349,3 +1349,29 @@ body.privacy-page .privacy-content strong{color:#202329}
 body.privacy-page .privacy-content>p:last-child{border-left-color:#C65D00;background:#FFF8F2;color:#626A73}
 body.privacy-page :where(a,button):focus-visible{outline:2px solid #C65D00;outline-offset:3px}
 @media(max-width:600px){body.privacy-page .privacy-hero{padding:50px 0 38px}body.privacy-page .privacy-content{padding-top:34px;padding-bottom:54px}}
+
+
+/* SITE-WIDE BRAND + ACCESSIBILITY QA OVERRIDES — December 2026 */
+html body{
+ --na-brand-orange:#C65D00;--na-brand-orange-hover:#A94F00;
+ --na-brand-blue:#C65D00;--na-brand-blue-hover:#A94F00;
+ --na-home-orange:#C65D00;--na-home-orange-hover:#A94F00;--na-home-orange-soft:#FFF4EA;
+ --site-primary:#C65D00;--blue:#C65D00;--na-violet:#C65D00;--na-sapphire:#C65D00;
+ --na-brand-ink:#202329;--na-brand-muted:#626A73;--na-brand-line:#E5E7EB;
+}
+html body :is(header .primary-nav>a:not(.nav-cta),header .navlinks>a:not(.nav-cta),header nav.links>a:not(.nav-cta)){color:#202329!important}
+html body :is(header .primary-nav>a:not(.nav-cta),header .navlinks>a:not(.nav-cta),header nav.links>a:not(.nav-cta)):is(:hover,:focus-visible,[aria-current="page"]){color:#A94F00!important;-webkit-text-fill-color:#A94F00!important}
+html body :is(header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta){background:#C65D00!important;border-color:#C65D00!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body :is(header .nav-cta,header .primary-nav .nav-cta,header .navlinks .nav-cta):hover{background:#A94F00!important;border-color:#A94F00!important}
+html body main :is(.eyebrow,.kicker,.section-kicker,.section-label,.visual-key,.dashboard-kicker,.dashboard-mark,.principle,.topline,.portfolio-note){color:#A94F00!important}
+html body main :is(.hero h1 em,.article-hero h1 em,.contact-hero h1 em){color:#C65D00!important}
+html body main :is(a.button,a.btn,.button.primary,.button-primary,.primary-button,.contact-btn,.contact-submit){background:#C65D00!important;border-color:#C65D00!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main :is(a.button,a.btn,.button.primary,.button-primary,.primary-button,.contact-btn,.contact-submit):hover{background:#A94F00!important;border-color:#A94F00!important}
+html body footer.na-footer{border-top-color:#C65D00!important}
+html body footer.na-footer :is(.na-footer-column a,.na-footer-bottom a):is(:hover,:focus-visible){color:#A94F00!important;-webkit-text-fill-color:#A94F00!important}
+html body :is(.site-footer a,.footer-links a):hover{color:#A94F00!important;text-decoration-color:#A94F00!important}
+html body :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid #C65D00!important;outline-offset:3px}
+html body main :is(a,button,.btn,.button,.button-primary,.primary-button,.contact-btn,.contact-submit){-webkit-tap-highlight-color:rgba(198,93,0,.14)}
+html body main :is(section[id],article[id],div[id]){scroll-margin-top:110px}
+@media(max-width:760px){html body main :is(a.button,a.btn,.button.primary,.button-primary,.primary-button,.contact-btn,.contact-submit){min-height:44px}}
+@media(prefers-reduced-motion:reduce){html body *,html body *::before,html body *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
