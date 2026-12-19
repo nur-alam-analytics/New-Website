@@ -10510,3 +10510,20 @@ html body.ds8-home main .ds8-hero .hero-visual-caption span{
     padding:13px 15px!important;
   }
 }
+
+/* PORTRAIT CAPTION — WIDER, OPTICALLY ALIGNED WITH THE PHOTO */
+html body.ds8-home main .ds8-hero .hero-visual-caption{
+  width:calc(100% + 28px)!important;
+  max-width:calc(100% + 28px)!important;
+  margin:13px 0 0 -14px!important;
+  padding:15px 21px 16px!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:640px){
+  html body.ds8-home main .ds8-hero .hero-visual-caption{
+    width:calc(100% + 16px)!important;
+    max-width:calc(100% + 16px)!important;
+    margin:11px 0 0 -8px!important;
+    padding:13px 17px!important;
+  }
+}
