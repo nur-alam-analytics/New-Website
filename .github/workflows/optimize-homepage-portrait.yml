@@ -1,0 +1,90 @@
+name: Optimise homepage portrait
+
+on:
+  push:
+    paths:
+      - ".github/workflows/optimize-homepage-portrait.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  optimise:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image processor
+        run: python -m pip install --upgrade Pillow
+
+      - name: Generate responsive WebP portraits and update homepage
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          from PIL import Image
+
+          root = Path(".")
+          source = root / "assets/nur-alam-professional-portrait-3507x4035-Photoroom (1).png"
+          html_path = root / "index.html"
+
+          if not source.is_file():
+              raise SystemExit(f"Original portrait not found: {source}")
+
+          with Image.open(source) as original:
+              image = original.convert("RGBA")
+              width, height = image.size
+              for target_width in (480, 768, 1200):
+                  if target_width >= width:
+                      continue
+                  target_height = round(height * target_width / width)
+                  resized = image.resize((target_width, target_height), Image.Resampling.LANCZOS)
+                  output = root / f"assets/nur-alam-professional-portrait-{target_width}.webp"
+                  resized.save(output, "WEBP", quality=92, method=6, alpha_quality=100)
+                  print(f"Created {output}: {target_width}x{target_height}, {output.stat().st_size:,} bytes")
+
+          html = html_path.read_text(encoding="utf-8")
+          pattern = re.compile(
+              r'<img src="/assets/nur-alam-professional-portrait-3507x4035-Photoroom%20%281%29\.png"'
+              r' alt="Nur A Alam, customer growth and revenue analytics consultant"[^>]*>'
+          )
+          replacement = (
+              '<picture>\n'
+              '          <source type="image/webp" '
+              'srcset="/assets/nur-alam-professional-portrait-480.webp 480w, '
+              '/assets/nur-alam-professional-portrait-768.webp 768w, '
+              '/assets/nur-alam-professional-portrait-1200.webp 1200w" '
+              'sizes="(max-width: 640px) 88vw, 410px">\n'
+              '          <img src="/assets/nur-alam-professional-portrait-3507x4035-Photoroom%20%281%29.png" '
+              'alt="Nur A Alam, customer growth and revenue analytics consultant" '
+              f'width="{width}" height="{height}" loading="eager" fetchpriority="high" decoding="async">\n'
+              '        </picture>'
+          )
+          updated, count = pattern.subn(lambda _: replacement, html, count=1)
+          if count != 1:
+              raise SystemExit("Could not safely locate the expected homepage portrait markup; no HTML changes made.")
+
+          html_path.write_text(updated, encoding="utf-8")
+          print(f"Updated homepage portrait markup using original dimensions {width}x{height}.")
+          PY
+
+      - name: Commit optimised assets and homepage markup
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/nur-alam-professional-portrait-*.webp index.html
+          if git diff --cached --quiet; then
+            echo "No portrait changes to commit."
+          else
+            git commit -m "Optimise responsive homepage portrait"
+            git push origin HEAD:main
+          fi
