@@ -9766,3 +9766,81 @@ html body.ds8-home main #experience .academic-takeaway{
 html body.ds8-home main .insight-list>a{
   border-left:1px solid #E5E7EB!important;
 }
+
+
+/* STAGE 92 — UNIFY CAPABILITIES AND TOOLS INTO ONE CREDENTIALS BAND
+   One calm section replaces two consecutive horizontal strips. */
+html body.ds8-home main .ds8-credentials-band{
+  padding:26px 0 28px!important;
+  background:#F7F8F9!important;
+  border-top:1px solid #E9ECEF!important;
+  border-bottom:1px solid #E9ECEF!important;
+}
+html body.ds8-home main .ds8-credentials-band .credentials-inner{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr)!important;
+  align-items:center!important;
+  gap:34px!important;
+}
+html body.ds8-home main .ds8-credentials-band .credentials-capabilities,
+html body.ds8-home main .ds8-credentials-band .credentials-tools{min-width:0!important}
+html body.ds8-home main .ds8-credentials-band .capability-label,
+html body.ds8-home main .ds8-credentials-band .tools-strip-label{
+  display:block!important;
+  margin:0 0 13px!important;
+  color:#92501D!important;
+  font-size:9px!important;
+  font-weight:800!important;
+  letter-spacing:.14em!important;
+  line-height:1.4!important;
+}
+html body.ds8-home main .ds8-credentials-band .capability-list{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-start!important;
+  gap:9px 17px!important;
+  margin:0!important;
+}
+html body.ds8-home main .ds8-credentials-band .capability-list li{
+  white-space:normal!important;
+  font-size:12px!important;
+}
+html body.ds8-home main .ds8-credentials-band .tools-strip-list{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  gap:8px 15px!important;
+  margin:0!important;
+  padding:0!important;
+  list-style:none!important;
+}
+html body.ds8-home main .ds8-credentials-band .tools-strip-list li{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:6px!important;
+  min-height:26px!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  color:#34465A!important;
+  font-size:11px!important;
+  font-weight:650!important;
+}
+html body.ds8-home main .ds8-credentials-band .tools-strip-list li img{
+  width:18px!important;height:18px!important;
+}
+html body.ds8-home main .ds8-credentials-band .tools-strip-list .tool-logo-text{
+  color:#34465A!important;
+}
+@media(max-width:900px){
+  html body.ds8-home main .ds8-credentials-band .credentials-inner{
+    grid-template-columns:1fr!important;
+    gap:21px!important;
+  }
+}
+@media(max-width:640px){
+  html body.ds8-home main .ds8-credentials-band{padding:22px 0 23px!important}
+  html body.ds8-home main .ds8-credentials-band .capability-list{gap:10px 15px!important}
+  html body.ds8-home main .ds8-credentials-band .tools-strip-list{gap:9px 13px!important}
+}
