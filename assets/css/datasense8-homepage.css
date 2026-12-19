@@ -6574,3 +6574,17 @@ body.ds8-home .ds8-hero:after{
     mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.24) 55%,transparent 100%)!important;
   }
 }
+
+
+/* STAGE 35 — REMOVE UNWANTED HERO NETWORK AND CIRCULAR ORNAMENTS
+   Keep the small connected-node label mark; remove oversized artwork and clipped circles. */
+body.ds8-home .ds8-hero:before,
+body.ds8-home #why-us:before,
+body.ds8-home .ds8-final:before,
+body.ds8-home #services .service-card:after{
+  content:none!important;
+  display:none!important;
+  background-image:none!important;
+  border:0!important;
+  box-shadow:none!important;
+}
