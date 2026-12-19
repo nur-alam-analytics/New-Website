@@ -7985,3 +7985,83 @@ body.ds8-home .ds8-insights-section .insight-topic,
 body.ds8-home .ds8-home-faq-list details{
   border-radius:6px!important;
 }
+
+
+/* STAGE 69 — APPLE-INSPIRED SYSTEM TYPOGRAPHY
+   Use each platform's native system typeface (San Francisco on Apple devices,
+   Segoe UI on Windows, and the platform UI font elsewhere). Keep Nuralam's
+   existing typographic hierarchy and visual identity; improve only legibility
+   and consistency. No proprietary font files are bundled. */
+body.ds8-home{
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --display-font:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-family:var(--font)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+  font-synthesis:none;
+}
+body.ds8-home :where(h1,h2,h3,h4,h5,h6,p,a,li,button,small,strong,span,label,figcaption,th,td){
+  font-family:var(--font)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+}
+body.ds8-home :where(h1,h2){
+  font-weight:750;
+  font-synthesis:none;
+}
+body.ds8-home .hero-copy h1{
+  letter-spacing:-.045em!important;
+  line-height:1.07!important;
+}
+body.ds8-home .section-heading h2,
+body.ds8-home .final-inner h2{
+  letter-spacing:-.035em!important;
+  line-height:1.14!important;
+}
+body.ds8-home :where(h3,h4){
+  letter-spacing:-.018em;
+}
+body.ds8-home :where(p,li){
+  line-height:1.7;
+}
+body.ds8-home .service-card p,
+body.ds8-home .case-card>p:not(.case-subtitle),
+body.ds8-home .insight-topic p,
+body.ds8-home #experience .experience-description,
+body.ds8-home #why-us .principle-grid p{
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.ds8-home #case-studies .case-card .case-subtitle,
+body.ds8-home #case-studies .case-card .metric-caption{
+  font-size:13px!important;
+  line-height:1.55!important;
+}
+body.ds8-home #case-studies .case-card .case-signal-label{
+  font-size:9px!important;
+  line-height:1.4!important;
+}
+body.ds8-home .section-heading .eyebrow,
+body.ds8-home .capability-label,
+body.ds8-home .tools-strip-label,
+body.ds8-home #experience .experience-type,
+body.ds8-home .ds8-insights-section .insight-featured>span:first-child,
+body.ds8-home .ds8-insights-section .insight-topic>span:first-child{
+  font-size:10px!important;
+}
+body.ds8-home .case-card .card-link,
+body.ds8-home .service-card .card-link,
+body.ds8-home .insight-topic .card-link{
+  font-size:11px!important;
+}
+@media(max-width:640px){
+  body.ds8-home .hero-copy h1{letter-spacing:-.04em!important}
+  body.ds8-home .section-heading h2{letter-spacing:-.03em!important}
+  body.ds8-home .service-card p,
+  body.ds8-home .case-card>p:not(.case-subtitle),
+  body.ds8-home .insight-topic p,
+  body.ds8-home #experience .experience-description,
+  body.ds8-home #why-us .principle-grid p{
+    font-size:14px!important;
+  }
+}
