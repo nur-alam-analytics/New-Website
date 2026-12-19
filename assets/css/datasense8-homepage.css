@@ -4631,3 +4631,91 @@ body.ds8-home .hero-actions .text-link:hover{
 @media(prefers-reduced-motion:reduce){
   body.ds8-home .hero-actions .text-link{transition:none}
 }
+
+
+/* SELECTED WORK — STAGE 3A
+   Give the existing project metrics a stronger evidence-panel treatment.
+   No project text, values, disclosures, links or section order are changed. */
+body.ds8-home #case-studies .case-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  min-width:0;
+  isolation:isolate;
+  background:
+    linear-gradient(145deg,rgba(255,255,255,1) 0%,rgba(255,255,255,1) 76%,rgba(255,247,240,.72) 100%);
+}
+body.ds8-home #case-studies .case-card:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  top:0;
+  right:0;
+  width:92px;
+  height:92px;
+  opacity:.45;
+  background:radial-gradient(circle at 100% 0%,rgba(198,93,0,.11),transparent 72%);
+  pointer-events:none;
+}
+body.ds8-home #case-studies .case-card .case-metric{
+  position:relative;
+  margin:0 -22px;
+  padding:15px 22px 5px;
+  border-top:1px solid #F0E3D9;
+  background:linear-gradient(90deg,#FFF7F0 0%,#FFFCF9 100%);
+  color:#A94F00!important;
+  font-size:clamp(32px,3vw,40px);
+  line-height:1.08;
+  letter-spacing:-.05em;
+}
+body.ds8-home #case-studies .case-card .metric-caption{
+  margin:0 -22px 14px;
+  padding:4px 22px 13px;
+  border-bottom:1px solid #F0E3D9;
+  background:#FFFCF9;
+  color:#424A53!important;
+  font-size:12px;
+  line-height:1.5;
+}
+body.ds8-home #case-studies .case-card>p:not(:first-of-type){
+  flex:0 0 auto;
+}
+body.ds8-home #case-studies .case-card .card-link{
+  margin-top:auto;
+}
+body.ds8-home #case-studies .case-card:focus-visible{
+  outline:3px solid rgba(198,93,0,.45);
+  outline-offset:4px;
+}
+body.ds8-home #case-studies .section-more{
+  gap:10px;
+  padding-inline:17px;
+  border-color:#D9C1AE;
+  background:#fff;
+  color:#85420D!important;
+  font-weight:800;
+}
+body.ds8-home #case-studies .section-more:after{
+  content:"↗";
+  font-size:15px;
+  line-height:1;
+  transition:transform .18s ease;
+}
+body.ds8-home #case-studies .section-more:hover:after{
+  transform:translate(2px,-2px);
+}
+@media(max-width:640px){
+  body.ds8-home #case-studies .case-card .case-metric{
+    margin-inline:-20px;
+    padding:14px 20px 5px;
+    font-size:35px;
+  }
+  body.ds8-home #case-studies .case-card .metric-caption{
+    margin-inline:-20px;
+    padding-inline:20px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home #case-studies .section-more:after{transition:none}
+}
