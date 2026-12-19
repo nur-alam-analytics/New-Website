@@ -7276,3 +7276,223 @@ body.ds8-home #services .services-section-footer a:hover{
   body.ds8-home #services .service-card .card-link span{transition:none!important}
   body.ds8-home #services .service-card:hover{transform:none!important}
 }
+
+
+/* STAGE 58 — EDITORIAL PORTFOLIO PRESENTATION
+   Make the move from services to evidence feel deliberate, premium and easy to scan.
+   Preserve all study figures, disclosures, card content and destinations. */
+body.ds8-home #case-studies{
+  position:relative!important;
+  overflow:hidden!important;
+  background:linear-gradient(180deg,#f5f6f8 0%,#fbfbfc 48%,#f4f5f7 100%)!important;
+  border-top:1px solid #e9edf1!important;
+  border-bottom:1px solid #e7eaee!important;
+}
+body.ds8-home #case-studies>.ds8-container{
+  position:relative!important;
+}
+body.ds8-home #case-studies .section-heading{
+  max-width:850px!important;
+  margin-bottom:31px!important;
+}
+body.ds8-home #case-studies .section-heading h2{
+  max-width:760px!important;
+  margin:0 0 13px!important;
+  font-size:clamp(35px,4vw,48px)!important;
+  line-height:1.08!important;
+  letter-spacing:-.05em!important;
+}
+body.ds8-home #case-studies .portfolio-intro{
+  max-width:650px!important;
+  margin:0 0 18px!important;
+  color:#56616d!important;
+  font-size:16px!important;
+  line-height:1.7!important;
+}
+body.ds8-home #case-studies .portfolio-confidentiality{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:10px!important;
+  max-width:100%!important;
+  margin:0!important;
+  padding:10px 14px!important;
+  border:1px solid #e5d8cc!important;
+  border-left:3px solid #C65D00!important;
+  border-radius:4px!important;
+  background:rgba(255,255,255,.78)!important;
+}
+body.ds8-home #case-studies .portfolio-confidentiality:before{
+  content:"i"!important;
+  display:grid!important;
+  place-items:center!important;
+  flex:0 0 18px!important;
+  width:18px!important;
+  height:18px!important;
+  border:1px solid #c98a5c!important;
+  border-radius:50%!important;
+  color:#98501d!important;
+  font:700 11px/1 Inter,Arial,sans-serif!important;
+}
+body.ds8-home #case-studies .portfolio-confidentiality p{
+  margin:0!important;
+  color:#535c65!important;
+  font-size:11px!important;
+  line-height:1.5!important;
+}
+body.ds8-home #case-studies .case-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:17px!important;
+  align-items:stretch!important;
+}
+body.ds8-home #case-studies .case-card{
+  position:relative!important;
+  display:flex!important;
+  flex-direction:column!important;
+  min-width:0!important;
+  min-height:470px!important;
+  padding:24px 23px 21px!important;
+  overflow:hidden!important;
+  border:1px solid #e0e4e8!important;
+  border-radius:8px!important;
+  background:#fff!important;
+  box-shadow:0 8px 25px rgba(25,35,46,.055)!important;
+  text-decoration:none!important;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease!important;
+}
+body.ds8-home #case-studies .case-card:before{
+  content:""!important;
+  position:absolute!important;
+  top:0!important;
+  left:0!important;
+  width:100%!important;
+  height:3px!important;
+  background:linear-gradient(90deg,#C65D00,#e7a16a 70%,transparent)!important;
+}
+body.ds8-home #case-studies .case-card:hover{
+  transform:translateY(-5px)!important;
+  border-color:#d7c4b3!important;
+  box-shadow:0 18px 38px rgba(25,35,46,.105)!important;
+}
+body.ds8-home #case-studies .case-card .case-label{
+  color:#9e4c0a!important;
+  font-size:9px!important;
+  font-weight:800!important;
+  letter-spacing:.12em!important;
+}
+body.ds8-home #case-studies .case-card .case-context{
+  align-self:flex-start!important;
+  margin:10px 0 13px!important;
+  padding:5px 7px!important;
+  border:1px solid #e8ebee!important;
+  border-radius:3px!important;
+  background:#f8f9fa!important;
+  color:#68727d!important;
+  font-size:8px!important;
+  line-height:1.35!important;
+  font-weight:750!important;
+  letter-spacing:.07em!important;
+}
+body.ds8-home #case-studies .case-card h3{
+  margin:0 0 5px!important;
+  color:#202832!important;
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+  font-size:21px!important;
+  line-height:1.25!important;
+  letter-spacing:-.035em!important;
+  font-weight:800!important;
+}
+body.ds8-home #case-studies .case-card>p:first-of-type{
+  margin:0 0 17px!important;
+  color:#737c86!important;
+  font-size:11px!important;
+  line-height:1.5!important;
+}
+body.ds8-home #case-studies .case-card .case-metric{
+  display:block!important;
+  margin:0!important;
+  color:#a94f00!important;
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+  font-size:clamp(34px,3vw,42px)!important;
+  line-height:1.05!important;
+  letter-spacing:-.055em!important;
+  font-weight:800!important;
+}
+body.ds8-home #case-studies .case-card .metric-caption{
+  display:block!important;
+  min-height:38px!important;
+  margin:7px 0 0!important;
+  color:#59636e!important;
+  font-size:11px!important;
+  line-height:1.5!important;
+}
+body.ds8-home #case-studies .case-card .case-signal{
+  margin:17px 0 15px!important;
+  padding:12px 0 10px!important;
+  border-top:1px solid #edf0f2!important;
+  border-bottom:1px solid #edf0f2!important;
+}
+body.ds8-home #case-studies .case-card>p:not(:first-of-type){
+  margin:0 0 16px!important;
+  color:#4d5863!important;
+  font-size:12px!important;
+  line-height:1.65!important;
+}
+body.ds8-home #case-studies .case-card .card-link{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:12px!important;
+  margin-top:auto!important;
+  padding-top:14px!important;
+  border-top:1px solid #edf0f2!important;
+  color:#9e4c0a!important;
+  font-size:11px!important;
+  line-height:1.4!important;
+  font-weight:800!important;
+  letter-spacing:.025em!important;
+}
+body.ds8-home #case-studies .portfolio-more-note{
+  margin:23px 0 4px!important;
+  color:#66717c!important;
+  font-size:12px!important;
+  line-height:1.6!important;
+}
+body.ds8-home #case-studies .section-more{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:45px!important;
+  margin-top:13px!important;
+  padding:0 17px!important;
+  border:1px solid #a94f00!important;
+  border-radius:4px!important;
+  background:#a94f00!important;
+  color:#fff!important;
+  font-size:12px!important;
+  font-weight:800!important;
+  text-decoration:none!important;
+  transition:background .18s ease,transform .18s ease!important;
+}
+body.ds8-home #case-studies .section-more:hover{
+  transform:translateY(-2px)!important;
+  background:#873f00!important;
+  border-color:#873f00!important;
+}
+@media(max-width:980px){
+  body.ds8-home #case-studies .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.ds8-home #case-studies .case-card{min-height:450px!important}
+}
+@media(max-width:640px){
+  body.ds8-home #case-studies .section-heading h2{font-size:clamp(31px,8vw,39px)!important}
+  body.ds8-home #case-studies .portfolio-intro{font-size:14px!important}
+  body.ds8-home #case-studies .case-grid{grid-template-columns:1fr!important;gap:13px!important}
+  body.ds8-home #case-studies .case-card{min-height:0!important;padding:22px 20px 19px!important}
+  body.ds8-home #case-studies .case-card .metric-caption{min-height:0!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home #case-studies .case-card,
+  body.ds8-home #case-studies .section-more{transition:none!important}
+  body.ds8-home #case-studies .case-card:hover,
+  body.ds8-home #case-studies .section-more:hover{transform:none!important}
+}
