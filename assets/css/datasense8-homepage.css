@@ -10846,3 +10846,18 @@ body.ds8-home .client-story-permission{
   body.ds8-home .client-story-quote{padding:23px 20px 20px}
   body.ds8-home .client-story-quote blockquote{font-size:18px}
 }
+
+
+/* Two-story client carousel: manual controls, no autoplay. */
+body.ds8-home .client-story-slide[hidden]{display:none!important}
+body.ds8-home .client-story-slide-heading{margin:0 0 16px}
+body.ds8-home .client-story-slide-heading h3{margin:7px 0 5px;color:#172744;font-size:clamp(21px,2.2vw,27px);line-height:1.25;font-weight:750;letter-spacing:-.025em}
+body.ds8-home .client-story-slide-heading p{margin:0;color:#526174;font-size:12px;line-height:1.55;font-weight:600}
+body.ds8-home .client-story-index{color:#8b5a4d;font-size:10px;font-weight:800;letter-spacing:.13em}
+body.ds8-home .client-story-controls{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin-top:18px}
+body.ds8-home .client-story-nav{appearance:none;border:1px solid #d8dee6;border-radius:5px;background:#fff;color:#172744;padding:9px 13px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+body.ds8-home .client-story-nav:hover:not(:disabled){border-color:#8b5a4d;color:#754536}
+body.ds8-home .client-story-nav:focus-visible{outline:3px solid rgba(117,69,54,.35);outline-offset:3px}
+body.ds8-home .client-story-nav:disabled{opacity:.42;cursor:not-allowed}
+body.ds8-home .client-story-count{color:#697789;font-size:11px;font-weight:750;font-variant-numeric:tabular-nums}
+@media(max-width:760px){body.ds8-home .client-story-controls{justify-content:space-between;margin-top:14px}}
