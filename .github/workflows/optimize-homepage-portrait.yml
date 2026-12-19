@@ -34,7 +34,7 @@ jobs:
           from PIL import Image
 
           root = Path(".")
-          source = root / "assets/images/home/hero-portrait-Photoroom.png"
+          source = root / "assets/nur-alam-professional-portrait-3507x4035-Photoroom (1).png"
           html_path = root / "index.html"
 
           if not source.is_file():
@@ -54,7 +54,7 @@ jobs:
 
           html = html_path.read_text(encoding="utf-8")
           pattern = re.compile(
-              r'<img src="/assets/images/home/hero-portrait-Photoroom\.png"'
+              r'<img src="/assets/images/home/nur-alam-professional-portrait-3507x4035-Photoroom \\(1\\)\.png"'
               r' alt="Nur A Alam, customer growth and revenue analytics consultant"[^>]*>'
           )
           replacement = (
@@ -64,7 +64,7 @@ jobs:
               '/assets/nur-alam-professional-portrait-768.webp 768w, '
               '/assets/nur-alam-professional-portrait-1200.webp 1200w" '
               'sizes="(max-width: 640px) 88vw, 410px">\n'
-              '          <img src="/assets/images/home/hero-portrait-Photoroom.png" '
+              '          <img src="/assets/images/home/nur-alam-professional-portrait-3507x4035-Photoroom (1).png" '
               'alt="Nur A Alam, customer growth and revenue analytics consultant" '
               f'width="{width}" height="{height}" loading="eager" fetchpriority="high" decoding="async">\n'
               '        </picture>'
