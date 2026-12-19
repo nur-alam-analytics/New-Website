@@ -6430,3 +6430,21 @@ body.ds8-home .ds8-final .final-inner .eyebrow:before{
   background-position:center;
   background-size:contain;
 }
+
+
+/* STAGE 31 — DARK SECTION PALETTE BRIDGE
+   Bring the hero into the same charcoal family as the two network-led sections. */
+body.ds8-home .ds8-hero{
+  background:
+    radial-gradient(ellipse at 82% 18%,rgba(198,93,0,.19),transparent 34%),
+    linear-gradient(116deg,#171D25 0%,#242C35 58%,#202329 100%)!important;
+}
+body.ds8-home .ds8-hero .hero-copy .eyebrow{color:#FFB477!important}
+body.ds8-home .ds8-hero .hero-copy h1,
+body.ds8-home .ds8-hero .hero-copy h1 span{color:#FFFFFF!important}
+body.ds8-home .ds8-hero .hero-lede{color:#E0E5EA!important}
+body.ds8-home .ds8-hero .hero-note{color:#C5CDD5!important}
+body.ds8-home .ds8-hero .hero-visual{
+  border-color:rgba(255,255,255,.24)!important;
+  box-shadow:0 26px 65px rgba(0,0,0,.30),0 0 0 7px rgba(255,255,255,.035)!important;
+}
