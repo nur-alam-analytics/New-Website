@@ -9108,3 +9108,103 @@ body.ds8-home .ds8-insights-section .section-more{
   body.ds8-home .ds8-insights-section .insight-featured:hover,
   body.ds8-home .ds8-insights-section .insight-topic:hover{transform:none!important}
 }
+
+
+/* STAGE 81 — FAQ REFINEMENT
+   Improve the FAQ's reading rhythm and interaction clarity.
+   Preserve all five questions, answers, pricing details and links verbatim. */
+body.ds8-home .ds8-home-faq{
+  padding-top:clamp(66px,7vw,92px)!important;
+  padding-bottom:clamp(66px,7vw,92px)!important;
+  background:#f5f7f9!important;
+  border-top:1px solid #e6ebef!important;
+  border-bottom:1px solid #e6ebef!important;
+}
+body.ds8-home .ds8-home-faq .section-heading{
+  max-width:760px!important;
+  margin-bottom:27px!important;
+}
+body.ds8-home .ds8-home-faq .section-heading h2{
+  color:#17283d!important;
+  font-size:clamp(34px,4vw,45px)!important;
+  line-height:1.1!important;
+  letter-spacing:-.045em!important;
+}
+body.ds8-home .ds8-home-faq-list{
+  max-width:900px!important;
+  border:0!important;
+  display:grid!important;
+  gap:9px!important;
+}
+body.ds8-home .ds8-home-faq-list details{
+  margin:0!important;
+  overflow:hidden!important;
+  border:1px solid #dfe5ea!important;
+  border-radius:5px!important;
+  background:#fff!important;
+  box-shadow:0 3px 12px rgba(20,39,58,.025)!important;
+  transition:border-color .18s ease,box-shadow .18s ease,background .18s ease!important;
+}
+body.ds8-home .ds8-home-faq-list details[open]{
+  border-color:#d5a17f!important;
+  background:#fff!important;
+  box-shadow:0 8px 22px rgba(20,39,58,.06)!important;
+}
+body.ds8-home .ds8-home-faq-list summary{
+  min-height:66px!important;
+  display:flex!important;
+  align-items:center!important;
+  padding:18px 64px 18px 21px!important;
+  color:#1a2d43!important;
+  font-size:16px!important;
+  font-weight:700!important;
+  line-height:1.45!important;
+  letter-spacing:-.012em!important;
+}
+body.ds8-home .ds8-home-faq-list summary:after{
+  right:19px!important;
+  width:27px!important;
+  height:27px!important;
+  border:1px solid #e5c4ae!important;
+  background:#fffaf6!important;
+  color:#a64f0c!important;
+  font-size:18px!important;
+  font-weight:500!important;
+}
+body.ds8-home .ds8-home-faq-list details[open] summary:after{
+  background:#fff1e7!important;
+  color:#8e430d!important;
+}
+body.ds8-home .ds8-home-faq-list details>p{
+  max-width:790px!important;
+  padding:0 62px 22px 21px!important;
+  color:#536171!important;
+  font-size:14px!important;
+  line-height:1.8!important;
+}
+body.ds8-home .ds8-home-faq-list a{
+  color:#98480d!important;
+  font-weight:750!important;
+  text-underline-offset:3px!important;
+}
+body.ds8-home .ds8-home-faq-list a:hover{color:#713608!important}
+body.ds8-home .ds8-home-faq-list summary:focus-visible{
+  outline:3px solid rgba(198,93,0,.5)!important;
+  outline-offset:-4px!important;
+  border-radius:3px!important;
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-home-faq .section-heading{margin-bottom:21px!important}
+  body.ds8-home .ds8-home-faq .section-heading h2{font-size:clamp(31px,8vw,39px)!important}
+  body.ds8-home .ds8-home-faq-list{gap:8px!important}
+  body.ds8-home .ds8-home-faq-list summary{
+    min-height:62px!important;
+    padding:17px 53px 17px 16px!important;
+    font-size:15px!important;
+  }
+  body.ds8-home .ds8-home-faq-list summary:after{right:14px!important}
+  body.ds8-home .ds8-home-faq-list details>p{padding:0 17px 19px!important;font-size:14px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .ds8-home-faq-list details{transition:none!important}
+}
