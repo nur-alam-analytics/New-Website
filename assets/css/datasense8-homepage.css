@@ -4522,3 +4522,112 @@ body.ds8-home .na-footer-bottom a:hover{color:#A94F00!important}
   body.ds8-home #experience .experience-card,
   body.ds8-home .na-footer-column a{transition:none}
 }
+
+
+/* SIGNATURE HOMEPAGE ART DIRECTION — STAGE 2A
+   Refine the existing hero without changing content, structure or navigation. */
+body.ds8-home .ds8-hero{
+  position:relative;
+  isolation:isolate;
+  background-color:#171E27!important;
+  background-image:
+    radial-gradient(ellipse at 78% 28%,rgba(198,93,0,.19),transparent 34%),
+    linear-gradient(116deg,#151C25 0%,#202A35 58%,#17232E 100%)!important;
+}
+body.ds8-home .ds8-hero:after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:0;
+  pointer-events:none;
+  opacity:.34;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(ellipse at 79% 42%,#000 0%,rgba(0,0,0,.72) 34%,transparent 72%);
+  mask-image:radial-gradient(ellipse at 79% 42%,#000 0%,rgba(0,0,0,.72) 34%,transparent 72%);
+}
+body.ds8-home .ds8-hero:before{
+  z-index:0;
+  border-color:rgba(255,255,255,.10);
+  box-shadow:0 0 0 42px rgba(255,255,255,.018),0 0 0 84px rgba(255,255,255,.012);
+}
+body.ds8-home .ds8-hero .hero-inner{z-index:1}
+body.ds8-home .hero-copy .eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:20px;
+  color:#FFBD8A!important;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.16em;
+}
+body.ds8-home .hero-copy .eyebrow:before{
+  content:"";
+  display:inline-block;
+  width:25px;
+  height:2px;
+  background:#C65D00;
+}
+body.ds8-home .hero-copy h1{
+  max-width:14.5ch;
+  font-size:clamp(43px,5.25vw,68px);
+  line-height:1.045;
+  letter-spacing:-.058em;
+  text-wrap:balance;
+}
+body.ds8-home .hero-copy h1 span{
+  color:#FFB477!important;
+  text-decoration:underline;
+  text-decoration-color:rgba(198,93,0,.72);
+  text-decoration-thickness:3px;
+  text-underline-offset:8px;
+  text-decoration-skip-ink:none;
+}
+body.ds8-home .hero-lede{
+  max-width:54ch;
+  color:#E5E9EE!important;
+  font-size:clamp(16px,1.3vw,18px);
+  line-height:1.78;
+}
+body.ds8-home .hero-visual{
+  border:1px solid rgba(255,255,255,.23);
+  border-radius:9px;
+  background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.025));
+  box-shadow:0 28px 70px rgba(0,0,0,.32),0 0 0 7px rgba(255,255,255,.025);
+}
+body.ds8-home .hero-visual:before{
+  border-color:rgba(255,255,255,.16);
+}
+body.ds8-home .hero-visual-caption{
+  border-top:1px solid rgba(255,255,255,.18);
+  background:linear-gradient(90deg,rgba(15,21,28,.96),rgba(15,21,28,.82));
+}
+body.ds8-home .hero-actions .button-primary{
+  min-height:49px;
+  padding:13px 21px;
+  border-radius:5px!important;
+  letter-spacing:.005em;
+}
+body.ds8-home .hero-actions .text-link{
+  color:#F7F8FA!important;
+  border-bottom-color:rgba(255,255,255,.42);
+  transition:color .18s ease,border-color .18s ease;
+}
+body.ds8-home .hero-actions .text-link:hover{
+  color:#FFBD8A!important;
+  border-bottom-color:#C65D00;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-hero:after{
+    opacity:.22;
+    -webkit-mask-image:radial-gradient(ellipse at 80% 72%,#000 0%,transparent 70%);
+    mask-image:radial-gradient(ellipse at 80% 72%,#000 0%,transparent 70%);
+  }
+  body.ds8-home .hero-copy h1{max-width:16ch}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .hero-actions .text-link{transition:none}
+}
