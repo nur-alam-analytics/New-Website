@@ -5574,15 +5574,15 @@ body.ds8-home .ds8-final:before{
   content:"";
   position:absolute;
   inset:0 0 0 auto;
-  width:min(42%,520px);
+  width:min(48%,560px);
   pointer-events:none;
   opacity:.15;
-  background-image:
-    linear-gradient(rgba(255,255,255,.10) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(255,255,255,.10) 1px,transparent 1px);
-  background-size:38px 38px;
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000);
-  mask-image:linear-gradient(90deg,transparent,#000);
+  background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 440' fill='none'><g stroke='%23FFB477' stroke-opacity='.7' stroke-width='1.25'><path d='M55 98 150 54 238 112 330 58 426 112 510 62M55 98 98 210 192 188 238 112 292 244 386 206 426 112 510 62M98 210 54 328 156 374 192 188 292 244 330 354 386 206 474 300 510 62M156 374 252 318 330 354 386 206 474 300 530 382M192 188 252 318M292 244 252 318M386 206 474 300'/></g><g fill='%23171D25' stroke='%23FFB477' stroke-width='1.6'><circle cx='55' cy='98' r='4'/><circle cx='150' cy='54' r='3'/><circle cx='238' cy='112' r='5'/><circle cx='330' cy='58' r='3.5'/><circle cx='426' cy='112' r='5'/><circle cx='510' cy='62' r='4'/><circle cx='98' cy='210' r='4'/><circle cx='192' cy='188' r='5'/><circle cx='292' cy='244' r='4'/><circle cx='386' cy='206' r='5'/><circle cx='54' cy='328' r='3'/><circle cx='156' cy='374' r='4'/><circle cx='252' cy='318' r='5'/><circle cx='330' cy='354' r='3.5'/><circle cx='474' cy='300' r='4'/><circle cx='530' cy='382' r='3'/></g></svg>");
+  background-repeat:no-repeat;
+  background-position:right center;
+  background-size:contain;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 42%,#000 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,#000 42%,#000 100%);
 }
 body.ds8-home .ds8-final .final-inner{
   position:relative;
@@ -6412,6 +6412,20 @@ body.ds8-home .ds8-hero .hero-copy .eyebrow:before{
   flex:0 0 24px;
   background-color:transparent!important;
   background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 14' fill='none'><path d='M3 7 11.8 3 21 9' stroke='%23FFB477' stroke-width='1.25'/><circle cx='3' cy='7' r='2' fill='%23171E27' stroke='%23FFB477' stroke-width='1.25'/><circle cx='11.8' cy='3' r='2' fill='%23171E27' stroke='%23FFB477' stroke-width='1.25'/><circle cx='21' cy='9' r='2' fill='%23171E27' stroke='%23FFB477' stroke-width='1.25'/></svg>");
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:contain;
+}
+
+
+/* STAGE 30 — CLOSING SECTION MOTIF CONTINUITY
+   Replace the unrelated grid texture with the same connected-node signature. */
+body.ds8-home .ds8-final .final-inner .eyebrow:before{
+  width:24px;
+  height:14px;
+  flex:0 0 24px;
+  background-color:transparent!important;
+  background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 14' fill='none'><path d='M3 7 11.8 3 21 9' stroke='%23FFB477' stroke-width='1.25'/><circle cx='3' cy='7' r='2' fill='%23171D25' stroke='%23FFB477' stroke-width='1.25'/><circle cx='11.8' cy='3' r='2' fill='%23171D25' stroke='%23FFB477' stroke-width='1.25'/><circle cx='21' cy='9' r='2' fill='%23171D25' stroke='%23FFB477' stroke-width='1.25'/></svg>");
   background-repeat:no-repeat;
   background-position:center;
   background-size:contain;
