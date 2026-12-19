@@ -10863,6 +10863,207 @@ body.ds8-home .client-story-count{color:#697789;font-size:11px;font-weight:750;f
 @media(max-width:760px){body.ds8-home .client-story-controls{justify-content:space-between;margin-top:14px}}
 
 
+/* CLIENT STORY — premium editorial case-study presentation. */
+body.ds8-home .client-story-section .client-story-heading{max-width:820px;margin-bottom:34px}
+body.ds8-home .client-story-section .client-story-heading .eyebrow{color:#9a5b37;letter-spacing:.16em}
+body.ds8-home .client-story-slide{padding:4px 3px 7px}
+body.ds8-home .client-story-slide-heading{
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:9px;
+  margin:0 0 23px;
+  padding:0 0 19px;
+  border-bottom:1px solid #dfe5ec;
+}
+body.ds8-home .client-story-index{
+  display:inline-flex;
+  width:max-content;
+  align-items:center;
+  padding:6px 9px;
+  border:1px solid #ead8cb;
+  border-radius:3px;
+  background:#fff9f5;
+  color:#8c4c2d;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.14em;
+}
+body.ds8-home .client-story-slide-heading h3{
+  max-width:900px;
+  margin:2px 0 0;
+  color:#172744;
+  font-size:clamp(27px,3.1vw,39px);
+  line-height:1.12;
+  font-weight:760;
+  letter-spacing:-.04em;
+}
+body.ds8-home .client-story-slide-heading p{
+  margin:0;
+  color:#687588;
+  font-size:11px;
+  line-height:1.5;
+  font-weight:750;
+  letter-spacing:.075em;
+  text-transform:uppercase;
+}
+body.ds8-home .client-story-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:15px;
+  align-items:stretch;
+}
+body.ds8-home .client-story-narrative{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+body.ds8-home .client-story-narrative article{
+  position:relative;
+  min-width:0;
+  padding:19px 18px 20px;
+  border:1px solid #e1e6ed;
+  border-radius:7px;
+  background:#fff;
+  box-shadow:0 5px 18px rgba(23,39,68,.035);
+}
+body.ds8-home .client-story-narrative article:last-child{border-bottom:1px solid #e1e6ed}
+body.ds8-home .client-story-narrative h3{
+  margin:0 0 11px;
+  color:#8c573e;
+  font-size:10px;
+  line-height:1.35;
+  font-weight:850;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+body.ds8-home .client-story-narrative p{
+  margin:0;
+  color:#46556a;
+  font-size:13px;
+  line-height:1.72;
+}
+body.ds8-home .client-story-narrative article:last-child{
+  border-top:2px solid #c66d36;
+  background:#fffaf6;
+}
+body.ds8-home .client-story-quote{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(210px,.34fr);
+  column-gap:28px;
+  align-items:center;
+  min-width:0;
+  padding:25px 29px 22px;
+  border:1px solid #263955;
+  border-left:4px solid #d47b43;
+  border-radius:7px;
+  background:#172744;
+  box-shadow:0 12px 30px rgba(23,39,68,.11);
+}
+body.ds8-home .client-story-quote-label{
+  grid-column:1;
+  margin:0 0 10px;
+  color:#e8b28e;
+  font-size:9px;
+  line-height:1.4;
+  font-weight:850;
+  letter-spacing:.16em;
+}
+body.ds8-home .client-story-quote blockquote{
+  grid-column:1;
+  margin:0;
+  color:#fff;
+  font-size:clamp(17px,1.65vw,21px);
+  line-height:1.52;
+  font-weight:560;
+  letter-spacing:-.018em;
+}
+body.ds8-home .client-story-attribution{
+  grid-column:2;
+  grid-row:1 / span 2;
+  align-self:center;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:0 0 0 22px;
+  border-top:0;
+  border-left:1px solid rgba(255,255,255,.2);
+}
+body.ds8-home .client-story-initials{
+  flex:0 0 42px;
+  width:42px;
+  height:42px;
+  background:#f4e7dd;
+  color:#75432b;
+}
+body.ds8-home .client-story-attribution strong{color:#fff;font-size:13px}
+body.ds8-home .client-story-attribution small{color:#d8e0ea;font-size:11px;line-height:1.5}
+body.ds8-home .client-story-permission{
+  grid-column:2;
+  margin:9px 0 0;
+  color:#cbd5e1;
+  font-size:10px;
+  line-height:1.5;
+}
+body.ds8-home .client-story-progress{
+  height:3px;
+  margin:20px 3px 0;
+  background:#e6e9ee;
+}
+body.ds8-home .client-story-progress span{background:#c66d36}
+body.ds8-home .client-story-controls{justify-content:space-between;margin-top:14px}
+body.ds8-home .client-story-nav{
+  min-height:43px;
+  border:1px solid #d9e0e8;
+  border-radius:4px;
+  background:#fff;
+  color:#172744;
+  font-size:12px;
+  font-weight:750;
+}
+body.ds8-home .client-story-nav:hover:not(:disabled){
+  border-color:#b96a3e;
+  background:#fff8f3;
+  color:#75432b;
+}
+body.ds8-home .client-story-count{
+  color:#647286;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.1em;
+}
+@media(max-width:760px){
+  body.ds8-home .client-story-section .client-story-heading{margin-bottom:25px}
+  body.ds8-home .client-story-slide-heading{margin-bottom:16px;padding-bottom:15px}
+  body.ds8-home .client-story-slide-heading h3{font-size:clamp(25px,7vw,32px)}
+  body.ds8-home .client-story-narrative{grid-template-columns:1fr;gap:9px}
+  body.ds8-home .client-story-narrative article{padding:16px 16px 17px}
+  body.ds8-home .client-story-quote{
+    grid-template-columns:1fr;
+    gap:0;
+    padding:21px 19px 19px;
+  }
+  body.ds8-home .client-story-quote-label,
+  body.ds8-home .client-story-quote blockquote,
+  body.ds8-home .client-story-attribution,
+  body.ds8-home .client-story-permission{grid-column:1;grid-row:auto}
+  body.ds8-home .client-story-quote blockquote{font-size:18px}
+  body.ds8-home .client-story-attribution{
+    margin-top:19px;
+    padding:15px 0 0;
+    border-top:1px solid rgba(255,255,255,.2);
+    border-left:0;
+  }
+  body.ds8-home .client-story-permission{margin-top:8px}
+  body.ds8-home .client-story-progress{margin-top:14px}
+}
+
+
 /* CLIENT STORY PRESENTATION — editorial horizontal transition with restrained reveal. */
 body.ds8-home .client-story-carousel{min-width:0}
 body.ds8-home .client-story-viewport{
