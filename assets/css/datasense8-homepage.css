@@ -6543,3 +6543,34 @@ body.ds8-home .ds8-home-faq-list details[open]{
   body.ds8-home .insight-list>a,
   body.ds8-home .ds8-home-faq-list details{transition:none!important}
 }
+
+
+/* STAGE 34 — HOMEPAGE MOTIF CLEAN-UP
+   Remove oversized background artwork that appears abruptly between sections.
+   Keep the small connected-node label mark as the single recurring signature.
+   Replace clipped circular card ornaments with clean, quiet card surfaces. */
+body.ds8-home #why-us:before,
+body.ds8-home .ds8-final:before{
+  content:none!important;
+  display:none!important;
+  background-image:none!important;
+}
+body.ds8-home #services .service-card:after{
+  content:none!important;
+  display:none!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+body.ds8-home .ds8-hero:after{
+  opacity:.12!important;
+  background-size:56px 56px!important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 46%,rgba(0,0,0,.42) 100%)!important;
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 46%,rgba(0,0,0,.42) 100%)!important;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-hero:after{
+    opacity:.07!important;
+    -webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.24) 55%,transparent 100%)!important;
+    mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.24) 55%,transparent 100%)!important;
+  }
+}
