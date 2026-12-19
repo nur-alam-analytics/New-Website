@@ -2675,3 +2675,33 @@ html body.case-studies-index main .metrics span{
   -webkit-text-fill-color:#4F5965!important;
   opacity:1!important;
 }
+
+
+/* CASE STUDY SYSTEM ALIGNMENT — SHARED ACCENTS AND LEGIBILITY
+   Apply the site's warm orange accent consistently across individual studies.
+   Preserve chart structure, page-specific content and dark analytical panels. */
+html body.story-case-study main :is(.eyebrow,.story-kicker,.step>b,.validation>span,.limit>span,.hero h1 em,.metric strong,.metrics .metric strong,.big-num,.result-number,.kpi-value,.source a,.text-link){
+  color:#A94F00!important;
+  -webkit-text-fill-color:#A94F00!important;
+}
+html body.story-case-study main :is(.topline,.fill,.model-fill,.rr-fill.accent,.rr-pair i.accent){
+  background-color:#C65D00!important;
+}
+html body.story-case-study main :is(.btn,.button,.rr-button,.cta .btn,.cta .button,.final-cta .btn,.rr-cta .rr-button){
+  background:#C65D00!important;
+  border-color:#C65D00!important;
+  color:#fff!important;
+}
+html body.story-case-study main :is(.btn,.button,.rr-button,.cta .btn,.cta .button,.final-cta .btn,.rr-cta .rr-button):hover{
+  background:#A94F00!important;
+  border-color:#A94F00!important;
+  color:#fff!important;
+}
+html body.story-case-study main :is(.callout,.inline-callout,.ss-note,.rr-note,.portfolio-note,.disclosure){
+  background:#FFF8F2!important;
+  border-color:#E9D4C5!important;
+  color:#535C65!important;
+}
+html body.story-case-study :is(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline-color:#C65D00!important;
+}
