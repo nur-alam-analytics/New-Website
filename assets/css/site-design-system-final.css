@@ -2500,3 +2500,36 @@ body.story-case-study main :is(p,li){
     letter-spacing:-.025em;
   }
 }
+
+
+/* STAGE 72 — WORK WITH ME NATIVE SYSTEM TYPOGRAPHY
+   Align the Work With Me conversion page with the homepage, Services and Case
+   Studies typography. Preserve its existing hierarchy, spacing and content. */
+body.work-with-me-page{
+  --na-font-body:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --na-font-heading:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-family:var(--na-font-body)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+  font-synthesis:none;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.work-with-me-page :is(header,main,footer),
+body.work-with-me-page :is(h1,h2,h3,h4,h5,h6,p,a,li,button,small,strong,span,label,figcaption,th,td,summary){
+  font-family:var(--na-font-body)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+}
+body.work-with-me-page main :is(h1,h2,h3,h4){
+  letter-spacing:-.03em;
+  text-wrap:balance;
+}
+body.work-with-me-page main :is(p,li){
+  line-height:1.7;
+}
+@media(max-width:640px){
+  body.work-with-me-page main :is(h1,h2){
+    letter-spacing:-.025em;
+  }
+}
