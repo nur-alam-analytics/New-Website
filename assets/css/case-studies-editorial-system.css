@@ -1,4 +1,4 @@
-:root{--blue:#0f62fe;--ink:#161b22;--muted:#596574;--line:#dce1e7;--soft:#f5f7f9;--mono:"DM Mono",monospace;--sans:"IBM Plex Sans",sans-serif}
+:root{--blue:#C65D00;--ink:#172744;--muted:#68778a;--line:#d8dee7;--soft:#f4f6f8;--mono:"DM Mono",monospace;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}body.case-studies-index{margin:0;background:#fff;color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:16px;top:16px;z-index:100;background:white;padding:10px}
 .site-header{position:relative;z-index:20;background:#fff;border-bottom:1px solid var(--line)}.nav-shell{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:inline-flex;align-items:center}.brand-logo{width:54px;height:54px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:28px}.navlinks a{color:#27313d;font-size:14px;font-weight:500}.navlinks a[aria-current=page],.navlinks a:hover{color:var(--blue)}.navlinks .nav-cta{padding:10px 16px;border:1px solid var(--blue);border-radius:4px;color:var(--blue)}.menu{display:none}
 .hero{padding:76px 0 68px;background:linear-gradient(180deg,#f6f8fb,#fff)}.hero>.wrap{max-width:1160px}.eyebrow,.card-top,.mono{font:500 10px var(--mono);letter-spacing:.1em;color:#526171}.hero h1{max-width:850px;margin:17px 0;font-size:clamp(42px,5.2vw,64px);line-height:1.06;letter-spacing:-.055em;font-weight:600}.hero h1 em{font-style:normal;color:var(--blue)}.hero .lead{max-width:780px;margin:0;color:#45515f;font-size:19px;line-height:1.55}.disclosure{max-width:900px;margin-top:28px;padding:17px 20px;border:1px solid #d7e3f5;border-left:3px solid var(--blue);background:#edf3fc;color:#465365;font-size:13px;line-height:1.7}.disclosure strong{display:block;margin-bottom:3px;color:#17212c}.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:25px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border:1px solid var(--blue);border-radius:4px;background:var(--blue);color:#fff;font-size:14px;font-weight:600}.button:hover{background:#0043ce;color:#fff;text-decoration:none}.text-link{font-size:14px;font-weight:600}
@@ -9,3 +9,20 @@
 @media(max-width:760px){.wrap{width:min(100% - 36px,620px)}.nav-shell{min-height:70px}.menu{display:flex;flex-direction:column;gap:5px;border:0;background:transparent;padding:10px}.menu span{display:block;width:22px;height:2px;background:#17212c}.navlinks{display:none}.hero{padding:54px 0}.hero .lead{font-size:17px}.section-heading{grid-template-columns:1fr;gap:12px}.studies-section{padding:52px 0 58px}.study-grid{grid-template-columns:1fr}.cta-inner{align-items:flex-start;flex-direction:column;gap:20px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-brand{grid-column:1/-1}}
 @media(max-width:540px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:42px}.hero .lead{font-size:16px}.hero-actions{align-items:flex-start;flex-direction:column;gap:14px}.section-heading h2,.cta-inner h2{font-size:31px}.study-card{padding:20px}.study-card h3{font-size:20px}.metrics,.featured .metrics{grid-template-columns:1fr}.featured .metrics>div:last-child{grid-column:auto;margin-top:0;padding-top:0;border-top:0}.metrics>div,.featured .metrics>div{margin:0 0 12px;padding:0 0 12px;border:0;border-bottom:1px solid var(--line)}.metrics>div:last-child,.featured .metrics>div:last-child{margin:0;padding:0;border:0}.metrics strong{font-size:25px}.footer-grid{gap:22px}.footer-bottom{flex-direction:column;gap:5px}}
 @media(prefers-reduced-motion:reduce){.study-card{transition:none}.study-card:hover{box-shadow:none}}
+
+/* Stage 49 — align the portfolio overview with the current site typography and brand palette. */
+body.case-studies-index{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body.case-studies-index :is(h1,h2,h3,h4){font-family:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body.case-studies-index .hero h1 em{color:#C65D00}
+body.case-studies-index .study-card.featured{border-top-color:#C65D00}
+body.case-studies-index .study-card:hover{border-color:#e4b79a;box-shadow:0 10px 28px rgba(23,39,68,.07)}
+body.case-studies-index .metrics strong{color:#C65D00}
+body.case-studies-index .card-top{color:#9b4b0b}
+body.case-studies-index .button{background:#C65D00;border-color:#C65D00}
+body.case-studies-index .button:hover{background:#9b4b0b;border-color:#9b4b0b}
+body.case-studies-index .text-link,body.case-studies-index .card-link{color:#9b4b0b}
+body.case-studies-index .navlinks a[aria-current=page],body.case-studies-index .navlinks a:hover{color:#9b4b0b}
+body.case-studies-index .navlinks .nav-cta{border-color:#C65D00;color:#9b4b0b}
+body.case-studies-index .disclosure{border-color:#efd2c1;border-left-color:#C65D00;background:#fff7f1}
+body.case-studies-index .disclosure strong{color:#172744}
+body.case-studies-index .study-methods span{color:#9b4b0b}
