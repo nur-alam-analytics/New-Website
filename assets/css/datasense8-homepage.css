@@ -8214,3 +8214,140 @@ body.ds8-home .hero-visual-caption span{
     filter:none;
   }
 }
+
+
+/* STAGE 75 — CAPABILITY AND TOOL CREDENTIAL STRIPS
+   A restrained transition from the deep-blue hero into the homepage content.
+   Existing capability labels, tool names and logo assets remain unchanged. */
+body.ds8-home .ds8-capability-strip{
+  padding:25px 0 26px;
+  background:#F5F7FA;
+  border-top:1px solid rgba(16,39,71,.08);
+  border-bottom:1px solid #E2E7ED;
+}
+body.ds8-home .ds8-capability-strip .ds8-container{
+  display:grid;
+  grid-template-columns:160px minmax(0,1fr);
+  align-items:center;
+  gap:30px;
+}
+body.ds8-home .capability-label{
+  max-width:130px;
+  color:#A65332;
+  font-size:10px;
+  line-height:1.55;
+  letter-spacing:.16em;
+}
+body.ds8-home .capability-list{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  align-items:stretch;
+  gap:0;
+}
+body.ds8-home .capability-list li{
+  min-height:42px;
+  padding:4px 13px;
+  border-left:1px solid #D8E0E9;
+  color:#172B49;
+  font-size:13px;
+  font-weight:650;
+  line-height:1.45;
+  white-space:normal;
+}
+body.ds8-home .capability-list li:first-child{
+  border-left:0;
+  padding-left:0;
+}
+body.ds8-home .capability-mark{
+  display:block;
+  margin-bottom:4px;
+  color:#B45B3D;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:10px;
+  font-weight:650;
+  letter-spacing:.08em;
+}
+body.ds8-home .ds8-tools-strip{
+  padding:17px 0 19px!important;
+  background:#fff!important;
+  border-top:0!important;
+  border-bottom:1px solid #E8ECF1!important;
+}
+body.ds8-home .ds8-tools-strip .ds8-container{
+  display:grid!important;
+  grid-template-columns:160px minmax(0,1fr)!important;
+  align-items:center!important;
+  gap:30px!important;
+}
+body.ds8-home .tools-strip-label{
+  max-width:130px!important;
+  color:#6B7788!important;
+  font-size:10px!important;
+  letter-spacing:.16em!important;
+  line-height:1.55!important;
+}
+body.ds8-home .ds8-tools-strip .tools-strip-list{
+  display:flex!important;
+  align-items:center!important;
+  flex-wrap:wrap!important;
+  gap:8px!important;
+}
+body.ds8-home .ds8-tools-strip .tools-strip-list li{
+  min-height:42px!important;
+  padding:7px 12px!important;
+  border:1px solid #E6EAF0!important;
+  border-radius:4px!important;
+  background:#FAFBFC!important;
+  color:#263B58!important;
+  font-size:12px!important;
+  font-weight:650!important;
+}
+body.ds8-home .ds8-tools-strip .tools-strip-list li img{
+  width:22px!important;
+  height:22px!important;
+}
+@media(max-width:900px){
+  body.ds8-home .ds8-capability-strip .ds8-container,
+  body.ds8-home .ds8-tools-strip .ds8-container{
+    grid-template-columns:1fr!important;
+    gap:12px!important;
+  }
+  body.ds8-home .capability-label,
+  body.ds8-home .tools-strip-label{
+    max-width:none!important;
+  }
+  body.ds8-home .capability-list li{
+    padding-inline:10px;
+    font-size:12px;
+  }
+  body.ds8-home .capability-list li:first-child{padding-left:0}
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-capability-strip{padding:20px 0 21px}
+  body.ds8-home .ds8-capability-strip .ds8-container{gap:13px}
+  body.ds8-home .capability-list{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:0;
+  }
+  body.ds8-home .capability-list li,
+  body.ds8-home .capability-list li:first-child{
+    min-height:54px;
+    padding:9px 10px;
+    border-left:1px solid #D8E0E9;
+    border-top:1px solid #D8E0E9;
+    font-size:12px;
+  }
+  body.ds8-home .capability-list li:nth-child(odd){border-left:0;padding-left:0}
+  body.ds8-home .capability-list li:nth-child(-n+2){border-top:0}
+  body.ds8-home .ds8-tools-strip{padding:16px 0 17px!important}
+  body.ds8-home .ds8-tools-strip .ds8-container{gap:10px!important}
+  body.ds8-home .ds8-tools-strip .tools-strip-list{
+    flex-wrap:nowrap!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    padding:1px 1px 7px!important;
+    scrollbar-width:thin!important;
+    -webkit-overflow-scrolling:touch!important;
+  }
+  body.ds8-home .ds8-tools-strip .tools-strip-list li{flex:0 0 auto!important}
+}
