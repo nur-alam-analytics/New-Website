@@ -9208,3 +9208,136 @@ body.ds8-home .ds8-home-faq-list summary:focus-visible{
 @media(prefers-reduced-motion:reduce){
   body.ds8-home .ds8-home-faq-list details{transition:none!important}
 }
+
+
+/* STAGE 82 — CLOSING CTA AND FOOTER
+   Strengthen the final conversion moment and make footer navigation calmer and clearer.
+   Preserve all CTA copy, booking URL, logo, navigation destinations and contact details. */
+body.ds8-home .ds8-final{
+  padding:clamp(66px,7vw,92px) 0!important;
+  background:linear-gradient(112deg,#10243d 0%,#183653 100%)!important;
+  border-top:1px solid #294562!important;
+}
+body.ds8-home .ds8-final .final-inner{
+  align-items:center!important;
+  gap:clamp(28px,5vw,64px)!important;
+}
+body.ds8-home .ds8-final .final-inner>div{max-width:730px!important}
+body.ds8-home .ds8-final .final-inner .eyebrow{
+  color:#f0b18f!important;
+  letter-spacing:.15em!important;
+}
+body.ds8-home .ds8-final .final-inner h2{
+  max-width:19ch!important;
+  color:#fff!important;
+  font-size:clamp(34px,4.1vw,48px)!important;
+  line-height:1.1!important;
+  letter-spacing:-.045em!important;
+}
+body.ds8-home .ds8-final .final-inner p:not(.eyebrow){
+  color:#dce5ee!important;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+body.ds8-home .ds8-final .button-primary{
+  min-height:52px!important;
+  padding:15px 23px!important;
+  border:1px solid #d17b56!important;
+  border-radius:4px!important;
+  background:#c66b3c!important;
+  color:#fff!important;
+  font-size:13px!important;
+  font-weight:750!important;
+  white-space:nowrap!important;
+  box-shadow:0 8px 22px rgba(0,0,0,.13)!important;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease!important;
+}
+body.ds8-home .ds8-final .button-primary:hover{
+  background:#ad562e!important;
+  border-color:#e39a75!important;
+  transform:translateY(-2px)!important;
+}
+body.ds8-home .na-footer{
+  padding-top:43px!important;
+  background:#f7f8fa!important;
+  border-top:1px solid #e2e7ec!important;
+}
+body.ds8-home .na-footer-inner{
+  max-width:1180px!important;
+  padding:0 24px 32px!important;
+  grid-template-columns:minmax(0,1.7fr) minmax(130px,.8fr) minmax(130px,.8fr)!important;
+  gap:clamp(25px,5vw,64px)!important;
+}
+body.ds8-home .na-footer-brand img{
+  display:block!important;
+  width:158px!important;
+  max-width:100%!important;
+  height:auto!important;
+}
+body.ds8-home .na-footer-tagline{
+  max-width:270px!important;
+  margin-top:13px!important;
+  color:#536171!important;
+  font-size:13px!important;
+  line-height:1.65!important;
+}
+body.ds8-home .na-footer-column h2{
+  margin:3px 0 15px!important;
+  color:#1b2e44!important;
+  font-size:12px!important;
+  font-weight:800!important;
+  letter-spacing:.045em!important;
+}
+body.ds8-home .na-footer-column a{
+  margin:10px 0!important;
+  color:#566474!important;
+  font-size:13px!important;
+  line-height:1.5!important;
+  text-decoration:none!important;
+  transition:color .16s ease!important;
+}
+body.ds8-home .na-footer-column a:hover{
+  color:#9d4c25!important;
+  text-decoration:underline!important;
+  text-underline-offset:3px!important;
+}
+body.ds8-home .na-footer-bottom{
+  max-width:1180px!important;
+  padding:17px 24px!important;
+  border-top:1px solid #e1e6eb!important;
+  color:#647181!important;
+  font-size:12px!important;
+}
+body.ds8-home .na-footer-bottom a{
+  color:#536171!important;
+  text-underline-offset:3px!important;
+}
+body.ds8-home .na-footer-bottom a:hover{color:#9d4c25!important}
+body.ds8-home .ds8-final .button-primary:focus-visible,
+body.ds8-home .na-footer a:focus-visible{
+  outline:3px solid #d17b56!important;
+  outline-offset:4px!important;
+  border-radius:3px!important;
+}
+@media(max-width:900px){
+  body.ds8-home .ds8-final .final-inner{align-items:flex-start!important}
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-final{padding:53px 0!important}
+  body.ds8-home .ds8-final .final-inner{gap:22px!important}
+  body.ds8-home .ds8-final .final-inner h2{font-size:clamp(31px,8vw,39px)!important}
+  body.ds8-home .ds8-final .button-primary{width:100%!important;white-space:normal!important;text-align:center!important;justify-content:center!important}
+  body.ds8-home .na-footer{padding-top:32px!important}
+  body.ds8-home .na-footer-inner{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:23px 18px!important;
+    padding:0 18px 25px!important;
+  }
+  body.ds8-home .na-footer-brand{grid-column:1/-1!important}
+  body.ds8-home .na-footer-bottom{padding:15px 18px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .ds8-final .button-primary,
+  body.ds8-home .na-footer-column a{transition:none!important}
+  body.ds8-home .ds8-final .button-primary:hover{transform:none!important}
+}
