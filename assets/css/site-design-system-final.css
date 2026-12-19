@@ -2617,3 +2617,36 @@ html body.case-studies-index main .hero .text-link{
   color:#A94F00!important;
   -webkit-text-fill-color:#A94F00!important;
 }
+
+ 
+/* STAGE 90 — QUIETER CARD EDGES
+   Orange is reserved for a small number of featured offers and meaningful callouts.
+   Ordinary information, service, case-study and metric cards use neutral edges. */
+html body.ds8-home main :is(.service-card,.case-card:not(.featured),#experience .experience-card:not(.experience-card-current),#why-us .principle-grid article,.insight-list>a){
+  border-top:1px solid #E5E7EB!important;
+  border-left-color:#E5E7EB!important;
+}
+html body.ds8-home main .case-card.featured{
+  border-top:2px solid #C65D00!important;
+}
+html body.ds8-services-page main .ds8-offer{
+  border-top:1px solid #E5E7EB!important;
+}
+html body.ds8-services-page main .ds8-offer#customer-retention{
+  border-top:2px solid #C65D00!important;
+}
+html body.ds8-services-page main .service-card{
+  border-top:1px solid #E5E7EB!important;
+}
+html body.case-studies-index main .study-card{
+  border-top:1px solid #E5E7EB!important;
+}
+html body.case-studies-index main .study-card.featured{
+  border-top:2px solid #C65D00!important;
+}
+html body.story-case-study main :is(.metric,.metric-card,.rr-metrics>div,.hero-card,.rr-hero-card,.rr-compare>div){
+  border-top:1px solid #E5E7EB!important;
+}
+html body.story-case-study main :is(.callout,.inline-callout,.ss-note,.rr-note,.portfolio-note,.disclosure,.cta,.final-cta,.rr-cta){
+  border-left:2px solid #C65D00!important;
+}
