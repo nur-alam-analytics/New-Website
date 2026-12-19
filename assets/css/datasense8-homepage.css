@@ -8065,3 +8065,152 @@ body.ds8-home .insight-topic .card-link{
     font-size:14px!important;
   }
 }
+
+
+/* STAGE 74 — RONNY HEROLD-INSPIRED HOMEPAGE HERO
+   Adapt the reference's restrained deep-blue consulting hero to Nuralam's brand.
+   Preserve all approved copy, portrait asset, navigation and page structure.
+   Remove the decorative node-network artwork; let the consultant portrait and
+   clear value proposition carry the first impression. */
+body.ds8-home .ds8-hero{
+  isolation:isolate;
+  padding:clamp(72px,8vw,104px) 0 clamp(64px,7vw,86px);
+  background:
+    radial-gradient(ellipse at 76% 42%,rgba(91,126,177,.18),transparent 42%),
+    linear-gradient(116deg,#09172D 0%,#102747 56%,#0A1B32 100%);
+}
+body.ds8-home .ds8-hero::before{
+  content:none!important;
+  display:none!important;
+}
+body.ds8-home .hero-inner{
+  grid-template-columns:minmax(0,1.08fr) minmax(300px,.78fr);
+  align-items:center;
+  gap:clamp(40px,6vw,88px);
+}
+body.ds8-home .hero-copy{
+  max-width:700px;
+}
+body.ds8-home .hero-copy .eyebrow{
+  color:#F2A17F!important;
+  letter-spacing:.17em;
+}
+body.ds8-home .hero-copy h1{
+  max-width:700px;
+  font-size:clamp(48px,5.45vw,70px);
+  line-height:1.025;
+  letter-spacing:-.058em;
+  font-weight:760;
+}
+body.ds8-home .hero-copy h1 span{
+  color:#F2A17F;
+}
+body.ds8-home .hero-lede{
+  max-width:590px;
+  color:#E2EAF4!important;
+  font-size:17px;
+  line-height:1.75;
+}
+body.ds8-home .hero-actions{
+  gap:24px;
+  margin-top:30px;
+}
+body.ds8-home .hero-actions .button-primary{
+  min-height:48px;
+  padding:13px 22px;
+  border-radius:5px;
+  box-shadow:0 10px 26px rgba(0,0,0,.2);
+}
+body.ds8-home .hero-actions .text-link{
+  border-bottom-color:rgba(226,234,244,.42);
+}
+body.ds8-home .hero-visual{
+  width:min(100%,440px);
+  height:clamp(390px,42vw,500px);
+  overflow:visible;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+body.ds8-home .hero-visual::before{
+  content:none!important;
+  display:none!important;
+}
+body.ds8-home .hero-visual img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center bottom;
+  filter:drop-shadow(0 24px 34px rgba(0,0,0,.23));
+}
+body.ds8-home .hero-visual-caption{
+  left:4px;
+  right:auto;
+  bottom:15px;
+  min-width:220px;
+  padding:12px 16px;
+  border-left:3px solid #F16B4B;
+  border-radius:2px;
+  background:rgba(5,17,34,.84);
+  box-shadow:0 8px 24px rgba(0,0,0,.16);
+}
+body.ds8-home .hero-visual-caption strong{
+  font-size:15px;
+  letter-spacing:-.01em;
+}
+body.ds8-home .hero-visual-caption span{
+  color:#D8E2EF;
+  font-size:12px;
+}
+@media(max-width:900px){
+  body.ds8-home .ds8-hero{
+    padding:62px 0 56px;
+  }
+  body.ds8-home .hero-inner{
+    grid-template-columns:minmax(0,1fr) minmax(230px,.72fr);
+    gap:28px;
+  }
+  body.ds8-home .hero-copy h1{
+    font-size:clamp(42px,6vw,58px);
+  }
+  body.ds8-home .hero-visual{
+    height:360px;
+  }
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-hero{
+    padding:46px 0 42px;
+  }
+  body.ds8-home .hero-inner{
+    grid-template-columns:1fr;
+    gap:22px;
+  }
+  body.ds8-home .hero-copy h1{
+    font-size:clamp(39px,10vw,50px);
+    line-height:1.055;
+    letter-spacing:-.052em;
+  }
+  body.ds8-home .hero-lede{
+    max-width:560px;
+    font-size:15px;
+  }
+  body.ds8-home .hero-actions{
+    gap:17px;
+    margin-top:23px;
+  }
+  body.ds8-home .hero-visual{
+    justify-self:center;
+    width:min(100%,370px);
+    height:330px;
+  }
+  body.ds8-home .hero-visual-caption{
+    left:8px;
+    bottom:10px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .hero-visual img{
+    filter:none;
+  }
+}
