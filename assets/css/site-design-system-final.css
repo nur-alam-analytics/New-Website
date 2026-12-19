@@ -2726,3 +2726,18 @@ html body.case-studies-index main .study-card > a.card-link:hover{
   color:#843D00!important;
   -webkit-text-fill-color:#843D00!important;
 }
+
+
+/* CASE STUDY TEXT CONTRAST — DARK HERO LABEL AND TABLE SUPPORTING COPY
+   Preserve contrast for small supporting labels inside dark hero panels and
+   for the small explanatory labels in the light StockSense results table. */
+html body.story-case-study main .hero-card .eyebrow{
+  color:#F4B27E!important;
+  -webkit-text-fill-color:#F4B27E!important;
+  opacity:1!important;
+}
+html body.stocksense-case main .ss-results-table tbody th small{
+  color:#626A73!important;
+  -webkit-text-fill-color:#626A73!important;
+  opacity:1!important;
+}
