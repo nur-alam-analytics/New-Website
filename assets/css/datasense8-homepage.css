@@ -9546,3 +9546,26 @@ body.ds8-home .report-preview-artifact:focus-visible,body.ds8-home .report-previ
 @media(max-width:760px){body.ds8-home .report-preview-inner{grid-template-columns:1fr!important;gap:32px!important}body.ds8-home .report-preview-artifact{min-height:350px!important;max-width:540px!important;width:100%!important;margin-inline:auto!important}}
 @media(max-width:560px){body.ds8-home .ds8-report-preview{padding:52px 0!important}body.ds8-home .report-preview-copy h2{font-size:clamp(30px,8vw,38px)!important}body.ds8-home .report-preview-points{grid-template-columns:1fr!important;gap:9px!important}body.ds8-home .report-preview-artifact{min-height:330px!important;padding:23px 21px 21px!important}body.ds8-home .report-preview-number{margin-top:39px!important}body.ds8-home .report-preview-open{right:21px!important;bottom:51px!important}body.ds8-home .report-preview-actions{align-items:flex-start!important;flex-direction:column!important}}
 @media(prefers-reduced-motion:reduce){body.ds8-home .report-preview-artifact,body.ds8-home .report-preview-actions .button-primary{transition:none!important}}
+
+
+/* STAGE 85 — REPORT PREVIEW TEXT CONTRAST FIX
+   Explicitly set both color and text fill so the preview remains legible
+   against its light and navy surfaces after the shared design-system CSS. */
+html body.ds8-home main#main section#sample-report-preview{background:#f4f6f8!important;color:#202b3a!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-copy .eyebrow{color:#98451f!important;-webkit-text-fill-color:#98451f!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-copy h2{color:#172b42!important;-webkit-text-fill-color:#172b42!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-copy>p:not(.eyebrow){color:#34465a!important;-webkit-text-fill-color:#34465a!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-copy .report-preview-points li{color:#26394d!important;-webkit-text-fill-color:#26394d!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-copy .report-preview-disclosure{color:#536274!important;-webkit-text-fill-color:#536274!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-download{color:#203c59!important;-webkit-text-fill-color:#203c59!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-actions .button-primary,
+html body.ds8-home main#main section#sample-report-preview .report-preview-actions .button-primary span{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview a.report-preview-artifact{background:linear-gradient(132deg,#142943 0%,#1b3554 58%,#10233c 100%)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-topline,
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-bottom{color:#e3ebf4!important;-webkit-text-fill-color:#e3ebf4!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-number{color:#ffb08e!important;-webkit-text-fill-color:#ffb08e!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-kicker{color:#ffc2a7!important;-webkit-text-fill-color:#ffc2a7!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact h3{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-business{color:#f0f4f8!important;-webkit-text-fill-color:#f0f4f8!important;opacity:1!important}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-open,
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-open span{color:#ffd0bd!important;-webkit-text-fill-color:#ffd0bd!important;opacity:1!important}
