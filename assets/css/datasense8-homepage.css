@@ -9632,3 +9632,34 @@ html body.ds8-home main#main section#services a.service-card-featured:hover :is(
 html body.ds8-home main#main section#services a.service-card-featured:focus-visible :is(h3,p,span,li){
   opacity:1!important;
 }
+
+
+/* STAGE 87 — MAKE THE FIXED-SCOPE OFFER LABEL UNMISSABLE */
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-offer{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:max-content!important;
+  max-width:100%!important;
+  margin:0 0 17px!important;
+  padding:9px 14px!important;
+  border:1px solid #FFD0BD!important;
+  border-radius:4px!important;
+  background:#FFD0BD!important;
+  color:#172B42!important;
+  -webkit-text-fill-color:#172B42!important;
+  font-size:12px!important;
+  font-weight:850!important;
+  line-height:1.2!important;
+  letter-spacing:.12em!important;
+  text-transform:uppercase!important;
+  opacity:1!important;
+  box-shadow:0 3px 10px rgba(0,0,0,.12)!important;
+}
+@media(max-width:640px){
+  html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-offer{
+    font-size:11px!important;
+    padding:8px 11px!important;
+    margin-bottom:14px!important;
+  }
+}
