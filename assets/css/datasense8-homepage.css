@@ -10700,3 +10700,9 @@ html body.ds8-home main .ds8-hero .hero-visual-caption{
     margin-top:8px!important;
   }
 }
+
+/* Header-to-hero spacing refinement: bring the hero closer to the navigation. */
+body.ds8-home .ds8-hero{padding-top:30px}
+@media(max-width:640px){
+  body.ds8-home .ds8-hero{padding-top:22px}
+}
