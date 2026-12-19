@@ -10609,3 +10609,19 @@ html body.ds8-home main .ds8-hero .hero-visual-caption span{
     padding:13px 14px!important;
   }
 }
+
+
+/* PORTRAIT RENDERING POLISH — preserve the original photograph */
+body.ds8-home .hero-visual img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  image-rendering:auto!important;
+  filter:contrast(1.035) saturate(1.025)!important;
+  transform:none!important;
+  backface-visibility:visible!important;
+  opacity:1!important;
+}
