@@ -62,3 +62,30 @@ body.ds8-blog-index .final-inner .button-primary{flex:0 0 auto}
 @media(prefers-reduced-motion:reduce){
  body.ds8-blog-index .blog-read-link{transition:none}
 }
+
+/* INSIGHTS INDEX UX REFINEMENT — consistent Nuralam brand system */
+body.ds8-blog-index{color:#202329;background:#fff}
+body.ds8-blog-index .blog-hero-copy h1 span{color:#ffad75}
+body.ds8-blog-index .blog-panel-heading,
+body.ds8-blog-index .blog-topic>span,
+body.ds8-blog-index .blog-aside-label{color:#ffad75}
+body.ds8-blog-index .blog-feature{border-color:#e5e7eb;border-top-color:#c65d00;background:#fff;box-shadow:0 8px 26px rgba(32,35,41,.055)}
+body.ds8-blog-index .blog-label{border-color:#e5e7eb;background:#f7f8fa;color:#626a73}
+body.ds8-blog-index .blog-feature h3 a{color:#202329}
+body.ds8-blog-index .blog-feature h3 a:hover,
+body.ds8-blog-index .blog-read-link{color:#c65d00}
+body.ds8-blog-index .blog-feature-aside{background:#202329}
+body.ds8-blog-index .blog-question-card{border-color:#e5e7eb;border-top-color:#c65d00;box-shadow:0 6px 22px rgba(32,35,41,.045)}
+body.ds8-blog-index .blog-question-card h3,
+body.ds8-blog-index .blog-principles h3{color:#202329}
+body.ds8-blog-index .blog-decision{border-color:#e5e7eb}
+body.ds8-blog-index .blog-decision strong{color:#a94f00}
+body.ds8-blog-index .blog-principles article{border-color:#e5e7eb;border-top-color:#c65d00;box-shadow:0 6px 22px rgba(32,35,41,.045)}
+body.ds8-blog-index .blog-principles article>span{color:#c65d00}
+body.ds8-blog-index .blog-feature-main p,
+body.ds8-blog-index .blog-question-card>p,
+body.ds8-blog-index .blog-decision p,
+body.ds8-blog-index .blog-decision ul,
+body.ds8-blog-index .blog-principles p{color:#626a73}
+body.ds8-blog-index a:focus-visible{outline:3px solid rgba(198,93,0,.35);outline-offset:4px}
+@media(max-width:640px){body.ds8-blog-index .blog-hero-copy h1{line-height:1.08}}
