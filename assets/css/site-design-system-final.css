@@ -2705,3 +2705,24 @@ html body.story-case-study main :is(.callout,.inline-callout,.ss-note,.rr-note,.
 html body.story-case-study :is(a,button,input,select,textarea,[tabindex]):focus-visible{
   outline-color:#C65D00!important;
 }
+
+
+/* CASE STUDIES INDEX — ENSURE STUDY LINKS REMAIN VISIBLE
+   Explicitly set both CSS text colour channels so inherited text-fill effects
+   cannot make the retail forecasting and marketing study links disappear. */
+html body.case-studies-index main .study-card > a.card-link{
+  display:inline-flex!important;
+  position:relative!important;
+  z-index:5!important;
+  color:#A94F00!important;
+  -webkit-text-fill-color:#A94F00!important;
+  opacity:1!important;
+  visibility:visible!important;
+  text-decoration:underline!important;
+  text-decoration-color:rgba(169,79,0,.45)!important;
+  text-underline-offset:4px!important;
+}
+html body.case-studies-index main .study-card > a.card-link:hover{
+  color:#843D00!important;
+  -webkit-text-fill-color:#843D00!important;
+}
