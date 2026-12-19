@@ -10625,3 +10625,35 @@ body.ds8-home .hero-visual img{
   backface-visibility:visible!important;
   opacity:1!important;
 }
+
+
+/* PORTRAIT + CAPTION ALIGNMENT — REMOVE THE UNWANTED VERTICAL GAP */
+html body.ds8-home main .ds8-hero .hero-visual > picture.hero-portrait-picture{
+  display:block!important;
+  flex:0 0 auto!important;
+  width:100%!important;
+  height:auto!important;
+  margin:0!important;
+  padding:0!important;
+  line-height:0!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual > picture.hero-portrait-picture img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:none!important;
+  margin:0!important;
+  padding:0!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  vertical-align:bottom!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual-caption{
+  margin-top:2px!important;
+}
+@media(max-width:640px){
+  html body.ds8-home main .ds8-hero .hero-visual-caption{
+    margin-top:2px!important;
+  }
+}
