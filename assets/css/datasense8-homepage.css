@@ -5629,7 +5629,7 @@ body.ds8-home .ds8-final .final-inner .eyebrow:before{
 body.ds8-home .ds8-hero .hero-visual{
   width:min(100%,430px);
   height:auto;
-  aspect-ratio:720 / 820;
+  aspect-ratio:1216 / 1293;
   min-height:0;
   justify-self:end;
   align-self:center;
