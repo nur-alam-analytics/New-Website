@@ -6620,3 +6620,57 @@ body.ds8-home #experience:after{
   box-shadow:none!important;
   filter:none!important;
 }
+
+
+/* STAGE 38 — INTRODUCE A RESTRAINED DATA-SCIENCE SIGNATURE
+   A shared connected-data mark links the hero, service cards and case studies.
+   It is intentionally small, static and brand-coloured: no large network artwork. */
+body.ds8-home .hero-copy .eyebrow{
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+body.ds8-home .hero-copy .eyebrow:before,
+body.ds8-home #services .service-card h3:before,
+body.ds8-home #case-studies .case-card h3:before{
+  content:"";
+  display:inline-block;
+  flex:0 0 25px;
+  width:25px;
+  height:16px;
+  margin-right:9px;
+  vertical-align:middle;
+  background-image:
+    radial-gradient(circle at 3px 8px,#C65D00 0 2.2px,transparent 2.7px),
+    radial-gradient(circle at 13px 3px,#C65D00 0 2px,transparent 2.5px),
+    radial-gradient(circle at 22px 12px,#C65D00 0 2.2px,transparent 2.7px),
+    linear-gradient(153deg,transparent 0 43%,#D9A27C 44% 48%,transparent 49%),
+    linear-gradient(27deg,transparent 0 48%,#D9A27C 49% 53%,transparent 54%);
+  background-repeat:no-repeat;
+}
+body.ds8-home .hero-copy .eyebrow:before{
+  flex-basis:27px;
+  width:27px;
+  height:18px;
+  margin-right:1px;
+  background-image:
+    radial-gradient(circle at 3px 9px,#F2A36B 0 2.5px,transparent 3px),
+    radial-gradient(circle at 14px 3px,#F2A36B 0 2px,transparent 2.5px),
+    radial-gradient(circle at 24px 14px,#F2A36B 0 2.5px,transparent 3px),
+    linear-gradient(153deg,transparent 0 43%,rgba(242,163,107,.8) 44% 48%,transparent 49%),
+    linear-gradient(27deg,transparent 0 48%,rgba(242,163,107,.8) 49% 53%,transparent 54%);
+}
+body.ds8-home #services .service-card h3,
+body.ds8-home #case-studies .case-card h3{
+  display:block;
+}
+body.ds8-home #services .service-card h3:before,
+body.ds8-home #case-studies .case-card h3:before{
+  position:relative;
+  top:2px;
+}
+@media(max-width:640px){
+  body.ds8-home .hero-copy .eyebrow{gap:8px}
+  body.ds8-home #services .service-card h3:before,
+  body.ds8-home #case-studies .case-card h3:before{margin-right:7px}
+}
