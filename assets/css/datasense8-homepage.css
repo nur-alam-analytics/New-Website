@@ -5914,3 +5914,144 @@ body.ds8-home .final-inner .button-primary:hover{
     color:#A94F00!important;
   }
 }
+
+
+/* HOMEPAGE NAVIGATION & CONSULTATION CTA — STAGE 22
+   Improve scanability and tap targets without changing the menu or page structure. */
+body.ds8-home header.ds8-header{
+  z-index:1000!important;
+}
+body.ds8-home .ds8-nav{
+  align-items:center;
+  gap:clamp(12px,1.35vw,19px);
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 1px;
+  color:#303740!important;
+  font-size:13px!important;
+  font-weight:650!important;
+  letter-spacing:-.015em;
+  text-decoration:none;
+  transition:color .18s ease;
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta)::after{
+  content:"";
+  position:absolute;
+  right:0;
+  bottom:5px;
+  left:0;
+  height:2px;
+  border-radius:2px;
+  background:#C65D00;
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .18s ease;
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible,
+body.ds8-home .ds8-nav>a[aria-current="page"]{
+  color:#A94F00!important;
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover::after,
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible::after,
+body.ds8-home .ds8-nav>a[aria-current="page"]::after{
+  transform:scaleX(1);
+}
+body.ds8-home .ds8-nav .ds8-nav-cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:44px;
+  padding:0 17px;
+  border:1px solid #A94F00!important;
+  border-radius:4px!important;
+  background:#C65D00!important;
+  box-shadow:0 4px 12px rgba(169,79,0,.14);
+  color:#fff!important;
+  font-size:12px!important;
+  font-weight:750!important;
+  line-height:1.2;
+  letter-spacing:.005em;
+  white-space:nowrap;
+  transition:background .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+body.ds8-home .ds8-nav .ds8-nav-cta::after{
+  content:"↗";
+  font-size:14px;
+  line-height:1;
+  transition:transform .18s ease;
+}
+body.ds8-home .ds8-nav .ds8-nav-cta:hover{
+  transform:translateY(-1px);
+  background:#A94F00!important;
+  border-color:#873F00!important;
+  box-shadow:0 7px 17px rgba(169,79,0,.2);
+}
+body.ds8-home .ds8-nav .ds8-nav-cta:hover::after{
+  transform:translate(2px,-2px);
+}
+body.ds8-home .ds8-menu-toggle{
+  width:44px!important;
+  height:44px!important;
+  border:1px solid #D8DDE3!important;
+  border-radius:4px!important;
+  background:#fff!important;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+body.ds8-home .ds8-menu-toggle:hover{
+  border-color:#C65D00!important;
+  box-shadow:0 0 0 3px rgba(198,93,0,.08);
+}
+body.ds8-home .ds8-menu-toggle span{
+  background:#303740!important;
+}
+body.ds8-home .ds8-menu-toggle:focus-visible{
+  outline:3px solid #C65D00!important;
+  outline-offset:3px;
+}
+@media(max-width:1050px) and (min-width:901px){
+  body.ds8-home .ds8-nav{gap:10px}
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){font-size:12px!important}
+  body.ds8-home .ds8-nav .ds8-nav-cta{padding-inline:12px;font-size:11px!important}
+}
+@media(max-width:900px){
+  body.ds8-home .ds8-nav{
+    gap:0;
+    padding:10px 22px 20px;
+    border-top:1px solid #E9E5E0!important;
+    border-bottom:1px solid #E9E5E0!important;
+    box-shadow:0 16px 28px rgba(32,35,41,.10)!important;
+  }
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){
+    display:flex;
+    width:100%;
+    min-height:48px;
+    padding:0 2px;
+    border-bottom:1px solid #EEEAE6!important;
+    font-size:14px!important;
+  }
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta)::after{
+    right:auto;
+    bottom:5px;
+    width:34px;
+  }
+  body.ds8-home .ds8-nav .ds8-nav-cta{
+    width:100%;
+    min-height:48px;
+    margin:14px 0 0;
+    padding:0 18px;
+    font-size:13px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta),
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta)::after,
+  body.ds8-home .ds8-nav .ds8-nav-cta,
+  body.ds8-home .ds8-nav .ds8-nav-cta::after,
+  body.ds8-home .ds8-menu-toggle{transition:none!important}
+}
