@@ -2650,3 +2650,18 @@ html body.story-case-study main :is(.metric,.metric-card,.rr-metrics>div,.hero-c
 html body.story-case-study main :is(.callout,.inline-callout,.ss-note,.rr-note,.portfolio-note,.disclosure,.cta,.final-cta,.rr-cta){
   border-left:2px solid #C65D00!important;
 }
+
+ 
+/* STAGE 91 — QUIET SIDE EDGES ON CALLOUTS
+   Callout meaning comes from spacing, typography and a soft surface, not a thick orange stripe. */
+html body.story-case-study main :is(.callout,.inline-callout,.ss-note,.rr-note,.portfolio-note,.disclosure,.cta,.final-cta,.rr-cta){
+  border-left:1px solid #E9D4C5!important;
+}
+html body.case-studies-index main .hero .disclosure{
+  border-left:1px solid #E9D4C5!important;
+}
+html body.sample-diagnostic-page main .callout,
+html body.customer-economics-dashboard main .insight,
+html body.privacy-page main .privacy-content>p:last-child{
+  border-left:1px solid #E5E7EB!important;
+}
