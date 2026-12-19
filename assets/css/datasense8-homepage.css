@@ -6245,3 +6245,109 @@ body.ds8-home .ds8-hero .hero-actions :focus-visible{
     transition:none!important;
   }
 }
+
+
+/* HOMEPAGE PORTRAIT PRESENTATION — STAGE 24
+   Give the existing portrait a more considered editorial treatment.
+   Keep the original image, crop behaviour, caption text and hero structure. */
+body.ds8-home .ds8-hero .hero-visual{
+  position:relative;
+  isolation:isolate;
+  width:min(100%,438px);
+  aspect-ratio:720 / 820;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.34);
+  border-radius:14px;
+  background:
+    radial-gradient(ellipse at 52% 18%,rgba(255,220,190,.20),transparent 48%),
+    linear-gradient(145deg,#3A4149 0%,#252E38 54%,#1C2630 100%);
+  box-shadow:
+    0 34px 82px rgba(0,0,0,.38),
+    0 12px 28px rgba(0,0,0,.18),
+    0 0 0 7px rgba(255,255,255,.035);
+}
+body.ds8-home .ds8-hero .hero-visual:before{
+  content:"";
+  position:absolute;
+  z-index:2;
+  inset:11px;
+  border:1px solid rgba(255,255,255,.19);
+  border-radius:9px;
+  pointer-events:none;
+}
+body.ds8-home .ds8-hero .hero-visual:after{
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.045) 0%,transparent 28%,transparent 68%,rgba(8,13,19,.20) 100%);
+}
+body.ds8-home .ds8-hero .hero-visual img{
+  z-index:1;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center bottom;
+  filter:contrast(1.035) saturate(.985);
+}
+body.ds8-home .ds8-hero .hero-visual-caption{
+  z-index:3;
+  left:22px;
+  right:22px;
+  bottom:22px;
+  min-height:66px;
+  justify-content:center;
+  padding:13px 18px 13px 17px;
+  border:1px solid rgba(255,255,255,.16);
+  border-left:3px solid #D8751D;
+  border-radius:6px;
+  background:linear-gradient(105deg,rgba(15,21,28,.97),rgba(24,31,39,.91));
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+}
+body.ds8-home .ds8-hero .hero-visual-caption strong{
+  color:#fff!important;
+  font-size:16px!important;
+  line-height:1.35;
+  font-weight:800;
+  letter-spacing:-.025em;
+}
+body.ds8-home .ds8-hero .hero-visual-caption span{
+  margin-top:3px;
+  color:#E5E9ED!important;
+  font-size:11px!important;
+  line-height:1.5;
+  letter-spacing:.015em;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-hero .hero-visual{
+    width:min(100%,380px);
+    border-radius:12px;
+    box-shadow:0 25px 58px rgba(0,0,0,.32),0 0 0 5px rgba(255,255,255,.03);
+  }
+  body.ds8-home .ds8-hero .hero-visual-caption{
+    left:17px;
+    right:17px;
+    bottom:17px;
+  }
+}
+@media(max-width:420px){
+  body.ds8-home .ds8-hero .hero-visual{
+    width:min(100%,340px);
+  }
+  body.ds8-home .ds8-hero .hero-visual:before{inset:8px}
+  body.ds8-home .ds8-hero .hero-visual-caption{
+    left:13px;
+    right:13px;
+    bottom:13px;
+    min-height:60px;
+    padding:11px 13px;
+  }
+  body.ds8-home .ds8-hero .hero-visual-caption strong{font-size:15px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home .ds8-hero .hero-visual,
+  body.ds8-home .ds8-hero .hero-visual-caption{transition:none!important}
+}
