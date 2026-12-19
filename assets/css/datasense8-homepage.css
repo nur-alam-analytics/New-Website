@@ -10675,3 +10675,30 @@ html body.ds8-home main .ds8-hero .hero-visual-caption{
     transform:none!important;
   }
 }
+
+
+/* FINAL SPACING CORRECTION — let the portrait and nameplate define their own height */
+html body.ds8-home main .ds8-hero .hero-visual{
+  height:auto!important;
+  min-height:0!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual > picture.hero-portrait-picture{
+  flex:0 0 auto!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual-caption{
+  flex:0 0 auto!important;
+  margin-top:8px!important;
+}
+@media(max-width:640px){
+  html body.ds8-home main .ds8-hero{
+    padding-bottom:50px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual{
+    height:auto!important;
+    min-height:0!important;
+    width:min(100%,350px)!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual-caption{
+    margin-top:8px!important;
+  }
+}
