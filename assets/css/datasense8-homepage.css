@@ -9692,3 +9692,61 @@ html body.ds8-home main#main section#case-studies .section-heading .portfolio-co
   opacity:1!important;
   visibility:visible!important;
 }
+
+
+/* STAGE 89 — REFINED HERO EYEBROW REVEAL
+   A restrained editorial entrance: the accent rule draws in, then the label
+   settles into place. No looping, flashing, or layout-shifting animation. */
+html body.ds8-home main#main .ds8-hero .hero-copy>.eyebrow{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:12px!important;
+  color:#F0A181!important;
+  -webkit-text-fill-color:#F0A181!important;
+  font-size:11px!important;
+  font-weight:750!important;
+  letter-spacing:.15em!important;
+  line-height:1.5!important;
+  opacity:1!important;
+  animation:naHeroEyebrowReveal .72s cubic-bezier(.2,.7,.2,1) .12s both!important;
+}
+html body.ds8-home main#main .ds8-hero .hero-copy>.eyebrow:before{
+  content:""!important;
+  display:block!important;
+  flex:0 0 30px!important;
+  width:30px!important;
+  height:2px!important;
+  border-radius:2px!important;
+  background:#E59A78!important;
+  transform:scaleX(0)!important;
+  transform-origin:left center!important;
+  animation:naHeroEyebrowRule .62s cubic-bezier(.2,.7,.2,1) .2s both!important;
+}
+@keyframes naHeroEyebrowReveal{
+  from{opacity:0;transform:translateY(9px);filter:blur(2px)}
+  to{opacity:1;transform:translateY(0);filter:blur(0)}
+}
+@keyframes naHeroEyebrowRule{
+  from{transform:scaleX(0)}
+  to{transform:scaleX(1)}
+}
+@media(max-width:560px){
+  html body.ds8-home main#main .ds8-hero .hero-copy>.eyebrow{
+    gap:9px!important;
+    font-size:9px!important;
+    letter-spacing:.105em!important;
+  }
+  html body.ds8-home main#main .ds8-hero .hero-copy>.eyebrow:before{
+    flex-basis:20px!important;
+    width:20px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home main#main .ds8-hero .hero-copy>.eyebrow,
+  html body.ds8-home main#main .ds8-hero .hero-copy>.eyebrow:before{
+    animation:none!important;
+    opacity:1!important;
+    transform:none!important;
+    filter:none!important;
+  }
+}
