@@ -2459,3 +2459,44 @@ body.ds8-services-page main .service-kicker{
     font-size:14px!important;
   }
 }
+
+
+/* STAGE 71 — CASE STUDIES NATIVE SYSTEM TYPOGRAPHY
+   Match the homepage and services page typography across the case-study index
+   and all five study pages. Preserve each page's layout, type sizes, charts and copy. */
+body.case-studies-index,
+body.story-case-study{
+  --na-font-body:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --na-font-heading:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-family:var(--na-font-body)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+  font-synthesis:none;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.case-studies-index :is(header,main,footer),
+body.story-case-study :is(header,main,footer){
+  font-family:var(--na-font-body)!important;
+}
+body.case-studies-index :is(h1,h2,h3,h4,h5,h6,p,a,li,button,small,strong,span,label,figcaption,th,td,summary),
+body.story-case-study :is(h1,h2,h3,h4,h5,h6,p,a,li,button,small,strong,span,label,figcaption,th,td,summary){
+  font-family:var(--na-font-body)!important;
+  font-kerning:normal;
+  font-optical-sizing:auto;
+}
+body.case-studies-index main :is(h1,h2,h3,h4),
+body.story-case-study main :is(h1,h2,h3,h4){
+  letter-spacing:-.03em;
+  text-wrap:balance;
+}
+body.case-studies-index main :is(p,li),
+body.story-case-study main :is(p,li){
+  line-height:1.7;
+}
+@media(max-width:640px){
+  body.case-studies-index main :is(h1,h2),
+  body.story-case-study main :is(h1,h2){
+    letter-spacing:-.025em;
+  }
+}
