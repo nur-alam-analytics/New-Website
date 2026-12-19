@@ -2258,3 +2258,52 @@ body.story-case-study :is(a,button,summary,[tabindex]):focus-visible{
   outline:3px solid rgba(198,93,0,.46);
   outline-offset:3px;
 }
+
+
+/* RESPONSIVE SAFETY PASS — primary pages.
+   Guard against intrinsic-width overflow while retaining each page's existing
+   mobile grid decisions, table scrolling and navigation behavior. */
+:is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main{
+  min-width:0;
+}
+:is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(img,video,svg,canvas,iframe){
+  max-width:100%;
+}
+:is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(p,li,a,h1,h2,h3,h4,small,strong,span){
+  overflow-wrap:anywhere;
+}
+:is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.container,.wrap,.inner,.section-inner,.content-inner){
+  min-width:0;
+}
+@media(max-width:900px){
+  :is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.grid,.card-grid,.study-grid,.service-grid,.industry-grid,.metrics,.footer-grid){
+    min-width:0;
+  }
+}
+@media(max-width:760px){
+  :is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.table-wrap,.table-scroll,.table-container,.chart-scroll,.chart-wrap,.visual-scroll){
+    max-width:100%;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  :is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(table){
+    max-width:100%;
+  }
+  :is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.hero,.hero-grid,.hero-inner,.hero-content,.final-inner,.cta-inner){
+    min-width:0;
+  }
+  :is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.hero-actions,.hero-ctas,.cta-actions){
+    flex-wrap:wrap;
+  }
+}
+@media(max-width:540px){
+  :is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(.button,.button-primary,.btn,.nav-cta){
+    max-width:100%;
+    white-space:normal;
+    text-align:center;
+  }
+  :is(body.ds8-home,body.work-with-me-page,body.contact-page,body.case-studies-index,body.ds8-blog-index) main :is(pre,code){
+    overflow-wrap:anywhere;
+    white-space:pre-wrap;
+  }
+}
