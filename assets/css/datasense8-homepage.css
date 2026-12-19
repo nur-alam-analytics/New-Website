@@ -6781,3 +6781,65 @@ body.ds8-home .ds8-hero .hero-visual-caption{
 @media(max-width:420px){
   body.ds8-home .ds8-hero .hero-visual-caption{left:0!important;right:0!important;bottom:0!important;padding:11px 13px!important}
 }
+
+/* STAGE 54 — PREMIUM EDITORIAL PORTRAIT
+   Retain the existing photograph and integrated identity, with a more deliberate
+   gallery-like frame and a compact nameplate rather than a full-width caption bar. */
+body.ds8-home .ds8-hero .hero-visual{
+  border:1px solid rgba(255,255,255,.24)!important;
+  border-radius:14px!important;
+  background:linear-gradient(150deg,rgba(255,255,255,.09),rgba(255,255,255,.015))!important;
+  box-shadow:0 28px 64px rgba(0,0,0,.30),inset 0 0 0 1px rgba(255,255,255,.035)!important;
+}
+body.ds8-home .ds8-hero .hero-visual:after{
+  background:linear-gradient(180deg,transparent 58%,rgba(8,13,19,.18) 100%)!important;
+}
+body.ds8-home .ds8-hero .hero-visual img{
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  filter:drop-shadow(0 10px 18px rgba(0,0,0,.12))!important;
+}
+body.ds8-home .ds8-hero .hero-visual-caption{
+  left:17px!important;
+  right:auto!important;
+  bottom:17px!important;
+  width:max-content!important;
+  max-width:calc(100% - 34px)!important;
+  min-height:0!important;
+  padding:11px 16px 12px!important;
+  border:1px solid rgba(255,255,255,.18)!important;
+  border-left:3px solid #D8751D!important;
+  border-radius:5px!important;
+  background:rgba(18,25,34,.91)!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.20)!important;
+}
+body.ds8-home .ds8-hero .hero-visual-caption strong{
+  display:block!important;
+  color:#fff!important;
+  font-size:14px!important;
+  font-weight:750!important;
+  letter-spacing:-.015em!important;
+  line-height:1.35!important;
+}
+body.ds8-home .ds8-hero .hero-visual-caption span{
+  display:block!important;
+  margin-top:3px!important;
+  color:#e2e7ed!important;
+  font-size:10px!important;
+  line-height:1.45!important;
+  letter-spacing:.025em!important;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-hero .hero-visual{
+    border-radius:12px!important;
+    box-shadow:0 22px 48px rgba(0,0,0,.26)!important;
+  }
+  body.ds8-home .ds8-hero .hero-visual-caption{
+    left:13px!important;
+    bottom:13px!important;
+    max-width:calc(100% - 26px)!important;
+  }
+}
+@media(max-width:420px){
+  body.ds8-home .ds8-hero .hero-visual-caption{padding:9px 12px 10px!important}
+}
