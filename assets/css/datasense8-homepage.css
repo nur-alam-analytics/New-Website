@@ -5449,3 +5449,175 @@ body.ds8-home .ds8-home-faq-list details>p{
   body.ds8-home #why-us .principle-grid article:hover,
   body.ds8-home .insight-list>a:hover{transform:none!important}
 }
+
+
+/* HOMEPAGE VISUAL RHYTHM — STAGE 18
+   Unify section spacing, heading alignment and background transitions.
+   Keep the existing section order, wording, components and links intact. */
+body.ds8-home .ds8-section{
+  position:relative;
+  padding-block:clamp(70px,7.2vw,94px)!important;
+}
+body.ds8-home .ds8-section>.ds8-container{
+  position:relative;
+  z-index:1;
+}
+body.ds8-home .ds8-section .section-heading{
+  max-width:800px;
+  margin:0 0 clamp(27px,3vw,38px)!important;
+}
+body.ds8-home .ds8-section .section-heading .eyebrow{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:13px;
+  color:#A94F00!important;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.15em;
+}
+body.ds8-home .ds8-section .section-heading .eyebrow:before{
+  content:"";
+  display:inline-block;
+  flex:0 0 24px;
+  width:24px;
+  height:2px;
+  background:#C65D00!important;
+}
+body.ds8-home .ds8-section .section-heading h2{
+  max-width:19ch;
+  margin:0;
+  font-size:clamp(30px,3.35vw,42px)!important;
+  line-height:1.13!important;
+  letter-spacing:-.047em!important;
+  text-wrap:balance;
+}
+body.ds8-home #services{
+  background:#fff!important;
+}
+body.ds8-home #case-studies{
+  background:
+    radial-gradient(ellipse at 6% 8%,rgba(198,93,0,.035),transparent 36%),
+    linear-gradient(180deg,#F7F8FA 0%,#F5F6F7 100%)!important;
+  border-top:1px solid #EEF0F2;
+  border-bottom:1px solid #E9ECEF;
+}
+body.ds8-home #case-studies .portfolio-confidentiality{
+  margin-top:17px;
+  padding:13px 17px;
+  border:1px solid #E9D8CA;
+  border-left:3px solid #C65D00;
+  border-radius:5px;
+  background:rgba(255,255,255,.82);
+  box-shadow:0 4px 14px rgba(32,35,41,.025);
+}
+body.ds8-home #case-studies .portfolio-confidentiality p{
+  color:#535C65;
+  font-size:12px;
+  line-height:1.65;
+}
+body.ds8-home #experience{
+  background:
+    radial-gradient(ellipse at 92% 4%,rgba(198,93,0,.055),transparent 34%),
+    linear-gradient(180deg,#fff 0%,#FBFAF8 100%)!important;
+}
+body.ds8-home #experience:before{
+  border-color:rgba(198,93,0,.10)!important;
+  box-shadow:0 0 0 42px rgba(198,93,0,.022),0 0 0 86px rgba(198,93,0,.014)!important;
+}
+body.ds8-home #why-us{
+  padding-block:clamp(70px,7.2vw,90px)!important;
+  background:
+    radial-gradient(ellipse at 92% 12%,rgba(198,93,0,.12),transparent 36%),
+    linear-gradient(118deg,#202329 0%,#252C34 100%)!important;
+  border-top:1px solid #353C45;
+  border-bottom:1px solid #353C45;
+}
+body.ds8-home #why-us .section-heading{
+  margin-bottom:32px!important;
+}
+body.ds8-home #why-us .section-heading .eyebrow{
+  color:#FFB477!important;
+}
+body.ds8-home #why-us .section-heading h2{
+  color:#fff!important;
+}
+body.ds8-home #why-us .principle-grid{
+  gap:15px;
+}
+body.ds8-home #why-us .principle-grid article{
+  border:1px solid rgba(255,255,255,.10)!important;
+  border-top:3px solid #C65D00!important;
+  background:linear-gradient(145deg,#fff 0%,#fff 74%,#FFF9F4 100%)!important;
+}
+body.ds8-home #why-us .principle-grid article h3{color:#202329!important}
+body.ds8-home #why-us .principle-grid article p{color:#626A73!important}
+body.ds8-home .ds8-home-faq{
+  background:linear-gradient(180deg,#F7F8FA 0%,#fff 100%)!important;
+  border-top:1px solid #E9ECEF;
+}
+body.ds8-home .ds8-home-faq .section-heading{
+  margin-bottom:30px!important;
+}
+body.ds8-home .ds8-home-faq-list{
+  max-width:940px;
+}
+body.ds8-home .ds8-final{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 88% 18%,rgba(198,93,0,.16),transparent 36%),
+    linear-gradient(118deg,#171D25 0%,#242C35 100%)!important;
+}
+body.ds8-home .ds8-final:before{
+  content:"";
+  position:absolute;
+  inset:0 0 0 auto;
+  width:min(42%,520px);
+  pointer-events:none;
+  opacity:.15;
+  background-image:
+    linear-gradient(rgba(255,255,255,.10) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:38px 38px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000);
+  mask-image:linear-gradient(90deg,transparent,#000);
+}
+body.ds8-home .ds8-final .final-inner{
+  position:relative;
+  z-index:1;
+  gap:clamp(25px,4vw,48px);
+}
+body.ds8-home .ds8-final .final-inner h2{
+  max-width:18ch;
+  font-size:clamp(31px,3.8vw,45px);
+  line-height:1.12;
+  letter-spacing:-.05em;
+}
+body.ds8-home .ds8-final .final-inner .eyebrow{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#FFB477!important;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.15em;
+}
+body.ds8-home .ds8-final .final-inner .eyebrow:before{
+  content:"";
+  width:24px;
+  height:2px;
+  background:#C65D00;
+}
+@media(max-width:760px){
+  body.ds8-home .ds8-section{padding-block:58px!important}
+  body.ds8-home .ds8-section .section-heading{margin-bottom:25px!important}
+  body.ds8-home #why-us{padding-block:58px!important}
+  body.ds8-home .ds8-final:before{width:75%;opacity:.10}
+}
+@media(max-width:480px){
+  body.ds8-home .ds8-section{padding-block:48px!important}
+  body.ds8-home .ds8-section .section-heading h2{font-size:clamp(27px,8vw,34px)!important}
+  body.ds8-home #why-us{padding-block:50px!important}
+  body.ds8-home .ds8-final .final-inner h2{font-size:31px}
+}
