@@ -5812,3 +5812,105 @@ body.ds8-home .ds8-final .final-inner p:not(.eyebrow){
     font-size:16px!important;
   }
 }
+
+
+/* HOMEPAGE BRAND-COLOUR AUDIT — STAGE 21
+   Replace legacy blue/cyan interface accents with the established orange palette.
+   Deliberately leave chart series, data visualisations and their semantic colours untouched. */
+body.ds8-home :where(a,button,summary):focus-visible{
+  outline-color:#C65D00!important;
+}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible,
+body.ds8-home .ds8-nav>a[aria-current="page"]{
+  color:#A94F00!important;
+}
+body.ds8-home #experience .experience-showcase:before,
+body.ds8-home #experience:before{
+  border-color:rgba(198,93,0,.10)!important;
+  box-shadow:0 0 0 42px rgba(198,93,0,.025),0 0 0 86px rgba(198,93,0,.018)!important;
+}
+body.ds8-home #experience .experience-card{
+  border-color:#E9E1DB!important;
+  box-shadow:0 7px 24px rgba(32,35,41,.045)!important;
+}
+body.ds8-home #experience .experience-card:hover{
+  border-color:#E8B99D!important;
+  box-shadow:0 15px 34px rgba(32,35,41,.085)!important;
+}
+body.ds8-home #experience .experience-card-current{
+  border-top-color:#C65D00!important;
+  background:linear-gradient(155deg,#fff 0%,#FFFAF6 100%)!important;
+}
+body.ds8-home #experience .experience-card-current .experience-index,
+body.ds8-home #experience .experience-index{
+  background:#FFF1E7!important;
+  color:#A94F00!important;
+}
+body.ds8-home #experience .experience-card > .experience-card-content > .experience-role{
+  color:#A94F00!important;
+}
+body.ds8-home #experience .experience-card-mark{
+  color:rgba(198,93,0,.07)!important;
+}
+body.ds8-home #experience .academic-foundation{
+  border-color:#E9D8CA!important;
+  border-left-color:#C65D00!important;
+  background:linear-gradient(110deg,#FFF6EF 0%,#fff 54%,#FFFAF6 100%)!important;
+}
+body.ds8-home #experience .academic-credentials article{
+  border-top-color:#E9D8CA!important;
+}
+body.ds8-home #experience .academic-abbreviation{
+  border-color:#E9D8CA!important;
+  color:#A94F00!important;
+  background:#FFFCF9!important;
+}
+body.ds8-home #experience .academic-takeaway{
+  border-top-color:#E9D8CA!important;
+}
+body.ds8-home #experience .academic-takeaway>span{
+  color:#C65D00!important;
+}
+body.ds8-home #experience .experience-card > .experience-card-content > .experience-period{
+  border-color:#E9D8CA!important;
+  background:#FFF8F2!important;
+  color:#765746!important;
+}
+body.ds8-home #experience .experience-impact-metric strong{
+  color:#202329!important;
+}
+body.ds8-home #experience .experience-impact-metric:nth-child(2) strong{
+  color:#C65D00!important;
+}
+body.ds8-home #experience .experience-impact-note{
+  color:#A94F00!important;
+}
+body.ds8-home .ds8-home-faq-list a{
+  color:#A94F00!important;
+}
+body.ds8-home .ds8-home-faq-list a:hover{
+  color:#873F00!important;
+}
+body.ds8-home .ds8-home-faq-list summary:after{
+  color:#A94F00!important;
+}
+body.ds8-home .portfolio-confidentiality{
+  border-color:#E9D8CA!important;
+  border-left-color:#C65D00!important;
+}
+body.ds8-home .portfolio-confidentiality p{
+  color:#535C65!important;
+}
+body.ds8-home .ds8-nav-cta:hover,
+body.ds8-home .button-primary:hover,
+body.ds8-home .final-inner .button-primary:hover{
+  background:#A94F00!important;
+  border-color:#A94F00!important;
+}
+@media(hover:hover){
+  body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+  body.ds8-home .ds8-footer a:hover{
+    color:#A94F00!important;
+  }
+}
