@@ -2665,3 +2665,13 @@ html body.customer-economics-dashboard main .insight,
 html body.privacy-page main .privacy-content>p:last-child{
   border-left:1px solid #E5E7EB!important;
 }
+
+
+/* CASE STUDIES INDEX — ACCESSIBLE MUTED TEXT CONTRAST
+   Keep supporting copy distinct from the pale section surface and white metric cards. */
+html body.case-studies-index main .section-heading>p,
+html body.case-studies-index main .metrics span{
+  color:#4F5965!important;
+  -webkit-text-fill-color:#4F5965!important;
+  opacity:1!important;
+}
