@@ -10415,3 +10415,45 @@ html body.ds8-home main .ds8-hero .hero-visual::before{
   border:0!important;
   box-shadow:none!important;
 }
+
+/* FINAL PORTRAIT PRESENTATION — IMAGE AND CAPTION WITHOUT ANY BOX */
+html body.ds8-home main .ds8-hero .hero-visual{
+  border:0!important;
+  outline:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual::before,
+html body.ds8-home main .ds8-hero .hero-visual::after{
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual img{
+  display:block!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  filter:none!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual-caption{
+  position:relative!important;
+  inset:auto!important;
+  display:flex!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  margin:12px 0 0!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
