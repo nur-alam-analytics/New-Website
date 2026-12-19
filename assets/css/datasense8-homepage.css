@@ -9750,3 +9750,19 @@ html body.ds8-home main#main .ds8-hero .hero-copy>.eyebrow:before{
     filter:none!important;
   }
 }
+
+ 
+/* STAGE 91 — REMOVE UNNECESSARY ORANGE SIDE RULES
+   Keep orange in the brand palette, but stop using it as a repeated box edge. */
+html body.ds8-home main :is(.hero-visual-caption,#case-studies .portfolio-confidentiality,#experience .academic-foundation,#experience .academic-takeaway,.insight-list>a,.ds8-insights-section .insight-featured){
+  border-left:1px solid #E5E7EB!important;
+}
+html body.ds8-home main .hero-visual-caption{
+  border-left-color:rgba(255,255,255,.18)!important;
+}
+html body.ds8-home main #experience .academic-takeaway{
+  border-left:0!important;
+}
+html body.ds8-home main .insight-list>a{
+  border-left:1px solid #E5E7EB!important;
+}
