@@ -2568,27 +2568,52 @@ body.contact-page main :is(p,li){
 }
 
 
-/* STAGE 74 — CASE STUDIES HERO HIGHLIGHT CONTRAST FIX */
-/* The highlighted words sit on the dark navy hero. Override the generic
-   site-wide eyebrow/emphasis colour with a high-contrast warm highlight. */
+/* STAGE 75 — CASE STUDIES HERO COLOUR ALIGNMENT
+   The editorial hero background is pale grey/white. Keep every hero text
+   element on that same light-surface palette; do not force white text here. */
+html body.case-studies-index main .hero{
+  background:
+    radial-gradient(ellipse at 88% 12%,rgba(198,93,0,.09),transparent 34%),
+    linear-gradient(180deg,#F7F8FA 0%,#FFFFFF 92%)!important;
+  color:#202329!important;
+  filter:none!important;
+  -webkit-filter:none!important;
+}
 html body.case-studies-index main .hero h1{
-  color:#FFFFFF!important;
-  -webkit-text-fill-color:#FFFFFF!important;
+  color:#202329!important;
+  -webkit-text-fill-color:#202329!important;
   opacity:1!important;
+  filter:none!important;
 }
 html body.case-studies-index main .hero h1 em{
-  color:#FFD0BD!important;
-  -webkit-text-fill-color:#FFD0BD!important;
+  color:#A94F00!important;
+  -webkit-text-fill-color:#A94F00!important;
   font-style:normal!important;
   opacity:1!important;
 }
 html body.case-studies-index main .hero .eyebrow{
-  color:#FFB29D!important;
-  -webkit-text-fill-color:#FFB29D!important;
+  color:#A94F00!important;
+  -webkit-text-fill-color:#A94F00!important;
   opacity:1!important;
 }
 html body.case-studies-index main .hero .lead{
-  color:#E8EDF5!important;
-  -webkit-text-fill-color:#E8EDF5!important;
+  color:#535C65!important;
+  -webkit-text-fill-color:#535C65!important;
   opacity:1!important;
+}
+html body.case-studies-index main .hero .disclosure{
+  background:#FFF8F2!important;
+  color:#535C65!important;
+  border-color:#E9D4C5!important;
+  border-left-color:#C65D00!important;
+  filter:none!important;
+  opacity:1!important;
+}
+html body.case-studies-index main .hero .disclosure strong{
+  color:#202329!important;
+  -webkit-text-fill-color:#202329!important;
+}
+html body.case-studies-index main .hero .text-link{
+  color:#A94F00!important;
+  -webkit-text-fill-color:#A94F00!important;
 }
