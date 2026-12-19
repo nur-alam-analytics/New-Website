@@ -10649,12 +10649,10 @@ html body.ds8-home main .ds8-hero .hero-visual > picture.hero-portrait-picture i
   object-position:center bottom!important;
   vertical-align:bottom!important;
 }
-html body.ds8-home main .ds8-hero .hero-visual-caption{
-  margin-top:2px!important;
+html body.ds8-home main .ds8-hero .hero-visual-caption{;
 }
 @media(max-width:640px){
-  html body.ds8-home main .ds8-hero .hero-visual-caption{
-    margin-top:2px!important;
+  html body.ds8-home main .ds8-hero .hero-visual-caption{;
   }
 }
 
