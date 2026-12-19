@@ -9663,3 +9663,32 @@ html body.ds8-home main#main section#services a.service-card-featured .service-f
     margin-bottom:14px!important;
   }
 }
+
+
+/* STAGE 88 — CASE STUDIES INTRO TEXT CONTRAST REPAIR */
+/* Keep the selected-analysis label, headline and supporting evidence readable
+   even if shared typography rules change text paint or inherited opacity. */
+html body.ds8-home main#main section#case-studies .section-heading .eyebrow{
+  color:#A94F00!important;
+  -webkit-text-fill-color:#A94F00!important;
+  opacity:1!important;
+}
+html body.ds8-home main#main section#case-studies .section-heading h2{
+  color:#172B42!important;
+  -webkit-text-fill-color:#172B42!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+html body.ds8-home main#main section#case-studies .section-heading .portfolio-intro{
+  color:#34465A!important;
+  -webkit-text-fill-color:#34465A!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+html body.ds8-home main#main section#case-studies .section-heading .portfolio-confidentiality,
+html body.ds8-home main#main section#case-studies .section-heading .portfolio-confidentiality p{
+  color:#34465A!important;
+  -webkit-text-fill-color:#34465A!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
