@@ -6601,3 +6601,22 @@ body.ds8-home #experience:before{
   box-shadow:none!important;
   background-image:none!important;
 }
+
+
+/* STAGE 37 — REMOVE ALL REMAINING HERO AND EXPERIENCE DECORATIVE ART
+   The earlier cleanup left the hero's grid overlay active. Disable both pseudo-elements
+   on these sections so no inherited network, grid, or clipped-circle artwork can remain. */
+body.ds8-home .ds8-hero:before,
+body.ds8-home .ds8-hero:after,
+body.ds8-home .experience-showcase:before,
+body.ds8-home .experience-showcase:after,
+body.ds8-home #experience:before,
+body.ds8-home #experience:after{
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  background-image:none!important;
+  border:0!important;
+  box-shadow:none!important;
+  filter:none!important;
+}
