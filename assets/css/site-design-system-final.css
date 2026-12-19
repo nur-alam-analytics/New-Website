@@ -1176,3 +1176,112 @@ body.case-studies-index :where(a,button):focus-visible{
     line-height:1.65!important;
   }
 }
+
+
+/* PRICING + SAMPLE REPORT PAGES — shared premium UX refinement, December 2026 */
+body.ds8-pricing-page{
+  --na-brand-orange:#C65D00;--na-brand-orange-hover:#A94F00;
+  --na-brand-ink:#202329;--na-brand-muted:#626A73;--na-brand-line:#E5E7EB;
+  color:#202329;background:#fff;font-family:Inter,Arial,sans-serif;
+}
+body.ds8-pricing-page :is(h1,h2,h3,h4){font-family:Manrope,Inter,Arial,sans-serif;letter-spacing:-.03em}
+body.ds8-pricing-page .ds8-pricing-hero{padding:76px 0 58px;background:#F7F8FA;border-bottom:1px solid #E5E7EB}
+body.ds8-pricing-page .ds8-pricing-hero h1{max-width:850px;color:#202329;line-height:1.08}
+body.ds8-pricing-page .ds8-pricing-hero h1 span{color:#C65D00!important}
+body.ds8-pricing-page .ds8-pricing-intro{max-width:680px;color:#626A73;line-height:1.7}
+body.ds8-pricing-page .ds8-pricing-steps{gap:16px}
+body.ds8-pricing-page .ds8-pricing-steps>article{padding:24px;border:1px solid #E5E7EB;border-radius:12px;background:#fff;box-shadow:0 5px 20px rgba(25,32,40,.035)}
+body.ds8-pricing-page .ds8-pricing-steps>article>b{color:#C65D00;letter-spacing:.045em}
+body.ds8-pricing-page .ds8-pricing-steps h3{color:#202329}
+body.ds8-pricing-page .ds8-pricing-steps p{color:#626A73;line-height:1.7}
+body.ds8-pricing-page .ds8-pricing-packages{background:#F7F8FA}
+body.ds8-pricing-page .ds8-pricing-packages .section-heading{max-width:760px}
+body.ds8-pricing-page .ds8-price-row{padding:28px 30px;margin:0 0 14px;border:1px solid #E5E7EB;border-radius:12px;background:#fff;box-shadow:0 5px 20px rgba(25,32,40,.035);gap:24px}
+body.ds8-pricing-page .ds8-price-meta strong{color:#C65D00}
+body.ds8-pricing-page .ds8-price-meta span{color:#626A73}
+body.ds8-pricing-page .ds8-price-content h3{color:#202329}
+body.ds8-pricing-page .ds8-price-content>p{color:#626A73;line-height:1.7}
+body.ds8-pricing-page .ds8-price-bottom{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+body.ds8-pricing-page .ds8-price-bottom>strong{color:#202329;font-family:Manrope,Inter,sans-serif;font-size:1.08rem}
+body.ds8-pricing-page .ds8-price-bottom a{color:#A94F00;font-weight:650;text-decoration:none}
+body.ds8-pricing-page .ds8-price-bottom a:hover{text-decoration:underline}
+body.ds8-pricing-page .ds8-price-note{color:#626A73;font-size:.84rem;line-height:1.6}
+body.ds8-pricing-page .ds8-price-faq{background:#fff}
+body.ds8-pricing-page .ds8-price-faq-list details{border-bottom:1px solid #E5E7EB}
+body.ds8-pricing-page .ds8-price-faq-list summary{color:#202329;font-weight:650}
+body.ds8-pricing-page .ds8-price-faq-list details p{color:#626A73;line-height:1.7}
+body.ds8-pricing-page .ds8-final{background:#202329!important}
+body.ds8-pricing-page .ds8-final .eyebrow{color:#FFBD8A!important}
+body.ds8-pricing-page .ds8-final h2{color:#fff}
+body.ds8-pricing-page .ds8-final p{color:#E1E5E9!important}
+body.ds8-pricing-page .ds8-final .button-primary{background:#C65D00!important;border-color:#C65D00!important;color:#fff!important}
+body.ds8-pricing-page :where(a,button,summary):focus-visible{outline:2px solid #C65D00!important;outline-offset:3px}
+@media(max-width:760px){
+ body.ds8-pricing-page .ds8-pricing-hero{padding:52px 0 42px}
+ body.ds8-pricing-page .ds8-price-row{padding:22px 20px;gap:12px}
+ body.ds8-pricing-page .ds8-price-bottom{align-items:flex-start;flex-direction:column}
+}
+
+body.sample-analysis-page{
+ --na-brand-orange:#C65D00;--na-brand-orange-hover:#A94F00;
+ color:#202329;background:#fff;font-family:Inter,Arial,sans-serif;
+}
+body.sample-analysis-page :is(h1,h2,h3,h4){font-family:Manrope,Inter,Arial,sans-serif;letter-spacing:-.03em}
+body.sample-analysis-page .sample-hero .hero-copy{max-width:700px}
+body.sample-analysis-page .sample-hero h1{max-width:720px;line-height:1.08}
+body.sample-analysis-page .sample-hero h1 span{color:#FFBD8A}
+body.sample-analysis-page .sample-hero .hero-lede{max-width:650px;line-height:1.7}
+body.sample-analysis-page .sample-hero .hero-note{color:#E1E5E9!important}
+body.sample-analysis-page .sample-report-card{border-color:rgba(255,255,255,.18);border-left-color:#C65D00;background:linear-gradient(120deg,#202329,#303741);box-shadow:0 20px 48px rgba(0,0,0,.18)}
+body.sample-analysis-page .sample-report-card .report-number{color:#FFBD8A}
+body.sample-analysis-page .sample-label{color:#FFBD8A;border-color:rgba(255,189,138,.4)}
+body.sample-analysis-page .sample-fact,body.sample-analysis-page .sample-inside-grid article{border-color:#E5E7EB;border-radius:12px;box-shadow:0 5px 18px rgba(25,32,40,.035)}
+body.sample-analysis-page .sample-fact strong,body.sample-analysis-page .sample-inside-grid h3{color:#202329}
+body.sample-analysis-page .sample-fact span,body.sample-analysis-page .sample-inside-grid p{color:#626A73}
+body.sample-analysis-page .sample-inside-grid article>span{color:#A94F00}
+body.sample-analysis-page .sample-report-viewer{padding:12px;border:1px solid #E5E7EB;border-radius:12px;background:#fff;box-shadow:0 8px 28px rgba(25,32,40,.06)}
+body.sample-analysis-page .sample-report-viewer iframe{border-radius:6px;background:#F7F8FA}
+body.sample-analysis-page .section-footnote{color:#626A73;line-height:1.65}
+body.sample-analysis-page .section-footnote a,body.sample-analysis-page .text-link{color:#A94F00;font-weight:650}
+body.sample-analysis-page .button-primary{background:#C65D00!important;border-color:#C65D00!important;color:#fff!important}
+body.sample-analysis-page .button-primary:hover{background:#A94F00!important;border-color:#A94F00!important}
+body.sample-analysis-page :where(a,button):focus-visible{outline:2px solid #C65D00;outline-offset:3px}
+@media(max-width:700px){body.sample-analysis-page .sample-report-viewer{padding:7px}}
+
+body.sample-diagnostic-page{
+ --ink:#202329;--muted:#626A73;--blue:#C65D00;--deep:#202329;
+ --line:#E5E7EB;--soft:#F7F8FA;--mono:"Inter",Arial,sans-serif;--sans:"Inter",Arial,sans-serif;
+ color:#202329;background:#fff;font-family:Inter,Arial,sans-serif;
+}
+body.sample-diagnostic-page :is(h1,h2,h3,h4){font-family:Manrope,Inter,Arial,sans-serif;letter-spacing:-.03em}
+body.sample-diagnostic-page .eyebrow{color:#A94F00;font-family:Inter,Arial,sans-serif;font-weight:700;letter-spacing:.09em}
+body.sample-diagnostic-page .report-hero{padding-top:68px;padding-bottom:48px}
+body.sample-diagnostic-page .report-hero h1{color:#202329;line-height:1.08}
+body.sample-diagnostic-page .report-hero h1 em{color:#C65D00}
+body.sample-diagnostic-page .report-hero .intro{color:#626A73;line-height:1.72}
+body.sample-diagnostic-page .disclosure{border-color:#E5D4C6;background:#FFF8F2;border-radius:10px}
+body.sample-diagnostic-page .disclosure .mark{color:#A94F00}
+body.sample-diagnostic-page .disclosure b{color:#202329}
+body.sample-diagnostic-page .disclosure p{color:#626A73}
+body.sample-diagnostic-page .meta{color:#626A73;font-family:Inter,Arial,sans-serif}
+body.sample-diagnostic-page .section{border-color:#E5E7EB}
+body.sample-diagnostic-page .section.soft{background:#F7F8FA}
+body.sample-diagnostic-page .section-head h2{color:#202329}
+body.sample-diagnostic-page .section-head p{color:#626A73}
+body.sample-diagnostic-page .metric,body.sample-diagnostic-page .panel,body.sample-diagnostic-page .action,body.sample-diagnostic-page .boundary article{border-color:#E5E7EB;border-radius:11px;box-shadow:0 4px 16px rgba(25,32,40,.025)}
+body.sample-diagnostic-page .metric strong{color:#202329}
+body.sample-diagnostic-page .metric span,body.sample-diagnostic-page .panel>p,body.sample-diagnostic-page .bar label,body.sample-diagnostic-page .boundary p,body.sample-diagnostic-page .boundary li,body.sample-diagnostic-page .action p{color:#626A73}
+body.sample-diagnostic-page .fill{background:#C65D00}
+body.sample-diagnostic-page .callout{border-left-color:#C65D00;background:#FFF8F2}
+body.sample-diagnostic-page .callout p{color:#626A73}
+body.sample-diagnostic-page .action .num{color:#A94F00}
+body.sample-diagnostic-page .final{background:#202329;color:#fff}
+body.sample-diagnostic-page .final .eyebrow{color:#FFBD8A!important}
+body.sample-diagnostic-page .final h2{color:#fff}
+body.sample-diagnostic-page .final p{color:#E1E5E9}
+body.sample-diagnostic-page .btn{background:#C65D00;color:#fff}
+body.sample-diagnostic-page .links a{color:#FFBD8A}
+body.sample-diagnostic-page .foot{color:#626A73}
+body.sample-diagnostic-page a[href="/customer-economics-dashboard/"]{color:#A94F00!important}
+body.sample-diagnostic-page :where(a,button):focus-visible{outline:2px solid #C65D00;outline-offset:3px}
+@media(max-width:760px){body.sample-diagnostic-page .report-hero{padding-top:50px}body.sample-diagnostic-page .section{padding:44px 0}body.sample-diagnostic-page .metrics{gap:9px}}
