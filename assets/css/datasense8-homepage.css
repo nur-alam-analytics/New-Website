@@ -9569,3 +9569,66 @@ html body.ds8-home main#main section#sample-report-preview .report-preview-artif
 html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-business{color:#f0f4f8!important;-webkit-text-fill-color:#f0f4f8!important;opacity:1!important}
 html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-open,
 html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-open span{color:#ffd0bd!important;-webkit-text-fill-color:#ffd0bd!important;opacity:1!important}
+
+
+/* STAGE 86 — HOMEPAGE SERVICES SECTION CONTRAST REPAIR */
+/* Explicitly set both CSS color and WebKit text paint after the shared design system.
+   The featured offer is one large anchor, so every text-bearing child gets its own paint. */
+html body.ds8-home main#main section#services .section-heading.services-heading .eyebrow{
+  color:#A94F00!important;-webkit-text-fill-color:#A94F00!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services .section-heading.services-heading h2{
+  color:#172B42!important;-webkit-text-fill-color:#172B42!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services .section-heading.services-heading>p:not(.eyebrow){
+  color:#465568!important;-webkit-text-fill-color:#465568!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured{
+  background:linear-gradient(112deg,#10243D 0%,#183653 100%)!important;
+  color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-kicker{
+  color:#E1EAF3!important;-webkit-text-fill-color:#E1EAF3!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-offer{
+  color:#FFD0BD!important;-webkit-text-fill-color:#FFD0BD!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main h3{
+  color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-price,
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-price span{
+  color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-price span{
+  color:#DCE6F0!important;-webkit-text-fill-color:#DCE6F0!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-outcome{
+  color:#F0F4F8!important;-webkit-text-fill-color:#F0F4F8!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-main .service-card-data{
+  color:#D6E1EC!important;-webkit-text-fill-color:#D6E1EC!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-detail{
+  background:rgba(255,255,255,.075)!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-label{
+  color:#FFD0BD!important;-webkit-text-fill-color:#FFD0BD!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-list li{
+  color:#F1F5F9!important;-webkit-text-fill-color:#F1F5F9!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-timing strong{
+  color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-timing span{
+  color:#DCE6F0!important;-webkit-text-fill-color:#DCE6F0!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-detail .card-link,
+html body.ds8-home main#main section#services a.service-card-featured .service-feature-detail .card-link span{
+  color:#FFD0BD!important;-webkit-text-fill-color:#FFD0BD!important;opacity:1!important;
+}
+html body.ds8-home main#main section#services a.service-card-featured:hover :is(h3,p,span,li),
+html body.ds8-home main#main section#services a.service-card-featured:focus-visible :is(h3,p,span,li){
+  opacity:1!important;
+}
