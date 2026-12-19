@@ -8714,3 +8714,166 @@ body.ds8-home #case-studies .section-more:hover{
   body.ds8-home #case-studies .case-card:hover,
   body.ds8-home #case-studies .section-more:hover{transform:none!important}
 }
+
+
+/* STAGE 78 — EXPERIENCE & EDUCATION PRESENTATION
+   Strengthen the professional timeline and academic credentials visually.
+   Preserve every role, date, description and qualification verbatim. */
+body.ds8-home #experience{
+  background:linear-gradient(180deg,#f6f8fb 0%,#fff 100%)!important;
+  border-top:1px solid #e7ecf2!important;
+}
+body.ds8-home #experience .experience-intro{max-width:790px!important;margin-bottom:28px!important}
+body.ds8-home #experience .experience-intro .eyebrow{color:#a65332!important}
+body.ds8-home #experience .experience-intro h2{
+  color:#172b49!important;
+  font-size:clamp(36px,4.1vw,49px)!important;
+  line-height:1.08!important;
+  letter-spacing:-.05em!important;
+}
+body.ds8-home #experience .experience-journey{
+  gap:16px!important;
+  margin-top:0!important;
+}
+body.ds8-home #experience .experience-card{
+  position:relative!important;
+  min-height:252px!important;
+  padding:25px 23px 22px!important;
+  border:1px solid #dfe6ee!important;
+  border-top:2px solid #29476d!important;
+  border-radius:5px!important;
+  background:#fff!important;
+  box-shadow:0 5px 18px rgba(18,43,73,.045)!important;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease!important;
+}
+body.ds8-home #experience .experience-card:hover{
+  transform:translateY(-3px)!important;
+  border-color:#cbd6e2!important;
+  box-shadow:0 13px 28px rgba(18,43,73,.085)!important;
+}
+body.ds8-home #experience .experience-card-current{
+  border-top-color:#b45b3d!important;
+  background:linear-gradient(150deg,#fff 0%,#fbf8f6 100%)!important;
+}
+body.ds8-home #experience .experience-type{
+  margin-bottom:18px!important;
+  color:#a65332!important;
+  font-size:9px!important;
+  font-weight:800!important;
+  letter-spacing:.13em!important;
+}
+body.ds8-home #experience .experience-name{
+  margin:0 0 8px!important;
+  color:#172b49!important;
+  font-size:26px!important;
+  font-weight:760!important;
+  letter-spacing:-.045em!important;
+  line-height:1.2!important;
+}
+body.ds8-home #experience .deel-wordmark{font-size:29px!important}
+body.ds8-home #experience .experience-role{
+  margin:0 0 8px!important;
+  color:#34465c!important;
+  font-size:14px!important;
+  font-weight:700!important;
+  line-height:1.5!important;
+}
+body.ds8-home #experience .experience-period{
+  margin:0 0 15px!important;
+  color:#7c8998!important;
+  font-size:11px!important;
+  font-weight:600!important;
+  letter-spacing:.035em!important;
+}
+body.ds8-home #experience .experience-description{
+  margin:0!important;
+  padding-top:13px!important;
+  border-top:1px solid #e9eef3!important;
+  color:#526176!important;
+  font-size:14px!important;
+  line-height:1.7!important;
+}
+body.ds8-home #experience .academic-foundation{
+  grid-template-columns:minmax(190px,.72fr) minmax(0,1.8fr)!important;
+  gap:24px 32px!important;
+  margin-top:19px!important;
+  padding:24px 26px 21px!important;
+  border:1px solid #dfe6ee!important;
+  border-left:2px solid #29476d!important;
+  border-radius:5px!important;
+  background:#fff!important;
+  box-shadow:0 5px 18px rgba(18,43,73,.035)!important;
+}
+body.ds8-home #experience .academic-heading>span{
+  color:#a65332!important;
+  font-size:9px!important;
+  font-weight:800!important;
+  letter-spacing:.13em!important;
+}
+body.ds8-home #experience .academic-heading h3{
+  margin:0!important;
+  color:#172b49!important;
+  font-size:21px!important;
+  font-weight:740!important;
+  line-height:1.3!important;
+  letter-spacing:-.025em!important;
+}
+body.ds8-home #experience .academic-credentials{gap:14px!important}
+body.ds8-home #experience .academic-credential{
+  display:grid!important;
+  grid-template-columns:46px minmax(0,1fr)!important;
+  align-items:center!important;
+  gap:13px!important;
+  padding:14px 15px!important;
+  border:1px solid #e5eaf0!important;
+  border-radius:4px!important;
+  background:#f8fafc!important;
+}
+body.ds8-home #experience .academic-abbreviation{
+  display:grid!important;
+  place-items:center!important;
+  width:44px!important;
+  height:44px!important;
+  border:1px solid #d9e2ec!important;
+  border-radius:4px!important;
+  background:#fff!important;
+  color:#29476d!important;
+  font-size:12px!important;
+  font-weight:800!important;
+}
+body.ds8-home #experience .academic-credential h4{
+  margin:0!important;
+  color:#34465c!important;
+  font-size:14px!important;
+  font-weight:700!important;
+  line-height:1.5!important;
+}
+body.ds8-home #experience .academic-takeaway{
+  margin-top:14px!important;
+  padding:12px 14px!important;
+  border-left:2px solid #b45b3d!important;
+  background:#f7f8fa!important;
+}
+body.ds8-home #experience .academic-takeaway p{
+  margin:0!important;
+  color:#46576b!important;
+  font-size:13px!important;
+  line-height:1.65!important;
+}
+@media(max-width:900px){
+  body.ds8-home #experience .experience-journey{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  body.ds8-home #experience .experience-card:last-child{grid-column:1/-1!important;min-height:0!important}
+  body.ds8-home #experience .academic-foundation{grid-template-columns:1fr!important;gap:17px!important}
+}
+@media(max-width:600px){
+  body.ds8-home #experience .experience-journey{grid-template-columns:1fr!important;gap:12px!important}
+  body.ds8-home #experience .experience-card,
+  body.ds8-home #experience .experience-card:last-child{grid-column:auto!important;min-height:0!important;padding:21px 19px!important}
+  body.ds8-home #experience .experience-name{font-size:24px!important}
+  body.ds8-home #experience .academic-foundation{padding:20px 17px!important}
+  body.ds8-home #experience .academic-credentials{grid-template-columns:1fr!important;gap:10px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  body.ds8-home #experience .experience-card{transition:none!important}
+  body.ds8-home #experience .experience-card:hover{transform:none!important}
+}
