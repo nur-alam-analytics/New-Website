@@ -53,6 +53,46 @@
     "articleSection":"E-commerce customer retention"
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is repeat purchase rate the same as customer retention rate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They are related but not identical. Repeat purchase rate measures the share of a defined customer group that places another qualifying order within a stated window. Retention can be defined in other ways, including whether a customer remains active during a period. State the metric definition before comparing results."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good Shopify repeat purchase rate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no universal target. Purchase frequency, category, price, replenishment cycle, customer mix and the measurement window all affect the result. Compare mature cohorts and your own historical performance using a consistent definition."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should cancelled or refunded orders count?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Exclude test, cancelled and unpaid orders from qualifying purchases. Define a consistent rule for fully and partially refunded orders based on the question being measured, and document it so comparisons remain meaningful."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Shopify calculate repeat purchase rate automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Shopify reports and analytics can provide useful customer and order information, but the exact result depends on the report definition, filters and available customer identity data. For a fixed-window cohort rate, validate the underlying customer and order records and apply the same observation window to every cohort."
+        }
+      }
+    ]
+  }
+  </script>
   <script src="/assets/js/site-header.js?v=20261214-cleanheader1" defer></script>
 <link rel="stylesheet" href="/assets/css/typography-system.css?v=20261217-orange-system1">
     <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=article-home-alignment-20261218">
@@ -237,7 +277,16 @@ FROM repeat_flags;</code></pre>
         <p>Review the worked <a href="/sample-analysis/">Shopify repeat-revenue diagnostic</a> or explore the <a href="/case-studies/repeat-revenue/">customer-retention case study</a>.</p>
         <a class="btn" href="/sample-analysis/">View the worked Shopify analysis ↗</a>
       </div>
-      <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
+      <h2>Frequently asked questions</h2>
+      <h3>Is repeat purchase rate the same as customer retention rate?</h3>
+      <p>They are related but not identical. Repeat purchase rate measures the share of a defined customer group that places another qualifying order within a stated window. Retention can be defined in other ways, including whether a customer remains active during a period. State the metric definition before comparing results.</p>
+      <h3>What is a good Shopify repeat purchase rate?</h3>
+      <p>There is no universal target. Purchase frequency, category, price, replenishment cycle, customer mix and the measurement window all affect the result. Compare mature cohorts and your own historical performance using a consistent definition.</p>
+      <h3>Should cancelled or refunded orders count?</h3>
+      <p>Exclude test, cancelled and unpaid orders from qualifying purchases. Define a consistent rule for fully and partially refunded orders based on the question being measured, and document it so comparisons remain meaningful.</p>
+      <h3>Can Shopify calculate repeat purchase rate automatically?</h3>
+      <p>Shopify reports and analytics can provide useful customer and order information, but the exact result depends on the report definition, filters and available customer identity data. For a fixed-window cohort rate, validate the underlying customer and order records and apply the same observation window to every cohort.</p>
+            <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
     </div>
     <aside class="article-sidebar">
       <div class="sidebar-card"><div class="eyebrow">RELATED SERVICES</div><h3>Repeat Revenue Diagnostic</h3><p>Customer and order reconciliation, repeat-purchase measures, cohort comparisons and customer-value analysis.</p><a href="/services/">View scope and pricing ↗</a></div>
