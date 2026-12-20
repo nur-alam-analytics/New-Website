@@ -1346,3 +1346,11 @@ html body.ds8-home main #insights .insight-topic{
     font-weight:750!important;
   }
 }
+
+
+/* Homepage hero portrait: give the headline more visual priority on desktop. */
+@media(min-width:1051px){
+  html body.ds8-home main .ds8-hero .hero-visual{
+    width:min(100%,365px)!important;
+  }
+}
