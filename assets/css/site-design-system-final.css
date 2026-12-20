@@ -1445,3 +1445,14 @@ html body.ds8-home main #why-us .principle-grid article{
     transition:none!important;
   }
 }
+
+
+/* Final desktop hero alignment: center the portrait within its grid column. */
+@media (min-width:1051px){
+  html body.ds8-home main .ds8-hero .hero-visual{
+    width:min(100%,315px)!important;
+    justify-self:center!important;
+    align-self:center!important;
+    transform:none!important;
+  }
+}
