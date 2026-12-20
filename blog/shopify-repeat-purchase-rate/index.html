@@ -85,10 +85,18 @@
       },
       {
         "@type": "Question",
-        "name": "Can Shopify calculate repeat purchase rate automatically?",
+        "name": "What is the difference between Shopify returning customer rate and a 90-day repeat purchase rate?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify reports and analytics can provide useful customer and order information, but the exact result depends on the report definition, filters and available customer identity data. For a fixed-window cohort rate, validate the underlying customer and order records and apply the same observation window to every cohort."
+          "text": "Shopify's returning customer rate is returning customers divided by all customers who placed orders in the selected period, based on prior order history. A 90-day repeat purchase rate measures the share of a defined first-purchase cohort that places another qualifying order within 90 days of its first order. They answer different questions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I find returning customer reports in Shopify?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Shopify admin, go to Analytics, then Reports, and filter the category to Customers. Review New vs returning customers, Returning customers and Customer cohort analysis. Availability and report details can depend on your plan and configuration."
         }
       }
     ]
@@ -263,7 +271,7 @@ FROM repeat_flags;</code></pre>
       </ol>
       <p>A useful next step may be a lifecycle email test, a product education improvement, a replenishment reminder or a review of the first-order experience. The data should determine which question deserves attention first.</p>
 
-      <h2>9. Common mistakes that make the metric misleading</h2>
+      <h2>8. Common mistakes that make the metric misleading</h2>
       <ul>
         <li>Including recent customers who have not had enough time to return.</li>
         <li>Counting orders by line item instead of distinct qualifying orders.</li>
@@ -274,7 +282,7 @@ FROM repeat_flags;</code></pre>
       </ul>
       <p>When the metric definition changes, label the new series clearly. A change in calculation can create an apparent movement that has nothing to do with customer behaviour.</p>
 
-      <h2>10. What a proper Shopify retention analysis should deliver</h2>
+      <h2>9. What a proper Shopify retention analysis should deliver</h2>
       <p>A decision-ready review should leave the store with more than one percentage. It should provide a reconciled customer and order baseline, repeat-purchase measures across suitable windows, cohort comparisons, customer-value context and a short list of priorities supported by the evidence.</p>
       <p>That is the structure of my <a href="/services/">Repeat Revenue Diagnostic</a>. The fixed-scope engagement is US$1,000, with delivery typically 7–10 business days after the data check. The five deliverables are:</p>
       <ul>
