@@ -1581,3 +1581,124 @@ html body.ds8-home main .ds8-hero .hero-visual-caption{
     filter:none!important;
   }
 }
+
+
+/* Final hero art direction: confident editorial balance, not a card layout. */
+@media (min-width:1051px){
+  html body.ds8-home main > section.ds8-hero{
+    min-height:590px!important;
+    display:flex!important;
+    align-items:center!important;
+    padding:58px 0 54px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-inner{
+    width:min(100% - 48px,1160px)!important;
+    margin-inline:auto!important;
+    grid-template-columns:minmax(0,1.16fr) minmax(370px,.84fr)!important;
+    column-gap:clamp(42px,5vw,66px)!important;
+    align-items:center!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy{
+    max-width:660px!important;
+    padding:4px 0 8px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy .eyebrow{
+    margin-bottom:22px!important;
+    letter-spacing:.14em!important;
+    font-size:10px!important;
+    font-weight:700!important;
+    color:#F4A08B!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy h1{
+    max-width:650px!important;
+    font-size:clamp(56px,5.1vw,66px)!important;
+    line-height:1.045!important;
+    letter-spacing:-.061em!important;
+    margin:0 0 22px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy h1 span{
+    color:#F28A70!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-lede{
+    max-width:560px!important;
+    font-size:16px!important;
+    line-height:1.78!important;
+    color:rgba(255,255,255,.86)!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-note{
+    margin-top:22px!important;
+    color:rgba(255,255,255,.72)!important;
+    font-size:12px!important;
+    letter-spacing:.025em!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual{
+    width:min(100%,405px)!important;
+    height:468px!important;
+    justify-self:end!important;
+    align-self:center!important;
+    border-radius:0!important;
+    background:radial-gradient(ellipse at 52% 42%,rgba(255,255,255,.13) 0%,rgba(255,255,255,.055) 45%,rgba(255,255,255,0) 74%)!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual img{
+    object-fit:contain!important;
+    object-position:center bottom!important;
+    filter:drop-shadow(0 22px 30px rgba(0,0,0,.19))!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual-caption{
+    left:50%!important;
+    right:auto!important;
+    bottom:10px!important;
+    transform:translateX(-50%)!important;
+    width:max-content!important;
+    max-width:calc(100% - 36px)!important;
+    padding:9px 15px!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    gap:3px!important;
+    text-align:center!important;
+    border:1px solid rgba(255,255,255,.14)!important;
+    border-left:1px solid rgba(255,255,255,.14)!important;
+    border-radius:4px!important;
+    background:rgba(16,35,63,.78)!important;
+    backdrop-filter:blur(12px)!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual-caption strong{
+    font-size:12px!important;
+    letter-spacing:.02em!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual-caption span{
+    font-size:10px!important;
+    color:rgba(255,255,255,.76)!important;
+  }
+}
+@media (min-width:761px) and (max-width:1050px){
+  html body.ds8-home main .ds8-hero .hero-inner{
+    grid-template-columns:minmax(0,1.08fr) minmax(300px,.82fr)!important;
+    gap:30px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy h1{
+    font-size:clamp(43px,5.2vw,55px)!important;
+    line-height:1.06!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual{
+    width:min(100%,345px)!important;
+    height:398px!important;
+  }
+}
+@media (max-width:760px){
+  html body.ds8-home main .ds8-hero .hero-visual{
+    width:min(100%,360px)!important;
+    height:410px!important;
+    justify-self:center!important;
+    background:radial-gradient(ellipse at 50% 43%,rgba(255,255,255,.12) 0%,rgba(255,255,255,.045) 50%,rgba(255,255,255,0) 76%)!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual-caption{
+    left:50%!important;
+    right:auto!important;
+    transform:translateX(-50%)!important;
+    width:max-content!important;
+    max-width:calc(100% - 24px)!important;
+    text-align:center!important;
+  }
+}
