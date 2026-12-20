@@ -1359,7 +1359,8 @@ html body.ds8-home main #insights .insight-topic{
 /* Homepage hero portrait: slightly smaller desktop footprint for stronger headline balance. */
 @media (min-width:1051px){
   html body.ds8-home main .ds8-hero .hero-visual{
-    width:min(100%,330px)!important;
+    width:min(100%,315px)!important;
+    align-self:center!important;
   }
 }
 
