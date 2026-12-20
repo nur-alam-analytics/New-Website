@@ -125,21 +125,8 @@
       </table>
       <p>These are starting hypotheses, not universal rules. A replenishment segment makes sense for consumables but may be misleading for furniture or durable goods. A VIP definition that works for a high-frequency beauty brand may be inappropriate for a business selling expensive products purchased once every few years.</p>
 
-      <h2>3. The first five segments worth testing</h2>
-      <p>Start with a small number of groups that lead to different, useful actions. These five are practical starting points for many Shopify stores:</p>
-      <table>
-        <thead><tr><th>Segment</th><th>Working definition</th><th>Decision it supports</th></tr></thead>
-        <tbody>
-          <tr><td>First-time buyers</td><td>One qualifying order, with enough time elapsed to assess a second purchase</td><td>Post-purchase education or a relevant next-product journey</td></tr>
-          <tr><td>Repeat buyers</td><td>At least two qualifying orders</td><td>Recognise repeat behavior and explore relevant cross-category purchases</td></tr>
-          <tr><td>High-value buyers</td><td>Customers above a store-specific contribution or value threshold</td><td>Prioritise service and retention investment</td></tr>
-          <tr><td>Replenishment candidates</td><td>Last purchase is near or beyond the observed reorder interval for that product</td><td>Test timely replenishment information</td></tr>
-          <tr><td>Slowing or lapsed buyers</td><td>Purchase activity has slowed relative to the customer's history or product cycle</td><td>Review reactivation opportunities, without assuming churn</td></tr>
-        </tbody>
-      </table>
-      <p>Use mature observation windows: a customer who bought yesterday has not had a fair chance to become a repeat buyer. Set value thresholds from your own customer distribution and economics, not another brand's dollar amount. For replenishment, estimate intervals from eligible historical orders at SKU or category level. A cleanser, sunscreen and coffee machine should not share one arbitrary lapse rule.</p>
-      <p>These groups are hypotheses to test, not permanent labels. For example, a repeat buyer may also be high value and interested in one product category. Keep those dimensions distinct so each can inform a specific decision.</p>
-      <h2>4. Choose the right segmentation method</h2>
+      <p>Keep definitions cycle-aware: require a mature observation window before classifying a first-time buyer, set value thresholds from your own customer economics, and estimate replenishment at SKU or category level. A cleanser, sunscreen and coffee machine should not share one arbitrary lapse rule. Treat segments as overlapping hypotheses, not permanent customer labels.</p>
+      <h2>3. Choose the right segmentation method</h2>
       <p>Choose the method that answers the business question. RFM, lifecycle and cohort analysis describe purchase behavior in different ways; demographic or geographic attributes describe customer characteristics. They are not interchangeable.</p>
       <table>
         <thead><tr><th>Method or lens</th><th>Useful when you need to…</th><th>Key limitation</th></tr></thead>
@@ -156,7 +143,7 @@
       <p>For most stores, start with reliable first-party order and customer data. Add browsing, survey, geographic or channel-preference signals only when they are relevant, sufficiently complete and appropriately collected. Do not infer sensitive traits, motivations or identity from purchase history.</p>
       <p>A practical design keeps four dimensions separate: <strong>lifecycle</strong> (first order or repeat), <strong>value</strong> (contribution band), <strong>product relationship</strong> (category bought) and <strong>eligibility</strong> (whether a channel can be used). A customer can qualify across several dimensions. Document each rule independently and set campaign priority and exclusions before activation.</p>
       <p>Use a transparent rule before considering machine-learning clusters. A complex model is not useful unless its groups can be validated, explained and connected to a decision. For deeper RFM and at-risk analysis, see our <a href="/blog/high-value-at-risk-shopify-klaviyo/">Shopify and Klaviyo at-risk customer guide</a>; for SQL implementation, see the <a href="/blog/customer-segmentation-sql/">PostgreSQL segmentation tutorial</a>.</p>
-      <h2>5. Build segments in Shopify using clear rules</h2>
+      <h2>4. Build segments in Shopify using clear rules</h2>
       <p>Shopify's segment editor combines supported filter names, operators and values. For example, a simple segment for customers with at least two orders and $250 in recorded spend can use this condition:</p>
       <pre><code>orders &gt;= 2 AND amount_spent &gt;= 250</code></pre>
       <p>The editor supplies the <code>FROM customers</code> and <code>SHOW</code> clauses; customize the <code>WHERE</code> conditions. This is ShopifyQL segment syntax, not PostgreSQL. The spend threshold is illustrative, not a recommended benchmark.</p>
@@ -184,15 +171,15 @@
       <p>A single “no order in 60 days” rule would treat these customers poorly: C and E may merit review, while A and D are not overdue under the example assumptions. Before using a threshold, inspect the full distribution of eligible reorder intervals and account for pack size, quantity, subscriptions, seasonality and one-off purchases.</p>
       <p>In the live workflow, also check contribution and channel consent separately. A category-level reorder calculation or contribution threshold may require an external analytics dataset; do not assume every rule can be expressed as a native Shopify segment filter. Shopify notes that customers can belong to multiple segments and that displayed counts may refresh when a segment is viewed or used. See its <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/manage-customer-segments">segment management guidance</a>.</p>
       <p>For customer-level scoring, RFM calculations and validation in a database, continue with our <a href="/blog/customer-segmentation-sql/">PostgreSQL customer segmentation SQL tutorial</a>. ShopifyQL and PostgreSQL are different languages with different available fields.</p>
-      <h2>6. Make segment definitions reliable</h2>
+      <h2>5. Make segment definitions reliable</h2>
       <p>Before activation, document the customer identity rule, qualifying order statuses, refund and discount treatment, value definition, observation window and channel eligibility. Inspect real customer records, test exclusions and record the rule owner and review date. A segment built on inconsistent customer IDs or unclear order definitions will not produce dependable decisions.</p>
       <p>Shopify's customer segments exclude test and deleted orders from segmentation calculations. Confirm current platform behavior and supported filters in the <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/reference-guide">official reference guide</a>.</p>
-      <h2>7. Keep segments useful, not complicated</h2>
+      <h2>6. Keep segments useful, not complicated</h2>
       <p>Start with a small set of segments that lead to distinct actions. Use clear names such as <code>Lifecycle | First order</code>, <code>Value | High contribution</code> and <code>Product | Cleanser reorder</code>. Segments can overlap, so define journey priority, exclusions and contact-frequency limits to prevent conflicting messages. Review audience size before testing: tiny groups may suit personal service but not a statistically useful campaign.</p>
-      <h2>8. Turn segments into relevant campaigns and experiences</h2>
+      <h2>7. Turn segments into relevant campaigns and experiences</h2>
       <p>Use the segment to change something relevant, not automatically to send a discount. First-time buyers may need product education; repeat category buyers may value complementary recommendations; customers nearing a genuine replenishment window may appreciate a reminder. High-contribution customers may merit service benefits, while location-based groups may need market-specific delivery information.</p>
       <p>Check channel-specific consent and suppression before sending. Confirm how segment membership syncs to any external email or SMS platform, how often it refreshes and whether exclusions carry across. A customer who has already reordered or has an unresolved service issue should not continue receiving an inappropriate reminder.</p>
-      <h2>9. Measure whether a segment creates commercial value</h2>
+      <h2>8. Measure whether a segment creates commercial value</h2>
       <p>Measure the outcome tied to the original goal: second-purchase rate, time to reorder, contribution per eligible customer, reactivation or cross-category purchase. Compare customers with equivalent observation windows and include discounts, refunds, product costs and campaign costs where relevant. Attributed revenue alone does not show whether a campaign created incremental value.</p>
       <h3>Use a holdout where practical</h3>
       <p>For an illustrative second-purchase test, assign 200 eligible customers to a campaign and 200 comparable customers to a holdout. If 34 campaign customers and 24 holdout customers reorder in the same 30-day window, the observed rates are 17% and 12%, a five-percentage-point difference. This is not proof of a reliable uplift: check randomisation, sample size and uncertainty before drawing a conclusion. Also monitor unsubscribes and complaints.</p>
