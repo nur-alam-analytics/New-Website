@@ -64,7 +64,7 @@
         "name": "What makes a Shopify customer high value?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on the business model and available cost data. Start with consistent net revenue, order frequency and recency. If product margin, fulfilment and other variable costs are reliable, include contribution. Do not describe revenue as profit."
+          "text": "Define value using consistent net revenue or contribution where cost data is reliable. Revenue is not profit."
         }
       },
       {
@@ -72,7 +72,7 @@
         "name": "How long should a customer be inactive before being considered at risk?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Use the store's purchase cadence and product replenishment cycle. A threshold should reflect when a customer would reasonably be expected to order again, not a universal number of days. Validate it against historical cohorts."
+          "text": "Use the product's observed purchase cadence and validate the threshold against comparable historical customers. There is no universal number of inactive days."
         }
       },
       {
@@ -80,7 +80,7 @@
         "name": "Can Klaviyo identify at-risk customers by itself?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Klaviyo can segment profiles using available properties and events, but a robust priority list often needs validated order history and customer-value calculations. Use Shopify order data as the transaction source of truth when it is the authoritative order system, and confirm that customer identities map correctly."
+          "text": "Klaviyo can segment using available profile properties and events. A reliable value-and-inactivity priority list may still require validated order history and customer-level calculations."
         }
       },
       {
@@ -88,7 +88,7 @@
         "name": "Should every at-risk customer receive a discount?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Consider replenishment reminders, product education, service recovery or relevant recommendations first. Test any incentive against a holdout and assess incremental contribution after discount costs."
+          "text": "No. Test relevant education, replenishment or service follow-up first. Measure any incentive against a holdout and include discount costs."
         }
       },
       {
@@ -96,7 +96,7 @@
         "name": "Are Shopify and Klaviyo RFM scores the same?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Shopify uses 1-to-5 scores for recency, frequency and monetary value and assigns customers to 11 groups. Klaviyo's RFM model uses 1-to-3 scores and its own model settings and eligibility requirements. Review each platform's definitions rather than comparing scores directly."
+          "text": "No. Shopify uses 1-to-5 scores and 11 groups; Klaviyo uses a 1-to-3 model with different settings. Do not compare their scores directly."
         }
       },
       {
@@ -104,7 +104,7 @@
         "name": "Does Klaviyo RFM analysis work on every plan?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Klaviyo's current documentation places RFM analysis in Advanced KDP and Personalization, not the standard marketing application. It also specifies purchase-history and customer-count eligibility requirements. Check current account access and model eligibility before relying on the feature."
+          "text": "No. Klaviyo currently lists RFM analysis under Advanced KDP and Personalization, with customer-count and purchase-history requirements. Check current account eligibility."
         }
       }
     ]
@@ -208,10 +208,7 @@
       <p>Prioritise customers who meet the value and inactivity rules first. Use the behaviour-change indicator to refine the queue, not to create false precision. Keep customers with too little history in a separate “insufficient history” group instead of forcing a score.</p>
 
       <h2>5. Use Klaviyo engagement as context, not a substitute for orders</h2>
-      <p>Klaviyo can add useful lifecycle context when profiles and events are mapped correctly. Relevant signals may include recent email or SMS engagement, flow activity, campaign exposure, subscription status and recorded order events. Its <a href="https://help.klaviyo.com/hc/en-us/articles/19514751281307" target="_blank" rel="noopener noreferrer">channel-consent guidance</a> explains why email, SMS and push permissions must be checked separately.</p>
-      <p>Before combining the systems, check that Shopify customer identifiers, email addresses and Klaviyo profile identities are mapped consistently. Email addresses can change, profiles can be duplicated, and event data may arrive late or be incomplete. Establish which source is authoritative for orders and revenue, and use Klaviyo for engagement and messaging context.</p>
-      <p>Engagement is not the same as purchase intent. An email open can be unreliable as a signal, and a click does not prove a customer is likely to buy. Give greater weight to verified purchase events and use engagement to understand whether a customer has recently interacted with the brand or has already received a retention message.</p>
-
+      <p>Purchase history shows what customers bought; email and SMS engagement shows how they interact with a channel. Use opens, clicks and site activity as supporting context, not proof of purchase intent or a replacement for order data. A highly engaged customer may still be overdue, while a quiet inbox does not prove the customer has churned.</p>
       <h2>6. Example SQL for a first-pass priority list</h2>
       <p>The PostgreSQL example below assumes three prepared tables: <code>orders_clean</code>, with one row per qualifying order and columns for <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>; <code>customer_primary_category</code>, with one reviewed primary product category per customer; and <code>category_reorder_rules</code>, with a business-validated <code>expected_reorder_days</code> value for each category. The value cutoff is calculated among repeat purchasers, while inactivity is measured against the customer's category-level reorder window. The two inner joins intentionally restrict the result to customers with both a reviewed category mapping and a matching reorder rule. Before treating the output as a complete priority list, quantify how many repeat purchasers are excluded because either mapping is missing, and review those customers separately.</p>
       <pre><code>WITH customer_summary AS (
@@ -265,17 +262,8 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
         <strong>Interpret the output as a review queue, not a campaign-ready audience.</strong>
         <p>Before activation, validate category mappings, recent order activity, customer identity, returns and service exclusions. Recalculate the list on a defined cadence and retain the analysis date and rule version so the team can explain why each customer qualified.</p>
       </div>
-      <h3>Suggested priority tiers for the handoff</h3>
-      <table>
-        <thead><tr><th>Priority tier</th><th>Rule of thumb</th><th>Review or test</th></tr></thead>
-        <tbody>
-          <tr><td>High</td><td>High historical value and materially beyond expected reorder timing</td><td>Review recent experience, then test relevant product education or replenishment messaging</td></tr>
-          <tr><td>Monitor</td><td>High value but only slightly beyond the expected interval</td><td>Check stock, seasonality and prior cadence; avoid premature discounting</td></tr>
-          <tr><td>Standard</td><td>Overdue but below the selected value threshold</td><td>Use lower-cost, relevant lifecycle communication where consent allows</td></tr>
-          <tr><td>Insufficient history</td><td>Too few purchases to estimate a personal reorder pattern</td><td>Use comparable category or cohort behaviour and keep uncertainty explicit</td></tr>
-        </tbody>
-      </table>
-      <p>These tiers are operational labels, not predictive probabilities. Define the value threshold and “materially beyond” rule with the business, then evaluate whether each tier produces a useful incremental outcome.</p>
+      <p>Use the output as a review queue, not a campaign-ready audience. Define high-value and overdue thresholds with the business, validate missing category mappings and recent activity, and record the analysis date and rule version. These operational labels are not churn probabilities.</p>
+      
       <h2>7. Turn the list into a controlled retention test</h2>
       <p>Review the customer journey before sending a message. Suppress recent purchasers and customers with unresolved delivery, return or service issues. Respect channel consent and choose a relevant action, such as replenishment guidance, product education or service follow-up, before considering an incentive.</p>
       <p>Where audience size permits, keep a comparable holdout group. Set the outcome window before launch using the product's buying cycle, then compare repeat orders, net revenue and contribution between treatment and holdout groups. Opens, clicks and attributed revenue alone do not establish incremental impact. If the sample is too small, report the result as directional.</p>
@@ -291,14 +279,11 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
       <h2>8. Common mistakes to avoid</h2>
       <ul>
         <li>Using one inactivity threshold for every product category.</li>
-        <li>Calling customers “churned” simply because they have not ordered recently.</li>
-        <li>Ranking customers by gross sales without checking discounts, refunds or margin.</li>
-        <li>Combining Shopify orders and Klaviyo events without resolving identity mismatches.</li>
-        <li>Sending a win-back offer to customers who have already reordered or are not eligible to receive it.</li>
-        <li>Claiming campaign impact from attributed revenue without a holdout or other credible comparison.</li>
+        <li>Calling a rules-based screen a churn prediction.</li>
+        <li>Ranking customers by revenue while describing the result as profit.</li>
+        <li>Activating an export without checking identity, consent, recent orders and exclusions.</li>
+        <li>Claiming campaign impact from attributed revenue without a baseline or holdout.</li>
       </ul>
-
-      
       <h2>Frequently asked questions</h2>
       <h3>What makes a Shopify customer high value?</h3>
       <p>It depends on the business model and available cost data. Start with consistent net revenue, order frequency and recency. If product margin, fulfilment and other variable costs are reliable, include contribution. Do not describe revenue as profit.</p>
