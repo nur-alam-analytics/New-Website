@@ -14,7 +14,7 @@
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/">
   <title>Shopify Customer Lifetime Value: Formula & Analysis Guide | Nuralam Analytics</title>
-  <meta name="description" content="Learn how to calculate Shopify customer lifetime value using order data, cohort analysis, gross margin and SQL. Turn CLV into better retention and acquisition decisions.">
+  <meta name="description" content="Calculate Shopify customer lifetime value with practical formulas, worked examples, cohort analysis, Shopify reports and PostgreSQL SQL. Compare revenue, contribution and predicted value.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,14 +26,14 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Shopify Customer Lifetime Value: Formula & Analysis Guide | Nuralam Analytics">
-  <meta property="og:description" content="Learn how to calculate Shopify customer lifetime value using order data, cohort analysis, gross margin and SQL. Turn CLV into better retention and acquisition decisions.">
+  <meta property="og:description" content="Calculate Shopify customer lifetime value with practical formulas, worked examples, cohort analysis, Shopify reports and PostgreSQL SQL. Compare revenue, contribution and predicted value.">
   <meta property="og:url" content="https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/">
   <meta property="og:site_name" content="Nuralam Analytics">
   <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta property="og:image:alt" content="E-commerce customer retention and customer cohort analytics">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shopify Customer Lifetime Value: Formula & Analysis Guide | Nuralam Analytics">
-  <meta name="twitter:description" content="Learn how to calculate Shopify customer lifetime value using order data, cohort analysis, gross margin and SQL. Turn CLV into better retention and acquisition decisions.">
+  <meta name="twitter:description" content="Calculate Shopify customer lifetime value with practical formulas, worked examples, cohort analysis, Shopify reports and PostgreSQL SQL. Compare revenue, contribution and predicted value.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta name="twitter:image:alt" content="E-commerce customer retention and customer cohort analytics">
   <script type="application/ld+json">
@@ -98,6 +98,14 @@
         "@type": "Answer",
         "text": "Review CLV on a consistent schedule, such as monthly or quarterly, and compare cohorts at equal ages. The right cadence depends on order volume, buying cycle and how quickly acquisition or retention decisions need to change."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Shopify provide predicted customer lifetime value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shopify provides predicted spend tiers and cohort spending projections in eligible stores. Predicted spend tiers are high, medium or low categories, not exact dollar forecasts. Cohort projections require 24 months of store data and are estimates, not guaranteed future sales. A custom predictive CLV model is a separate analysis with its own target, horizon and validation requirements."
+      }
     }
   ]
 }
@@ -158,6 +166,10 @@
       <p>For example, suppose an illustrative store has an average order value of $60, customers place 2.5 orders per year, and the assumed customer lifespan is 2 years:</p>
       <p><strong>$60 × 2.5 × 2 = $300 revenue-based CLV.</strong></p>
       <p>This is a simple planning estimate, not a measured result or industry benchmark. The lifespan assumption can materially change the answer, so document how it was estimated and test how sensitive the result is to a shorter or longer relationship.</p>
+      <h3>A worked example: revenue value versus contribution value</h3>
+      <p>Imagine a customer places four orders over an observed 12-month period. Their qualifying net sales total $240. The store's variable costs for those orders are $132, covering product cost, shipping subsidy and payment fees under the store's chosen definition.</p>
+      <div class="formula-card"><div class="formula-label">ILLUSTRATIVE 12-MONTH CUSTOMER VALUE</div><div class="formula">$240 net sales − $132 variable costs = $108 contribution</div><p>Observed revenue per customer is $240; observed contribution per customer is $108. Neither figure includes future purchases or acquisition cost.</p></div>
+      <p>If the store uses a 12-month contribution figure to assess acquisition economics, it should compare that figure with the acquisition cost of the same customer population and acquisition period. Do not multiply observed first-year value by an assumed lifespan and present the result as realised value. That would turn a historical measure into a projection without making the assumption visible.</p>
       <h3>Calculate the inputs carefully</h3>
       <ul>
         <li><strong>Average order value:</strong> qualifying net sales divided by qualifying orders. State whether taxes, shipping, discounts and refunds are included.</li>
@@ -169,7 +181,18 @@
       <h2>3. Start with historical CLV from Shopify order data</h2>
       <p>For an operating store, begin with what customers have actually purchased. A fixed-window measure is often more defensible than trying to infer a customer's entire future relationship from a short history. Shopify's own <a href="https://www.shopify.com/blog/customer-lifetime-value">customer lifetime value guide</a> explains the revenue-based CLV formula and the use of customer reports, while its <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports">Customers reports documentation</a> describes cohort and customer-value reporting. Use those native reports as a reference point, then apply a consistent definition to any exported or warehouse data.</p>
       <p>Choose a horizon that fits the buying cycle, such as 90, 180 or 365 days after first purchase. For each customer, sum qualifying net revenue or contribution within that window. Then compare customers and acquisition cohorts at the same age.</p>
-      <p>Before calculating, validate these fields:</p>
+      <h3>Shopify's native customer value reports: what they show</h3>
+      <p>Shopify's Customer cohort analysis report is a useful starting point, but its metrics should not automatically be treated as a margin-adjusted CLV figure. The report can show amount spent per customer, average order value, average orders per customer, sales and cohort retention. Shopify's documentation describes amount spent per customer as cumulative spending in the cohort; its sales totals can include taxes, discounts, shipping, reversals and fees. Check the metric definition before comparing it with a net-revenue or contribution measure built in your warehouse.</p>
+      <ol>
+        <li>In Shopify admin, open <strong>Analytics → Reports</strong> and locate the Customers reports.</li>
+        <li>Open <strong>Customer cohort analysis</strong>. Cohorts are grouped by first-order date by default. Review the cohort grid or retention curve.</li>
+        <li>Choose the metric that matches your question, such as customer retention rate or amount spent per customer. Set the cohort interval and comparison that make sense for your buying cycle.</li>
+        <li>Use first-order filters, where available, to compare cohorts by acquisition or sales channel, first product, marketing type or subscription purchase.</li>
+        <li>For a separate view of future spending, check whether <strong>Show projections</strong> is available. Shopify says cohort projections use the store's previous 24 months of data and are estimates, not guaranteed sales.</li>
+        <li>For customer-level prioritisation, review <strong>Predicted spend tier</strong>. Shopify categorises eligible purchasing customers as high, medium or low potential; the feature requires more than 100 store sales. A tier is not an exact dollar CLV forecast.</li>
+      </ol>
+      <p>Use Shopify's native reports to understand the store's built-in view, then document any differences before reconciling it with an exported dataset. In particular, do not assume Shopify's amount-spent metric has the same treatment of tax, shipping, discounts or refunds as your own net-sales field. See the official <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports" target="_blank" rel="noopener noreferrer">Shopify Customers reports guide</a> and <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/predicted-spend-tier" target="_blank" rel="noopener noreferrer">Predicted spend tier documentation</a>.</p>
+      <p>Before calculating from exported order data, validate these fields:</p>
       <ul>
         <li><strong>Customer ID:</strong> stable identifier across orders; inspect guest checkouts, duplicates and merged profiles.</li>
         <li><strong>Order ID and date:</strong> one distinct order per transaction, with consistent timestamps and timezone.</li>
@@ -190,6 +213,11 @@
         <li><strong>Offer or discount:</strong> compare customers acquired with a promotion against those acquired without one, while accounting for margin.</li>
       </ul>
       <p>A blended CLV can hide a channel that brings in many low-value one-time buyers, or a smaller channel that attracts customers who return and contribute more. Segment-level analysis makes those differences visible.</p>
+      <h3>Worked cohort comparison: use the same observation window</h3>
+      <p>The following numbers are illustrative. Both acquisition cohorts have completed the same 90-day window, and contribution is calculated after the same variable-cost categories. CAC is shown per acquired customer.</p>
+      <div class="table-wrap"><table><thead><tr><th>90-day cohort</th><th>Customers</th><th>Contribution / customer</th><th>CAC / customer</th><th>Contribution after CAC / customer</th></tr></thead><tbody><tr><td>Paid social</td><td>100</td><td>$56</td><td>$45</td><td>$11</td></tr><tr><td>Paid search</td><td>80</td><td>$75</td><td>$55</td><td>$20</td></tr></tbody></table></div>
+      <p>In this example, paid search has the higher 90-day contribution after acquisition cost per customer, even though its CAC is also higher. The comparison is still incomplete: check sample size, attribution quality, seasonality, later repeat purchases and whether the contribution calculation includes all relevant variable costs. It is a decision prompt, not proof that one channel will always perform better.</p>
+      <p>For a more useful acquisition view, track contribution per acquired customer at 30, 90, 180 and 365 days. Plot the cumulative contribution curve against cumulative acquisition cost to see when a cohort reaches payback. A cohort can have attractive projected lifetime economics and still create a cash-flow problem if payback takes too long.</p>
 
       <h2>5. Calculate customer-level historical CLV with SQL</h2>
       <p>The PostgreSQL example below calculates 365-day net revenue per customer from a cleaned order table. It assumes one row per order in <code>orders_clean</code>, with <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>. The table must already exclude transactions that do not qualify under your documented rules.</p>
@@ -232,6 +260,8 @@ ORDER BY net_revenue_365d DESC;</code></pre>
       <p>Revenue is not the same as the money available to cover acquisition and operating costs. If cost data is available, calculate contribution per order using a consistent definition.</p>
       <div class="formula-card"><div class="formula-label">ILLUSTRATIVE CONTRIBUTION</div><div class="formula">Net sales − COGS − variable fulfilment − payment fees − other included variable costs</div><p>Document exactly which cost categories are included. Do not subtract fixed overhead unless the analysis explicitly allocates it.</p></div>
       <p>Then sum order-level contribution for each customer over the same time horizon. This helps distinguish customers who generate high sales from those who generate stronger economics.</p>
+      <p>For example, if a customer generates $240 in qualifying net sales and the included variable costs total $132, their observed contribution is $108. If the store paid $45 to acquire that customer, the contribution remaining after acquisition cost is $63 for the measured period. This is not the same as accounting profit: fixed overhead, salaries, technology, inventory financing and other excluded costs may remain outside the calculation.</p>
+      <p>Keep three values separate in reporting: <strong>contribution before CAC</strong>, <strong>CAC</strong>, and <strong>contribution after CAC</strong>. This makes the economics easier to audit and prevents acquisition cost from being subtracted twice.</p>
       <p>Compare contribution CLV with customer acquisition cost (CAC) only when the customer group, period and cost definitions are aligned. A 12-month contribution figure should not be compared casually with a CAC measure that omits major acquisition costs or uses a different customer population. Also review CAC payback: a customer can have positive projected lifetime economics while taking too long to repay the initial acquisition spend.</p>
 
       <h2>7. Use CLV to make better acquisition and retention decisions</h2>
@@ -245,12 +275,21 @@ ORDER BY net_revenue_365d DESC;</code></pre>
       </ul>
       <p>Do not assume that increasing average CLV is automatically the right goal. A strategy that attracts fewer but more valuable customers may reduce total growth, and a high-value segment may already be saturated. Evaluate total contribution, cash flow, capacity and incremental results alongside customer-level metrics.</p>
 
-      <h2>8. When should you use predictive CLV?</h2>
+      <h2>8. Historical CLV, Shopify projections and predictive CLV are not interchangeable</h2>
+      <p>These labels describe different outputs and should not be blended into one number:</p>
+      <ul>
+        <li><strong>Historical customer value:</strong> what a customer or cohort has already spent or contributed during a defined period.</li>
+        <li><strong>Shopify predicted spend tier:</strong> a high, medium or low category based on purchase behaviour. It helps with segmentation but is not an exact monetary forecast.</li>
+        <li><strong>Shopify cohort projections:</strong> estimates of future average spend for a cohort in the Customer cohort analysis report. Availability depends on having 24 months of store data; Shopify cautions that projections are not guaranteed.</li>
+        <li><strong>Custom predictive CLV:</strong> a model-generated estimate for a defined future horizon, such as the next 12 months. It requires a clear target, appropriate training data and out-of-time validation.</li>
+      </ul>
+      <p>Use the simplest measure that answers the business question. A cohort spending projection can help with broad planning; a customer-level model may be justified when individual-level prioritisation or acquisition decisions need a dollar estimate. Neither should be described as guaranteed lifetime revenue.</p>
+      <h2>9. When should you use predictive CLV?</h2>
       <p>Predictive CLV estimates future customer value from observed behaviour. It can be useful when acquisition decisions need an earlier signal than a full-year cohort report can provide, but it is not a shortcut around data quality.</p>
       <p>Before modelling, establish a dependable historical baseline. Then define the prediction target, such as next-12-month contribution, and create features using information available at the prediction date only. Avoid data leakage from future orders. Validate predictions on later, unseen cohorts and compare predicted value with realised outcomes.</p>
       <p>For stores with limited order history or sparse repeat purchasing, a transparent historical or cohort-based measure may be more useful than a complex model. A prediction should include a horizon, assumptions and an error assessment, not just a customer score.</p>
 
-      <h2>9. Common CLV mistakes that distort the result</h2>
+      <h2>10. Common CLV mistakes that distort the result</h2>
       <ul>
         <li>Calling revenue-based CLV “profit” without subtracting costs.</li>
         <li>Comparing new and old customers without equal observation windows.</li>
@@ -277,6 +316,7 @@ ORDER BY net_revenue_365d DESC;</code></pre>
       <h3>Should CLV be based on revenue or profit?</h3><p>Revenue-based CLV is easier to calculate but does not account for product costs, discounts, refunds, shipping or payment fees. If reliable cost data is available, calculate contribution-based CLV and clearly document which costs are included.</p>
       <h3>What is the difference between historical and predictive CLV?</h3><p>Historical CLV sums value already observed during a stated period. Predictive CLV estimates future purchases or contribution using a model. Historical value is not a forecast, and predictive estimates should be validated against later outcomes.</p>
       <h3>How often should a Shopify store calculate CLV?</h3><p>Review CLV on a consistent schedule, such as monthly or quarterly, and compare cohorts at equal ages. The right cadence depends on order volume, buying cycle and how quickly acquisition or retention decisions need to change.</p>
+      <h3>Does Shopify provide predicted customer lifetime value?</h3><p>Shopify provides predicted spend tiers and cohort spending projections in eligible stores. Predicted spend tiers are high, medium or low categories, not exact dollar forecasts. Cohort projections require 24 months of store data and are estimates, not guaranteed future sales. A custom predictive CLV model is a separate analysis with its own target, horizon and validation requirements.</p>
       <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
     </div>
     <aside class="article-sidebar">
