@@ -1362,3 +1362,38 @@ html body.ds8-home main #insights .insight-topic{
     width:min(100%,330px)!important;
   }
 }
+
+
+/* Homepage accent restraint: reserve orange for actions and selected highlights.
+   Neutralise repeated decorative card-top rules without changing content or layout. */
+html body.ds8-home main #services .service-card,
+html body.ds8-home main #case-studies .case-card,
+html body.ds8-home main #experience .experience-card,
+html body.ds8-home main #why-us .principle-grid article,
+html body.ds8-home main #how-i-work .process-grid article,
+html body.ds8-home main #insights .insight-topic {
+  border-top:1px solid #E2E7ED!important;
+}
+html body.ds8-home main #services .service-card-featured {
+  border-top:2px solid #F16B4B!important;
+}
+html body.ds8-home main #case-studies .case-card.featured {
+  border-top:2px solid #F16B4B!important;
+}
+html body.ds8-home main #why-us .principle-grid article {
+  border-color:rgba(255,255,255,.16)!important;
+}
+html body.ds8-home main #how-i-work .process-grid article,
+html body.ds8-home main #insights .insight-topic {
+  box-shadow:0 4px 16px rgba(16,35,63,.035)!important;
+}
+html body.ds8-home main #client-stories .client-story-narrative article:last-child {
+  border-top:1px solid #E1E6ED!important;
+  background:#FFFFFF!important;
+}
+html body.ds8-home main .proof-grid>div {
+  border-top:1px solid rgba(255,255,255,.22)!important;
+}
+html body.ds8-home main .proof-grid>div:first-child {
+  border-top:2px solid #F16B4B!important;
+}
