@@ -108,8 +108,8 @@
 
       <h2>2. Define the data grain and load a small test dataset</h2>
       <p>Assume <code>orders_clean</code> contains one row per qualifying order with <code>order_id</code>, <code>customer_id</code>, <code>order_date</code>, <code>net_sales</code> and <code>financial_status</code>. This is an illustrative schema, not a claim about Shopify's raw export column names. Map your actual fields before running the queries.</p>
-      <p>The following small dataset makes the tutorial reproducible. Run it in a PostgreSQL session, then use the views in the next sections. The dates are fixed so the expected recency values remain stable; if you rerun the exercise later, keep the reporting date in Section 4 aligned with these sample dates.</p>
-      <pre><code>CREATE TEMP TABLE orders_clean (
+      <p>The following small dataset makes the tutorial reproducible. Run it in a dedicated test database or development schema, not over a production table. Then use the views in the next sections. The dates are fixed so the expected recency values remain stable; if you rerun the exercise later, keep the reporting date in Section 4 aligned with these sample dates.</p>
+      <pre><code>CREATE TABLE orders_clean (
     order_id          text PRIMARY KEY,
     customer_id       text NOT NULL,
     order_date        date NOT NULL,
