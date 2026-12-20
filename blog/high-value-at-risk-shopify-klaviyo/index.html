@@ -90,6 +90,22 @@
           "@type": "Answer",
           "text": "No. Consider replenishment reminders, product education, service recovery or relevant recommendations first. Test any incentive against a holdout and assess incremental contribution after discount costs."
         }
+      },
+      {
+        "@type": "Question",
+        "name": "Are Shopify and Klaviyo RFM scores the same?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Shopify uses 1-to-5 scores for recency, frequency and monetary value and assigns customers to 11 groups. Klaviyo's RFM model uses 1-to-3 scores and its own model settings and eligibility requirements. Review each platform's definitions rather than comparing scores directly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Klaviyo RFM analysis work on every plan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Klaviyo's current documentation places RFM analysis in Advanced KDP and Personalization, not the standard marketing application. It also specifies purchase-history and customer-count eligibility requirements. Check current account access and model eligibility before relying on the feature."
+        }
       }
     ]
   }
@@ -161,6 +177,21 @@
       </div>
       <p>If margin data is unavailable, call the measure revenue-based customer value rather than profit or contribution. Consider customer segments such as high historical net revenue, frequent repeat buyers and customers with strong category-level purchase patterns. Avoid allowing one unusually large or refunded order to dominate the ranking.</p>
 
+
+      <h2>3A. Use Shopify and Klaviyo RFM groups carefully</h2>
+      <p>Both platforms offer recency, frequency and monetary (RFM) analysis, but their scoring systems are not interchangeable.</p>
+      <ul>
+        <li><strong>Shopify:</strong> its RFM customer analysis assigns each dimension a score from 1 to 5 and places customers into 11 predefined groups. Scores are relative to the store's own customer distribution, not an industry benchmark. Shopify's group logic combines the recency score with the average of frequency and monetary scores.</li>
+        <li><strong>Klaviyo:</strong> its RFM report uses scores from 1 to 3. Its default recency bands are based on 180 and 365 days, while frequency and monetary thresholds use customer-data percentiles. The model's selected conversion metric, date range and editable thresholds affect the result.</li>
+      </ul>
+      <p>Use the native groups as a useful starting point, not a universal definition of churn. Shopify's “At risk” group, for example, reflects its store-relative RFM rules. Klaviyo's model has its own thresholds and eligibility requirements. Do not compare a Shopify score such as 244 directly with a Klaviyo score such as 221, or assume the labels mean exactly the same thing.</p>
+      <p>Klaviyo's RFM analysis has access requirements: its current documentation specifies at least 500 purchasing customers, at least 180 days of order history, orders within the last 30 days and some customers with three or more orders. The feature is part of Advanced KDP and Personalization rather than the standard marketing application. Check your account's current eligibility and model settings before building a workflow around it.</p>
+      <p>For a practical priority list, combine the platform's RFM group with your own product-aware reorder timing, validated revenue or contribution measure, and campaign eligibility. This helps distinguish customers who are valuable but naturally purchase infrequently from customers whose behaviour has changed.</p>
+
+      <h2>3B. Make the inactivity threshold reflect the product cycle</h2>
+      <p>Consider two illustrative customers. Customer A buys a replenishable product about every 45 days. At day 60 without another order, that customer is 15 days beyond the expected cycle and may deserve a review. Customer B buys a durable product about every 120 days. At day 60, that customer is only halfway through the expected cycle and should not be flagged as overdue on that basis alone.</p>
+      <p>These are examples, not recommended universal thresholds. Estimate reorder timing from completed repeat-purchase intervals, preferably within comparable product categories and customer cohorts. Use medians and the distribution of intervals, and check whether subscriptions, bundles, seasonality or stock availability change the expected cadence. Customers with only one purchase do not have an individual repeat interval, so assess them using comparable product or cohort patterns and keep the uncertainty visible.</p>
+
       <h2>4. Create a transparent at-risk score</h2>
       <p>A simple rules-based score is often a better starting point than an opaque model. It makes the criteria easy to inspect and gives the team a baseline to test.</p>
       <p>For example, create three separate indicators:</p>
@@ -177,7 +208,7 @@
       <p>Engagement is not the same as purchase intent. An email open can be unreliable as a signal, and a click does not prove a customer is likely to buy. Give greater weight to verified purchase events and use engagement to understand whether a customer has recently interacted with the brand or has already received a retention message.</p>
 
       <h2>6. Example SQL for a first-pass priority list</h2>
-      <p>The PostgreSQL example below assumes a cleaned <code>orders_clean</code> table with one row per qualifying order and columns for <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>. It uses an illustrative 60-day inactivity threshold and a high-value cutoff based on the top 20% of customers by historical net revenue. Replace both rules with thresholds informed by the store's data.</p>
+      <p>The PostgreSQL example below assumes a cleaned <code>orders_clean</code> table with one row per qualifying order and columns for <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>. It first limits the value comparison to repeat purchasers, then uses an illustrative 60-day inactivity threshold and the 80th percentile of lifetime net revenue within that repeat-purchaser population. Replace both rules with thresholds informed by the store's data.</p>
       <pre><code>WITH customer_summary AS (
     SELECT
         customer_id,
@@ -189,11 +220,16 @@
     WHERE customer_id IS NOT NULL
     GROUP BY customer_id
 ),
+eligible_repeat_customers AS (
+    SELECT *
+    FROM customer_summary
+    WHERE order_count >= 2
+),
 value_cutoff AS (
     SELECT
         PERCENTILE_CONT(0.80)
         WITHIN GROUP (ORDER BY lifetime_net_revenue) AS high_value_floor
-    FROM customer_summary
+    FROM eligible_repeat_customers
 )
 SELECT
     c.customer_id,
@@ -201,13 +237,12 @@ SELECT
     c.lifetime_net_revenue,
     c.last_order_date,
     c.days_since_last_order
-FROM customer_summary c
+FROM eligible_repeat_customers c
 CROSS JOIN value_cutoff v
-WHERE c.order_count >= 2
-  AND c.days_since_last_order >= 60
+WHERE c.days_since_last_order >= 60
   AND c.lifetime_net_revenue >= v.high_value_floor
 ORDER BY c.lifetime_net_revenue DESC;</code></pre>
-      <p>This is a screening query, not a complete churn model. The 60-day threshold is only illustrative, the percentile can be distorted by extreme values, and the query does not account for product-specific reorder cycles, refunds beyond the cleaned input, customer-specific cadence or Klaviyo activity. Add those checks before activating an audience.</p>
+      <p>This is a screening query, not a complete churn model. The 60-day threshold is only illustrative and should be replaced with a product- or cohort-aware rule. The percentile is calculated among repeat purchasers, but extreme values and ties can still affect the resulting audience size. The query also assumes refunds and cancelled orders have already been handled in orders_clean, and it does not account for customer-specific cadence or Klaviyo activity. Add those checks before activating an audience.</p>
 
       <h2>7. Turn the list into a controlled retention test</h2>
       <p>Once the audience is validated, review the customer journey before sending another promotion. A customer may have a service issue, a delayed delivery, a recent return or an active support conversation. Those cases may need a different response or suppression.</p>
@@ -219,6 +254,19 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
         <li><strong>Measure incremental outcomes.</strong> Track repeat orders, net revenue and contribution over a suitable window, comparing the treated group with the holdout.</li>
       </ol>
       <p>Do not judge the test only by attributed revenue, opens or clicks. A holdout helps estimate whether the intervention changed purchasing behaviour beyond what would have happened anyway. Check audience size and randomisation quality before interpreting the result.</p>
+
+
+      <h2>7A. Connect the Shopify analysis to Klaviyo safely</h2>
+      <p>A practical handoff should preserve the distinction between transaction truth, profile identity and messaging permission:</p>
+      <ol>
+        <li><strong>Validate the Shopify order audience first.</strong> Keep a stable customer identifier, the analysis date, the value definition, the inactivity rule and the reason each customer qualified.</li>
+        <li><strong>Match profiles deliberately.</strong> Use the Shopify-to-Klaviyo integration and verify profile matches. Email addresses can change and duplicate profiles can exist, so do not assume an email-only join is always one-to-one.</li>
+        <li><strong>Pass only the fields needed for activation.</strong> Use an agreed customer key or controlled profile property, plus a segment label or review date. Avoid uploading unnecessary order-level or sensitive information.</li>
+        <li><strong>Recheck consent and suppression in Klaviyo immediately before sending.</strong> A customer appearing in an analytical export does not make them eligible for email or SMS. Apply the relevant channel's subscription, suppression and exclusion rules.</li>
+        <li><strong>Refresh exclusions.</strong> Remove customers who have purchased since the analysis, are in an unresolved service case, have a return or delivery issue requiring a different response, or have already received the same retention treatment.</li>
+        <li><strong>Measure the result.</strong> Preserve a holdout where practical and compare repeat purchase, net revenue and contribution over a purchase-cycle-appropriate window.</li>
+      </ol>
+      <p>Klaviyo's Shopify integration can sync customer and order data, but the available fields and timing depend on integration settings. Verify the actual event and profile data in the account rather than assuming every historical field or status is present and current.</p>
 
       <h2>8. Common mistakes to avoid</h2>
       <ul>
@@ -248,6 +296,10 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
       <p>Klaviyo can segment profiles using available properties and events, but a robust priority list often needs validated order history and customer-value calculations. Use Shopify order data as the transaction source of truth when it is the authoritative order system, and confirm that customer identities map correctly.</p>
       <h3>Should every at-risk customer receive a discount?</h3>
       <p>No. Consider replenishment reminders, product education, service recovery or relevant recommendations first. Test any incentive against a holdout and assess incremental contribution after discount costs.</p>
+      <h3>Are Shopify and Klaviyo RFM scores the same?</h3>
+      <p>No. Shopify uses 1-to-5 scores for recency, frequency and monetary value and assigns customers to 11 groups. Klaviyo's RFM model uses 1-to-3 scores and its own model settings and eligibility requirements. Review each platform's definitions rather than comparing scores directly.</p>
+      <h3>Does Klaviyo RFM analysis work on every plan?</h3>
+      <p>Klaviyo's current documentation places RFM analysis in Advanced KDP and Personalization, not the standard marketing application. It also specifies purchase-history and customer-count eligibility requirements. Check current account access and model eligibility before relying on the feature.</p>
       <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
     </div>
     <aside class="article-sidebar">
