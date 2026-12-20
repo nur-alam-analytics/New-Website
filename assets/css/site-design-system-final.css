@@ -1457,3 +1457,127 @@ html body.ds8-home main #why-us .principle-grid article{
   }
 }
 
+
+
+/* Hero composition refinement: give the message and portrait equal, intentional weight. */
+html body.ds8-home main > section.ds8-hero{
+  padding-top:60px!important;
+  padding-bottom:58px!important;
+}
+html body.ds8-home main .ds8-hero .hero-inner{
+  grid-template-columns:minmax(0,1.12fr) minmax(350px,.88fr)!important;
+  align-items:center!important;
+  gap:clamp(38px,5.2vw,68px)!important;
+}
+html body.ds8-home main .ds8-hero .hero-copy{
+  max-width:650px!important;
+  align-self:center!important;
+}
+html body.ds8-home main .ds8-hero .hero-copy h1{
+  max-width:610px!important;
+  margin-bottom:20px!important;
+  font-size:clamp(48px,5.05vw,63px)!important;
+  line-height:1.055!important;
+  letter-spacing:-.058em!important;
+  text-wrap:balance!important;
+}
+html body.ds8-home main .ds8-hero .hero-lede{
+  max-width:555px!important;
+  font-size:16px!important;
+  line-height:1.72!important;
+}
+html body.ds8-home main .ds8-hero .hero-note{
+  margin-top:19px!important;
+  font-size:12px!important;
+  letter-spacing:.005em!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual{
+  position:relative!important;
+  justify-self:center!important;
+  align-self:center!important;
+  width:min(100%,380px)!important;
+  height:438px!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:8px!important;
+  background:radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.14) 0%,rgba(255,255,255,.055) 48%,rgba(255,255,255,0) 76%)!important;
+  box-shadow:none!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual:before{
+  display:none!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  filter:drop-shadow(0 18px 24px rgba(0,0,0,.16))!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual-caption{
+  left:16px!important;
+  right:16px!important;
+  bottom:14px!important;
+  padding:10px 13px!important;
+  border-left:2px solid #F16B4B!important;
+  border-radius:3px!important;
+  background:rgba(10,27,49,.88)!important;
+  backdrop-filter:blur(10px)!important;
+}
+@media(max-width:1050px){
+  html body.ds8-home main > section.ds8-hero{
+    padding-top:48px!important;
+    padding-bottom:46px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-inner{
+    grid-template-columns:minmax(0,1.08fr) minmax(285px,.82fr)!important;
+    gap:30px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy h1{
+    font-size:clamp(42px,5.3vw,54px)!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual{
+    width:min(100%,330px)!important;
+    height:380px!important;
+  }
+}
+@media(max-width:760px){
+  html body.ds8-home main > section.ds8-hero{
+    padding-top:38px!important;
+    padding-bottom:38px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-inner{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:25px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy{
+    max-width:620px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-copy h1{
+    max-width:560px!important;
+    font-size:clamp(39px,8.7vw,51px)!important;
+    line-height:1.075!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-lede{
+    max-width:570px!important;
+    font-size:15px!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual{
+    justify-self:center!important;
+    width:min(100%,350px)!important;
+    height:400px!important;
+  }
+}
+@media(max-width:420px){
+  html body.ds8-home main .ds8-hero .hero-copy h1{
+    font-size:clamp(36px,9.5vw,42px)!important;
+  }
+  html body.ds8-home main .ds8-hero .hero-visual{
+    width:min(100%,320px)!important;
+    height:365px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home main .ds8-hero .hero-visual img{
+    filter:none!important;
+  }
+}
