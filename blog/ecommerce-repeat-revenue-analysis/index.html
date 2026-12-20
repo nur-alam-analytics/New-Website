@@ -167,7 +167,7 @@
       <p>The purpose is not to present an old retailer's results as a modern Shopify benchmark. It is to show a rigorous way to answer a question every e-commerce team faces: <strong>how many customers return, how quickly do they return, and how much does the headline rate depend on who is included?</strong></p>
 
       <h2>What the dataset can tell us, and what it cannot</h2>
-      <p>The UCI dataset describes a UK-based, non-store online retailer selling mainly unique all-occasion gifts. UCI reports 541,909 instances and notes that many customers are wholesalers. The fields include invoice number, product code, description, quantity, invoice date, unit price, customer ID and country. The data is historical and covers 1 December 2010 to 9 December 2011.</p>
+      <p>The UCI dataset describes a UK-based, non-store online retailer selling mainly unique all-occasion gifts. UCI reports 541,909 instances and notes that many customers are wholesalers. The fields include invoice number, product code, description, quantity, invoice date, unit price, customer ID and country. The data is historical and covers 1 December 2010 to 9 December 2011. For the calculations below, I used a CSV mirror of the UCI dataset hosted in the Data Science Lab repository at Politecnico di Torino; its 541,909 records and eight fields match the documented dataset structure. The original UCI dataset remains the primary citation.</p>
       <div class="article-callout"><strong>Important context</strong><p>This is transaction-level data from one retailer, not a representative sample of Shopify stores. Its customer mix includes wholesalers, and its buying cycle, product range and commercial model may differ substantially from a modern direct-to-consumer brand. The findings below describe this dataset only.</p></div>
       <h3>Analysis definitions</h3>
       <ul>
@@ -236,6 +236,25 @@
       <tr><td>August 2011</td><td>169</td><td>78</td><td>46.2%</td></tr>
       <tr><td>September 2011</td><td>53</td><td>31</td><td>58.5%</td></tr>
       </tbody></table></div>
+      <figure class="article-chart" style="margin:28px 0 32px;padding:18px;border:1px solid #e5eaf0;border-radius:12px;background:#fff">
+        <svg viewBox="0 0 760 310" role="img" aria-labelledby="cohort-chart-title cohort-chart-desc" style="display:block;width:100%;height:auto">
+          <title id="cohort-chart-title">90-day repeat purchase rate by first-order cohort</title>
+          <desc id="cohort-chart-desc">Rates range from 38.4 percent for May 2011 to 59.5 percent for December 2010. September 2011 is 58.5 percent but has only 53 eligible customers.</desc>
+          <line x1="58" y1="238" x2="735" y2="238" stroke="#aab4c1" stroke-width="1"/>
+          <line x1="58" y1="174" x2="735" y2="174" stroke="#e6ebf1" stroke-width="1"/>
+          <line x1="58" y1="110" x2="735" y2="110" stroke="#e6ebf1" stroke-width="1"/>
+          <line x1="58" y1="46" x2="735" y2="46" stroke="#e6ebf1" stroke-width="1"/>
+          <g fill="#667085" font-size="12" text-anchor="end"><text x="48" y="242">0%</text><text x="48" y="178">20%</text><text x="48" y="114">40%</text><text x="48" y="50">60%</text></g>
+          <g fill="#10233F">
+            <rect x="76" y="48" width="38" height="190" rx="4"/><rect x="142" y="82" width="38" height="156" rx="4"/><rect x="208" y="98" width="38" height="140" rx="4"/><rect x="274" y="104" width="38" height="134" rx="4"/><rect x="340" y="105" width="38" height="133" rx="4"/><rect x="406" y="115" width="38" height="123" rx="4"/><rect x="472" y="113" width="38" height="125" rx="4"/><rect x="538" y="98" width="38" height="140" rx="4"/><rect x="604" y="90" width="38" height="148" rx="4"/>
+          </g>
+          <rect x="670" y="51" width="38" height="187" rx="4" fill="#F16B4B"/>
+          <g fill="#344054" font-size="11" text-anchor="middle"><text x="95" y="263">Dec '10</text><text x="161" y="263">Jan '11</text><text x="227" y="263">Feb</text><text x="293" y="263">Mar</text><text x="359" y="263">Apr</text><text x="425" y="263">May</text><text x="491" y="263">Jun</text><text x="557" y="263">Jul</text><text x="623" y="263">Aug</text><text x="689" y="263">Sep</text></g>
+          <g fill="#10233F" font-size="11" font-weight="600" text-anchor="middle"><text x="95" y="39">59.5%</text><text x="161" y="73">48.7%</text><text x="227" y="89">43.9%</text><text x="293" y="95">41.8%</text><text x="359" y="96">41.7%</text><text x="425" y="106">38.4%</text><text x="491" y="104">38.8%</text><text x="557" y="89">43.6%</text><text x="623" y="81">46.2%</text><text x="689" y="42" fill="#F16B4B">58.5%</text></g>
+          <text x="58" y="294" fill="#667085" font-size="11">Only cohorts with a complete 90-day follow-up are shown. September cohort n = 53.</text>
+        </svg>
+        <figcaption style="margin-top:10px;color:#667085;font-size:13px">Figure 1. 90-day repeat purchase rate by first-order month. The September result has a smaller eligible sample and should be interpreted cautiously.</figcaption>
+      </figure>
       <p>The 90-day rate ranges from 38.4% in the May 2011 cohort to 59.5% in the December 2010 cohort. The September cohort's 58.5% is based on only 53 eligible customers, so it is much less stable than the larger cohorts.</p>
       <p>These differences are signals to investigate, not proof that one month or campaign caused better retention. The dataset does not provide a reliable acquisition campaign dimension, and customer mix, seasonality, product mix, wholesale buying patterns and promotions may all differ between cohorts. A useful follow-up would compare cohorts within the same first product, customer type and acquisition source, where those fields are available.</p>
 
@@ -355,8 +374,9 @@ ORDER BY e.cohort_month;</code></pre>
         <li>Chen, D. (2015). <em>Online Retail</em> [Dataset]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5BW33" target="_blank" rel="noopener noreferrer">https://doi.org/10.24432/C5BW33</a>. Dataset licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).</li>
         <li>Chen, D., Sain, S. L., &amp; Guo, K. (2012). Data mining for the online retail industry: A case study of RFM model-based customer segmentation using data mining. <em>Journal of Database Marketing &amp; Customer Strategy Management, 19</em>(3), 197–208. <a href="https://doi.org/10.1057/dbm.2012.17" target="_blank" rel="noopener noreferrer">https://doi.org/10.1057/dbm.2012.17</a>.</li>
         <li><a href="https://archive.ics.uci.edu/dataset/352/online+retail" target="_blank" rel="noopener noreferrer">UCI Online Retail dataset documentation and variable definitions</a>.</li>
+        <li><a href="https://github.com/dbdmg/data-science-lab/blob/master/datasets/online_retail.csv" target="_blank" rel="noopener noreferrer">CSV mirror used for the calculations, hosted by Politecnico di Torino Data Science Lab</a>.</li>
       </ol>
-      <p><strong>Reproducibility note:</strong> Results in this article were calculated from the public 541,909-row UCI CSV distribution, using the cleaning and metric definitions documented above. Values are rounded for presentation. Small differences may occur if a different source-file version, timestamp handling or exclusion policy is used. The dataset is licensed CC BY 4.0; attribution is provided above.</p>
+      <p><strong>Reproducibility note:</strong> Results in this article were calculated from the 541,909-row CSV mirror hosted by the Politecnico di Torino Data Science Lab, using the cleaning and metric definitions documented above. The mirror is linked here: <a href="https://github.com/dbdmg/data-science-lab/blob/master/datasets/online_retail.csv" target="_blank" rel="noopener noreferrer">Online Retail CSV distribution</a>. Values are rounded for presentation. Small differences may occur if a different source-file version, timestamp handling or exclusion policy is used. The original UCI dataset is licensed CC BY 4.0; attribution is provided above.</p>
 
       <div class="article-callout"><strong>What the evidence supports</strong><p>In this historical dataset, 47.6% of customers with a complete 90-day observation window placed a subsequent qualifying invoice within that window. Customer revenue was also highly concentrated. Neither finding identifies a winning campaign or proves profitability. Both show why customer-level, cohort-aware analysis is more useful than a single blended sales metric.</p></div>
 
