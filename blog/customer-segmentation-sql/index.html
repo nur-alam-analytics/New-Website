@@ -158,13 +158,13 @@ SELECT
         ORDER BY recency_days DESC, customer_id
     ) AS recency_score,
     NTILE(5) OVER (
-        ORDER BY order_count DESC, customer_id
+        ORDER BY order_count ASC, customer_id
     ) AS frequency_score,
     NTILE(5) OVER (
-        ORDER BY historical_net_sales DESC, customer_id
+        ORDER BY historical_net_sales ASC, customer_id
     ) AS monetary_score
 FROM customer_metrics_view;</code></pre>
-      <p>All three scores run from 1 (least favorable) to 5 (most favorable). Recency is ordered by days descending so customers with the longest gaps receive the lowest score. Frequency and monetary value are ordered descending because higher values receive higher scores.</p>
+      <p>All three scores run from 1 (least favorable) to 5 (most favorable). Recency is ordered by days descending so customers with the longest gaps receive the lowest score. Frequency and monetary value are ordered ascending so customers with fewer orders or lower spend receive lower scores, while higher values receive higher scores.</p>
       <p><code>NTILE</code> distributes rows as evenly as possible and can split customers with tied values across bucket boundaries. If ties should stay together, consider <code>CUME_DIST()</code> and fixed percentile bands instead; bucket sizes may then be uneven. Read the <a href="https://www.postgresql.org/docs/current/functions-window.html">PostgreSQL window-function documentation</a> before choosing the method.</p>
 
       <h2>6. Turn scores into readable customer segments</h2>
@@ -244,16 +244,8 @@ ORDER BY customer_id, category_net_sales DESC;</code></pre>
       </table>
       <p>Before activation, confirm customer identity, marketing consent, suppression and recent orders. Keep a holdout where practical and measure incremental outcomes after discounts and fulfilment costs. A PostgreSQL view does not automatically create a Shopify segment or Klaviyo audience; a supported integration, API workflow or controlled export is still required.</p>
 
-      <h2>10. Make the workflow repeatable</h2>
-      <ol>
-        <li>Load order and customer data from the commerce platform.</li>
-        <li>Standardise customer IDs, order statuses, dates, currencies, refunds and discounts.</li>
-        <li>Create a validated order-level table and customer metrics view.</li>
-        <li>Apply documented scoring and segment rules.</li>
-        <li>Reconcile row counts, sales totals and segment sizes with source reports.</li>
-        <li>Activate only eligible audiences and measure the outcome.</li>
-      </ol>
-      <p>Refresh the model at a cadence suited to the buying cycle and record the analysis date and rule version with every output.</p>
+      <h2>10. Keep the segmentation workflow auditable</h2>
+      <p>Refresh at a cadence suited to the buying cycle. Record the analysis date, source-data checks, order and refund rules, score direction and segment-rule version with each output. Reconcile customer counts and net sales to the source before activating an eligible audience.</p>
 
       <h2>Frequently asked questions</h2>
       <h3>Can I do customer segmentation using SQL?</h3>
