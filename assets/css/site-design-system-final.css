@@ -1267,3 +1267,13 @@ html body.ds8-home main #sample-report-preview .report-preview-cards .report-pre
   }
 }
 
+
+
+/* Homepage whitespace refinement: let grid cards size to their content. */
+html body.ds8-home main #services .service-card,
+html body.ds8-home main #experience .experience-card,
+html body.ds8-home main #why-us .principle-grid article,
+html body.ds8-home main #how-i-work .process-grid article,
+html body.ds8-home main #insights .insight-topic{
+  min-height:0!important;
+}
