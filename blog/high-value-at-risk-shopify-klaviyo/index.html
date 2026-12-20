@@ -13,8 +13,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/">
-  <title>Identify At-Risk Shopify Customers with RFM &amp; Klaviyo | Nuralam Analytics</title>
-  <meta name="description" content="Learn how to identify valuable Shopify customers who may be drifting away using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
+  <title>High-Value At-Risk Shopify Customers: RFM &amp; Klaviyo | Nuralam Analytics</title>
+  <meta name="description" content="Identify high-value at-risk Shopify customers with RFM, category-specific reorder timing, PostgreSQL SQL and a practical Klaviyo retention workflow.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,14 +25,14 @@
   <link rel="stylesheet" href="/assets/css/site-brand-system.css?v=20261217-brand3">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Identify At-Risk Shopify Customers with RFM &amp; Klaviyo | Nuralam Analytics">
+  <meta property="og:title" content="High-Value At-Risk Shopify Customers: RFM &amp; Klaviyo | Nuralam Analytics">
   <meta property="og:description" content="Identify high-value Shopify customers who may be lapsing using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
   <meta property="og:url" content="https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/">
   <meta property="og:site_name" content="Nuralam Analytics">
   <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta property="og:image:alt" content="E-commerce customer retention and customer cohort analytics">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Identify At-Risk Shopify Customers with RFM &amp; Klaviyo | Nuralam Analytics">
+  <meta name="twitter:title" content="High-Value At-Risk Shopify Customers: RFM &amp; Klaviyo | Nuralam Analytics">
   <meta name="twitter:description" content="Identify high-value Shopify customers who may be lapsing using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta name="twitter:image:alt" content="E-commerce customer retention and customer cohort analytics">
@@ -42,7 +42,7 @@
     "@type":"Article",
     "@id":"https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/#article",
     "headline":"How to Identify High-Value At-Risk Customers in Shopify & Klaviyo",
-    "description":"A practical framework for identifying high-value e-commerce customers who may be at risk of lapsing, using Shopify order history and Klaviyo engagement data.",
+    "description":"A practical framework for prioritising high-value customers who may be overdue to repurchase, using category-level reorder timing, Shopify order history, RFM context and Klaviyo engagement data.",
     "mainEntityOfPage":{"@type":"WebPage","@id":"https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/"},
     "author":{"@id":"https://nuralamanalytics.com/#person"},
     "publisher":{"@id":"https://nuralamanalytics.com/#person"},
@@ -51,7 +51,7 @@
     "image":"https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
     "inLanguage":"en",
     "articleSection":"Shopify customer retention and lifecycle marketing",
-    "keywords":["high-value at-risk customers","Shopify customer retention","Klaviyo customer segmentation","e-commerce churn risk","customer lifetime value"]
+    "keywords":["high-value at-risk Shopify customers","Shopify customer retention","Klaviyo customer segmentation","category-specific reorder timing","RFM analysis","e-commerce churn risk"]
   }
   </script>
   <script type="application/ld+json">
@@ -191,6 +191,19 @@
       <h2>3B. Make the inactivity threshold reflect the product cycle</h2>
       <p>Consider two illustrative customers. Customer A buys a replenishable product about every 45 days. At day 60 without another order, that customer is 15 days beyond the expected cycle and may deserve a review. Customer B buys a durable product about every 120 days. At day 60, that customer is only halfway through the expected cycle and should not be flagged as overdue on that basis alone.</p>
       <p>These are examples, not recommended universal thresholds. Estimate reorder timing from completed repeat-purchase intervals, preferably within comparable product categories and customer cohorts. Use medians and the distribution of intervals, and check whether subscriptions, bundles, seasonality or stock availability change the expected cadence. Customers with only one purchase do not have an individual repeat interval, so assess them using comparable product or cohort patterns and keep the uncertainty visible.</p>
+      <h3>Worked example: distinguish overdue customers from naturally infrequent buyers</h3>
+      <p>The fictional examples below show how a category-level rule changes the priority list. “Days overdue” is the number of days since the last order minus the category's expected reorder interval. A positive value means the customer is beyond that screening threshold; it does not mean the customer has churned.</p>
+      <table>
+        <thead><tr><th>Customer</th><th>Primary category</th><th>Expected reorder interval</th><th>Days since last order</th><th>Days overdue</th><th>Historical net revenue</th><th>Initial review</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>Cleanser</td><td>45 days</td><td>63</td><td>18</td><td>$420</td><td>High-value and overdue</td></tr>
+          <tr><td>B</td><td>Home décor</td><td>120 days</td><td>70</td><td>Not overdue</td><td>$680</td><td>Normal buying interval</td></tr>
+          <tr><td>C</td><td>Supplement</td><td>30 days</td><td>38</td><td>8</td><td>$95</td><td>Overdue; lower historical value</td></tr>
+          <tr><td>D</td><td>Cleanser</td><td>45 days</td><td>52</td><td>7</td><td>$510</td><td>High-value and slightly overdue</td></tr>
+        </tbody>
+      </table>
+      <p>In this example, A and D merit a high-value review because they are beyond their category interval and have relatively high historical net revenue. C is overdue but may belong in a lower-priority or different treatment group. B should not be treated as overdue simply because 70 days have passed since purchase: its category's typical interval is longer.</p>
+      <p>The next step is not automatically to send a discount. Check each customer's recent orders, returns, service cases, stock availability, subscription status and channel consent. Then choose a relevant test, such as replenishment guidance for A, product education for D, or a separate lower-cost reminder for C. These example thresholds and values are fictional and are not industry benchmarks.</p>
 
       <h2>4. Create a transparent at-risk score</h2>
       <p>A simple rules-based score is often a better starting point than an opaque model. It makes the criteria easy to inspect and gives the team a baseline to test.</p>
@@ -255,7 +268,23 @@ CROSS JOIN value_cutoff v
 WHERE c.days_since_last_order > c.expected_reorder_days
   AND c.lifetime_net_revenue >= v.high_value_floor
 ORDER BY c.lifetime_net_revenue DESC;</code></pre>
-      <p>This remains a screening query, not a churn prediction. The category mapping and reorder rules must be reviewed against actual purchase intervals; a customer's most relevant category may change over time or span several product types. Customers without enough repeat history should be assessed separately rather than assigned an invented personal cadence. The 80th-percentile cutoff is a transparent starting definition of high value, not a universal standard, and ties can produce more than 20% of customers. Ensure revenue is comparable in a single reporting currency and that discounts, refunds, cancellations and taxes follow a documented rule before running the query. If the store has reliable contribution data, repeat the prioritisation using contribution rather than revenue.      <h2>7. Turn the list into a controlled retention test</h2>
+      <p>This remains a screening query, not a churn prediction. The category mapping and reorder rules must be reviewed against actual purchase intervals; a customer's most relevant category may change over time or span several product types. Customers without enough repeat history should be assessed separately rather than assigned an invented personal cadence. The 80th-percentile cutoff is a transparent starting definition of high value, not a universal standard, and ties can produce more than 20% of customers. Ensure revenue is comparable in a single reporting currency and that discounts, refunds, cancellations and taxes follow a documented rule before running the query. If the store has reliable contribution data, repeat the prioritisation using contribution rather than revenue.</p>
+      <div class="article-callout">
+        <strong>Interpret the output as a review queue, not a campaign-ready audience.</strong>
+        <p>Before activation, validate category mappings, recent order activity, customer identity, returns and service exclusions. Recalculate the list on a defined cadence and retain the analysis date and rule version so the team can explain why each customer qualified.</p>
+      </div>
+      <h3>Suggested priority tiers for the handoff</h3>
+      <table>
+        <thead><tr><th>Priority tier</th><th>Rule of thumb</th><th>Review or test</th></tr></thead>
+        <tbody>
+          <tr><td>High</td><td>High historical value and materially beyond expected reorder timing</td><td>Review recent experience, then test relevant product education or replenishment messaging</td></tr>
+          <tr><td>Monitor</td><td>High value but only slightly beyond the expected interval</td><td>Check stock, seasonality and prior cadence; avoid premature discounting</td></tr>
+          <tr><td>Standard</td><td>Overdue but below the selected value threshold</td><td>Use lower-cost, relevant lifecycle communication where consent allows</td></tr>
+          <tr><td>Insufficient history</td><td>Too few purchases to estimate a personal reorder pattern</td><td>Use comparable category or cohort behaviour and keep uncertainty explicit</td></tr>
+        </tbody>
+      </table>
+      <p>These tiers are operational labels, not predictive probabilities. Define the value threshold and “materially beyond” rule with the business, then evaluate whether each tier produces a useful incremental outcome.</p>
+      <h2>7. Turn the list into a controlled retention test</h2>
       <p>Once the audience is validated, review the customer journey before sending another promotion. A customer may have a service issue, a delayed delivery, a recent return or an active support conversation. Those cases may need a different response or suppression.</p>
       <ol>
         <li><strong>Check eligibility and consent.</strong> Respect channel permissions, unsubscribe status, suppression lists and applicable messaging requirements.</li>
@@ -265,6 +294,7 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
         <li><strong>Measure incremental outcomes.</strong> Track repeat orders, net revenue and contribution over a suitable window, comparing the treated group with the holdout.</li>
       </ol>
       <p>Do not judge the test only by attributed revenue, opens or clicks. A holdout helps estimate whether the intervention changed purchasing behaviour beyond what would have happened anyway. Check audience size and randomisation quality before interpreting the result.</p>
+      <p>Set the outcome window before launch using the product's normal buying cycle. Report the number of eligible profiles, delivered messages, repeat purchasers, net revenue and contribution for both treatment and holdout groups. If the audience is too small for a reliable split, describe the result as directional rather than presenting it as causal evidence.</p>
 
 
       <h2>7A. Connect the Shopify analysis to Klaviyo safely</h2>
