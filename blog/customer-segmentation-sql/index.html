@@ -107,14 +107,14 @@
       <p>The example uses PostgreSQL and an assumed cleaned table named <code>orders_clean</code>. It is not ShopifyQL. Shopify's own customer segment editor uses ShopifyQL, while this tutorial uses standard PostgreSQL syntax against data that has already been loaded into your database. See Shopify's <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/create-customer-segments">customer segment creation guide</a> for the native workflow.</p>
 
       <h2>2. Define the data grain and load a small test dataset</h2>
-      <p>Assume <code>orders_clean</code> contains one row per qualifying order with <code>order_id</code>, <code>customer_id</code>, <code>order_date</code>, <code>net_sales</code> and <code>financial_status</code>. This is an illustrative schema, not a claim about Shopify's raw export column names. Map your actual fields before running the queries. The tutorial uses lifetime qualifying orders and sales up to a fixed reporting date; it does not apply a rolling 12-month window. Choose and document an observation window that matches the decision you need to make.</p>
+      <p>Assume <code>orders_clean</code> contains one row per qualifying order with <code>order_id</code>, <code>customer_id</code>, <code>order_date</code>, <code>net_sales</code> and <code>financial_status</code>. This is an illustrative schema, not a claim about Shopify's raw export column names. Map your actual fields before running the queries. The demo table intentionally leaves key columns nullable and does not enforce unique order IDs so the validation queries can demonstrate how to detect source issues; add appropriate constraints after cleaning real data. The tutorial uses lifetime qualifying orders and sales up to a fixed reporting date, not a rolling 12-month window. Choose and document an observation window that matches the decision you need to make.</p>
       <p>The following small dataset makes the tutorial reproducible. Run it in a dedicated test database or development schema, not over a production table. Then use the views in the next sections. The dates are fixed so the expected recency values remain stable; if you rerun the exercise later, keep the reporting date in Section 4 aligned with these sample dates.</p>
       <pre><code>CREATE TABLE orders_clean (
-    order_id          text NOT NULL,
-    customer_id       text NOT NULL,
-    order_date        date NOT NULL,
-    net_sales         numeric(12, 2) NOT NULL,
-    financial_status  text NOT NULL
+    order_id          text,
+    customer_id       text,
+    order_date        date,
+    net_sales         numeric(12, 2),
+    financial_status  text
 );
 
 INSERT INTO orders_clean
