@@ -6,7 +6,7 @@
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/customer-segmentation-sql/">
   <title>Customer Segmentation SQL: PostgreSQL RFM Tutorial &amp; Examples | Nuralam Analytics</title>
-  <meta name="description" content="Follow a PostgreSQL customer segmentation SQL tutorial with sample e-commerce orders, RFM scoring, customer segments, query examples and practical activation guidance.">
+  <meta name="description" content="Learn customer segmentation in PostgreSQL with reproducible sample orders, customer-level SQL, RFM scoring, segment rules, validation and activation guidance.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,14 +18,14 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Customer Segmentation SQL: PostgreSQL RFM Tutorial &amp; Examples | Nuralam Analytics">
-  <meta property="og:description" content="A practical PostgreSQL walkthrough for turning e-commerce orders into customer-level metrics and actionable segments.">
+  <meta property="og:description" content="A reproducible PostgreSQL walkthrough from sample e-commerce orders to customer metrics, transparent segment rules, RFM scoring and validation.">
   <meta property="og:url" content="https://nuralamanalytics.com/blog/customer-segmentation-sql/">
   <meta property="og:site_name" content="Nuralam Analytics">
   <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta property="og:image:alt" content="Customer analytics and segmentation visual">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Customer Segmentation SQL: PostgreSQL RFM Tutorial &amp; Examples | Nuralam Analytics">
-  <meta name="twitter:description" content="Build customer-level metrics and actionable e-commerce customer segments with PostgreSQL.">
+  <meta name="twitter:description" content="Build customer-level metrics, RFM scores and transparent e-commerce segments with reproducible PostgreSQL examples.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <script type="application/ld+json">
   {
@@ -33,7 +33,7 @@
     "@type":"Article",
     "@id":"https://nuralamanalytics.com/blog/customer-segmentation-sql/#article",
     "headline":"How to Build Customer Segments Using SQL: A PostgreSQL Tutorial",
-    "description":"A practical PostgreSQL tutorial with sample commerce data, customer-level metrics, RFM scoring, interpretable segments and activation guidance.",
+    "description":"A reproducible PostgreSQL tutorial with sample commerce data, customer-level metrics, RFM scoring, interpretable segment rules, validation and activation guidance.",
     "mainEntityOfPage":{"@type":"WebPage","@id":"https://nuralamanalytics.com/blog/customer-segmentation-sql/"},
     "author":{"@id":"https://nuralamanalytics.com/#person"},
     "publisher":{"@id":"https://nuralamanalytics.com/#person"},
@@ -223,6 +223,59 @@ ORDER BY customer_id;</code></pre>
           <tr><td>C004</td><td>2</td><td>$100.00</td><td>2026-07-01</td><td>172</td></tr>
         </tbody>
       </table>
+      <h3>Run the sample data through a complete segment rule</h3>
+      <p>The query below is self-contained: it recreates the eight sample orders, aggregates them to one row per customer and applies simple, explicit recency and frequency rules. It is intentionally separate from the later five-bucket RFM model so that the small sample can be reproduced without pretending four customers are enough for meaningful quintiles.</p>
+      <pre><code>WITH sample_orders (order_id, customer_id, order_date, net_sales) AS (
+    VALUES
+      ('O-101', 'C001', DATE '2026-11-01', 60.00),
+      ('O-102', 'C001', DATE '2026-12-01', 40.00),
+      ('O-201', 'C002', DATE '2026-08-15', 200.00),
+      ('O-301', 'C003', DATE '2026-12-10', 75.00),
+      ('O-302', 'C003', DATE '2026-12-15', 75.00),
+      ('O-303', 'C003', DATE '2026-12-18', 50.00),
+      ('O-401', 'C004', DATE '2026-06-01', 50.00),
+      ('O-402', 'C004', DATE '2026-07-01', 50.00)
+),
+customer_metrics AS (
+    SELECT
+        customer_id,
+        MIN(order_date) AS first_order_date,
+        MAX(order_date) AS last_order_date,
+        COUNT(DISTINCT order_id) AS order_count,
+        SUM(net_sales) AS historical_net_sales,
+        DATE '2026-12-20' - MAX(order_date) AS recency_days
+    FROM sample_orders
+    GROUP BY customer_id
+)
+SELECT
+    customer_id,
+    order_count,
+    historical_net_sales,
+    recency_days,
+    CASE
+        WHEN order_count = 1 AND recency_days &lt;= 45
+            THEN 'Recent first-time'
+        WHEN order_count &gt;= 2 AND recency_days &lt;= 45
+            THEN 'Recent repeat'
+        WHEN order_count = 1 AND recency_days &gt; 120
+            THEN 'Lapsed one-time by rule'
+        WHEN order_count &gt;= 2 AND recency_days &gt; 120
+            THEN 'Lapsed repeat by rule'
+        ELSE 'Developing / review'
+    END AS customer_segment
+FROM customer_metrics
+ORDER BY customer_id;</code></pre>
+      <p>Expected result from this exact sample:</p>
+      <table>
+        <thead><tr><th>Customer</th><th>Orders</th><th>Net sales</th><th>Recency</th><th>Rule-based segment</th></tr></thead>
+        <tbody>
+          <tr><td>C001</td><td>2</td><td>$100.00</td><td>19 days</td><td>Recent repeat</td></tr>
+          <tr><td>C002</td><td>1</td><td>$200.00</td><td>127 days</td><td>Lapsed one-time by rule</td></tr>
+          <tr><td>C003</td><td>3</td><td>$200.00</td><td>2 days</td><td>Recent repeat</td></tr>
+          <tr><td>C004</td><td>2</td><td>$100.00</td><td>172 days</td><td>Lapsed repeat by rule</td></tr>
+        </tbody>
+      </table>
+      <p>The 45-day and 120-day cutoffs are teaching examples only. The label “lapsed by rule” describes the rule's output, not a confirmed churn state. Replace the cutoffs with product-appropriate intervals and validate them against the store's own purchase history before operational use.</p>
       <p>These rows illustrate why one metric is not enough. C002 and C003 have the same historical sales, but C003 has ordered more often and much more recently. C004 has made repeat purchases, but its last order is substantially older. A segment should preserve those differences rather than rank everyone on spend alone.</p>
       <p>The sample is deliberately small and is not suitable for five-bucket RFM scoring. Use a sufficiently large, representative customer population for quantile-based scoring, and inspect bucket sizes before using the scores operationally.</p>
       <p><strong>Important:</strong> historical net sales are not customer profit. If you have product costs, fulfilment, payment fees, returns and acquisition costs, build contribution measures separately. Do not label a revenue ranking as a profitability ranking.</p>
