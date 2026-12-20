@@ -1858,38 +1858,27 @@ html body.ds8-home main .ds8-hero .hero-visual-caption span{
 }
 
 
-/* Unified navigation hover: one coral underline and one colour transition. */
+/* Navigation hover: use text-decoration only, avoiding stacked pseudo-element and border lines. */
 header.site-header nav#site-navigation>a:not(.nav-cta),
 header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta){
   position:relative!important;
   border:0!important;
+  border-bottom:0!important;
   box-shadow:none!important;
   background-image:none!important;
   text-decoration:none!important;
+  text-decoration-line:none!important;
   transition:color .18s ease!important;
 }
 header.site-header nav#site-navigation>a:not(.nav-cta)::before,
 header.site-header nav#site-navigation>a:not(.nav-cta)::after,
 header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta)::before,
-header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta)::before{
-  content:none!important;
-}
-header.site-header nav#site-navigation>a:not(.nav-cta)::after,
 header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta)::after{
-  content:""!important;
-  position:absolute!important;
-  right:0!important;
-  bottom:5px!important;
-  left:0!important;
-  width:0!important;
-  height:2px!important;
-  margin:0!important;
-  padding:0!important;
+  content:none!important;
+  display:none!important;
   border:0!important;
-  background:#F16B4B!important;
-  opacity:1!important;
-  transform:none!important;
-  transition:width .18s ease!important;
+  box-shadow:none!important;
+  background:none!important;
 }
 header.site-header nav#site-navigation>a:not(.nav-cta):hover,
 header.site-header nav#site-navigation>a:not(.nav-cta):focus-visible,
@@ -1898,13 +1887,13 @@ header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta):hover,
 header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta):focus-visible,
 header.ds8-header nav.ds8-nav>a[aria-current="page"]:not(.ds8-nav-cta){
   color:#D9573B!important;
-  text-decoration:none!important;
-}
-header.site-header nav#site-navigation>a:not(.nav-cta):hover::after,
-header.site-header nav#site-navigation>a:not(.nav-cta):focus-visible::after,
-header.site-header nav#site-navigation>a[aria-current="page"]:not(.nav-cta)::after,
-header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta):hover::after,
-header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta):focus-visible::after,
-header.ds8-header nav.ds8-nav>a[aria-current="page"]:not(.ds8-nav-cta)::after{
-  width:100%!important;
+  border:0!important;
+  border-bottom:0!important;
+  box-shadow:none!important;
+  background-image:none!important;
+  text-decoration-line:underline!important;
+  text-decoration-color:#F16B4B!important;
+  text-decoration-thickness:2px!important;
+  text-underline-offset:7px!important;
+  text-decoration-skip-ink:auto!important;
 }
