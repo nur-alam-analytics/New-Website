@@ -301,7 +301,7 @@ SELECT
     END AS monetary_score
 FROM ranked;</code></pre>
       <p>This alternative assumes <code>customer_metrics_view</code> contains one row per customer and the three metrics shown. It keeps tied values together, but bucket sizes can become uneven, especially when many customers have the same order count. Choose the method that fits the decision, then inspect the resulting score ranges before naming segments.</p>
-      <div class="article-callout"><strong>Interpret the score direction correctly</strong><p>In this query, a score of 1 is the least favorable bucket and 5 is the most favorable bucket for all three dimensions. Recency is sorted ascending so the most recent buyers receive higher scores. This convention is not universal: always document the direction before interpreting an RFM code.</p></div>
+      <div class="article-callout"><strong>Interpret the score direction correctly</strong><p>In this query, a score of 1 is the least favorable bucket and 5 is the most favorable bucket for all three dimensions. Recency is sorted in descending order of days since last purchase: customers with the longest gaps receive lower scores, while the most recent buyers receive higher scores. Frequency and monetary value are sorted in descending order because higher values receive higher scores. This convention is not universal: always document the direction before interpreting an RFM code.</p></div>
 
       <h2>6. Turn scores into readable customer segments</h2>
       <p>A score is useful for ranking, but a marketing or e-commerce team needs an interpretable label. The following rules are deliberately simple and mutually exclusive because the <code>CASE</code> expression returns the first matching condition.</p>
