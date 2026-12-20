@@ -901,3 +901,193 @@ html body.ds8-home main #faq .ds8-home-faq-list summary:focus-visible{
     transition:none!important;
   }
 }
+
+
+/* Homepage closing CTA and footer: finish with a clear navy / white / orange hierarchy. */
+html body.ds8-home main .ds8-final{
+  padding:clamp(58px,6.5vw,82px) 0!important;
+  background:#10233F!important;
+  background-image:none!important;
+  color:#FFFFFF!important;
+}
+html body.ds8-home main .ds8-final .final-inner{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:34px!important;
+}
+html body.ds8-home main .ds8-final .final-inner>div{
+  max-width:760px!important;
+}
+html body.ds8-home main .ds8-final .eyebrow{
+  margin-bottom:15px!important;
+  color:#FFAA92!important;
+  letter-spacing:.14em!important;
+}
+html body.ds8-home main .ds8-final h2{
+  max-width:720px!important;
+  margin:0 0 14px!important;
+  color:#FFFFFF!important;
+  font-size:clamp(28px,3.7vw,42px)!important;
+  line-height:1.17!important;
+  letter-spacing:-.045em!important;
+}
+html body.ds8-home main .ds8-final .final-inner>div>p:not(.eyebrow){
+  max-width:620px!important;
+  margin:0 0 8px!important;
+  color:#D5DFEA!important;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
+html body.ds8-home main .ds8-final .final-inner>div>p:last-child{
+  margin-top:14px!important;
+  color:#FFFFFF!important;
+  font-size:13px!important;
+  font-weight:650!important;
+}
+html body.ds8-home main .ds8-final .button-primary{
+  flex:0 0 auto!important;
+  min-height:50px!important;
+  padding:15px 22px!important;
+  border:1px solid #F16B4B!important;
+  border-radius:4px!important;
+  background:#F16B4B!important;
+  color:#10233F!important;
+  font-size:13px!important;
+  font-weight:750!important;
+  box-shadow:0 7px 20px rgba(0,0,0,.13)!important;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease!important;
+}
+html body.ds8-home main .ds8-final .button-primary:hover{
+  border-color:#FFAA92!important;
+  background:#FFAA92!important;
+  color:#10233F!important;
+  transform:translateY(-2px)!important;
+}
+html body.ds8-home footer.na-footer{
+  padding-top:48px!important;
+  background:#0B1B31!important;
+  background-image:none!important;
+  color:#FFFFFF!important;
+}
+html body.ds8-home footer.na-footer .na-footer-inner{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(150px,.7fr))!important;
+  gap:42px!important;
+  max-width:1180px!important;
+  padding-top:0!important;
+  padding-bottom:36px!important;
+}
+html body.ds8-home footer.na-footer .na-footer-brand img{
+  display:block!important;
+  width:min(180px,100%)!important;
+  height:auto!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+}
+html body.ds8-home footer.na-footer .na-footer-tagline{
+  max-width:290px!important;
+  margin:16px 0 0!important;
+  color:#D5DFEA!important;
+  font-size:13px!important;
+  line-height:1.7!important;
+}
+html body.ds8-home footer.na-footer .na-footer-column{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:11px!important;
+}
+html body.ds8-home footer.na-footer .na-footer-column h2{
+  margin:4px 0 8px!important;
+  color:#FFFFFF!important;
+  font-size:13px!important;
+  line-height:1.4!important;
+  font-weight:750!important;
+  letter-spacing:.035em!important;
+}
+html body.ds8-home footer.na-footer .na-footer-column a,
+html body.ds8-home footer.na-footer .na-footer-bottom a{
+  color:#D5DFEA!important;
+  font-size:13px!important;
+  line-height:1.55!important;
+  text-decoration:none!important;
+  text-underline-offset:4px!important;
+  transition:color .18s ease,text-decoration-color .18s ease!important;
+}
+html body.ds8-home footer.na-footer .na-footer-column a:hover,
+html body.ds8-home footer.na-footer .na-footer-bottom a:hover{
+  color:#FFAA92!important;
+  text-decoration:underline!important;
+  text-decoration-color:#FFAA92!important;
+}
+html body.ds8-home footer.na-footer .na-footer-bottom{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:18px!important;
+  max-width:1180px!important;
+  margin:0 auto!important;
+  padding:17px 0 20px!important;
+  border-top:1px solid rgba(213,223,234,.2)!important;
+  color:#AEBBCD!important;
+  font-size:12px!important;
+}
+html body.ds8-home footer.na-footer .na-footer-bottom a{
+  color:#AEBBCD!important;
+  font-size:12px!important;
+}
+@media(max-width:760px){
+  html body.ds8-home main .ds8-final .final-inner{
+    align-items:flex-start!important;
+    flex-direction:column!important;
+    gap:22px!important;
+  }
+  html body.ds8-home footer.na-footer .na-footer-inner{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:30px 22px!important;
+  }
+  html body.ds8-home footer.na-footer .na-footer-brand{
+    grid-column:1/-1!important;
+  }
+  html body.ds8-home footer.na-footer .na-footer-bottom{
+    margin-right:20px!important;
+    margin-left:20px!important;
+  }
+}
+@media(max-width:480px){
+  html body.ds8-home main .ds8-final{
+    padding:48px 0!important;
+  }
+  html body.ds8-home main .ds8-final h2{
+    font-size:29px!important;
+  }
+  html body.ds8-home main .ds8-final .button-primary{
+    width:100%!important;
+    justify-content:center!important;
+    text-align:center!important;
+  }
+  html body.ds8-home footer.na-footer{
+    padding-top:36px!important;
+  }
+  html body.ds8-home footer.na-footer .na-footer-inner{
+    grid-template-columns:1fr 1fr!important;
+    gap:25px 16px!important;
+    padding-bottom:28px!important;
+  }
+  html body.ds8-home footer.na-footer .na-footer-bottom{
+    align-items:flex-start!important;
+    padding-top:15px!important;
+    padding-bottom:18px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home main .ds8-final .button-primary,
+  html body.ds8-home footer.na-footer .na-footer-column a,
+  html body.ds8-home footer.na-footer .na-footer-bottom a{
+    transition:none!important;
+  }
+  html body.ds8-home main .ds8-final .button-primary:hover{
+    transform:none!important;
+  }
+}
