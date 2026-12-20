@@ -1091,3 +1091,104 @@ html body.ds8-home footer.na-footer .na-footer-bottom a{
     transform:none!important;
   }
 }
+
+
+/* Homepage-wide consistency pass: shared typography, accent, controls and spacing. */
+html body.ds8-home{
+  --home-navy:#10233F;
+  --home-orange:#F16B4B;
+  --home-orange-soft:#FFAA92;
+  --home-link:#A94F00;
+  --home-copy:#526174;
+  --home-line:#E2E7ED;
+  --home-surface:#FFFFFF;
+  --home-soft:#F6F8FA;
+}
+html body.ds8-home main > .ds8-section{
+  padding-top:clamp(58px,6vw,76px)!important;
+  padding-bottom:clamp(58px,6vw,76px)!important;
+}
+html body.ds8-home main .section-heading h2{
+  max-width:760px!important;
+  color:#10233F!important;
+  font-size:clamp(29px,3.2vw,40px)!important;
+  line-height:1.16!important;
+  letter-spacing:-.04em!important;
+  font-weight:750!important;
+}
+html body.ds8-home main .section-heading .eyebrow,
+html body.ds8-home main .eyebrow:not(.hero-copy .eyebrow):not(.ds8-final .eyebrow){
+  color:#A94F00!important;
+  letter-spacing:.14em!important;
+}
+html body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+html body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible,
+html body.ds8-home .ds8-nav>a[aria-current="page"]:not(.ds8-nav-cta){
+  color:#A94F00!important;
+}
+html body.ds8-home .ds8-nav-cta,
+html body.ds8-home .hero-actions .button-primary,
+html body.ds8-home main .ds8-final .button-primary{
+  border-color:#F16B4B!important;
+  background:#F16B4B!important;
+  color:#10233F!important;
+  -webkit-text-fill-color:#10233F!important;
+  font-weight:750!important;
+}
+html body.ds8-home .ds8-nav-cta:hover,
+html body.ds8-home .hero-actions .button-primary:hover,
+html body.ds8-home main .ds8-final .button-primary:hover{
+  border-color:#FFAA92!important;
+  background:#FFAA92!important;
+  color:#10233F!important;
+  -webkit-text-fill-color:#10233F!important;
+}
+html body.ds8-home main .card-link,
+html body.ds8-home main .section-more,
+html body.ds8-home main .services-section-footer>a,
+html body.ds8-home main .section-footnote a{
+  color:#A94F00!important;
+  text-decoration-color:rgba(169,79,0,.38)!important;
+  text-underline-offset:4px!important;
+}
+html body.ds8-home main .card-link:hover,
+html body.ds8-home main .section-more:hover,
+html body.ds8-home main .services-section-footer>a:hover,
+html body.ds8-home main .section-footnote a:hover{
+  color:#843D00!important;
+  text-decoration-color:#843D00!important;
+}
+html body.ds8-home main .service-card,
+html body.ds8-home main .case-card,
+html body.ds8-home main .client-story-slide,
+html body.ds8-home main .experience-card,
+html body.ds8-home main .principle-grid article,
+html body.ds8-home main .process-grid article,
+html body.ds8-home main .insight-topic{
+  border-radius:6px!important;
+}
+html body.ds8-home a:focus-visible,
+html body.ds8-home button:focus-visible,
+html body.ds8-home summary:focus-visible{
+  outline:3px solid #F16B4B!important;
+  outline-offset:3px!important;
+}
+@media(max-width:600px){
+  html body.ds8-home main > .ds8-section{
+    padding-top:48px!important;
+    padding-bottom:48px!important;
+  }
+  html body.ds8-home main .section-heading h2{
+    font-size:clamp(27px,7vw,32px)!important;
+    line-height:1.18!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home *,
+  html body.ds8-home *::before,
+  html body.ds8-home *::after{
+    scroll-behavior:auto!important;
+    animation:none!important;
+    transition:none!important;
+  }
+}
