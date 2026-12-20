@@ -63,7 +63,7 @@
   <link rel="stylesheet" href="/assets/css/typography-system.css?v=20261217-orange-system1">
   <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=article-home-alignment-20261218">
   <link rel="stylesheet" href="/assets/css/pages/blog-article-home.css?v=insights-article-ux-20261219-1">
-  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=article-contrast-20261220-1">
+  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=article-editorial-system-20261220-2">
   <link rel="stylesheet" href="/assets/css/chatbot.css?v=20261218-restore1">
 </head>
 <body class="ds8-home ds8-article-page">
@@ -305,7 +305,8 @@ FROM ranked;</code></pre>
 
       <h2>6. Turn scores into readable customer segments</h2>
       <p>A score is useful for ranking, but a marketing or e-commerce team needs an interpretable label. The following rules are deliberately simple and mutually exclusive because the <code>CASE</code> expression returns the first matching condition.</p>
-      <pre><code>WITH parameters AS (
+      <pre><code>CREATE OR REPLACE VIEW customer_segments_view AS
+WITH parameters AS (
     SELECT DATE '2026-12-20' AS analysis_date
 ),
 eligible_orders AS (
@@ -386,17 +387,7 @@ ORDER BY historical_net_sales DESC;</code></pre>
 
       <h2>7. Summarise the segments before taking action</h2>
       <p>Do not stop after assigning labels. Check whether the resulting groups are large enough to be useful and how much historical value they represent.</p>
-      <pre><code>WITH segmented_customers AS (
-    -- Insert the final customer segmentation query here,
-    -- without its final ORDER BY clause.
-    SELECT
-        customer_id,
-        historical_net_sales,
-        order_count,
-        customer_segment
-    FROM customer_segments_view
-)
-SELECT
+      <pre><code>SELECT
     customer_segment,
     COUNT(*) AS customers,
     ROUND(
@@ -406,10 +397,10 @@ SELECT
     SUM(order_count) AS qualifying_orders,
     ROUND(SUM(historical_net_sales), 2) AS historical_net_sales,
     ROUND(AVG(historical_net_sales), 2) AS avg_sales_per_customer
-FROM segmented_customers
+FROM customer_segments_view
 GROUP BY customer_segment
 ORDER BY historical_net_sales DESC;</code></pre>
-      <p>This summary assumes you have saved the final customer-level output as a view called <code>customer_segments_view</code>. If you have not created that view, use the complete segmentation CTE from the previous step in its place. The percentages describe the customers in the analysed population, not all people in your email list or all visitors to the store.</p>
+      <p>The previous step creates <code>customer_segments_view</code> with the final customer-level segment label. This query summarises that saved view, so it can be rerun without repeating the segmentation logic. The percentages describe the customers in the analysed population, not all people in your email list or all visitors to the store.</p>
       <p>Look for unexpected outcomes: a segment with almost no customers, an implausibly large lapsed group, or high historical sales concentrated in customers who have not purchased recently. These are prompts to inspect the rules and data, not automatic evidence of a business problem.</p>
 
       <h2>8. Common SQL segmentation mistakes</h2>
