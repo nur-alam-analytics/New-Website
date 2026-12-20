@@ -149,35 +149,11 @@
       <p>For a Shopify store using Klaviyo, a practical at-risk review combines transaction history with customer value and relevant engagement signals. It should create a prioritised, explainable audience for investigation or testing, not label every quiet customer as a churn prediction.</p>
 
       <h2>1. Define what “at risk” means for your buying cycle</h2>
-      <p>There is no universal inactivity threshold that works for every store. A customer who has not reordered a consumable product for 75 days may be overdue. A customer who bought furniture 75 days ago may be behaving normally.</p>
-      <p>Start with the time between qualifying orders for customers who have purchased more than once. Review the median and distribution by product category or first-purchase group. Use those patterns to set a reasonable expected reorder window, and make the threshold long enough to avoid reacting to ordinary variation.</p>
-      <div class="article-callout">
-        <strong>Use a relative inactivity rule.</strong>
-        <p>One practical starting point is to flag customers whose days since last order exceed a category-specific reorder threshold. Where the data supports it, compare that gap with the customer's own previous purchase cadence. Treat the threshold as a screening rule to validate, not proof of churn.</p>
-      </div>
-
+      <p>There is no universal inactivity threshold. A consumable buyer may be overdue after a few weeks, while a durable-goods customer may naturally take months to reorder. Estimate the expected interval from completed repeat orders by product or category, then treat a customer beyond that window as a screening candidate, not proof of churn.</p>
       <h2>2. Build a customer-level dataset from Shopify orders</h2>
-      <p>Export or otherwise obtain the order and customer records needed for analysis. You do not need a live integration to establish a baseline. The essential fields typically include:</p>
-      <ul>
-        <li><strong>Customer key:</strong> a stable Shopify customer ID or another consistently mapped identifier.</li>
-        <li><strong>Order history:</strong> order ID, order date, financial and fulfilment status, and relevant refund information.</li>
-        <li><strong>Order value:</strong> discounts, net sales and currency, with a consistent definition.</li>
-        <li><strong>Product context:</strong> product or category purchased, especially where replenishment cycles differ.</li>
-        <li><strong>Acquisition context:</strong> first-order source or campaign only when attribution data is sufficiently reliable.</li>
-      </ul>
-      <p>Deduplicate orders, exclude test and cancelled transactions, and document how you treat fully or partially refunded orders. Do not count order line items as separate orders. Check guest checkout records, duplicate customer profiles and merged accounts before calculating customer-level metrics.</p>
-
+      <p>Prepare one consistent customer-level view from qualifying orders. Keep a stable customer ID, order ID and date, order and refund status, net revenue and product category. Deduplicate orders, exclude test and cancelled transactions, define refund treatment, and do not count line items as separate orders. Check guest checkouts, duplicate profiles and merged accounts.</p>
       <h2>3. Measure customer value before prioritising</h2>
-      <p>High value should be defined with evidence, not a single large order. A useful first pass can combine:</p>
-      <div class="article-metric-grid">
-        <div><strong>Net customer revenue</strong><span>Recorded sales after discounts and refunds, using a stated rule.</span></div>
-        <div><strong>Order frequency</strong><span>Number of distinct qualifying orders in the observation period.</span></div>
-        <div><strong>Recency</strong><span>Days since the most recent qualifying purchase.</span></div>
-        <div><strong>Contribution context</strong><span>Margin and variable costs, if reliable product and fulfilment costs are available.</span></div>
-      </div>
-      <p>If margin data is unavailable, call the measure revenue-based customer value rather than profit or contribution. Consider customer segments such as high historical net revenue, frequent repeat buyers and customers with strong category-level purchase patterns. Avoid allowing one unusually large or refunded order to dominate the ranking.</p>
-
-
+      <p>Prioritise with a consistent measure of net revenue, order frequency and recency. If product margin and variable costs are reliable, use contribution as well. If costs are missing, call the measure revenue-based value, not profit. Avoid letting one unusually large or refunded order dominate the ranking.</p>
       <h2>3A. Use Shopify and Klaviyo RFM groups carefully</h2>
       <p>Shopify and Klaviyo both use recency, frequency and monetary value, but their models are different. Shopify scores each dimension from 1 to 5 and assigns 11 store-relative groups. Klaviyo uses a 1-to-3 scale, with recency bands and frequency/value thresholds based on its model settings. Do not compare a Shopify score such as 244 directly with a Klaviyo score.</p>
       <p>Use the native groups as a starting point, then add product-aware reorder timing, a clearly defined value measure and campaign eligibility. Shopify explains its scoring in the <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports">RFM customer analysis documentation</a>. Klaviyo explains its model in the <a href="https://help.klaviyo.com/hc/en-us/articles/17797937793179">RFM scoring guide</a>.</p>
@@ -198,15 +174,7 @@
       </table>
       <p>A and D merit a high-value review because they are beyond their category interval and have stronger historical revenue. C is overdue but lower value. B is not overdue under its longer buying cycle. All figures and intervals are fictional, not industry benchmarks. Before outreach, check recent orders, returns, service issues, stock and consent; do not default to a discount.</p>
       <h2>4. Create a transparent at-risk score</h2>
-      <p>A simple rules-based score is often a better starting point than an opaque model. It makes the criteria easy to inspect and gives the team a baseline to test.</p>
-      <p>For example, create three separate indicators:</p>
-      <ul>
-        <li><strong>Inactivity:</strong> days since last qualifying order exceed the expected reorder window for the customer's product group.</li>
-        <li><strong>Value:</strong> the customer's historical net revenue or contribution measure falls within a defined high-value group.</li>
-        <li><strong>Change in behaviour:</strong> the current gap between orders is longer than the customer's prior pattern, where enough history exists.</li>
-      </ul>
-      <p>Prioritise customers who meet the value and inactivity rules first. Use the behaviour-change indicator to refine the queue, not to create false precision. Keep customers with too little history in a separate “insufficient history” group instead of forcing a score.</p>
-
+      <p>Use three explicit indicators: whether the customer is beyond the category reorder window, whether their historical value meets the store's chosen threshold, and whether their current gap is longer than their own prior pattern. Prioritise customers who meet both value and inactivity rules. Keep customers with too little history separate rather than assigning a false score.</p>
       <h2>5. Use Klaviyo engagement as context, not a substitute for orders</h2>
       <p>Purchase history shows what customers bought; email and SMS engagement shows how they interact with a channel. Use opens, clicks and site activity as supporting context, not proof of purchase intent or a replacement for order data. A highly engaged customer may still be overdue, while a quiet inbox does not prove the customer has churned.</p>
       <h2>6. Example SQL for a first-pass priority list</h2>
@@ -262,7 +230,7 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
         <strong>Interpret the output as a review queue, not a campaign-ready audience.</strong>
         <p>Before activation, validate category mappings, recent order activity, customer identity, returns and service exclusions. Recalculate the list on a defined cadence and retain the analysis date and rule version so the team can explain why each customer qualified.</p>
       </div>
-      <p>Use the output as a review queue, not a campaign-ready audience. Define high-value and overdue thresholds with the business, validate missing category mappings and recent activity, and record the analysis date and rule version. These operational labels are not churn probabilities.</p>
+      
       
       <h2>7. Turn the list into a controlled retention test</h2>
       <p>Review the customer journey before sending a message. Suppress recent purchasers and customers with unresolved delivery, return or service issues. Respect channel consent and choose a relevant action, such as replenishment guidance, product education or service follow-up, before considering an incentive.</p>
@@ -286,17 +254,17 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
       </ul>
       <h2>Frequently asked questions</h2>
       <h3>What makes a Shopify customer high value?</h3>
-      <p>It depends on the business model and available cost data. Start with consistent net revenue, order frequency and recency. If product margin, fulfilment and other variable costs are reliable, include contribution. Do not describe revenue as profit.</p>
+      <p>Define value using consistent net revenue or contribution where reliable cost data exists. Revenue is not profit.</p>
       <h3>How long should a customer be inactive before being considered at risk?</h3>
-      <p>Use the store's purchase cadence and product replenishment cycle. A threshold should reflect when a customer would reasonably be expected to order again, not a universal number of days. Validate it against historical cohorts.</p>
+      <p>Use the product's observed purchase cadence and validate it against comparable historical customers. There is no universal inactivity threshold.</p>
       <h3>Can Klaviyo identify at-risk customers by itself?</h3>
-      <p>Klaviyo can segment profiles using available properties and events, but a robust priority list often needs validated order history and customer-value calculations. Use Shopify order data as the transaction source of truth when it is the authoritative order system, and confirm that customer identities map correctly.</p>
+      <p>Klaviyo can segment available profile properties and events. A reliable value-and-inactivity priority list may still require validated order history and customer-level calculations.</p>
       <h3>Should every at-risk customer receive a discount?</h3>
-      <p>No. Consider replenishment reminders, product education, service recovery or relevant recommendations first. Test any incentive against a holdout and assess incremental contribution after discount costs.</p>
+      <p>No. Try relevant education, replenishment or service follow-up first. Measure incentives against a holdout and include discount costs.</p>
       <h3>Are Shopify and Klaviyo RFM scores the same?</h3>
-      <p>No. Shopify uses 1-to-5 scores for recency, frequency and monetary value and assigns customers to 11 groups. Klaviyo's RFM model uses 1-to-3 scores and its own model settings and eligibility requirements. Review each platform's definitions rather than comparing scores directly.</p>
+      <p>No. Shopify uses 1-to-5 scores and 11 groups; Klaviyo uses a 1-to-3 model with different settings. Do not compare scores directly.</p>
       <h3>Does Klaviyo RFM analysis work on every plan?</h3>
-      <p>Klaviyo's current documentation places RFM analysis in Advanced KDP and Personalization, not the standard marketing application. It also specifies purchase-history and customer-count eligibility requirements. Check current account access and model eligibility before relying on the feature.</p>
+      <p>No. Klaviyo currently lists RFM under Advanced KDP and Personalization, with customer-count and purchase-history requirements. Check account eligibility.</p>
       <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
     </div>
     <aside class="article-sidebar">
