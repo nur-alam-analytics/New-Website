@@ -14,7 +14,7 @@
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/">
   <title>Shopify Customer Lifetime Value: Formula, Cohorts & SQL | Nuralam Analytics</title>
-  <meta name="description" content="Calculate Shopify customer lifetime value with Shopify’s formula and calculator, margin-adjusted and discounted CLV, subscription examples, cohort analysis, CAC payback and PostgreSQL SQL.">
+  <meta name="description" content="Calculate Shopify customer lifetime value with the official calculator, margin-adjusted formulas, equal-age cohorts, CAC payback and PostgreSQL SQL.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +26,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Shopify Customer Lifetime Value: Formula, Cohorts & SQL | Nuralam Analytics">
-  <meta property="og:description" content="Calculate Shopify customer lifetime value with the formula, calculator walkthrough, margin-adjusted and discounted CLV, subscription examples, cohort analysis and PostgreSQL SQL.">
+  <meta property="og:description" content="Calculate Shopify customer lifetime value with the official calculator, margin-adjusted formulas, equal-age cohorts, CAC payback and PostgreSQL SQL.">
   <meta property="og:url" content="https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/">
   <meta property="og:site_name" content="Nuralam Analytics">
   <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
@@ -171,7 +171,7 @@
 
     <div class="article-body">
       <p class="article-intro">A Shopify store can report rising sales while the economics of its customer base quietly weaken. New customers may be arriving faster, but are they returning, buying higher-margin products, and generating enough contribution to justify what it cost to acquire them?</p>
-      <p>Customer lifetime value (CLV), also called customer lifetime value (CLTV) or lifetime value (LTV), helps answer that question. But a single store-wide average can be misleading. The useful analysis is not just a formula: it is a consistent way to compare customer groups, understand the value already created, and make better acquisition and retention decisions.</p>
+      <p>Customer lifetime value (CLV or CLTV), also called lifetime value (LTV), helps answer that question. But a single store-wide average can be misleading. The useful analysis is not just a formula: it is a consistent way to compare customer groups, understand the value already created, and make better acquisition and retention decisions.</p>
       <p>This guide focuses on a practical Shopify workflow: define the metric, calculate historical customer value from order data, compare cohorts at equal ages, account for margin where possible, and separate observed value from predictions. For the broader retention context, see our guide to <a href="/blog/shopify-repeat-purchase-rate/">calculating Shopify repeat purchase rate</a> and our framework for <a href="/blog/high-value-at-risk-shopify-klaviyo/">identifying high-value at-risk Shopify customers</a>.</p>
 
       <h2>1. What does customer lifetime value mean?</h2>
@@ -268,7 +268,7 @@ SELECT
     first_order_date,
     orders_365d,
     net_revenue_365d,
-    net_revenue_365d / NULLIF(orders_365d, 0) AS aov_365d
+    net_revenue_365d / NULLIF(orders_365d, 0)::numeric AS aov_365d
 FROM customer_value
 WHERE first_order_date <= CURRENT_DATE - INTERVAL '365 days'
 ORDER BY net_revenue_365d DESC;</code></pre>
