@@ -771,3 +771,133 @@ html body.ds8-home main #insights .section-more:hover{
     padding:20px 18px!important;
   }
 }
+
+
+/* Homepage FAQ: calm, accessible accordion styling consistent with the site system. */
+html body.ds8-home main #faq{
+  padding-top:clamp(58px,6vw,76px)!important;
+  padding-bottom:clamp(58px,6vw,76px)!important;
+  background:#F6F8FA!important;
+  background-image:none!important;
+  color:#10233F!important;
+}
+html body.ds8-home main #faq .section-heading{
+  max-width:820px!important;
+  margin-bottom:28px!important;
+}
+html body.ds8-home main #faq .section-heading .eyebrow{
+  color:#A94F00!important;
+  letter-spacing:.14em!important;
+}
+html body.ds8-home main #faq .section-heading h2{
+  max-width:760px!important;
+  color:#10233F!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list{
+  max-width:900px!important;
+  margin:0!important;
+  border-top:1px solid #DCE3EB!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list details{
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  border-bottom:1px solid #DCE3EB!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list summary{
+  position:relative!important;
+  display:flex!important;
+  align-items:center!important;
+  min-height:68px!important;
+  padding:19px 48px 19px 2px!important;
+  color:#10233F!important;
+  font-size:16px!important;
+  line-height:1.5!important;
+  font-weight:700!important;
+  cursor:pointer!important;
+  list-style:none!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list summary::-webkit-details-marker{
+  display:none!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list summary::after{
+  content:"+"!important;
+  position:absolute!important;
+  top:50%!important;
+  right:8px!important;
+  display:grid!important;
+  width:28px!important;
+  height:28px!important;
+  place-items:center!important;
+  border:1px solid #D8E0E9!important;
+  border-radius:50%!important;
+  color:#A94F00!important;
+  font-size:19px!important;
+  font-weight:500!important;
+  line-height:1!important;
+  transform:translateY(-50%)!important;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list details[open] summary::after{
+  content:"−"!important;
+  border-color:#F16B4B!important;
+  background:#FFF3EE!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list summary:hover{
+  color:#A94F00!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list details>p{
+  max-width:790px!important;
+  margin:0!important;
+  padding:0 42px 22px 2px!important;
+  color:#526174!important;
+  font-size:14px!important;
+  line-height:1.8!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list details>p a{
+  color:#A94F00!important;
+  font-weight:700!important;
+  text-decoration:underline!important;
+  text-decoration-color:rgba(169,79,0,.35)!important;
+  text-underline-offset:4px!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list details>p a:hover{
+  color:#843D00!important;
+  text-decoration-color:#843D00!important;
+}
+html body.ds8-home main #faq .ds8-home-faq-list summary:focus-visible{
+  outline:3px solid #F16B4B!important;
+  outline-offset:3px!important;
+  border-radius:3px!important;
+}
+@media(max-width:600px){
+  html body.ds8-home main #faq{
+    padding-top:48px!important;
+    padding-bottom:48px!important;
+  }
+  html body.ds8-home main #faq .section-heading{
+    margin-bottom:20px!important;
+  }
+  html body.ds8-home main #faq .ds8-home-faq-list summary{
+    min-height:64px!important;
+    padding:17px 42px 17px 1px!important;
+    font-size:15px!important;
+  }
+  html body.ds8-home main #faq .ds8-home-faq-list summary::after{
+    right:2px!important;
+    width:26px!important;
+    height:26px!important;
+  }
+  html body.ds8-home main #faq .ds8-home-faq-list details>p{
+    padding:0 5px 19px 1px!important;
+    font-size:13px!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home main #faq .ds8-home-faq-list summary::after{
+    transition:none!important;
+  }
+}
