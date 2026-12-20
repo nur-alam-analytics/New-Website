@@ -185,77 +185,17 @@
       <p>In the live workflow, also check contribution and channel consent separately. A category-level reorder calculation or contribution threshold may require an external analytics dataset; do not assume every rule can be expressed as a native Shopify segment filter. Shopify notes that customers can belong to multiple segments and that displayed counts may refresh when a segment is viewed or used. See its <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/manage-customer-segments">segment management guidance</a>.</p>
       <p>For customer-level scoring, RFM calculations and validation in a database, continue with our <a href="/blog/customer-segmentation-sql/">PostgreSQL customer segmentation SQL tutorial</a>. ShopifyQL and PostgreSQL are different languages with different available fields.</p>
       <h2>6. Make segment definitions reliable</h2>
-      <p>A segment is only as useful as the data and rules behind it. Before activating a segment, document the following:</p>
-      <ul>
-        <li><strong>Customer identity:</strong> Decide how guest checkouts, duplicate profiles, merged records and multiple email addresses are handled.</li>
-        <li><strong>Order eligibility:</strong> Define how cancelled, test, unpaid, partially refunded and fully refunded orders are treated.</li>
-        <li><strong>Value definition:</strong> State whether the measure is gross sales, net sales, amount spent or contribution. Do not label revenue as profit.</li>
-        <li><strong>Observation window:</strong> Give every time-based segment a clear start and end point. Compare customers with equivalent time to qualify.</li>
-        <li><strong>Product context:</strong> Use product or category-level buying cycles when replenishment timing differs materially.</li>
-        <li><strong>Minimum evidence:</strong> Avoid making strong claims about preferences or loyalty from one isolated order.</li>
-        <li><strong>Marketing eligibility:</strong> Check channel-specific consent and suppression rules before sending email or SMS campaigns.</li>
-      </ul>
-      <div class="article-callout"><strong>Example: why a single 90-day lapsed rule can misclassify customers</strong><p>Imagine a store selling both a replenishable face cleanser and a premium coffee machine. A 90-day lapse may be a useful prompt to review cleanser buyers, depending on actual usage and reorder history. It is unlikely to mean the same thing for coffee-machine buyers. Segment rules should follow product economics and customer behavior, not a convenient round number.</p></div>
-
+      <p>Before activation, document the customer identity rule, qualifying order statuses, refund and discount treatment, value definition, observation window and channel eligibility. Inspect real customer records, test exclusions and record the rule owner and review date. A segment built on inconsistent customer IDs or unclear order definitions will not produce dependable decisions.</p>
+      <p>Shopify's customer segments exclude test and deleted orders from segmentation calculations. Confirm current platform behavior and supported filters in the <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/reference-guide">official reference guide</a>.</p>
       <h2>7. Keep segments useful, not complicated</h2>
-      <p>More segments do not automatically create better personalization. Too many small groups can fragment campaign volume, make reporting difficult and leave teams unsure which message takes priority.</p>
-      <p>Start with a small set that maps to distinct actions. A practical naming convention can make the logic visible:</p>
-      <ul>
-        <li><code>Lifecycle | First order | Last 30 days</code></li>
-        <li><code>Value | High contribution | Repeat buyers</code></li>
-        <li><code>Product | Skincare | Reorder window</code></li>
-        <li><code>Retention | Previously active | Purchase interval exceeded</code></li>
-      </ul>
-      <p>Segments do not always need to be mutually exclusive. A customer may be both a high-value repeat buyer and a skincare-category buyer. That is useful analytically, but it creates a campaign coordination problem: decide which journey takes precedence, apply exclusions and avoid sending conflicting offers too close together.</p>
-      <p>Review segment size before activation. A very small segment may be valuable for personal service but too small for a meaningful campaign test. A very broad segment may need a second condition to make the message relevant.</p>
-
+      <p>Start with a small set of segments that lead to distinct actions. Use clear names such as <code>Lifecycle | First order</code>, <code>Value | High contribution</code> and <code>Product | Cleanser reorder</code>. Segments can overlap, so define journey priority, exclusions and contact-frequency limits to prevent conflicting messages. Review audience size before testing: tiny groups may suit personal service but not a statistically useful campaign.</p>
       <h2>8. Turn segments into relevant campaigns and experiences</h2>
-      <p>A segment becomes useful when it changes an experience in a way that is relevant to the customer and measurable for the business. The action does not always need to be a discount or an email.</p>
-      <table>
-        <thead><tr><th>Segment signal</th><th>Possible activation</th><th>Guardrail</th></tr></thead>
-        <tbody>
-          <tr><td>First purchase in a product category</td><td>Post-purchase education, setup guidance or complementary product content</td><td>Allow time for product use; do not immediately push an unrelated offer</td></tr>
-          <tr><td>Repeat purchase in a category</td><td>Relevant new arrivals, replenishment information or category-specific recommendations</td><td>Use actual category history; avoid assuming one purchase proves a lasting preference</td></tr>
-          <tr><td>Approaching a likely reorder interval</td><td>Product reminder or subscription information</td><td>Base timing on observed intervals and account for product size, usage and prior orders</td></tr>
-          <tr><td>High historical contribution</td><td>Early access, service benefits or a relevant loyalty experience</td><td>Recheck current value and eligibility; historical spend is not guaranteed future value</td></tr>
-          <tr><td>Location or market</td><td>Local delivery details, market-specific availability or relevant seasonal content</td><td>Use the correct market and shipping eligibility, not an unsupported assumption about residence</td></tr>
-          <tr><td>Marketing-engaged customers</td><td>Content or product education matched to declared preferences</td><td>Engagement does not replace valid marketing consent</td></tr>
-        </tbody>
-      </table>
-      <p>Shopify customer segments can be used with Shopify Messaging and other supported workflows, and Shopify documents options for managing segments and using them in marketing. Where a store uses a separate email or SMS platform, confirm how segment membership is synced, how often it refreshes, and how consent and suppression states are handled. Do not assume every field or segment rule transfers unchanged between platforms.</p>
-      <p>Plan exclusions as carefully as inclusion rules. For example, a customer who has already placed a replenishment order should leave the reminder audience; someone with an unresolved service issue may need a service response rather than a promotional message. A simple priority rule can prevent multiple journeys from competing for the same customer.</p>
-
+      <p>Use the segment to change something relevant, not automatically to send a discount. First-time buyers may need product education; repeat category buyers may value complementary recommendations; customers nearing a genuine replenishment window may appreciate a reminder. High-contribution customers may merit service benefits, while location-based groups may need market-specific delivery information.</p>
+      <p>Check channel-specific consent and suppression before sending. Confirm how segment membership syncs to any external email or SMS platform, how often it refreshes and whether exclusions carry across. A customer who has already reordered or has an unresolved service issue should not continue receiving an inappropriate reminder.</p>
       <h2>9. Measure whether a segment creates commercial value</h2>
-      <p>Do not judge a segment by how many customers it contains or how much revenue is attributed to a campaign. Judge it against the decision that motivated its creation.</p>
-      <table>
-        <thead><tr><th>Goal</th><th>Measures to review</th><th>Important qualification</th></tr></thead>
-        <tbody>
-          <tr><td>Encourage second purchases</td><td>Second-purchase rate, time to second order and contribution from repeat orders</td><td>Compare customers with the same amount of time since first purchase</td></tr>
-          <tr><td>Improve VIP retention</td><td>Repeat frequency, contribution per customer and retention over time</td><td>Do not rely on historical spend alone</td></tr>
-          <tr><td>Improve replenishment timing</td><td>Reorder conversion, time to reorder and unsubscribes</td><td>Compare with the product's observed reorder cycle</td></tr>
-          <tr><td>Reactivate lapsed customers</td><td>Reactivation rate, incremental contribution and discount cost</td><td>Use a holdout where practical to estimate what would have happened without the campaign</td></tr>
-          <tr><td>Improve category cross-sell</td><td>Cross-category purchase rate, incremental order value and contribution</td><td>Separate genuinely new category purchases from customers who would have bought anyway</td></tr>
-        </tbody>
-      </table>
-      <p>Where practical, retain a suitable holdout group that does not receive the campaign. Compare outcomes over the same period and account for discounts, product margin, returns and channel costs. A campaign that produces more attributed revenue may still reduce contribution if it relies on unnecessary discounts.</p>
-      <h3>Worked example: measure incremental value with a holdout</h3>
-      <p>Imagine a store tests a second-purchase campaign among eligible first-time customers. It randomly assigns 200 customers to receive the campaign and 200 comparable customers to a holdout group that receives no campaign message. Both groups are observed over the same 30-day window.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th>Measure</th><th>Campaign group</th><th>Holdout group</th></tr></thead>
-        <tbody>
-          <tr><td>Eligible customers</td><td>200</td><td>200</td></tr>
-          <tr><td>Customers placing a second order</td><td>34</td><td>24</td></tr>
-          <tr><td>Second-purchase rate</td><td>17%</td><td>12%</td></tr>
-          <tr><td>Contribution per eligible customer, after variable costs and campaign cost</td><td>$18</td><td>$15</td></tr>
-        </tbody>
-      </table></div>
-      <p>In this illustrative test, the observed difference in second-purchase rate is 5 percentage points (17% minus 12%). The campaign group also shows $3 more contribution per eligible customer. If that difference were reliable and transferable, it would represent $600 in incremental contribution across 200 treated customers.</p>
-      <p>Do not treat this small example as proof of a statistically reliable effect. With only 200 customers in each group, uncertainty may be substantial. Check randomisation, sample size, confidence intervals, the pre-defined measurement window and whether the groups were comparable before launch. If the test is underpowered, report the result as directional and continue collecting evidence rather than claiming a confirmed uplift.</p>
-      <p>Use the same contribution definition for both groups. Include discounts, refunds, product costs and relevant campaign costs consistently. If the campaign has delayed effects or the product has a long buying cycle, a 30-day window may be too short to capture the outcome.</p>
-      <p>Also monitor negative signals such as unsubscribes, spam complaints, message fatigue and customer support contacts. A segment is not successful if short-term sales come at the cost of customer trust.</p>
-
-      
-      
+      <p>Measure the outcome tied to the original goal: second-purchase rate, time to reorder, contribution per eligible customer, reactivation or cross-category purchase. Compare customers with equivalent observation windows and include discounts, refunds, product costs and campaign costs where relevant. Attributed revenue alone does not show whether a campaign created incremental value.</p>
+      <h3>Use a holdout where practical</h3>
+      <p>For an illustrative second-purchase test, assign 200 eligible customers to a campaign and 200 comparable customers to a holdout. If 34 campaign customers and 24 holdout customers reorder in the same 30-day window, the observed rates are 17% and 12%, a five-percentage-point difference. This is not proof of a reliable uplift: check randomisation, sample size and uncertainty before drawing a conclusion. Also monitor unsubscribes and complaints.</p>
       <h2>Frequently asked questions</h2>
       <h3>What is customer segmentation in Shopify?</h3>
       <p>Customer segmentation in Shopify groups customer profiles using shared attributes or behaviors, such as order history, location, marketing subscription status, purchase value or RFM group. Shopify customer segments are dynamic, rule-based lists that update as customer data changes.</p>
