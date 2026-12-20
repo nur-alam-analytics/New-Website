@@ -1702,3 +1702,34 @@ html body.ds8-home main .ds8-hero .hero-visual-caption{
     text-align:center!important;
   }
 }
+
+
+/* Portrait framing correction: keep the full head safely inside the hero. */
+html body.ds8-home main .ds8-hero .hero-visual{
+  overflow:visible!important;
+}
+html body.ds8-home main .ds8-hero .hero-portrait-picture{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  overflow:visible!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center top!important;
+}
+@media(min-width:1051px){
+  html body.ds8-home main .ds8-hero .hero-visual{height:492px!important;}
+}
+@media (min-width:761px) and (max-width:1050px){
+  html body.ds8-home main .ds8-hero .hero-visual{height:420px!important;}
+}
+@media(max-width:760px){
+  html body.ds8-home main .ds8-hero .hero-visual{height:432px!important;}
+}
+@media(max-width:420px){
+  html body.ds8-home main .ds8-hero .hero-visual{height:385px!important;}
+}
