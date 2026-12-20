@@ -44,7 +44,21 @@
     </form>
     <div class="growth-chat-footnote">Messages are sent to Cloudflare Workers AI to generate replies. This website does not retain chat transcripts. Please do not share passwords, payment details or confidential customer data. AI responses may occasionally be inaccurate. <a href="/privacy/">Privacy policy</a>.</div>
   `;
+
   document.body.append(launcher, greeting, panel);
+
+  // Keep the floating launcher from covering the site's footer or its links.
+  // The open chat panel remains usable if a visitor opened it before scrolling down.
+  const footer = document.querySelector(".na-footer, .site-footer, footer");
+  if ("IntersectionObserver" in window && footer) {
+    const footerObserver = new IntersectionObserver(entries => {
+      const visible = entries.some(entry => entry.isIntersecting);
+      document.body.classList.toggle("growth-chat-footer-visible", visible);
+      if (visible) collapseGreeting(false);
+    }, { threshold: 0.01 });
+    footerObserver.observe(footer);
+  }
+
 
   const greetingDismissedKey = "growth-chat-greeting-dismissed";
   let greetingTimer = null;
