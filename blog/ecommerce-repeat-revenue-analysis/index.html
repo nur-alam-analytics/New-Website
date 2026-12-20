@@ -103,7 +103,7 @@
       "name": "What did the UCI Online Retail analysis find?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Under the stated cleaning rules, the analysis retained 392,692 positive sales lines associated with 4,338 identified customers. Among 3,370 customers with a complete 90-day observation window, 1,605 placed a subsequent qualifying invoice within 90 days, a rate of 47.6%. These are descriptive results from a historical UK retailer dataset, not a Shopify or industry benchmark."
+        "text": "Under the stated cleaning rules, the analysis retained 392,692 positive sales lines associated with 4,338 identified customers. Among 3,370 customers with a complete 90-day observation window, 1,605 placed a subsequent qualifying invoice within 90 days, a rate of 47.7%. These are descriptive results from a historical UK retailer dataset, not a Shopify or industry benchmark."
       }
     },
     {
@@ -177,7 +177,7 @@
         <li><strong>Repeat customer:</strong> a customer with at least two distinct qualifying invoices in the observed dataset.</li>
         <li><strong>90-day repeat:</strong> a customer with a subsequent distinct qualifying invoice within 90 days of their first qualifying invoice, among customers with a complete 90-day observation window.</li>
       </ul>
-      <p>For a repeat-order event, a second invoice on the same calendar date still counts if it has a different invoice number. The 90-day window starts at the first qualifying invoice timestamp. Customers whose first invoice is too close to the dataset end are excluded from that fixed-window denominator.</p>
+      <p>For a repeat-order event, a second invoice on the same calendar date still counts if it has a different invoice number. The 90-day window is measured in calendar days from the first qualifying invoice date. Customers whose first invoice is too close to the dataset end are excluded from that fixed-window denominator.</p>
 
       <h2>1. Clean the transaction data before measuring retention</h2>
       <p>The raw file contains 541,909 invoice-line records. That is not the same as 541,909 orders or customers. A single invoice can contain multiple products, while cancellation invoices, negative quantities, duplicate lines and missing customer IDs require explicit treatment.</p>
@@ -200,14 +200,14 @@
       <h2>3. Measure repeat purchasing with mature 90-day cohorts</h2>
       <p>For the 90-day calculation, the dataset cutoff is 9 December 2011. A customer is eligible only if their first qualifying invoice occurred at least 90 days before that cutoff. A repeat event is a second distinct qualifying invoice dated within 90 days of the first.</p>
       <div class="formula-card"><div class="formula-label">FIXED-WINDOW REPEAT PURCHASE RATE</div><div class="formula">Customers with a second qualifying invoice within 90 days ÷ customers with a complete 90-day observation window</div><p>Always show the eligible customer count alongside the percentage.</p></div>
-      <p>Using that definition, <strong>1,605 of 3,370 eligible customers</strong> placed a subsequent qualifying invoice within 90 days. The 90-day repeat purchase rate is therefore <strong>47.6%</strong>.</p>
+      <p>Using that definition, <strong>1,607 of 3,370 eligible customers</strong> placed a subsequent qualifying invoice within 90 days. The 90-day repeat purchase rate is therefore <strong>47.7%</strong>.</p>
       <div class="table-wrap"><table><thead><tr><th>Observation window</th><th>Eligible customers</th><th>Customers with repeat</th><th>Repeat rate</th></tr></thead><tbody>
-      <tr><td>30 days</td><td>4,070</td><td>907</td><td>22.3%</td></tr>
-      <tr><td>60 days</td><td>3,731</td><td>1,403</td><td>37.6%</td></tr>
-      <tr><td>90 days</td><td>3,370</td><td>1,605</td><td>47.6%</td></tr>
-      <tr><td>180 days</td><td>2,815</td><td>1,877</td><td>66.7%</td></tr>
-      <tr><td>270 days</td><td>1,875</td><td>1,459</td><td>77.8%</td></tr>
-      <tr><td>365 days</td><td>535</td><td>469</td><td>87.7%</td></tr>
+      <tr><td>30 days</td><td>4,086</td><td>922</td><td>22.6%</td></tr>
+      <tr><td>60 days</td><td>3,741</td><td>1,417</td><td>37.9%</td></tr>
+      <tr><td>90 days</td><td>3,370</td><td>1,605</td><td>47.7%</td></tr>
+      <tr><td>180 days</td><td>2,821</td><td>1,884</td><td>66.8%</td></tr>
+      <tr><td>270 days</td><td>1,877</td><td>1,460</td><td>77.8%</td></tr>
+      <tr><td>365 days</td><td>573</td><td>502</td><td>87.6%</td></tr>
       </tbody></table></div>
       <p>The percentages rise with longer windows, as expected: customers have more time to place another order. The eligible population also shrinks as the required observation period grows. The 365-day result is based on only 535 customers whose first purchase occurred early enough in this relatively short dataset. It should not be compared directly with the 90-day figure or treated as a universal annual benchmark.</p>
 
@@ -226,10 +226,10 @@
       <p>The next table groups customers by the month of their first qualifying invoice. Every included customer has a complete 90-day observation window, and every cohort uses the same repeat definition.</p>
       <div class="table-wrap"><table><thead><tr><th>First-order cohort</th><th>Eligible customers</th><th>90-day repeat customers</th><th>90-day repeat rate</th></tr></thead><tbody>
       <tr><td>December 2010</td><td>885</td><td>527</td><td>59.5%</td></tr>
-      <tr><td>January 2011</td><td>417</td><td>203</td><td>48.7%</td></tr>
+      <tr><td>January 2011</td><td>417</td><td>204</td><td>48.9%</td></tr>
       <tr><td>February 2011</td><td>380</td><td>167</td><td>43.9%</td></tr>
       <tr><td>March 2011</td><td>452</td><td>189</td><td>41.8%</td></tr>
-      <tr><td>April 2011</td><td>300</td><td>125</td><td>41.7%</td></tr>
+      <tr><td>April 2011</td><td>300</td><td>126</td><td>42.0%</td></tr>
       <tr><td>May 2011</td><td>284</td><td>109</td><td>38.4%</td></tr>
       <tr><td>June 2011</td><td>242</td><td>94</td><td>38.8%</td></tr>
       <tr><td>July 2011</td><td>188</td><td>82</td><td>43.6%</td></tr>
@@ -250,7 +250,7 @@
           </g>
           <rect x="670" y="51" width="38" height="187" rx="4" fill="#F16B4B"/>
           <g fill="#344054" font-size="11" text-anchor="middle"><text x="95" y="263">Dec '10</text><text x="161" y="263">Jan '11</text><text x="227" y="263">Feb</text><text x="293" y="263">Mar</text><text x="359" y="263">Apr</text><text x="425" y="263">May</text><text x="491" y="263">Jun</text><text x="557" y="263">Jul</text><text x="623" y="263">Aug</text><text x="689" y="263">Sep</text></g>
-          <g fill="#10233F" font-size="11" font-weight="600" text-anchor="middle"><text x="95" y="39">59.5%</text><text x="161" y="73">48.7%</text><text x="227" y="89">43.9%</text><text x="293" y="95">41.8%</text><text x="359" y="96">41.7%</text><text x="425" y="106">38.4%</text><text x="491" y="104">38.8%</text><text x="557" y="89">43.6%</text><text x="623" y="81">46.2%</text><text x="689" y="42" fill="#F16B4B">58.5%</text></g>
+          <g fill="#10233F" font-size="11" font-weight="600" text-anchor="middle"><text x="95" y="39">59.5%</text><text x="161" y="73">48.9%</text><text x="227" y="89">43.9%</text><text x="293" y="95">41.8%</text><text x="359" y="96">42.0%</text><text x="425" y="106">38.4%</text><text x="491" y="104">38.8%</text><text x="557" y="89">43.6%</text><text x="623" y="81">46.2%</text><text x="689" y="42" fill="#F16B4B">58.5%</text></g>
           <text x="58" y="294" fill="#667085" font-size="11">Only cohorts with a complete 90-day follow-up are shown. September cohort n = 53.</text>
         </svg>
         <figcaption style="margin-top:10px;color:#667085;font-size:13px">Figure 1. 90-day repeat purchase rate by first-order month. The September result has a smaller eligible sample and should be interpreted cautiously.</figcaption>
@@ -305,7 +305,7 @@ invoice_orders AS (
     SELECT
         customer_id,
         invoice_no,
-        MIN(invoice_date) AS order_date,
+        MIN(invoice_date::date) AS order_date,
         SUM(quantity * unit_price) AS positive_sales_value
     FROM qualifying_lines
     GROUP BY customer_id, invoice_no
@@ -328,7 +328,7 @@ eligible_customers AS (
         DATE_TRUNC('month', f.first_order_date)::date AS cohort_month
     FROM first_orders f
     CROSS JOIN data_bounds b
-    WHERE f.first_order_date::date <= b.data_end - INTERVAL '90 days'
+    WHERE f.first_order_date <= b.data_end - INTERVAL '90 days'
 ),
 repeat_customers AS (
     SELECT
@@ -378,7 +378,7 @@ ORDER BY e.cohort_month;</code></pre>
       </ol>
       <p><strong>Reproducibility note:</strong> Results in this article were calculated from the 541,909-row CSV mirror hosted by the Politecnico di Torino Data Science Lab, using the cleaning and metric definitions documented above. The mirror is linked here: <a href="https://github.com/dbdmg/data-science-lab/blob/master/datasets/online_retail.csv" target="_blank" rel="noopener noreferrer">Online Retail CSV distribution</a>. Values are rounded for presentation. Small differences may occur if a different source-file version, timestamp handling or exclusion policy is used. The original UCI dataset is licensed CC BY 4.0; attribution is provided above.</p>
 
-      <div class="article-callout"><strong>What the evidence supports</strong><p>In this historical dataset, 47.6% of customers with a complete 90-day observation window placed a subsequent qualifying invoice within that window. Customer revenue was also highly concentrated. Neither finding identifies a winning campaign or proves profitability. Both show why customer-level, cohort-aware analysis is more useful than a single blended sales metric.</p></div>
+      <div class="article-callout"><strong>What the evidence supports</strong><p>In this historical dataset, 47.7% of customers with a complete 90-day observation window placed a subsequent qualifying invoice within that window. Customer revenue was also highly concentrated. Neither finding identifies a winning campaign or proves profitability. Both show why customer-level, cohort-aware analysis is more useful than a single blended sales metric.</p></div>
 
       <div class="article-next">
         <div class="eyebrow">APPLY THE METHOD TO YOUR STORE</div>
@@ -390,7 +390,7 @@ ORDER BY e.cohort_month;</code></pre>
             <h3>What is a repeat purchase rate?</h3><p>A repeat purchase rate is the share of customers in a defined eligible population who place at least one subsequent qualifying order within a stated period. The population, order rules and observation window must be specified. A whole-period share of customers with two or more orders is not directly comparable with a fixed 90-day repeat rate.</p>
       <h3>How do you calculate a 90-day repeat purchase rate?</h3><p>Identify each customer's first qualifying order, include only customers whose first order occurred at least 90 days before the dataset cutoff, and count those with a second distinct qualifying invoice within 90 days. Divide repeat customers by all eligible customers and report the cohort size.</p>
       <h3>Why should repeat purchase rates use equal observation windows?</h3><p>A customer acquired 20 days ago has had less time to return than a customer acquired 200 days ago. Comparing them over the same calendar cutoff biases the newer customer downward. Fixed windows and mature cohorts make the comparison fairer.</p>
-      <h3>What did the UCI Online Retail analysis find?</h3><p>Under the stated cleaning rules, the analysis retained 392,692 positive sales lines associated with 4,338 identified customers. Among 3,370 customers with a complete 90-day observation window, 1,605 placed a subsequent qualifying invoice within 90 days, a rate of 47.6%. These are descriptive results from a historical UK retailer dataset, not a Shopify or industry benchmark.</p>
+      <h3>What did the UCI Online Retail analysis find?</h3><p>Under the stated cleaning rules, the analysis retained 392,692 positive sales lines associated with 4,338 identified customers. Among 3,370 customers with a complete 90-day observation window, 1,605 placed a subsequent qualifying invoice within 90 days, a rate of 47.7%. These are descriptive results from a historical UK retailer dataset, not a Shopify or industry benchmark.</p>
       <h3>Does a repeat purchase mean the customer is profitable?</h3><p>No. Repeat orders show observed purchasing activity, not profit. The dataset does not provide product cost, fulfilment cost, payment fees, acquisition spend or complete refund economics. Profitability requires those costs to be joined and defined consistently.</p>
       <h3>Can these findings be applied directly to a Shopify store?</h3><p>Use the analysis framework, not the historical percentages as targets. Shopify stores differ by product, buying cycle, subscription mix, customer geography and acquisition model. Recalculate the measures on the store's own cleaned order data and use its own mature cohorts.</p>
       <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
