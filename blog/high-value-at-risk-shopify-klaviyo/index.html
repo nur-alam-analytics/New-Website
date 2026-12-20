@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) - Nuralam Analytics GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VXH0VSPH14"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VXH0VSPH14');
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/">
+  <title>Identify High-Value At-Risk Customers in Shopify &amp; Klaviyo | Nuralam Analytics</title>
+  <meta name="description" content="Learn how to identify valuable Shopify customers who may be drifting away using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/logo-sizing.css?v=20261217-logo-standard">
+  <link rel="stylesheet" href="/assets/css/site-content-alignment.css?v=20261215-grid1">
+  <link rel="stylesheet" href="/assets/css/site-header.css?v=20261217-logo-standard">
+  <link rel="stylesheet" href="/assets/css/site-brand-system.css?v=20261217-brand3">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Identify High-Value At-Risk Customers in Shopify &amp; Klaviyo | Nuralam Analytics">
+  <meta property="og:description" content="A practical guide to measuring repeat purchase rate, comparing mature cohorts and making better customer-retention decisions.">
+  <meta property="og:url" content="https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/">
+  <meta property="og:site_name" content="Nuralam Analytics">
+  <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
+  <meta property="og:image:alt" content="Customer cohort analytics and repeat-purchase measurement">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Identify High-Value At-Risk Customers in Shopify &amp; Klaviyo | Nuralam Analytics">
+  <meta name="twitter:description" content="A practical guide to measuring repeat purchase rate, comparing mature cohorts and making better customer-retention decisions.">
+  <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
+  <meta name="twitter:image:alt" content="Customer cohort analytics and repeat-purchase measurement">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Article",
+    "@id":"https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/#article",
+    "headline":"How to Identify High-Value At-Risk Customers in Shopify & Klaviyo",
+    "description":"A practical framework for identifying high-value e-commerce customers who may be at risk of lapsing, using Shopify order history and Klaviyo engagement data.",
+    "mainEntityOfPage":{"@type":"WebPage","@id":"https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/"},
+    "author":{"@id":"https://nuralamanalytics.com/#person"},
+    "publisher":{"@id":"https://nuralamanalytics.com/#person"},
+    "datePublished":"2026-12-17",
+    "dateModified":"2026-12-20",
+    "image":"https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
+    "inLanguage":"en",
+    "articleSection":"Shopify customer retention and lifecycle marketing"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is repeat purchase rate the same as customer retention rate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They are related but not identical. Repeat purchase rate measures the share of a defined customer group that places another qualifying order within a stated window. Retention can be defined in other ways, including whether a customer remains active during a period. State the metric definition before comparing results."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good Shopify repeat purchase rate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no universal target. Purchase frequency, category, price, replenishment cycle, customer mix and the measurement window all affect the result. Compare mature cohorts and your own historical performance using a consistent definition."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should cancelled or refunded orders count?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Exclude test, cancelled and unpaid orders from qualifying purchases. Define a consistent rule for fully and partially refunded orders based on the question being measured, and document it so comparisons remain meaningful."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Shopify calculate repeat purchase rate automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Shopify reports and analytics can provide useful customer and order information, but the exact result depends on the report definition, filters and available customer identity data. For a fixed-window cohort rate, validate the underlying customer and order records and apply the same observation window to every cohort."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What makes a Shopify customer high value?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the business model and available cost data. Start with consistent net revenue, order frequency and recency. If product margin, fulfilment and other variable costs are reliable, include contribution. Do not describe revenue as profit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long should a customer be inactive before being considered at risk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use the store's purchase cadence and product replenishment cycle. A threshold should reflect when a customer would reasonably be expected to order again, not a universal number of days. Validate it against historical cohorts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Klaviyo identify at-risk customers by itself?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Klaviyo can segment profiles using available properties and events, but a robust priority list often needs validated order history and customer-value calculations. Use Shopify order data as the transaction source of truth when it is the authoritative order system, and confirm that customer identities map correctly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should every at-risk customer receive a discount?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Consider replenishment reminders, product education, service recovery or relevant recommendations first. Test any incentive against a holdout and assess incremental contribution after discount costs."
+        }
+      }
+    ]
+  }
+  </script>
+  <script src="/assets/js/site-header.js?v=20261214-cleanheader1" defer></script>
+<link rel="stylesheet" href="/assets/css/typography-system.css?v=20261217-orange-system1">
+    <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=article-home-alignment-20261218">
+  <link rel="stylesheet" href="/assets/css/pages/blog-article-home.css?v=insights-article-ux-20261219-1">
+  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=canonical-visual-foundation-20261219-1">
+  <link rel="stylesheet" href="/assets/css/chatbot.css?v=20261218-restore1">
+</head>
+<body class="ds8-home ds8-article-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="ds8-header">
+  <div class="ds8-container header-inner">
+    <a class="ds8-brand" href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261218-brand-refresh" alt="Nuralam Analytics" width="180" height="58"></a>
+    <button class="ds8-menu-toggle" type="button" aria-expanded="false" aria-controls="ds8-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="ds8-nav" id="ds8-navigation" aria-label="Main navigation">
+      <a href="/" class="ds8-nav-link">Home</a>
+      <a href="/services/">Services</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/blog/">Insights</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/contact/">Contact</a>
+      <a class="ds8-nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call</a>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+  <section class="article-hero">
+    <div class="wrap article-wrap">
+      <div class="eyebrow">E-COMMERCE CUSTOMER RETENTION / PRACTICAL GUIDE</div>
+      <h1>How to identify <em>high-value at-risk customers</em> in Shopify and Klaviyo</h1>
+      <p class="article-lead">Not every inactive customer is equally valuable, and not every quiet customer is about to churn. Combine purchase history, customer value and lifecycle timing to prioritise retention attention.</p>
+      <div class="article-meta"><span>By Nur A Alam</span><span>Customer analytics</span><span>Customer retention framework</span></div>
+    </div>
+  </section>
+  <article class="wrap article-layout">
+    <div class="article-body">
+      <p class="article-intro">A retention team can easily build a list of customers who have not ordered recently. The harder question is which of those customers are worth prioritising, and whether their behaviour is genuinely unusual for the products they buy.</p>
+      <p>For a Shopify store using Klaviyo, a practical at-risk review combines transaction history with customer value and relevant engagement signals. It should create a prioritised, explainable audience for investigation or testing, not label every quiet customer as a churn prediction.</p>
+
+      <h2>1. Define what “at risk” means for your buying cycle</h2>
+      <p>There is no universal inactivity threshold that works for every store. A customer who has not reordered a consumable product for 75 days may be overdue. A customer who bought furniture 75 days ago may be behaving normally.</p>
+      <p>Start with the time between qualifying orders for customers who have purchased more than once. Review the median and distribution by product category or first-purchase group. Use those patterns to set a reasonable expected reorder window, and make the threshold long enough to avoid reacting to ordinary variation.</p>
+      <div class="article-callout">
+        <strong>Use a relative inactivity rule.</strong>
+        <p>One practical starting point is to flag customers whose days since last order exceed a category-specific reorder threshold. Where the data supports it, compare that gap with the customer's own previous purchase cadence. Treat the threshold as a screening rule to validate, not proof of churn.</p>
+      </div>
+
+      <h2>2. Build a customer-level dataset from Shopify orders</h2>
+      <p>Export or otherwise obtain the order and customer records needed for analysis. You do not need a live integration to establish a baseline. The essential fields typically include:</p>
+      <ul>
+        <li><strong>Customer key:</strong> a stable Shopify customer ID or another consistently mapped identifier.</li>
+        <li><strong>Order history:</strong> order ID, order date, financial and fulfilment status, and relevant refund information.</li>
+        <li><strong>Order value:</strong> discounts, net sales and currency, with a consistent definition.</li>
+        <li><strong>Product context:</strong> product or category purchased, especially where replenishment cycles differ.</li>
+        <li><strong>Acquisition context:</strong> first-order source or campaign only when attribution data is sufficiently reliable.</li>
+      </ul>
+      <p>Deduplicate orders, exclude test and cancelled transactions, and document how you treat fully or partially refunded orders. Do not count order line items as separate orders. Check guest checkout records, duplicate customer profiles and merged accounts before calculating customer-level metrics.</p>
+
+      <h2>3. Measure customer value before prioritising</h2>
+      <p>High value should be defined with evidence, not a single large order. A useful first pass can combine:</p>
+      <div class="article-metric-grid">
+        <div><strong>Net customer revenue</strong><span>Recorded sales after discounts and refunds, using a stated rule.</span></div>
+        <div><strong>Order frequency</strong><span>Number of distinct qualifying orders in the observation period.</span></div>
+        <div><strong>Recency</strong><span>Days since the most recent qualifying purchase.</span></div>
+        <div><strong>Contribution context</strong><span>Margin and variable costs, if reliable product and fulfilment costs are available.</span></div>
+      </div>
+      <p>If margin data is unavailable, call the measure revenue-based customer value rather than profit or contribution. Consider customer segments such as high historical net revenue, frequent repeat buyers and customers with strong category-level purchase patterns. Avoid allowing one unusually large or refunded order to dominate the ranking.</p>
+
+      <h2>4. Create a transparent at-risk score</h2>
+      <p>A simple rules-based score is often a better starting point than an opaque model. It makes the criteria easy to inspect and gives the team a baseline to test.</p>
+      <p>For example, create three separate indicators:</p>
+      <ul>
+        <li><strong>Inactivity:</strong> days since last qualifying order exceed the expected reorder window for the customer's product group.</li>
+        <li><strong>Value:</strong> the customer's historical net revenue or contribution measure falls within a defined high-value group.</li>
+        <li><strong>Change in behaviour:</strong> the current gap between orders is longer than the customer's prior pattern, where enough history exists.</li>
+      </ul>
+      <p>Prioritise customers who meet the value and inactivity rules first. Use the behaviour-change indicator to refine the queue, not to create false precision. Keep customers with too little history in a separate “insufficient history” group instead of forcing a score.</p>
+
+      <h2>5. Use Klaviyo engagement as context, not a substitute for orders</h2>
+      <p>Klaviyo can add useful lifecycle context when profiles and events are mapped correctly. Relevant signals may include recent email or SMS engagement, flow activity, campaign exposure, subscription status and recorded order events.</p>
+      <p>Before combining the systems, check that Shopify customer identifiers, email addresses and Klaviyo profile identities are mapped consistently. Email addresses can change, profiles can be duplicated, and event data may arrive late or be incomplete. Establish which source is authoritative for orders and revenue, and use Klaviyo for engagement and messaging context.</p>
+      <p>Engagement is not the same as purchase intent. An email open can be unreliable as a signal, and a click does not prove a customer is likely to buy. Give greater weight to verified purchase events and use engagement to understand whether a customer has recently interacted with the brand or has already received a retention message.</p>
+
+      <h2>6. Example SQL for a first-pass priority list</h2>
+      <p>The PostgreSQL example below assumes a cleaned <code>orders_clean</code> table with one row per qualifying order and columns for <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>. It uses an illustrative 60-day inactivity threshold and a high-value cutoff based on the top 20% of customers by historical net revenue. Replace both rules with thresholds informed by the store's data.</p>
+      <pre><code>WITH customer_summary AS (
+    SELECT
+        customer_id,
+        COUNT(DISTINCT order_id) AS order_count,
+        SUM(net_revenue) AS lifetime_net_revenue,
+        MAX(order_date) AS last_order_date,
+        CURRENT_DATE - MAX(order_date) AS days_since_last_order
+    FROM orders_clean
+    WHERE customer_id IS NOT NULL
+    GROUP BY customer_id
+),
+value_cutoff AS (
+    SELECT
+        PERCENTILE_CONT(0.80)
+        WITHIN GROUP (ORDER BY lifetime_net_revenue) AS high_value_floor
+    FROM customer_summary
+)
+SELECT
+    c.customer_id,
+    c.order_count,
+    c.lifetime_net_revenue,
+    c.last_order_date,
+    c.days_since_last_order
+FROM customer_summary c
+CROSS JOIN value_cutoff v
+WHERE c.order_count >= 2
+  AND c.days_since_last_order >= 60
+  AND c.lifetime_net_revenue >= v.high_value_floor
+ORDER BY c.lifetime_net_revenue DESC;</code></pre>
+      <p>This is a screening query, not a complete churn model. The 60-day threshold is only illustrative, the percentile can be distorted by extreme values, and the query does not account for product-specific reorder cycles, refunds beyond the cleaned input, customer-specific cadence or Klaviyo activity. Add those checks before activating an audience.</p>
+
+      <h2>7. Turn the list into a controlled retention test</h2>
+      <p>Once the audience is validated, review the customer journey before sending another promotion. A customer may have a service issue, a delayed delivery, a recent return or an active support conversation. Those cases may need a different response or suppression.</p>
+      <ol>
+        <li><strong>Check eligibility and consent.</strong> Respect channel permissions, unsubscribe status, suppression lists and applicable messaging requirements.</li>
+        <li><strong>Exclude recent purchasers.</strong> Refresh the audience before activation so customers who have just ordered do not receive an irrelevant win-back message.</li>
+        <li><strong>Match the message to the reason.</strong> Consider replenishment guidance, product education, new-use ideas or service follow-up before defaulting to a discount.</li>
+        <li><strong>Keep a holdout group.</strong> Where audience size allows, reserve a comparable group that does not receive the intervention.</li>
+        <li><strong>Measure incremental outcomes.</strong> Track repeat orders, net revenue and contribution over a suitable window, comparing the treated group with the holdout.</li>
+      </ol>
+      <p>Do not judge the test only by attributed revenue, opens or clicks. A holdout helps estimate whether the intervention changed purchasing behaviour beyond what would have happened anyway. Check audience size and randomisation quality before interpreting the result.</p>
+
+      <h2>8. Common mistakes to avoid</h2>
+      <ul>
+        <li>Using one inactivity threshold for every product category.</li>
+        <li>Calling customers “churned” simply because they have not ordered recently.</li>
+        <li>Ranking customers by gross sales without checking discounts, refunds or margin.</li>
+        <li>Combining Shopify orders and Klaviyo events without resolving identity mismatches.</li>
+        <li>Sending a win-back offer to customers who have already reordered or are not eligible to receive it.</li>
+        <li>Claiming campaign impact from attributed revenue without a holdout or other credible comparison.</li>
+      </ul>
+
+      <h2>What a decision-ready retention review should provide</h2>
+      <p>A useful analysis should show which customers are genuinely overdue relative to their buying pattern, how much historical value is at stake, which data limitations matter and what action should be tested first. It should also separate high-value customers who are simply between purchases from those whose behaviour has materially changed.</p>
+      <p>My <a href="/services/">Repeat Revenue Diagnostic</a> establishes the customer and order baseline, repeat-purchase and cohort patterns, customer-value context, findings and priorities, and a handover with next steps. It is a fixed-scope US$1,000 engagement, typically delivered in 7–10 business days after the data check. An NDA can be signed before business data is shared.</p>
+      <div class="article-next">
+        <div class="eyebrow">RELATED PRACTICAL GUIDE</div>
+        <h2>Start with a reliable repeat-purchase baseline.</h2>
+        <p>Read <a href="/blog/shopify-repeat-purchase-rate/">How to calculate your Shopify repeat purchase rate</a> before setting lifecycle inactivity thresholds.</p>
+        <a class="btn" href="/sample-analysis/">View the worked Shopify analysis ↗</a>
+      </div>
+      <h2>Frequently asked questions</h2>
+      <h3>What makes a Shopify customer high value?</h3>
+      <p>It depends on the business model and available cost data. Start with consistent net revenue, order frequency and recency. If product margin, fulfilment and other variable costs are reliable, include contribution. Do not describe revenue as profit.</p>
+      <h3>How long should a customer be inactive before being considered at risk?</h3>
+      <p>Use the store's purchase cadence and product replenishment cycle. A threshold should reflect when a customer would reasonably be expected to order again, not a universal number of days. Validate it against historical cohorts.</p>
+      <h3>Can Klaviyo identify at-risk customers by itself?</h3>
+      <p>Klaviyo can segment profiles using available properties and events, but a robust priority list often needs validated order history and customer-value calculations. Use Shopify order data as the transaction source of truth when it is the authoritative order system, and confirm that customer identities map correctly.</p>
+      <h3>Should every at-risk customer receive a discount?</h3>
+      <p>No. Consider replenishment reminders, product education, service recovery or relevant recommendations first. Test any incentive against a holdout and assess incremental contribution after discount costs.</p>
+      <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
+    </div>
+    <aside class="article-sidebar">
+      <div class="sidebar-card"><div class="eyebrow">RELATED SERVICES</div><h3>Repeat Revenue Diagnostic</h3><p>Customer and order reconciliation, repeat-purchase measures, cohort comparisons and customer-value analysis.</p><a href="/services/">View scope and pricing ↗</a></div>
+      <div class="sidebar-card"><div class="eyebrow">WORKED EXAMPLE</div><h3>Shopify repeat-revenue analysis</h3><p>See how the measures are presented in a structured diagnostic report.</p><a href="/sample-analysis/">View sample analysis ↗</a></div>
+    </aside>
+  </article>
+  <section class="cta"><div class="wrap"><div class="eyebrow cta-eyebrow">HAVE A CUSTOMER RETENTION QUESTION?</div><h2>Make your customer data more useful.</h2><p>Start with your store's order history and the decision you need to make. We can establish what the data can reliably tell you.</p><a class="btn" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call ↗</a></div></section>
+</main>
+<footer class="na-footer" aria-label="Site footer">
+  <div class="na-footer-inner">
+    <div class="na-footer-brand">
+      <a href="/" aria-label="Nuralam Analytics home">
+        <img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics" width="200" height="64" loading="lazy" decoding="async">
+      </a>
+      <p class="na-footer-tagline">Clearer evidence. Better commercial decisions.</p>
+    </div>
+    <nav class="na-footer-column" aria-label="Explore">
+      <h2>Explore</h2>
+      <a href="/">Home</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/services/">Services</a>
+      <a href="/case-studies/">Case Studies</a>
+    </nav>
+    <nav class="na-footer-column" aria-label="Connect">
+      <h2>Connect</h2>
+      <a href="/contact/">Contact</a>
+      
+      <a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="mailto:hello@nuralamanalytics.com">Email</a>
+    </nav>
+  </div>
+  <div class="na-footer-bottom">
+    <span>© 2026 Nur A Alam</span>
+    <a href="/privacy/">Privacy</a>
+  </div>
+</footer>
+<script>
+(()=>{const b=document.querySelector(".ds8-menu-toggle"),n=document.querySelector("#ds8-navigation");if(!b||!n)return;const close=()=>{b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open navigation");n.classList.remove("is-open")};b.addEventListener("click",()=>{const open=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",String(open));b.setAttribute("aria-label",open?"Close navigation":"Open navigation");n.classList.toggle("is-open",open)});n.addEventListener("click",e=>{if(e.target.closest("a"))close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});window.addEventListener("resize",()=>{if(innerWidth>900)close()})})();
+</script>
+  <script src="/assets/js/chatbot.js?v=20261218-restore1" defer></script>
+</body>
+</html>
