@@ -14,7 +14,7 @@
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/">
   <title>Shopify Customer Lifetime Value: Formula & Analysis Guide | Nuralam Analytics</title>
-  <meta name="description" content="Calculate Shopify customer lifetime value with practical formulas, worked examples, cohort analysis, Shopify reports and PostgreSQL SQL. Compare revenue, contribution and predicted value.">
+  <meta name="description" content="Calculate Shopify customer lifetime value with worked revenue and contribution examples, cohort analysis, CAC payback, Shopify reports and PostgreSQL SQL.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +42,7 @@
     "@type":"Article",
     "@id":"https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/#article",
     "headline":"Shopify Customer Lifetime Value: Formula and Analysis",
-    "description":"A practical guide to calculating historical Shopify customer lifetime value, comparing customer cohorts, adjusting for gross margin, and using CLV to inform acquisition and retention decisions.",
+    "description":"A practical guide to measuring historical Shopify customer value, comparing equal-age cohorts, calculating contribution after acquisition cost and evaluating CAC payback without confusing observed value with forecasts.",
     "mainEntityOfPage":{"@type":"WebPage","@id":"https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/"},
     "author":{"@id":"https://nuralamanalytics.com/#person"},
     "publisher":{"@id":"https://nuralamanalytics.com/#person"},
@@ -51,7 +51,7 @@
     "image":"https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
     "inLanguage":"en",
     "articleSection":"Shopify customer lifetime value and cohort analysis",
-    "keywords":["Shopify customer lifetime value","Shopify CLV formula","ecommerce customer lifetime value","customer lifetime value analysis","gross margin CLV","Shopify cohort analysis","customer value SQL"]
+    "keywords":["Shopify customer lifetime value","Shopify CLV formula","ecommerce customer lifetime value","contribution CLV","CAC payback","Shopify cohort analysis","customer value SQL"]
   }
   </script>
   <script type="application/ld+json">
@@ -215,8 +215,13 @@
       <p>A blended CLV can hide a channel that brings in many low-value one-time buyers, or a smaller channel that attracts customers who return and contribute more. Segment-level analysis makes those differences visible.</p>
       <h3>Worked cohort comparison: use the same observation window</h3>
       <p>The following numbers are illustrative. Both acquisition cohorts have completed the same 90-day window, and contribution is calculated after the same variable-cost categories. CAC is shown per acquired customer.</p>
-      <div class="table-wrap"><table><thead><tr><th>90-day cohort</th><th>Customers</th><th>Contribution / customer</th><th>CAC / customer</th><th>Contribution after CAC / customer</th></tr></thead><tbody><tr><td>Paid social</td><td>100</td><td>$56</td><td>$45</td><td>$11</td></tr><tr><td>Paid search</td><td>80</td><td>$75</td><td>$55</td><td>$20</td></tr></tbody></table></div>
-      <p>In this example, paid search has the higher 90-day contribution after acquisition cost per customer, even though its CAC is also higher. The comparison is still incomplete: check sample size, attribution quality, seasonality, later repeat purchases and whether the contribution calculation includes all relevant variable costs. It is a decision prompt, not proof that one channel will always perform better.</p>
+      <div class="table-wrap"><table><thead><tr><th>90-day cohort</th><th>Customers</th><th>Contribution / customer</th><th>CAC / customer</th><th>Total contribution</th><th>Total acquisition cost</th><th>Contribution after CAC</th></tr></thead><tbody><tr><td>Paid social</td><td>100</td><td>$56</td><td>$45</td><td>$5,600</td><td>$4,500</td><td>$1,100</td></tr><tr><td>Paid search</td><td>80</td><td>$75</td><td>$55</td><td>$6,000</td><td>$4,400</td><td>$1,600</td></tr></tbody></table></div>
+      <p>In this example, paid search has the higher 90-day contribution after acquisition cost per customer, even though its CAC is also higher. At cohort level, paid search also produces $1,600 in contribution after CAC versus $1,100 for paid social, despite having fewer acquired customers. This is a useful illustration of why acquisition volume alone is not enough to judge channel economics.</p>
+      <p>The comparison is still incomplete: check sample size, attribution quality, seasonality, later repeat purchases and whether the contribution calculation includes all relevant variable costs. It is a decision prompt, not proof that one channel will always perform better. The figures are illustrative, not actual campaign results or a benchmark.</p>
+      <h3>Illustrative CAC payback by customer age</h3>
+      <p>Contribution should be tracked cumulatively. The following example extends the same fictional cohorts and assumes contribution is measured consistently at each horizon.</p>
+      <div class="table-wrap"><table><thead><tr><th>Customer age</th><th>Paid social cumulative contribution</th><th>Paid search cumulative contribution</th><th>Paid social after $45 CAC</th><th>Paid search after $55 CAC</th></tr></thead><tbody><tr><td>30 days</td><td>$20</td><td>$35</td><td>−$25</td><td>−$20</td></tr><tr><td>90 days</td><td>$56</td><td>$75</td><td>$11</td><td>$20</td></tr><tr><td>180 days</td><td>$82</td><td>$100</td><td>$37</td><td>$45</td></tr></tbody></table></div>
+      <p>Under these assumptions, both cohorts have recovered their acquisition cost by day 90, but not by day 30. The exact payback date falls somewhere between the observation points; the table does not identify the precise day. Use transaction-level dates for a more precise payback curve, and include only contribution and acquisition costs that belong to the same customer cohort.</p>
       <p>For a more useful acquisition view, track contribution per acquired customer at 30, 90, 180 and 365 days. Plot the cumulative contribution curve against cumulative acquisition cost to see when a cohort reaches payback. A cohort can have attractive projected lifetime economics and still create a cash-flow problem if payback takes too long.</p>
 
       <h2>5. Calculate customer-level historical CLV with SQL</h2>
@@ -263,6 +268,7 @@ ORDER BY net_revenue_365d DESC;</code></pre>
       <p>For example, if a customer generates $240 in qualifying net sales and the included variable costs total $132, their observed contribution is $108. If the store paid $45 to acquire that customer, the contribution remaining after acquisition cost is $63 for the measured period. This is not the same as accounting profit: fixed overhead, salaries, technology, inventory financing and other excluded costs may remain outside the calculation.</p>
       <p>Keep three values separate in reporting: <strong>contribution before CAC</strong>, <strong>CAC</strong>, and <strong>contribution after CAC</strong>. This makes the economics easier to audit and prevents acquisition cost from being subtracted twice.</p>
       <p>Compare contribution CLV with customer acquisition cost (CAC) only when the customer group, period and cost definitions are aligned. A 12-month contribution figure should not be compared casually with a CAC measure that omits major acquisition costs or uses a different customer population. Also review CAC payback: a customer can have positive projected lifetime economics while taking too long to repay the initial acquisition spend.</p>
+      <div class="article-callout"><strong>Keep the decision rules separate.</strong><p>Contribution after CAC tells you how much contribution remains after acquisition cost over a stated horizon. CAC payback tells you when cumulative contribution has recovered that cost. A CLV-to-CAC ratio compares value with acquisition cost over a defined horizon and on a consistent basis. These are related measures, but they answer different questions.</p></div>
 
       <h2>7. Use CLV to make better acquisition and retention decisions</h2>
       <p>CLV is most useful when it changes a decision. Once you have a reliable baseline, use it to investigate questions such as:</p>
@@ -297,6 +303,8 @@ ORDER BY net_revenue_365d DESC;</code></pre>
         <li>Counting cancelled, test or refunded orders inconsistently.</li>
         <li>Comparing channels using blended averages that hide cohort differences.</li>
         <li>Comparing CLV and CAC with mismatched time periods or cost definitions.</li>
+        <li>Assuming a cohort has reached payback because its projected lifetime value exceeds CAC.</li>
+        <li>Interpreting a channel-level average as an incremental causal effect without a suitable experiment.</li>
         <li>Presenting a predicted value as if it were already realised revenue.</li>
         <li>Building a complex model before customer IDs and order data are reliable.</li>
       </ul>
