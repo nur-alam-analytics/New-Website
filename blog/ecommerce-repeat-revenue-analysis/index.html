@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) - Nuralam Analytics GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VXH0VSPH14"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VXH0VSPH14');
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://nuralamanalytics.com/blog/ecommerce-repeat-revenue-analysis/">
+  <title>E-commerce Repeat Purchase Analysis: Cohorts & Revenue | Nuralam Analytics</title>
+  <meta name="description" content="A data-led repeat purchase analysis of 541,909 UCI retail transactions, with cohort results, customer revenue concentration, SQL and practical retention decisions.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/logo-sizing.css?v=20261217-logo-standard">
+  <link rel="stylesheet" href="/assets/css/site-content-alignment.css?v=20261215-grid1">
+  <link rel="stylesheet" href="/assets/css/site-header.css?v=20261217-logo-standard">
+  <link rel="stylesheet" href="/assets/css/site-brand-system.css?v=20261217-brand3">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="E-commerce Repeat Purchase Analysis: Cohorts & Revenue | Nuralam Analytics">
+  <meta property="og:description" content="A data-led repeat purchase analysis of 541,909 UCI retail transactions, with cohort results, customer revenue concentration, SQL and practical retention decisions.">
+  <meta property="og:url" content="https://nuralamanalytics.com/blog/ecommerce-repeat-revenue-analysis/">
+  <meta property="og:site_name" content="Nuralam Analytics">
+  <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
+  <meta property="og:image:alt" content="E-commerce customer retention and customer cohort analytics">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="E-commerce Repeat Purchase Analysis: Cohorts & Revenue | Nuralam Analytics">
+  <meta name="twitter:description" content="A data-led repeat purchase analysis of 541,909 UCI retail transactions, with cohort results, customer revenue concentration, SQL and practical retention decisions.">
+  <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
+  <meta name="twitter:image:alt" content="E-commerce customer retention and customer cohort analytics">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://nuralamanalytics.com/blog/ecommerce-repeat-revenue-analysis/#article",
+  "headline": "Beyond the Second Purchase: What 541,909 E-commerce Transactions Reveal About Repeat Revenue",
+  "description": "An original analysis of the UCI Online Retail dataset examining repeat purchase timing, equal-age customer cohorts, revenue concentration, data quality and practical retention decisions.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://nuralamanalytics.com/blog/ecommerce-repeat-revenue-analysis/"
+  },
+  "author": {
+    "@id": "https://nuralamanalytics.com/#person"
+  },
+  "publisher": {
+    "@id": "https://nuralamanalytics.com/#person"
+  },
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "image": "https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
+  "inLanguage": "en",
+  "articleSection": "E-commerce customer retention and repeat revenue research",
+  "keywords": [
+    "e-commerce repeat purchase rate",
+    "repeat revenue analysis",
+    "customer retention cohorts",
+    "customer purchase frequency",
+    "customer revenue concentration",
+    "PostgreSQL cohort analysis",
+    "UCI Online Retail dataset"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a repeat purchase rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A repeat purchase rate is the share of customers in a defined eligible population who place at least one subsequent qualifying order within a stated period. The population, order rules and observation window must be specified. A whole-period share of customers with two or more orders is not directly comparable with a fixed 90-day repeat rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate a 90-day repeat purchase rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Identify each customer's first qualifying order, include only customers whose first order occurred at least 90 days before the dataset cutoff, and count those with a second distinct qualifying invoice within 90 days. Divide repeat customers by all eligible customers and report the cohort size."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should repeat purchase rates use equal observation windows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A customer acquired 20 days ago has had less time to return than a customer acquired 200 days ago. Comparing them over the same calendar cutoff biases the newer customer downward. Fixed windows and mature cohorts make the comparison fairer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What did the UCI Online Retail analysis find?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the stated cleaning rules, the analysis retained 392,692 positive sales lines associated with 4,338 identified customers. Among 3,370 customers with a complete 90-day observation window, 1,605 placed a subsequent qualifying invoice within 90 days, a rate of 47.6%. These are descriptive results from a historical UK retailer dataset, not a Shopify or industry benchmark."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a repeat purchase mean the customer is profitable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Repeat orders show observed purchasing activity, not profit. The dataset does not provide product cost, fulfilment cost, payment fees, acquisition spend or complete refund economics. Profitability requires those costs to be joined and defined consistently."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can these findings be applied directly to a Shopify store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the analysis framework, not the historical percentages as targets. Shopify stores differ by product, buying cycle, subscription mix, customer geography and acquisition model. Recalculate the measures on the store's own cleaned order data and use its own mature cohorts."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="/assets/js/site-header.js?v=20261214-cleanheader1" defer></script>
+<link rel="stylesheet" href="/assets/css/typography-system.css?v=20261217-orange-system1">
+    <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=article-home-alignment-20261218">
+  <link rel="stylesheet" href="/assets/css/pages/blog-article-home.css?v=insights-article-ux-20261219-1">
+  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=article-editorial-system-20261220-2">
+  <link rel="stylesheet" href="/assets/css/chatbot.css?v=20261218-restore1">
+</head>
+<body class="ds8-home ds8-article-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="ds8-header">
+  <div class="ds8-container header-inner">
+    <a class="ds8-brand" href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261218-brand-refresh" alt="Nuralam Analytics" width="180" height="58"></a>
+    <button class="ds8-menu-toggle" type="button" aria-expanded="false" aria-controls="ds8-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="ds8-nav" id="ds8-navigation" aria-label="Main navigation">
+      <a href="/" class="ds8-nav-link">Home</a>
+      <a href="/services/">Services</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/blog/">Insights</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/contact/">Contact</a>
+      <a class="ds8-nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call</a>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+  <section class="article-hero">
+    <div class="wrap article-wrap">
+      <div class="eyebrow">ORIGINAL E-COMMERCE RESEARCH / CUSTOMER RETENTION</div>
+      <h1>Beyond the second purchase: <em>what repeat revenue data reveals</em></h1>
+      <p class="article-lead">A transparent analysis of 541,909 retail transaction lines, showing why repeat purchase rates need mature cohorts, clean order definitions and customer-level context.</p>
+      <div class="article-meta"><span>By Nur A Alam</span><span>Original data analysis</span><span>UCI Online Retail · 2010–2011</span></div>
+    </div>
+  </section>
+  <article class="wrap article-layout">
+
+    <div class="article-body">
+
+      <p class="article-intro">A customer placing a second order is a meaningful event. But a store-wide repeat purchase percentage can hide more than it reveals: newer customers have had less time to return, large wholesale buyers can dominate revenue, and cancelled or unidentified orders can distort the customer base.</p>
+      <p>To make those issues concrete, I analysed the UCI Online Retail dataset, which contains 541,909 transaction lines from a UK-based online retailer between December 2010 and December 2011. The analysis examines repeat ordering, time to the next invoice, equal-age cohorts and customer revenue concentration. It also documents the cleaning rules and SQL logic so the measures can be challenged and reproduced.</p>
+      <p>The purpose is not to present an old retailer's results as a modern Shopify benchmark. It is to show a rigorous way to answer a question every e-commerce team faces: <strong>how many customers return, how quickly do they return, and how much does the headline rate depend on who is included?</strong></p>
+
+      <h2>What the dataset can tell us, and what it cannot</h2>
+      <p>The UCI dataset describes a UK-based, non-store online retailer selling mainly unique all-occasion gifts. UCI reports 541,909 instances and notes that many customers are wholesalers. The fields include invoice number, product code, description, quantity, invoice date, unit price, customer ID and country. The data is historical and covers 1 December 2010 to 9 December 2011.</p>
+      <div class="article-callout"><strong>Important context</strong><p>This is transaction-level data from one retailer, not a representative sample of Shopify stores. Its customer mix includes wholesalers, and its buying cycle, product range and commercial model may differ substantially from a modern direct-to-consumer brand. The findings below describe this dataset only.</p></div>
+      <h3>Analysis definitions</h3>
+      <ul>
+        <li><strong>Invoice:</strong> a distinct invoice number, treated as an order for this analysis. Multiple product lines within one invoice are combined.</li>
+        <li><strong>Positive sales line:</strong> a line with a known customer ID, a non-cancellation invoice, positive quantity and positive unit price.</li>
+        <li><strong>Line sales value:</strong> quantity multiplied by unit price, in pounds sterling. This is not contribution or profit and is not fully net of returns.</li>
+        <li><strong>Repeat customer:</strong> a customer with at least two distinct qualifying invoices in the observed dataset.</li>
+        <li><strong>90-day repeat:</strong> a customer with a subsequent distinct qualifying invoice within 90 days of their first qualifying invoice, among customers with a complete 90-day observation window.</li>
+      </ul>
+      <p>For a repeat-order event, a second invoice on the same calendar date still counts if it has a different invoice number. The 90-day window starts at the first qualifying invoice timestamp. Customers whose first invoice is too close to the dataset end are excluded from that fixed-window denominator.</p>
+
+      <h2>1. Clean the transaction data before measuring retention</h2>
+      <p>The raw file contains 541,909 invoice-line records. That is not the same as 541,909 orders or customers. A single invoice can contain multiple products, while cancellation invoices, negative quantities, duplicate lines and missing customer IDs require explicit treatment.</p>
+      <div class="table-wrap"><table><thead><tr><th>Raw data check</th><th>Rows flagged</th><th>Why it matters</th></tr></thead><tbody>
+      <tr><td>Exact duplicate rows</td><td>5,268</td><td>Repeated lines can inflate sales and item counts if retained.</td></tr>
+      <tr><td>Cancellation invoice rows</td><td>9,288</td><td>Invoice numbers beginning with C identify cancellations in the dataset documentation.</td></tr>
+      <tr><td>Missing customer ID</td><td>135,080</td><td>These lines cannot be assigned reliably to a customer-level repeat history.</td></tr>
+      <tr><td>Non-positive quantity or unit price</td><td>11,805</td><td>These records are outside the positive-sales definition used here.</td></tr>
+      </tbody></table></div>
+      <p><strong>These flags overlap and must not be added together.</strong> For example, a cancellation may also have a negative quantity. The analytical preparation first removes exact duplicate rows, then excludes cancellation invoices, missing customer IDs and lines with non-positive quantity or price. The resulting positive-sales analysis contains <strong>392,692 lines</strong>.</p>
+      <p>After combining product lines into distinct invoices, the analytical set contains <strong>18,532 qualifying invoices</strong> from <strong>4,338 identified customers</strong>. The sum of positive line sales is <strong>£8,887,208.89</strong>. This is a filtered positive-sales total, not net profit and not a fully reconciled net-revenue figure: the analysis excludes cancellation and non-positive lines rather than modelling every refund or return adjustment.</p>
+      <p>This distinction matters. A repeat rate built on dirty transactions can count the wrong events; a revenue figure built from positive lines alone can overstate the amount retained after refunds. The metric should match the business question, and its exclusions should be visible.</p>
+
+      <h2>2. The whole-period repeat share is useful, but incomplete</h2>
+      <p>Across the full observed period, <strong>2,845 of 4,338 identified customers</strong> placed at least two qualifying invoices. That is <strong>65.6%</strong> of identified customers. The remaining 1,493 customers placed one qualifying invoice in the available history.</p>
+      <div class="formula-card"><div class="formula-label">OBSERVED WHOLE-PERIOD REPEAT CUSTOMER SHARE</div><div class="formula">2,845 customers with 2+ invoices ÷ 4,338 identified customers = 65.6%</div><p>Descriptive share across the full dataset period. It is not a fixed-window repeat purchase rate.</p></div>
+      <p>The limitation is exposure time. A customer whose first purchase occurred in December 2010 had almost a year in which to return. A customer acquired in late November 2011 had only days. Treating both as equally eligible makes the whole-period share unsuitable for comparing acquisition cohorts or judging recent performance.</p>
+      <p>Use the whole-period figure as a descriptive summary, not as the primary retention KPI. The next step is to give customers comparable time to make another purchase.</p>
+
+      <h2>3. Measure repeat purchasing with mature 90-day cohorts</h2>
+      <p>For the 90-day calculation, the dataset cutoff is 9 December 2011. A customer is eligible only if their first qualifying invoice occurred at least 90 days before that cutoff. A repeat event is a second distinct qualifying invoice dated within 90 days of the first.</p>
+      <div class="formula-card"><div class="formula-label">FIXED-WINDOW REPEAT PURCHASE RATE</div><div class="formula">Customers with a second qualifying invoice within 90 days ÷ customers with a complete 90-day observation window</div><p>Always show the eligible customer count alongside the percentage.</p></div>
+      <p>Using that definition, <strong>1,605 of 3,370 eligible customers</strong> placed a subsequent qualifying invoice within 90 days. The 90-day repeat purchase rate is therefore <strong>47.6%</strong>.</p>
+      <div class="table-wrap"><table><thead><tr><th>Observation window</th><th>Eligible customers</th><th>Customers with repeat</th><th>Repeat rate</th></tr></thead><tbody>
+      <tr><td>30 days</td><td>4,070</td><td>907</td><td>22.3%</td></tr>
+      <tr><td>60 days</td><td>3,731</td><td>1,403</td><td>37.6%</td></tr>
+      <tr><td>90 days</td><td>3,370</td><td>1,605</td><td>47.6%</td></tr>
+      <tr><td>180 days</td><td>2,815</td><td>1,877</td><td>66.7%</td></tr>
+      <tr><td>270 days</td><td>1,875</td><td>1,459</td><td>77.8%</td></tr>
+      <tr><td>365 days</td><td>535</td><td>469</td><td>87.7%</td></tr>
+      </tbody></table></div>
+      <p>The percentages rise with longer windows, as expected: customers have more time to place another order. The eligible population also shrinks as the required observation period grows. The 365-day result is based on only 535 customers whose first purchase occurred early enough in this relatively short dataset. It should not be compared directly with the 90-day figure or treated as a universal annual benchmark.</p>
+
+      <h2>4. Repeat timing reveals more than a single percentage</h2>
+      <p>Among the 2,845 customers with at least two qualifying invoices, the median time between the first and second invoice was <strong>50.1 days</strong>. The 25th percentile was 19.9 days, the 75th percentile was 112.1 days, and the 90th percentile was 189.1 days.</p>
+      <div class="table-wrap"><table><thead><tr><th>Time to second invoice</th><th>Days</th><th>Interpretation</th></tr></thead><tbody>
+      <tr><td>25th percentile</td><td>19.9</td><td>One quarter of observed repeat customers returned within about 20 days.</td></tr>
+      <tr><td>Median</td><td>50.1</td><td>Half of observed repeat customers returned within about 50 days.</td></tr>
+      <tr><td>75th percentile</td><td>112.1</td><td>One quarter took longer than about 112 days.</td></tr>
+      <tr><td>90th percentile</td><td>189.1</td><td>A long tail of repeat activity extends well beyond the first few months.</td></tr>
+      </tbody></table></div>
+      <p>These intervals are calculated only for customers who made another observed purchase. Customers who did not return before the dataset ended are not included in this time-to-second-order distribution. It is therefore not a complete estimate of the time every customer takes to return.</p>
+      <p>For a retailer, the practical implication is not “send everyone a reminder on day 50.” The median is a summary of this retailer's observed repeat customers, not a causal response-time recommendation. A useful lifecycle programme should consider product replenishment cycles, category, order contents, seasonality and the customer's prior behaviour.</p>
+
+      <h2>5. Cohort comparisons expose differences hidden by the average</h2>
+      <p>The next table groups customers by the month of their first qualifying invoice. Every included customer has a complete 90-day observation window, and every cohort uses the same repeat definition.</p>
+      <div class="table-wrap"><table><thead><tr><th>First-order cohort</th><th>Eligible customers</th><th>90-day repeat customers</th><th>90-day repeat rate</th></tr></thead><tbody>
+      <tr><td>December 2010</td><td>885</td><td>527</td><td>59.5%</td></tr>
+      <tr><td>January 2011</td><td>417</td><td>203</td><td>48.7%</td></tr>
+      <tr><td>February 2011</td><td>380</td><td>167</td><td>43.9%</td></tr>
+      <tr><td>March 2011</td><td>452</td><td>189</td><td>41.8%</td></tr>
+      <tr><td>April 2011</td><td>300</td><td>125</td><td>41.7%</td></tr>
+      <tr><td>May 2011</td><td>284</td><td>109</td><td>38.4%</td></tr>
+      <tr><td>June 2011</td><td>242</td><td>94</td><td>38.8%</td></tr>
+      <tr><td>July 2011</td><td>188</td><td>82</td><td>43.6%</td></tr>
+      <tr><td>August 2011</td><td>169</td><td>78</td><td>46.2%</td></tr>
+      <tr><td>September 2011</td><td>53</td><td>31</td><td>58.5%</td></tr>
+      </tbody></table></div>
+      <p>The 90-day rate ranges from 38.4% in the May 2011 cohort to 59.5% in the December 2010 cohort. The September cohort's 58.5% is based on only 53 eligible customers, so it is much less stable than the larger cohorts.</p>
+      <p>These differences are signals to investigate, not proof that one month or campaign caused better retention. The dataset does not provide a reliable acquisition campaign dimension, and customer mix, seasonality, product mix, wholesale buying patterns and promotions may all differ between cohorts. A useful follow-up would compare cohorts within the same first product, customer type and acquisition source, where those fields are available.</p>
+
+      <h2>6. Customer revenue is highly concentrated</h2>
+      <p>Repeat behaviour is only one part of customer value. In this dataset, the mean positive-sales value per identified customer was <strong>£2,048.69</strong>, while the median was <strong>£668.56</strong>. The 90th percentile was £3,640.67. The mean being more than three times the median signals a strongly skewed distribution.</p>
+      <div class="table-wrap"><table><thead><tr><th>Customer group by positive-sales value</th><th>Share of total positive-sales value</th></tr></thead><tbody>
+      <tr><td>Top 1% of customers</td><td>32.1%</td></tr>
+      <tr><td>Top 10% of customers</td><td>61.5%</td></tr>
+      <tr><td>All remaining 90%</td><td>38.5%</td></tr>
+      </tbody></table></div>
+      <p>This concentration is commercially important. A single store-wide average can conceal a small group of very large buyers. UCI explicitly notes that many customers are wholesalers, which is a plausible part of the context, but this dataset does not identify customer type well enough to label every high-value customer as a wholesaler.</p>
+      <p>For a modern e-commerce business, the same diagnostic question is useful: are a small number of customers driving a disproportionate share of revenue? If so, separate customer count, repeat rate, revenue and contribution by segment. High spend alone does not prove high profitability, particularly if large orders receive discounts or have different fulfilment costs.</p>
+
+      <h2>7. Turn the evidence into a practical retention analysis</h2>
+      <p>The data supports several useful questions, but it does not prove which intervention will work. A disciplined next step is to create decision hypotheses and test them with the store's own customer and order data.</p>
+      <ul>
+        <li><strong>Review one-time buyers:</strong> identify customers with one qualifying order and enough time to make another purchase. Compare their first product, order value, discount and acquisition source with repeat customers.</li>
+        <li><strong>Build timing around the buying cycle:</strong> use category-level reorder intervals rather than sending every customer the same reminder based on the overall 50-day median.</li>
+        <li><strong>Separate high-revenue customers:</strong> investigate the top-value group, but add margin, discounts, returns, service costs and acquisition costs before prioritising retention investment.</li>
+        <li><strong>Compare cohorts fairly:</strong> use the same 30-, 60- or 90-day window, show eligible sample sizes and annotate major changes in product, promotion or acquisition mix.</li>
+        <li><strong>Measure incremental impact:</strong> where possible, use a randomised holdout to determine whether a lifecycle campaign creates additional repeat orders rather than simply receiving credit for purchases that would have happened anyway.</li>
+      </ul>
+      <p>These are analysis priorities, not claims that a particular campaign will increase repeat revenue. The dataset has no treatment/control assignment, customer acquisition cost, product margin or marketing exposure data. Those questions require additional data and, for causal campaign measurement, an appropriate experiment.</p>
+
+      <h2>8. Reproduce the 90-day cohort calculation in PostgreSQL</h2>
+      <p>The following query assumes a staging table named <code>online_retail_raw</code> with the eight UCI fields renamed to snake_case. It removes exact duplicate lines, builds one row per qualifying invoice, identifies each customer's first invoice and calculates 90-day repeat rates by first-order month.</p>
+      <pre><code>WITH deduplicated_lines AS (
+    SELECT DISTINCT
+        invoice_no,
+        stock_code,
+        description,
+        quantity,
+        invoice_date,
+        unit_price,
+        customer_id,
+        country
+    FROM online_retail_raw
+),
+qualifying_lines AS (
+    SELECT *
+    FROM deduplicated_lines
+    WHERE customer_id IS NOT NULL
+      AND invoice_no NOT ILIKE 'C%'
+      AND quantity > 0
+      AND unit_price > 0
+),
+invoice_orders AS (
+    SELECT
+        customer_id,
+        invoice_no,
+        MIN(invoice_date) AS order_date,
+        SUM(quantity * unit_price) AS positive_sales_value
+    FROM qualifying_lines
+    GROUP BY customer_id, invoice_no
+),
+data_bounds AS (
+    SELECT MAX(order_date)::date AS data_end
+    FROM invoice_orders
+),
+first_orders AS (
+    SELECT
+        customer_id,
+        MIN(order_date) AS first_order_date
+    FROM invoice_orders
+    GROUP BY customer_id
+),
+eligible_customers AS (
+    SELECT
+        f.customer_id,
+        f.first_order_date,
+        DATE_TRUNC('month', f.first_order_date)::date AS cohort_month
+    FROM first_orders f
+    CROSS JOIN data_bounds b
+    WHERE f.first_order_date::date <= b.data_end - INTERVAL '90 days'
+),
+repeat_customers AS (
+    SELECT
+        e.customer_id
+    FROM eligible_customers e
+    JOIN invoice_orders o
+      ON o.customer_id = e.customer_id
+     AND o.order_date >= e.first_order_date
+     AND o.order_date <= e.first_order_date + INTERVAL '90 days'
+    GROUP BY e.customer_id
+    HAVING COUNT(DISTINCT o.invoice_no) >= 2
+)
+SELECT
+    e.cohort_month,
+    COUNT(*) AS eligible_customers,
+    COUNT(r.customer_id) AS repeat_customers_90d,
+    ROUND(
+        100.0 * COUNT(r.customer_id) / NULLIF(COUNT(*), 0),
+        1
+    ) AS repeat_rate_90d_pct
+FROM eligible_customers e
+LEFT JOIN repeat_customers r
+  ON r.customer_id = e.customer_id
+GROUP BY e.cohort_month
+ORDER BY e.cohort_month;</code></pre>
+      <p>The query treats a distinct invoice on the first purchase date as a subsequent order if it has a different invoice number. It counts invoices, not product lines. The source's invoice dates and customer IDs should be parsed and typed before loading, and the staging table should preserve the original source values for audit.</p>
+      <p>To adapt this to a Shopify store, define the qualifying order status, handle cancelled and fully refunded orders, decide how partial refunds and discounts affect revenue, reconcile customer merges and guest checkouts, and choose the right currency treatment. If the business has subscriptions, report automatic renewals separately from customer-initiated reorders.</p>
+
+      <h2>9. What this means for Shopify and e-commerce teams</h2>
+      <p>The transferable lesson is methodological: repeat purchase rates are only useful when the order definition, customer identity, eligibility window and cohort age are consistent. The historical percentages in this article should not become targets for another retailer.</p>
+      <p>For a Shopify store, a decision-ready repeat revenue analysis should usually connect:</p>
+      <ul>
+        <li><strong>Customer and order quality:</strong> stable customer IDs, qualifying financial statuses, duplicate checks and refund treatment.</li>
+        <li><strong>Repeat behaviour:</strong> second-order rate, 30/60/90-day repeat, time to second purchase and repeat frequency.</li>
+        <li><strong>Cohort value:</strong> equal-age net revenue and contribution by first-order month, product, acquisition source and customer segment.</li>
+        <li><strong>Commercial economics:</strong> product margin, discounts, returns, fulfilment, payment fees and customer acquisition cost.</li>
+        <li><strong>Retention measurement:</strong> campaign eligibility, holdouts, incremental repeat orders and contribution after campaign costs.</li>
+      </ul>
+      <p>For the next layer, read the practical guide to <a href="/blog/shopify-repeat-purchase-rate/">Shopify repeat purchase rate</a>, the guide to <a href="/blog/shopify-customer-lifetime-value/">Shopify customer lifetime value</a> and the framework for <a href="/blog/shopify-customer-segmentation/">Shopify customer segmentation</a>. Together, these measures help connect repeat behaviour with customer value and actionable segments.</p>
+
+      <h2>Research sources and reproducibility</h2>
+      <ol>
+        <li>Chen, D. (2015). <em>Online Retail</em> [Dataset]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5BW33" target="_blank" rel="noopener noreferrer">https://doi.org/10.24432/C5BW33</a>. Dataset licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).</li>
+        <li>Chen, D., Sain, S. L., &amp; Guo, K. (2012). Data mining for the online retail industry: A case study of RFM model-based customer segmentation using data mining. <em>Journal of Database Marketing &amp; Customer Strategy Management, 19</em>(3), 197–208. <a href="https://doi.org/10.1057/dbm.2012.17" target="_blank" rel="noopener noreferrer">https://doi.org/10.1057/dbm.2012.17</a>.</li>
+        <li><a href="https://archive.ics.uci.edu/dataset/352/online+retail" target="_blank" rel="noopener noreferrer">UCI Online Retail dataset documentation and variable definitions</a>.</li>
+      </ol>
+      <p><strong>Reproducibility note:</strong> Results in this article were calculated from the public 541,909-row UCI CSV distribution, using the cleaning and metric definitions documented above. Values are rounded for presentation. Small differences may occur if a different source-file version, timestamp handling or exclusion policy is used. The dataset is licensed CC BY 4.0; attribution is provided above.</p>
+
+      <div class="article-callout"><strong>What the evidence supports</strong><p>In this historical dataset, 47.6% of customers with a complete 90-day observation window placed a subsequent qualifying invoice within that window. Customer revenue was also highly concentrated. Neither finding identifies a winning campaign or proves profitability. Both show why customer-level, cohort-aware analysis is more useful than a single blended sales metric.</p></div>
+
+      <div class="article-next">
+        <div class="eyebrow">APPLY THE METHOD TO YOUR STORE</div>
+        <h2>Turn customer history into clearer retention decisions.</h2>
+        <p>Start with validated customer and order data, a repeat-purchase baseline and customer-value insights that are tied to your store's actual buying cycle.</p>
+        <a class="btn" href="/services/">Explore customer analytics services ↗</a>
+      </div>
+      <h2>Frequently asked questions</h2>
+            <h3>What is a repeat purchase rate?</h3><p>A repeat purchase rate is the share of customers in a defined eligible population who place at least one subsequent qualifying order within a stated period. The population, order rules and observation window must be specified. A whole-period share of customers with two or more orders is not directly comparable with a fixed 90-day repeat rate.</p>
+      <h3>How do you calculate a 90-day repeat purchase rate?</h3><p>Identify each customer's first qualifying order, include only customers whose first order occurred at least 90 days before the dataset cutoff, and count those with a second distinct qualifying invoice within 90 days. Divide repeat customers by all eligible customers and report the cohort size.</p>
+      <h3>Why should repeat purchase rates use equal observation windows?</h3><p>A customer acquired 20 days ago has had less time to return than a customer acquired 200 days ago. Comparing them over the same calendar cutoff biases the newer customer downward. Fixed windows and mature cohorts make the comparison fairer.</p>
+      <h3>What did the UCI Online Retail analysis find?</h3><p>Under the stated cleaning rules, the analysis retained 392,692 positive sales lines associated with 4,338 identified customers. Among 3,370 customers with a complete 90-day observation window, 1,605 placed a subsequent qualifying invoice within 90 days, a rate of 47.6%. These are descriptive results from a historical UK retailer dataset, not a Shopify or industry benchmark.</p>
+      <h3>Does a repeat purchase mean the customer is profitable?</h3><p>No. Repeat orders show observed purchasing activity, not profit. The dataset does not provide product cost, fulfilment cost, payment fees, acquisition spend or complete refund economics. Profitability requires those costs to be joined and defined consistently.</p>
+      <h3>Can these findings be applied directly to a Shopify store?</h3><p>Use the analysis framework, not the historical percentages as targets. Shopify stores differ by product, buying cycle, subscription mix, customer geography and acquisition model. Recalculate the measures on the store's own cleaned order data and use its own mature cohorts.</p>
+      <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
+    </div>
+    <aside class="article-sidebar">
+      <div class="sidebar-card"><div class="eyebrow">RELATED SERVICES</div><h3>Repeat Revenue Diagnostic</h3><p>Validated customer and order data, repeat-purchase and cohort baselines, customer-value insights and clear priorities.</p><a href="/services/">View scope and pricing ↗</a></div>
+      <div class="sidebar-card"><div class="eyebrow">RELATED READING</div><h3>Shopify repeat purchase rate</h3><p>Apply fixed-window repeat-purchase measurement to a Shopify store.</p><a href="/blog/shopify-repeat-purchase-rate/">Read the guide ↗</a></div>
+    </aside>
+  </article>
+  <section class="cta"><div class="wrap"><div class="eyebrow cta-eyebrow">HAVE A CUSTOMER RETENTION QUESTION?</div><h2>Understand what your customer history is really showing.</h2><p>Establish a reliable repeat-purchase baseline, compare mature cohorts and identify the customer segments worth investigating.</p><a class="btn" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call ↗</a></div></section>
+</main>
+<footer class="na-footer" aria-label="Site footer">
+  <div class="na-footer-inner">
+    <div class="na-footer-brand">
+      <a href="/" aria-label="Nuralam Analytics home">
+        <img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics" width="200" height="64" loading="lazy" decoding="async">
+      </a>
+      <p class="na-footer-tagline">Clearer evidence. Better commercial decisions.</p>
+    </div>
+    <nav class="na-footer-column" aria-label="Explore">
+      <h2>Explore</h2>
+      <a href="/">Home</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/services/">Services</a>
+      <a href="/case-studies/">Case Studies</a>
+    </nav>
+    <nav class="na-footer-column" aria-label="Connect">
+      <h2>Connect</h2>
+      <a href="/contact/">Contact</a>
+      
+      <a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="mailto:hello@nuralamanalytics.com">Email</a>
+    </nav>
+  </div>
+  <div class="na-footer-bottom">
+    <span>© 2026 Nur A Alam</span>
+    <a href="/privacy/">Privacy</a>
+  </div>
+</footer>
+<script>
+(()=>{const b=document.querySelector(".ds8-menu-toggle"),n=document.querySelector("#ds8-navigation");if(!b||!n)return;const close=()=>{b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open navigation");n.classList.remove("is-open")};b.addEventListener("click",()=>{const open=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",String(open));b.setAttribute("aria-label",open?"Close navigation":"Open navigation");n.classList.toggle("is-open",open)});n.addEventListener("click",e=>{if(e.target.closest("a"))close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});window.addEventListener("resize",()=>{if(innerWidth>900)close()})})();
+</script>
+  <script src="/assets/js/chatbot.js?v=20261218-restore1" defer></script>
+</body>
+</html>
