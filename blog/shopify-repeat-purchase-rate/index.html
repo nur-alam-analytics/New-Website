@@ -153,86 +153,20 @@
       <p>This is an illustrative calculation, not a benchmark or a claim about a typical Shopify store. The right comparison depends on product type, buying frequency, price point and the time customers normally take to need the product again.</p>
 
       <h2>2. Understand Shopify's returning-customer metric versus a fixed-window repeat rate</h2>
-<p>These measures are related, but they answer different questions. Shopify defines returning customer rate as returning customers divided by all customers who placed orders in the selected period. A customer is classified as returning when their order history already contains a previous order. This is useful for monitoring the mix of new and returning buyers.</p>
-<p>A <strong>fixed-window repeat purchase rate</strong> starts with a defined first-purchase cohort and asks what share placed a second qualifying order within a set time after their first purchase, such as 90 days. This is useful for comparing customer groups at the same lifecycle age.</p>
-<div class="article-callout"><strong>Do not treat these figures as interchangeable.</strong><p>Shopify's customer reports use customers' entire order history, not only orders placed inside the selected report date range. A customer whose first order is in November and second order is in December can be classified as returning in December. Your fixed 90-day cohort calculation asks a different question.</p></div>
-<p>Shopify documents these definitions in its <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports" target="_blank" rel="noopener noreferrer">Customers reports guide</a> and <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/analytics-fields" target="_blank" rel="noopener noreferrer">Analytics data points reference</a>. Use the native metric for Shopify's standard reporting definition; use a clearly labelled fixed-window cohort measure for lifecycle comparisons.</p>
-<h3>Where to find customer reports in Shopify</h3>
-<ol><li>Open Shopify admin and go to <strong>Analytics → Reports</strong>.</li><li>Filter the report category to <strong>Customers</strong>.</li><li>Review <strong>New vs returning customers</strong> for the customer mix during a period.</li><li>Open <strong>Returning customers</strong> to inspect customers with at least two orders, including order count and spend.</li><li>Open <strong>Customer cohort analysis</strong> to compare groups by first-order period. Configure the metric and cohort definition to fit your question.</li></ol>
-<p>Report availability and details can vary by Shopify plan and configuration. Check the definition shown in your own admin before comparing it with an external calculation.</p>
-<p><strong>Practical reporting rule:</strong> label each chart with its exact denominator, qualifying-order rule, date range and observation window. For example, “90-day repeat rate among first-time customers with a fully observed 90-day window” is much more informative than simply “repeat rate”.</p>
-<h2>3. Choose the measurement window before calculating</h2>
-      <p>A customer who bought for the first time last week has not had the same opportunity to return as someone whose first order was a year ago. Combining both groups in one rate can make recent acquisition look like weak retention.</p>
-      <p>Choose a window that makes sense for the store's buying cycle, such as 30, 90, 180 or 365 days. Then include only customers who have had the full window available to them.</p>
-      <div class="article-callout">
-        <strong>Compare like with like.</strong>
-        <p>For a 90-day repeat rate, include customers whose first qualifying order was at least 90 days before the end of the analysis period. Exclude newer customers from that denominator until their observation window matures.</p>
-      </div>
-      <p>For products with a short replenishment cycle, 30 or 90 days may be informative. For furniture, specialist equipment or other infrequently purchased products, a longer window may be more meaningful. Do not select a window simply because it produces a higher percentage.</p>
-
+      <p>Shopify's returning customer rate is returning customers divided by all customers who placed orders in the selected period. A customer is returning if their order history contains an earlier order, even when that earlier order falls outside the selected date range.</p>
+      <p>A <strong>fixed-window repeat purchase rate</strong> asks a different question: what share of a first-purchase cohort placed another qualifying order within a set period, such as 90 days? Use Shopify's native measure for its standard reporting definition and a clearly labelled cohort calculation to compare customers at the same lifecycle age.</p>
+      <p>Find the <strong>New vs returning customers</strong>, <strong>Returning customers</strong> and <strong>Customer cohort analysis</strong> reports under <strong>Analytics → Reports → Customers</strong>. See Shopify's <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports">customer report definitions</a> and <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/analytics-fields">analytics field reference</a>. Availability can vary by plan and configuration.</p>
+      <p>Label every result with its denominator, qualifying-order rule, date range and observation window. “90-day repeat rate among first-time customers with a complete 90-day window” is more useful than an unexplained “repeat rate”.
+      <h2>3. Choose the measurement window before calculating</h2>
+      <p>New customers have not had the same opportunity to return as older customers. Choose a window that fits the buying cycle, then include only customers who have had the full period to place a second order.</p>
+      <p>For a 90-day measure, a customer's first qualifying order must be at least 90 days before the reporting cutoff. Consumables may need a shorter window than furniture or specialist equipment. Do not choose a window simply because it produces a higher rate.</p>
       <h2>4. Prepare the order data carefully</h2>
-      <p>Before calculating the metric, establish a consistent customer and order table. At minimum, review these fields:</p>
-      <ul>
-        <li><strong>Customer identifier:</strong> use a stable customer key. Check guest checkouts, duplicate profiles and merged customer records.</li>
-        <li><strong>Order date:</strong> use a consistent timezone and a clearly defined order timestamp.</li>
-        <li><strong>Order status:</strong> decide how to treat cancelled, test, fully refunded and unpaid orders.</li>
-        <li><strong>Refunds and returns:</strong> distinguish a valid purchase followed by a refund from an order that should not count as a completed purchase.</li>
-        <li><strong>Multiple line items:</strong> count a qualifying order once, not once per product line.</li>
-      </ul>
-      <p>Document the rules and apply them consistently. If customer identities cannot be reliably joined across orders, the repeat rate should be presented with that limitation rather than treated as exact.</p>
-
+      <p>Use one row per distinct order and a stable customer identifier. Standardise order dates and time zones; define how cancelled, test, unpaid and refunded orders are treated; and check guest checkouts, duplicate profiles and merged accounts. If identities cannot be joined reliably, disclose the coverage limitation rather than presenting the rate as exact.</p>
       <h2>A practical SQL example: 90-day repeat purchase rate</h2>
-      <p>The query below shows one way to calculate a 90-day repeat purchase rate from a cleaned order table. It assumes the data has already been standardised into an <code>orders_clean</code> table with these fields: <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>is_qualifying_order</code>.</p>
-      <p>Set <code>is_qualifying_order</code> using documented store rules before running the calculation. For example, exclude test and cancelled orders, and decide consistently how to treat unpaid orders, refunds and partially refunded orders. The query uses the first qualifying order as the start of each customer's observation window.</p>
-      <pre><code>WITH qualifying_orders AS (
-    SELECT
-        customer_id,
-        order_id,
-        order_date
-    FROM orders_clean
-    WHERE customer_id IS NOT NULL
-      AND is_qualifying_order = TRUE
-),
-first_orders AS (
-    SELECT
-        customer_id,
-        MIN(order_date) AS first_order_date
-    FROM qualifying_orders
-    GROUP BY customer_id
-),
-matured_customers AS (
-    SELECT customer_id, first_order_date
-    FROM first_orders
-    WHERE first_order_date &lt;= CURRENT_DATE - INTERVAL '90 days'
-),
-repeat_flags AS (
-    SELECT
-        m.customer_id,
-        MAX(
-            CASE
-                WHEN q.order_date &gt; m.first_order_date
-                 AND q.order_date &lt;= m.first_order_date + INTERVAL '90 days'
-                THEN 1 ELSE 0
-            END
-        ) AS placed_second_order
-    FROM matured_customers m
-    LEFT JOIN qualifying_orders q
-      ON q.customer_id = m.customer_id
-    GROUP BY m.customer_id
-)
-SELECT
-    COUNT(*) AS eligible_customers,
-    SUM(placed_second_order) AS repeat_customers,
-    ROUND(
-        100.0 * SUM(placed_second_order) / NULLIF(COUNT(*), 0),
-        2
-    ) AS repeat_purchase_rate_90d_pct
-FROM repeat_flags;</code></pre>
-      <p>This example uses PostgreSQL date syntax. Replace <code>CURRENT_DATE</code> with a fixed reporting cutoff date when reproducing a historical result. The denominator includes only customers whose first qualifying order was at least 90 days before that cutoff; the numerator includes customers with another qualifying order during the following 90 days.</p>
-      <h3>Worked SQL example with expected output</h3>
-      <p>Use this small fictional dataset to check the logic before applying it to a store export. The reporting cutoff is 20 December 2026. Customers whose first qualifying order is less than 90 days before that date are not yet eligible for the denominator.</p>
-      <pre><code>WITH orders_clean (customer_id, order_id, order_date, is_qualifying_order) AS (
-    VALUES
+      <p>This PostgreSQL example uses a small fictional dataset and a fixed reporting cutoff. It counts customers whose first qualifying order had a full 90-day observation window, then checks whether each placed another qualifying order during that window.</p>
+      <pre><code>WITH orders_clean AS (
+    SELECT *
+    FROM (VALUES
       ('C001', 'O-101', DATE '2026-11-01', TRUE),
       ('C001', 'O-102', DATE '2026-12-01', TRUE),
       ('C002', 'O-201', DATE '2026-08-15', TRUE),
@@ -240,94 +174,54 @@ FROM repeat_flags;</code></pre>
       ('C003', 'O-302', DATE '2026-12-18', TRUE),
       ('C004', 'O-401', DATE '2026-06-01', TRUE),
       ('C004', 'O-402', DATE '2026-07-01', TRUE)
+    ) AS v(customer_id, order_id, order_date, is_qualifying_order)
+),
+first_orders AS (
+    SELECT customer_id, MIN(order_date) AS first_order_date
+    FROM orders_clean
+    WHERE is_qualifying_order AND customer_id IS NOT NULL
+    GROUP BY customer_id
+),
+matured AS (
+    SELECT *
+    FROM first_orders
+    WHERE first_order_date &lt;= DATE '2026-12-20' - INTERVAL '90 days'
+),
+repeat_flags AS (
+    SELECT m.customer_id,
+           MAX(CASE WHEN o.order_date &gt; m.first_order_date
+                     AND o.order_date &lt;= m.first_order_date + INTERVAL '90 days'
+                    THEN 1 ELSE 0 END) AS repeated
+    FROM matured m
+    LEFT JOIN orders_clean o
+      ON o.customer_id = m.customer_id
+     AND o.is_qualifying_order
+    GROUP BY m.customer_id
 )
-SELECT * FROM orders_clean;</code></pre>
-      <p>For this sample, C001 and C004 each placed a second qualifying order within 90 days of their first. C002 is mature but did not repeat within the window. C003 is excluded because the first purchase is too recent to have a complete 90-day observation period.</p>
-      <table>
-        <thead><tr><th>Customer</th><th>First order</th><th>Second order</th><th>Eligible at cutoff?</th><th>Repeated within 90 days?</th></tr></thead>
-        <tbody>
-          <tr><td>C001</td><td>1 Nov 2026</td><td>1 Dec 2026</td><td>Yes</td><td>Yes</td></tr>
-          <tr><td>C002</td><td>15 Aug 2026</td><td>None</td><td>Yes</td><td>No</td></tr>
-          <tr><td>C003</td><td>10 Dec 2026</td><td>18 Dec 2026</td><td>No</td><td>Not yet measurable</td></tr>
-          <tr><td>C004</td><td>1 Jun 2026</td><td>1 Jul 2026</td><td>Yes</td><td>Yes</td></tr>
-        </tbody>
-      </table>
-      <p>Expected result: 3 eligible customers, 2 repeat customers and a 90-day repeat purchase rate of <strong>66.67%</strong>. This deliberately tiny sample demonstrates the calculation only; it is not a meaningful performance benchmark.</p>
-      <p>To reproduce it with the earlier query, replace <code>CURRENT_DATE</code> with <code>DATE '2026-12-20'</code> in the maturity condition and retain the same reporting cutoff throughout the calculation. The query's source relation can be the sample CTE above instead of the production <code>orders_clean</code> table.</p>
-      <div class="article-callout">
-        <strong>Check the data before trusting the percentage.</strong>
-        <p>The query assumes customer IDs are stable across orders, order dates use one timezone, and the cleaned table contains one row per distinct order. If guest checkouts, merged profiles or missing customer IDs are common, report the coverage limitation alongside the rate.</p>
-      </div>
-
+SELECT COUNT(*) AS eligible_customers,
+       SUM(repeated) AS repeat_customers,
+       ROUND(100.0 * SUM(repeated) / NULLIF(COUNT(*), 0), 2) AS repeat_rate_pct
+FROM repeat_flags;</code></pre>
+      <p><strong>Expected result:</strong> 3 eligible customers, 2 repeat customers and a 90-day repeat rate of <strong>66.67%</strong>. C003 is excluded because its first order is too recent; C002 is mature but did not repeat. The figures are illustrative, not a performance benchmark.</p>
+      <p>For production use, replace the sample <code>orders_clean</code> CTE with your cleaned order table and replace the fixed date with a documented reporting cutoff. Apply the same order-eligibility and customer-identity rules throughout. This query assumes one row per distinct order and stable customer IDs.</p>
       <h2>5. Calculate the rate by customer cohort</h2>
-      <p>A single store-wide number can hide changes in customer behaviour. Cohort analysis groups customers by when they first purchased and compares what happened to each group over the same amount of time.</p>
-      <p>For example, compare customers acquired in January, February and March using their first 90 days after acquisition. This makes the comparison fairer than comparing each group through the same calendar end date when some groups have had more time to return.</p>
-      <p>Look for patterns such as:</p>
-      <ul>
-        <li>Newer cohorts returning less often than earlier cohorts.</li>
-        <li>Customers acquired through one channel showing a different repeat pattern.</li>
-        <li>Product categories with different second-purchase timing.</li>
-        <li>Promotional cohorts that return less often after the first discounted order.</li>
-      </ul>
-      <p>These are investigation signals, not automatic explanations. A cohort difference does not prove that a campaign, channel or product caused the change. Check sample size, customer mix, seasonality and product availability before deciding what it means.</p>
-<h3>Worked cohort example: compare customers at the same age</h3>
-<p>This illustrative table compares the share of customers who placed a second order within 90 days of their first purchase. It is not an industry benchmark or a claim about actual store performance.</p>
-<table><thead><tr><th>First-purchase cohort</th><th>Eligible customers</th><th>Second order within 90 days</th><th>90-day repeat rate</th></tr></thead><tbody><tr><td>January</td><td>500</td><td>110</td><td>22.0%</td></tr><tr><td>February</td><td>620</td><td>124</td><td>20.0%</td></tr><tr><td>March</td><td>580</td><td>145</td><td>25.0%</td></tr></tbody></table>
-<p>March has the highest rate in this example, but that alone does not prove its acquisition strategy was better. Check product mix, promotions, channel mix, seasonality and customer eligibility rules. Always show customer counts: small cohorts can move sharply with only a few additional orders.</p>
-      <h3>How to interpret a cohort movement</h3>
-      <p>If a later cohort improves, investigate whether its customers entered through different channels, purchased different products, experienced different pricing or had better product availability. If a cohort declines, check whether the measurement window is complete and whether refunds, customer identity matching or order eligibility changed.</p>
-      <p>For a stronger comparison, add time to second order, net revenue per eligible customer and contribution after variable costs. A cohort can have a higher repeat rate but lower commercial value if its repeat orders are smaller or more heavily discounted. Report both the rate and the underlying customer counts.</p>
-
+      <p>Cohort analysis groups customers by first-purchase period and compares their behavior at the same age. Compare each month's customers over their first 90 days, not through one calendar end date that gives older cohorts more time to repeat.</p>
+      <table><thead><tr><th>First-purchase cohort</th><th>Eligible customers</th><th>Second orders within 90 days</th><th>Repeat rate</th></tr></thead><tbody><tr><td>January</td><td>500</td><td>110</td><td>22.0%</td></tr><tr><td>February</td><td>620</td><td>124</td><td>20.0%</td></tr><tr><td>March</td><td>580</td><td>145</td><td>25.0%</td></tr></tbody></table>
+      <p>This fictional example shows March with the highest rate, but it does not prove that its acquisition strategy was better. Check sample size, product and channel mix, promotions, seasonality and availability. A cohort difference is a signal to investigate, not proof of cause.</p>
+      <p>For context, also review time to second order, net revenue and contribution per eligible customer. A higher repeat rate can still produce lower commercial value if repeat orders are smaller or more heavily discounted.</p>
       <h2>6. Do not rely on repeat rate alone</h2>
-      <p>Two stores can have the same repeat purchase rate but very different commercial outcomes. One may have customers placing small, low-margin orders; another may have fewer repeat buyers but higher net revenue per customer.</p>
-      <p>Read repeat rate alongside a small set of supporting measures:</p>
-      <div class="article-metric-grid">
-        <div><strong>Time to second order</strong><span>How long customers typically take to return.</span></div>
-        <div><strong>Orders per customer</strong><span>How frequently customers purchase in the measured period.</span></div>
-        <div><strong>Net revenue per customer</strong><span>Revenue after recorded discounts and refunds, with definitions stated.</span></div>
-        <div><strong>Repeat-customer revenue share</strong><span>How much net revenue comes from customers with multiple orders.</span></div>
-      </div>
-      <p>If product costs, fulfilment, payment fees and acquisition costs are available and reliable, extend the analysis to contribution and acquisition payback. Revenue-based customer value should not be described as profit or lifetime contribution without those costs.</p>
-
+      <p>Read repeat rate alongside time to second order, orders per customer, net revenue per customer and repeat-customer revenue share. If reliable product, fulfilment and acquisition costs are available, add contribution and payback. Revenue is not profit.</p>
       <h2>7. Turn the result into a retention decision</h2>
-      <p>The purpose of measuring repeat purchasing is not to maximise a percentage in isolation. It is to understand where a practical change could improve customer experience or commercial performance.</p>
-      <ol>
-        <li><strong>Find the point where customers usually return.</strong> Use the time-to-second-order distribution to understand when a follow-up may be relevant.</li>
-        <li><strong>Identify which groups behave differently.</strong> Compare cohorts, first products, acquisition sources and customer segments where the data supports it.</li>
-        <li><strong>Form a testable explanation.</strong> For example, a product may not meet expectations, replenishment reminders may be mistimed, or a discount-led first order may attract a different customer mix.</li>
-        <li><strong>Test one intervention.</strong> Use a holdout group where possible and measure incremental repeat orders and contribution, not just email opens or attributed revenue.</li>
-        <li><strong>Review the economics.</strong> Include discount cost, returns and variable costs before scaling the activity.</li>
-      </ol>
-      <p>A useful next step may be a lifecycle email test, a product education improvement, a replenishment reminder or a review of the first-order experience. The data should determine which question deserves attention first.</p>
-
+      <p>Use the analysis to identify where customer behavior differs, then test one relevant intervention: product education, a better-timed replenishment reminder, a first-order experience improvement or a targeted retention journey. Where possible, use a holdout and measure incremental repeat orders and contribution after discounts and returns. Do not scale a campaign on opens or attributed revenue alone.</p>
       <h2>8. Common mistakes that make the metric misleading</h2>
       <ul>
-        <li>Including recent customers who have not had enough time to return.</li>
-        <li>Counting orders by line item instead of distinct qualifying orders.</li>
-        <li>Mixing cancelled, test, unpaid and completed orders without a documented rule.</li>
-        <li>Comparing cohorts with different observation windows.</li>
-        <li>Assuming a higher repeat rate always means higher profit.</li>
-        <li>Claiming a campaign caused a change without a suitable test.</li>
+        <li>Mixing Shopify's returning-customer rate with a fixed-window cohort rate.</li>
+        <li>Including customers who have not had the full observation window.</li>
+        <li>Counting line items instead of distinct qualifying orders.</li>
+        <li>Changing refund, identity or order-status rules between periods.</li>
+        <li>Comparing cohorts without checking sample size and product mix.</li>
       </ul>
-      <p>When the metric definition changes, label the new series clearly. A change in calculation can create an apparent movement that has nothing to do with customer behaviour.</p>
-
-      <h2>9. What a proper Shopify retention analysis should deliver</h2>
-      <p>A decision-ready review should leave the store with more than one percentage. It should provide a reconciled customer and order baseline, repeat-purchase measures across suitable windows, cohort comparisons, customer-value context and a short list of priorities supported by the evidence.</p>
-      <p>That is the structure of my <a href="/services/">Repeat Revenue Diagnostic</a>. The fixed-scope engagement is US$1,000, with delivery typically 7–10 business days after the data check. The five deliverables are:</p>
-      <ul>
-        <li>Validated customer and order data</li>
-        <li>Repeat-purchase and cohort baseline</li>
-        <li>Customer-value insights</li>
-        <li>Findings and priorities</li>
-        <li>Handover with next steps</li>
-      </ul>
-      <p>The scope is confirmed before work begins, and an NDA can be signed before business data is shared.</p>
-      <div class="article-next">
-        <div class="eyebrow">SEE THE ANALYSIS IN PRACTICE</div>
-        <h2>Want to see how customer data becomes a retention decision?</h2>
-        <p>Review the worked <a href="/sample-analysis/">Shopify repeat-revenue diagnostic</a> or explore the <a href="/case-studies/repeat-revenue/">customer-retention case study</a>.</p>
-        <a class="btn" href="/sample-analysis/">View the worked Shopify analysis ↗</a>
-      </div>
+      
       <h2>Frequently asked questions</h2>
       <h3>Is repeat purchase rate the same as customer retention rate?</h3>
       <p>They are related but not identical. Repeat purchase rate measures the share of a defined customer group that places another qualifying order within a stated window. Retention can be defined in other ways, including whether a customer remains active during a period. State the metric definition before comparing results.</p>
