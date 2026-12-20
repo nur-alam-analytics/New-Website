@@ -198,7 +198,7 @@ ORDER BY historical_net_sales DESC;</code></pre>
         <li><strong>Frequency:</strong> how many qualifying orders the customer has placed.</li>
         <li><strong>Monetary:</strong> how much qualifying net sales the customer has generated over the selected history.</li>
       </ul>
-      <p>The next query uses <code>NTILE(5)</code> to divide customers into five approximately equal-sized groups for each metric. Because lower recency days are better, the recency sort is ascending. Higher order count and sales are better, so those sorts are descending.</p>
+      <p>The next query uses <code>NTILE(5)</code> to divide customers into five approximately equal-sized groups for each metric. Because a higher score should mean better recency, customers with the largest recency-day values are ranked first and receive the lowest score; the most recent customers receive the highest score. Frequency and monetary value are ranked in descending order because higher values are better.</p>
       <pre><code>WITH parameters AS (
     SELECT DATE '2026-12-20' AS analysis_date
 ),
@@ -240,7 +240,7 @@ customer_scores AS (
         order_count,
         historical_net_sales,
         NTILE(5) OVER (
-            ORDER BY recency_days ASC, customer_id
+            ORDER BY recency_days DESC, customer_id
         ) AS recency_score,
         NTILE(5) OVER (
             ORDER BY order_count DESC, customer_id
@@ -341,7 +341,7 @@ customer_scores AS (
     SELECT
         *,
         NTILE(5) OVER (
-            ORDER BY recency_days ASC, customer_id
+            ORDER BY recency_days DESC, customer_id
         ) AS r_score,
         NTILE(5) OVER (
             ORDER BY order_count DESC, customer_id
