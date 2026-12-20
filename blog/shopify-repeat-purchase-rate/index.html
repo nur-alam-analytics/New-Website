@@ -14,7 +14,7 @@
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/shopify-repeat-purchase-rate/">
   <title>How to Calculate Shopify Repeat Purchase Rate | Nur A Alam</title>
-  <meta name="description" content="Learn to calculate Shopify repeat purchase rate, compare customer cohorts and turn repeat-order data into better retention decisions.">
+  <meta name="description" content="Calculate Shopify repeat purchase rate with a clear formula, 90-day cohort rules and a practical SQL example. Learn how to interpret results for retention.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +47,7 @@
     "author":{"@id":"https://nuralamanalytics.com/#person"},
     "publisher":{"@id":"https://nuralamanalytics.com/#person"},
     "datePublished":"2026-12-17",
-    "dateModified":"2026-12-17",
+    "dateModified":"2026-12-20",
     "image":"https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
     "inLanguage":"en",
     "articleSection":"E-commerce customer retention"
@@ -121,6 +121,59 @@
         <li><strong>Multiple line items:</strong> count a qualifying order once, not once per product line.</li>
       </ul>
       <p>Document the rules and apply them consistently. If customer identities cannot be reliably joined across orders, the repeat rate should be presented with that limitation rather than treated as exact.</p>
+
+      <h2>A practical SQL example: 90-day repeat purchase rate</h2>
+      <p>The query below shows one way to calculate a 90-day repeat purchase rate from a cleaned order table. It assumes the data has already been standardised into an <code>orders_clean</code> table with these fields: <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>is_qualifying_order</code>.</p>
+      <p>Set <code>is_qualifying_order</code> using documented store rules before running the calculation. For example, exclude test and cancelled orders, and decide consistently how to treat unpaid orders, refunds and partially refunded orders. The query uses the first qualifying order as the start of each customer's observation window.</p>
+      <pre><code>WITH qualifying_orders AS (
+    SELECT
+        customer_id,
+        order_id,
+        order_date
+    FROM orders_clean
+    WHERE customer_id IS NOT NULL
+      AND is_qualifying_order = TRUE
+),
+first_orders AS (
+    SELECT
+        customer_id,
+        MIN(order_date) AS first_order_date
+    FROM qualifying_orders
+    GROUP BY customer_id
+),
+matured_customers AS (
+    SELECT customer_id, first_order_date
+    FROM first_orders
+    WHERE first_order_date &lt;= CURRENT_DATE - INTERVAL '90 days'
+),
+repeat_flags AS (
+    SELECT
+        m.customer_id,
+        MAX(
+            CASE
+                WHEN q.order_date &gt; m.first_order_date
+                 AND q.order_date &lt;= m.first_order_date + INTERVAL '90 days'
+                THEN 1 ELSE 0
+            END
+        ) AS placed_second_order
+    FROM matured_customers m
+    LEFT JOIN qualifying_orders q
+      ON q.customer_id = m.customer_id
+    GROUP BY m.customer_id
+)
+SELECT
+    COUNT(*) AS eligible_customers,
+    SUM(placed_second_order) AS repeat_customers,
+    ROUND(
+        100.0 * SUM(placed_second_order) / NULLIF(COUNT(*), 0),
+        2
+    ) AS repeat_purchase_rate_90d_pct
+FROM repeat_flags;</code></pre>
+      <p>This example uses PostgreSQL date syntax. Replace <code>CURRENT_DATE</code> with a fixed reporting cutoff date when reproducing a historical result. The denominator includes only customers whose first qualifying order was at least 90 days before that cutoff; the numerator includes customers with another qualifying order during the following 90 days.</p>
+      <div class="article-callout">
+        <strong>Check the data before trusting the percentage.</strong>
+        <p>The query assumes customer IDs are stable across orders, order dates use one timezone, and the cleaned table contains one row per distinct order. If guest checkouts, merged profiles or missing customer IDs are common, report the coverage limitation alongside the rate.</p>
+      </div>
 
       <h2>4. Calculate the rate by customer cohort</h2>
       <p>A single store-wide number can hide changes in customer behaviour. Cohort analysis groups customers by when they first purchased and compares what happened to each group over the same amount of time.</p>
