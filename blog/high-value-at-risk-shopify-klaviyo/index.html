@@ -13,7 +13,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/">
-  <title>High-Value At-Risk Shopify Customers | Nuralam Analytics</title>
+  <title>Identify At-Risk Shopify Customers with RFM &amp; Klaviyo | Nuralam Analytics</title>
   <meta name="description" content="Learn how to identify valuable Shopify customers who may be drifting away using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,14 +25,14 @@
   <link rel="stylesheet" href="/assets/css/site-brand-system.css?v=20261217-brand3">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="High-Value At-Risk Shopify Customers | Nuralam Analytics">
+  <meta property="og:title" content="Identify At-Risk Shopify Customers with RFM &amp; Klaviyo | Nuralam Analytics">
   <meta property="og:description" content="Identify high-value Shopify customers who may be lapsing using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
   <meta property="og:url" content="https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/">
   <meta property="og:site_name" content="Nuralam Analytics">
   <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta property="og:image:alt" content="E-commerce customer retention and customer cohort analytics">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="High-Value At-Risk Shopify Customers | Nuralam Analytics">
+  <meta name="twitter:title" content="Identify At-Risk Shopify Customers with RFM &amp; Klaviyo | Nuralam Analytics">
   <meta name="twitter:description" content="Identify high-value Shopify customers who may be lapsing using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta name="twitter:image:alt" content="E-commerce customer retention and customer cohort analytics">
@@ -184,8 +184,8 @@
         <li><strong>Shopify:</strong> its RFM customer analysis assigns each dimension a score from 1 to 5 and places customers into 11 predefined groups. Scores are relative to the store's own customer distribution, not an industry benchmark. Shopify's group logic combines the recency score with the average of frequency and monetary scores.</li>
         <li><strong>Klaviyo:</strong> its RFM report uses scores from 1 to 3. Its default recency bands are based on 180 and 365 days, while frequency and monetary thresholds use customer-data percentiles. The model's selected conversion metric, date range and editable thresholds affect the result.</li>
       </ul>
-      <p>Use the native groups as a useful starting point, not a universal definition of churn. Shopify's “At risk” group, for example, reflects its store-relative RFM rules. Klaviyo's model has its own thresholds and eligibility requirements. Do not compare a Shopify score such as 244 directly with a Klaviyo score such as 221, or assume the labels mean exactly the same thing.</p>
-      <p>Klaviyo's RFM analysis has access requirements: its current documentation specifies at least 500 purchasing customers, at least 180 days of order history, orders within the last 30 days and some customers with three or more orders. The feature is part of Advanced KDP and Personalization rather than the standard marketing application. Check your account's current eligibility and model settings before building a workflow around it.</p>
+      <p>Use the native groups as a useful starting point, not a universal definition of churn. Shopify's <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports" target="_blank" rel="noopener noreferrer">RFM customer analysis documentation</a> explains its store-relative scoring and group logic. Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/17797937793179" target="_blank" rel="noopener noreferrer">RFM scoring guide</a> describes its own thresholds and model settings. Do not compare a Shopify score such as 244 directly with a Klaviyo score such as 221, or assume the labels mean exactly the same thing.</p>
+      <p>Klaviyo's RFM analysis has access requirements: its current <a href="https://help.klaviyo.com/hc/en-us/articles/17797889315355" target="_blank" rel="noopener noreferrer">setup documentation</a> specifies at least 500 purchasing customers, at least 180 days of order history, orders within the last 30 days and some customers with three or more orders. The feature is part of Advanced KDP and Personalization rather than the standard marketing application. Check your account's current eligibility and model settings before building a workflow around it.</p>
       <p>For a practical priority list, combine the platform's RFM group with your own product-aware reorder timing, validated revenue or contribution measure, and campaign eligibility. This helps distinguish customers who are valuable but naturally purchase infrequently from customers whose behaviour has changed.</p>
 
       <h2>3B. Make the inactivity threshold reflect the product cycle</h2>
@@ -203,12 +203,12 @@
       <p>Prioritise customers who meet the value and inactivity rules first. Use the behaviour-change indicator to refine the queue, not to create false precision. Keep customers with too little history in a separate “insufficient history” group instead of forcing a score.</p>
 
       <h2>5. Use Klaviyo engagement as context, not a substitute for orders</h2>
-      <p>Klaviyo can add useful lifecycle context when profiles and events are mapped correctly. Relevant signals may include recent email or SMS engagement, flow activity, campaign exposure, subscription status and recorded order events.</p>
+      <p>Klaviyo can add useful lifecycle context when profiles and events are mapped correctly. Relevant signals may include recent email or SMS engagement, flow activity, campaign exposure, subscription status and recorded order events. Its <a href="https://help.klaviyo.com/hc/en-us/articles/19514751281307" target="_blank" rel="noopener noreferrer">channel-consent guidance</a> explains why email, SMS and push permissions must be checked separately.</p>
       <p>Before combining the systems, check that Shopify customer identifiers, email addresses and Klaviyo profile identities are mapped consistently. Email addresses can change, profiles can be duplicated, and event data may arrive late or be incomplete. Establish which source is authoritative for orders and revenue, and use Klaviyo for engagement and messaging context.</p>
       <p>Engagement is not the same as purchase intent. An email open can be unreliable as a signal, and a click does not prove a customer is likely to buy. Give greater weight to verified purchase events and use engagement to understand whether a customer has recently interacted with the brand or has already received a retention message.</p>
 
       <h2>6. Example SQL for a first-pass priority list</h2>
-      <p>The PostgreSQL example below assumes a cleaned <code>orders_clean</code> table with one row per qualifying order and columns for <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>. It first limits the value comparison to repeat purchasers, then uses an illustrative 60-day inactivity threshold and the 80th percentile of lifetime net revenue within that repeat-purchaser population. Replace both rules with thresholds informed by the store's data.</p>
+      <p>The PostgreSQL example below assumes three prepared tables: <code>orders_clean</code>, with one row per qualifying order and columns for <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>; <code>customer_primary_category</code>, with one reviewed primary product category per customer; and <code>category_reorder_rules</code>, with a business-validated <code>expected_reorder_days</code> value for each category. The value cutoff is calculated among repeat purchasers, while inactivity is measured against the customer's category-level reorder window.</p>
       <pre><code>WITH customer_summary AS (
     SELECT
         customer_id,
@@ -230,21 +230,32 @@ value_cutoff AS (
         PERCENTILE_CONT(0.80)
         WITHIN GROUP (ORDER BY lifetime_net_revenue) AS high_value_floor
     FROM eligible_repeat_customers
+),
+customer_context AS (
+    SELECT
+        c.*,
+        p.primary_category,
+        r.expected_reorder_days
+    FROM eligible_repeat_customers c
+    JOIN customer_primary_category p
+      ON p.customer_id = c.customer_id
+    JOIN category_reorder_rules r
+      ON r.category = p.primary_category
 )
 SELECT
     c.customer_id,
+    c.primary_category,
     c.order_count,
     c.lifetime_net_revenue,
     c.last_order_date,
-    c.days_since_last_order
-FROM eligible_repeat_customers c
+    c.days_since_last_order,
+    c.expected_reorder_days
+FROM customer_context c
 CROSS JOIN value_cutoff v
-WHERE c.days_since_last_order >= 60
+WHERE c.days_since_last_order > c.expected_reorder_days
   AND c.lifetime_net_revenue >= v.high_value_floor
 ORDER BY c.lifetime_net_revenue DESC;</code></pre>
-      <p>This is a screening query, not a complete churn model. The 60-day threshold is only illustrative and should be replaced with a product- or cohort-aware rule. The percentile is calculated among repeat purchasers, but extreme values and ties can still affect the resulting audience size. The query also assumes refunds and cancelled orders have already been handled in orders_clean, and it does not account for customer-specific cadence or Klaviyo activity. Add those checks before activating an audience.</p>
-
-      <h2>7. Turn the list into a controlled retention test</h2>
+      <p>This remains a screening query, not a churn prediction. The category mapping and reorder rules must be reviewed against actual purchase intervals; a customer's most relevant category may change over time or span several product types. Customers without enough repeat history should be assessed separately rather than assigned an invented personal cadence. The 80th-percentile cutoff is a transparent starting definition of high value, not a universal standard, and ties can produce more than 20% of customers. Ensure revenue is comparable in a single reporting currency and that discounts, refunds, cancellations and taxes follow a documented rule before running the query. If the store has reliable contribution data, repeat the prioritisation using contribution rather than revenue.      <h2>7. Turn the list into a controlled retention test</h2>
       <p>Once the audience is validated, review the customer journey before sending another promotion. A customer may have a service issue, a delayed delivery, a recent return or an active support conversation. Those cases may need a different response or suppression.</p>
       <ol>
         <li><strong>Check eligibility and consent.</strong> Respect channel permissions, unsubscribe status, suppression lists and applicable messaging requirements.</li>
@@ -266,7 +277,7 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
         <li><strong>Refresh exclusions.</strong> Remove customers who have purchased since the analysis, are in an unresolved service case, have a return or delivery issue requiring a different response, or have already received the same retention treatment.</li>
         <li><strong>Measure the result.</strong> Preserve a holdout where practical and compare repeat purchase, net revenue and contribution over a purchase-cycle-appropriate window.</li>
       </ol>
-      <p>Klaviyo's Shopify integration can sync customer and order data, but the available fields and timing depend on integration settings. Verify the actual event and profile data in the account rather than assuming every historical field or status is present and current.</p>
+      <p>Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/115005247088" target="_blank" rel="noopener noreferrer">profile documentation</a> explains how customer information is represented in profiles. Its Shopify integration can sync customer and order data, but the available fields and timing depend on integration settings. Verify the actual event and profile data in the account rather than assuming every historical field or status is present and current.</p>
 
       <h2>8. Common mistakes to avoid</h2>
       <ul>
