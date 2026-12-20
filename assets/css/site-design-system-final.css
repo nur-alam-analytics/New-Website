@@ -1397,3 +1397,50 @@ html body.ds8-home main .proof-grid>div {
 html body.ds8-home main .proof-grid>div:first-child {
   border-top:2px solid #F16B4B!important;
 }
+
+
+/* Homepage section rhythm and card hierarchy: alternate quiet surfaces and unify card depth. */
+html body.ds8-home main #case-studies{
+  background:#F6F8FA!important;
+  background-color:#F6F8FA!important;
+  background-image:none!important;
+}
+html body.ds8-home main #client-stories,
+html body.ds8-home main #experience,
+html body.ds8-home main #insights{
+  background:#FFFFFF!important;
+  background-color:#FFFFFF!important;
+  background-image:none!important;
+}
+html body.ds8-home main #how-i-work,
+html body.ds8-home main #faq{
+  background:#F6F8FA!important;
+  background-color:#F6F8FA!important;
+  background-image:none!important;
+}
+html body.ds8-home main #services .service-card,
+html body.ds8-home main #case-studies .case-card,
+html body.ds8-home main #experience .experience-card,
+html body.ds8-home main #why-us .principle-grid article,
+html body.ds8-home main #how-i-work .process-grid article,
+html body.ds8-home main #insights .insight-topic{
+  border-radius:8px!important;
+  box-shadow:0 3px 14px rgba(16,35,63,.045)!important;
+}
+html body.ds8-home main #case-studies .case-card:hover,
+html body.ds8-home main #services .service-card:hover,
+html body.ds8-home main #experience .experience-card:hover,
+html body.ds8-home main #insights .insight-topic:hover{
+  box-shadow:0 8px 22px rgba(16,35,63,.075)!important;
+}
+html body.ds8-home main #why-us .principle-grid article{
+  background:rgba(255,255,255,.035)!important;
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home main #case-studies .case-card,
+  html body.ds8-home main #services .service-card,
+  html body.ds8-home main #experience .experience-card,
+  html body.ds8-home main #insights .insight-topic{
+    transition:none!important;
+  }
+}
