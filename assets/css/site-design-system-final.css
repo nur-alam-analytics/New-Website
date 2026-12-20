@@ -136,3 +136,59 @@ body.ds8-article-page main .article-cta .button-primary:hover{
   body.ds8-article-page main .article-cta{padding:22px 20px}
   body.ds8-article-page main .article-cta .button-primary{width:100%;text-align:center}
 }
+
+
+/* NURALAM HOMEPAGE FINAL OVERRIDES
+   Scoped to the homepage and intentionally loaded after legacy rules so the
+   approved white / #10233F / #F16B4B system remains authoritative. */
+html body.ds8-home{background:#FFFFFF!important;color:#10233F!important}
+html body.ds8-home .ds8-header{background:#FFFFFF!important;border-bottom:1px solid #E2E7ED!important;box-shadow:none!important}
+html body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){color:#26364A!important}
+html body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+html body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible,
+html body.ds8-home .ds8-nav>a[aria-current="page"]:not(.ds8-nav-cta){color:#D9573B!important}
+html body.ds8-home .ds8-hero{background:linear-gradient(112deg,#10233F 0%,#142B49 100%)!important;color:#FFFFFF!important}
+html body.ds8-home .ds8-hero:before{display:none!important}
+html body.ds8-home .hero-copy .eyebrow{color:#FFAA92!important}
+html body.ds8-home .hero-copy h1 span{color:#F7A18A!important}
+html body.ds8-home .hero-note{color:#D5DFEA!important}
+html body.ds8-home .hero-note span{color:#F16B4B!important}
+html body.ds8-home .ds8-nav-cta,
+html body.ds8-home .button-primary{background:#F16B4B!important;border-color:#F16B4B!important;color:#FFFFFF!important}
+html body.ds8-home .ds8-nav-cta:hover,
+html body.ds8-home .button-primary:hover{background:#D9573B!important;border-color:#D9573B!important}
+html body.ds8-home main>section.ds8-section,
+html body.ds8-home main>section.ds8-report-preview,
+html body.ds8-home main>section.experience-showcase{background:#FFFFFF!important;background-image:none!important}
+html body.ds8-home main>section.ds8-muted{background:#FFFFFF!important}
+html body.ds8-home #why-us{background:#10233F!important;color:#FFFFFF!important}
+html body.ds8-home #why-us .section-heading h2,
+html body.ds8-home #why-us .section-heading .eyebrow,
+html body.ds8-home #why-us .principle-grid h3{color:#FFFFFF!important}
+html body.ds8-home #why-us .principle-grid p{color:#D5DFEA!important}
+html body.ds8-home .service-card{border:1px solid #E2E7ED!important;border-top:3px solid #F16B4B!important;box-shadow:0 4px 16px rgba(16,35,63,.045)!important}
+html body.ds8-home .service-card:hover{border-color:#F16B4B!important;box-shadow:0 12px 26px rgba(16,35,63,.09)!important}
+html body.ds8-home .card-link,
+html body.ds8-home .section-more,
+html body.ds8-home .services-section-footer>a{color:#10233F!important}
+html body.ds8-home .card-link:hover,
+html body.ds8-home .section-more:hover,
+html body.ds8-home .services-section-footer>a:hover{color:#D9573B!important}
+html body.ds8-home .case-card{border-top:3px solid #F16B4B!important}
+html body.ds8-home .case-card:nth-child(2),
+html body.ds8-home .case-card:nth-child(3){border-top-color:#F16B4B!important}
+html body.ds8-home .case-metric{color:#10233F!important}
+html body.ds8-home .ds8-final{background:#10233F!important;background-image:none!important}
+html body.ds8-home .ds8-final .eyebrow{color:#FFAA92!important}
+html body.ds8-home footer.na-footer{background:#10233F!important;color:#FFFFFF!important;border-top:3px solid #F16B4B!important}
+html body.ds8-home footer.na-footer .na-footer-tagline,
+html body.ds8-home footer.na-footer .na-footer-bottom,
+html body.ds8-home footer.na-footer .na-footer-bottom span{color:#D5DFEA!important;-webkit-text-fill-color:#D5DFEA!important}
+html body.ds8-home footer.na-footer .na-footer-column h2{color:#FFFFFF!important}
+html body.ds8-home footer.na-footer .na-footer-column a,
+html body.ds8-home footer.na-footer .na-footer-bottom a{color:#E7EDF5!important;-webkit-text-fill-color:#E7EDF5!important}
+html body.ds8-home footer.na-footer .na-footer-column a:hover,
+html body.ds8-home footer.na-footer .na-footer-bottom a:hover{color:#FFAA92!important;-webkit-text-fill-color:#FFAA92!important}
+html body.ds8-home footer.na-footer .na-footer-bottom{border-top:1px solid rgba(231,237,245,.2)!important}
+html body.ds8-home :is(a,button):focus-visible{outline:3px solid #F16B4B!important;outline-offset:3px!important}
+@media(prefers-reduced-motion:reduce){html body.ds8-home *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
