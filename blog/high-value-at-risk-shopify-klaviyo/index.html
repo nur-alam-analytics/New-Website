@@ -26,16 +26,16 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Identify High-Value At-Risk Customers in Shopify &amp; Klaviyo | Nuralam Analytics">
-  <meta property="og:description" content="A practical guide to measuring repeat purchase rate, comparing mature cohorts and making better customer-retention decisions.">
+  <meta property="og:description" content="Identify high-value Shopify customers who may be lapsing using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
   <meta property="og:url" content="https://nuralamanalytics.com/blog/high-value-at-risk-shopify-klaviyo/">
   <meta property="og:site_name" content="Nuralam Analytics">
   <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
-  <meta property="og:image:alt" content="Customer cohort analytics and repeat-purchase measurement">
+  <meta property="og:image:alt" content="E-commerce customer retention and customer cohort analytics">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Identify High-Value At-Risk Customers in Shopify &amp; Klaviyo | Nuralam Analytics">
-  <meta name="twitter:description" content="A practical guide to measuring repeat purchase rate, comparing mature cohorts and making better customer-retention decisions.">
+  <meta name="twitter:description" content="Identify high-value Shopify customers who may be lapsing using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
-  <meta name="twitter:image:alt" content="Customer cohort analytics and repeat-purchase measurement">
+  <meta name="twitter:image:alt" content="E-commerce customer retention and customer cohort analytics">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -50,7 +50,8 @@
     "dateModified":"2026-12-20",
     "image":"https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
     "inLanguage":"en",
-    "articleSection":"Shopify customer retention and lifecycle marketing"
+    "articleSection":"Shopify customer retention and lifecycle marketing",
+    "keywords":["high-value at-risk customers","Shopify customer retention","Klaviyo customer segmentation","e-commerce churn risk","customer lifetime value"]
   }
   </script>
   <script type="application/ld+json">
@@ -183,7 +184,7 @@
         COUNT(DISTINCT order_id) AS order_count,
         SUM(net_revenue) AS lifetime_net_revenue,
         MAX(order_date) AS last_order_date,
-        CURRENT_DATE - MAX(order_date) AS days_since_last_order
+        CURRENT_DATE - MAX(order_date::date) AS days_since_last_order
     FROM orders_clean
     WHERE customer_id IS NOT NULL
     GROUP BY customer_id
