@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) - Nuralam Analytics GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VXH0VSPH14"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VXH0VSPH14');
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/">
+  <title>Shopify Customer Lifetime Value: Formula & Analysis Guide | Nuralam Analytics</title>
+  <meta name="description" content="Learn how to identify valuable Shopify customers who may be drifting away using purchase recency, customer value, reorder timing and Klaviyo engagement signals.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/logo-sizing.css?v=20261217-logo-standard">
+  <link rel="stylesheet" href="/assets/css/site-content-alignment.css?v=20261215-grid1">
+  <link rel="stylesheet" href="/assets/css/site-header.css?v=20261217-logo-standard">
+  <link rel="stylesheet" href="/assets/css/site-brand-system.css?v=20261217-brand3">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Shopify Customer Lifetime Value: Formula & Analysis Guide | Nuralam Analytics">
+  <meta property="og:description" content="Learn how to calculate Shopify customer lifetime value using order data, cohort analysis, gross margin and SQL. Turn CLV into better retention and acquisition decisions.">
+  <meta property="og:url" content="https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/">
+  <meta property="og:site_name" content="Nuralam Analytics">
+  <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
+  <meta property="og:image:alt" content="E-commerce customer retention and customer cohort analytics">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shopify Customer Lifetime Value: Formula & Analysis Guide | Nuralam Analytics">
+  <meta name="twitter:description" content="Learn how to calculate Shopify customer lifetime value using order data, cohort analysis, gross margin and SQL. Turn CLV into better retention and acquisition decisions.">
+  <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
+  <meta name="twitter:image:alt" content="E-commerce customer retention and customer cohort analytics">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Article",
+    "@id":"https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/#article",
+    "headline":"Shopify Customer Lifetime Value: Formula and Analysis",
+    "description":"A practical guide to calculating historical Shopify customer lifetime value, comparing customer cohorts, adjusting for gross margin, and using CLV to inform acquisition and retention decisions.",
+    "mainEntityOfPage":{"@type":"WebPage","@id":"https://nuralamanalytics.com/blog/shopify-customer-lifetime-value/"},
+    "author":{"@id":"https://nuralamanalytics.com/#person"},
+    "publisher":{"@id":"https://nuralamanalytics.com/#person"},
+    "datePublished":"2026-12-20",
+    "dateModified":"2026-12-20",
+    "image":"https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
+    "inLanguage":"en",
+    "articleSection":"Shopify customer lifetime value and cohort analysis",
+    "keywords":["Shopify customer lifetime value","Shopify CLV formula","ecommerce customer lifetime value","customer lifetime value analysis","gross margin CLV","Shopify cohort analysis","customer value SQL"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is customer lifetime value in Shopify?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Customer lifetime value (CLV) estimates the revenue or contribution a customer generates over a defined relationship with a Shopify store. Historical CLV measures value already observed; predicted CLV estimates future value and should be labelled as a forecast."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate Shopify customer lifetime value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a simple revenue estimate, multiply average order value by purchase frequency and customer lifespan, using consistent time units. For a more reliable historical view, calculate each customer's cumulative net revenue over a fixed window, such as 90, 180 or 365 days, and compare customers at the same age."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should CLV be based on revenue or profit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Revenue-based CLV is easier to calculate but does not account for product costs, discounts, refunds, shipping or payment fees. If reliable cost data is available, calculate contribution-based CLV and clearly document which costs are included."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between historical and predictive CLV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Historical CLV sums value already observed during a stated period. Predictive CLV estimates future purchases or contribution using a model. Historical value is not a forecast, and predictive estimates should be validated against later outcomes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should a Shopify store calculate CLV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Review CLV on a consistent schedule, such as monthly or quarterly, and compare cohorts at equal ages. The right cadence depends on order volume, buying cycle and how quickly acquisition or retention decisions need to change."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="/assets/js/site-header.js?v=20261214-cleanheader1" defer></script>
+<link rel="stylesheet" href="/assets/css/typography-system.css?v=20261217-orange-system1">
+    <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=article-home-alignment-20261218">
+  <link rel="stylesheet" href="/assets/css/pages/blog-article-home.css?v=insights-article-ux-20261219-1">
+  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=article-contrast-20261220-1">
+  <link rel="stylesheet" href="/assets/css/chatbot.css?v=20261218-restore1">
+</head>
+<body class="ds8-home ds8-article-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="ds8-header">
+  <div class="ds8-container header-inner">
+    <a class="ds8-brand" href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261218-brand-refresh" alt="Nuralam Analytics" width="180" height="58"></a>
+    <button class="ds8-menu-toggle" type="button" aria-expanded="false" aria-controls="ds8-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="ds8-nav" id="ds8-navigation" aria-label="Main navigation">
+      <a href="/" class="ds8-nav-link">Home</a>
+      <a href="/services/">Services</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/blog/">Insights</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/contact/">Contact</a>
+      <a class="ds8-nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call</a>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+  <section class="article-hero">
+    <div class="wrap article-wrap">
+      <div class="eyebrow">E-COMMERCE CUSTOMER RETENTION / PRACTICAL GUIDE</div>
+      <h1>How to identify <em>Shopify customer lifetime value</em> in Shopify and Klaviyo</h1>
+      <p class="article-lead">A practical guide to historical CLV, margin-adjusted customer value, cohort analysis and SQL for Shopify stores.</p>
+      <div class="article-meta"><span>By Nur A Alam</span><span>Customer analytics</span><span>Customer value analysis guide</span></div>
+    </div>
+  </section>
+  <article class="wrap article-layout">
+
+    <div class="article-body">
+      <p class="article-intro">A Shopify store can report rising sales while the economics of its customer base quietly weaken. New customers may be arriving faster, but are they returning, buying higher-margin products, and generating enough contribution to justify what it cost to acquire them?</p>
+      <p>Customer lifetime value (CLV), also called customer lifetime value or LTV, helps answer that question. But a single store-wide average can be misleading. The useful analysis is not just a formula: it is a consistent way to compare customer groups, understand the value already created, and make better acquisition and retention decisions.</p>
+      <p>This guide focuses on a practical Shopify workflow: define the metric, calculate historical customer value from order data, compare cohorts at equal ages, account for margin where possible, and separate observed value from predictions. For the broader retention context, see our guide to <a href="/blog/shopify-repeat-purchase-rate/">calculating Shopify repeat purchase rate</a> and our framework for <a href="/blog/high-value-at-risk-shopify-klaviyo/">identifying high-value at-risk Shopify customers</a>.</p>
+
+      <h2>1. What does customer lifetime value mean?</h2>
+      <p>Customer lifetime value estimates the value a customer generates across their relationship with a business. The term is used in different ways, so always state whether your number represents revenue, gross profit, contribution, or a forecast.</p>
+      <ul>
+        <li><strong>Historical CLV:</strong> the value already recorded from a customer over a defined period. It is measurable from transaction history.</li>
+        <li><strong>Predicted CLV:</strong> an estimate of future value based on assumptions or a statistical model. It is uncertain and must be validated.</li>
+        <li><strong>Revenue CLV:</strong> customer sales over the measurement period, using a consistent treatment of discounts, refunds and taxes.</li>
+        <li><strong>Contribution CLV:</strong> revenue less the variable costs included in the analysis, such as product cost, shipping subsidy and payment fees.</li>
+      </ul>
+      <div class="article-callout"><strong>Do not confuse customer spend with customer profit.</strong><p>A customer who spends $500 is not automatically more profitable than one who spends $350. Product margin, discounts, returns, fulfilment and service costs can change the economics.</p></div>
+
+      <h2>2. The basic customer lifetime value formula</h2>
+      <p>A common revenue-based estimate is:</p>
+      <div class="formula-card"><div class="formula-label">REVENUE-BASED CLV</div><div class="formula">Average order value × Purchase frequency × Customer lifespan</div><p>Keep the periods consistent. If purchase frequency is annual, lifespan must be measured in years.</p></div>
+      <p>For example, suppose an illustrative store has an average order value of $60, customers place 2.5 orders per year, and the assumed customer lifespan is 2 years:</p>
+      <p><strong>$60 × 2.5 × 2 = $300 revenue-based CLV.</strong></p>
+      <p>This is a simple planning estimate, not a measured result or industry benchmark. The lifespan assumption can materially change the answer, so document how it was estimated and test how sensitive the result is to a shorter or longer relationship.</p>
+      <h3>Calculate the inputs carefully</h3>
+      <ul>
+        <li><strong>Average order value:</strong> qualifying net sales divided by qualifying orders. State whether taxes, shipping, discounts and refunds are included.</li>
+        <li><strong>Purchase frequency:</strong> qualifying orders divided by unique purchasing customers over a defined period.</li>
+        <li><strong>Customer lifespan:</strong> an estimate of the active purchasing relationship. It should reflect the store's buying cycle and the limits of the available observation history.</li>
+      </ul>
+      <p>The simple formula is useful for a quick baseline, but it assumes average behaviour continues over time. It can obscure differences between customer cohorts, acquisition sources and product categories.</p>
+
+      <h2>3. Start with historical CLV from Shopify order data</h2>
+      <p>For an operating store, begin with what customers have actually purchased. A fixed-window measure is often more defensible than trying to infer a customer's entire future relationship from a short history.</p>
+      <p>Choose a horizon that fits the buying cycle, such as 90, 180 or 365 days after first purchase. For each customer, sum qualifying net revenue or contribution within that window. Then compare customers and acquisition cohorts at the same age.</p>
+      <p>Before calculating, validate these fields:</p>
+      <ul>
+        <li><strong>Customer ID:</strong> stable identifier across orders; inspect guest checkouts, duplicates and merged profiles.</li>
+        <li><strong>Order ID and date:</strong> one distinct order per transaction, with consistent timestamps and timezone.</li>
+        <li><strong>Financial status:</strong> documented rules for test, cancelled, unpaid and refunded orders.</li>
+        <li><strong>Net sales:</strong> a consistent treatment of discounts, returns, taxes, shipping and currency.</li>
+        <li><strong>Costs:</strong> product cost, shipping subsidy, payment fees and other variable costs, only where the data is reliable.</li>
+      </ul>
+      <p>Do not count order line items as separate orders. Do not mix currencies without conversion. If customer identity cannot be reconciled, disclose the limitation rather than presenting the result as exact.</p>
+
+      <h2>4. Why cohort age matters more than a blended average</h2>
+      <p>Customers acquired last month have had less time to place repeat orders than customers acquired a year ago. Comparing their cumulative value directly will usually favour older cohorts simply because they have had more time to spend.</p>
+      <p>Compare each acquisition cohort at equivalent ages: first 30 days, first 90 days, first 180 days and first 365 days. This shows whether newer customers are generating value faster or slower than earlier groups.</p>
+      <p>Useful cohort cuts include:</p>
+      <ul>
+        <li><strong>First-purchase month:</strong> identify changes in customer quality over time.</li>
+        <li><strong>Acquisition channel:</strong> compare customer value from paid search, paid social, organic, referral and other sources where source data is trustworthy.</li>
+        <li><strong>First product or category:</strong> see whether the entry product is associated with different repeat-purchase patterns.</li>
+        <li><strong>Offer or discount:</strong> compare customers acquired with a promotion against those acquired without one, while accounting for margin.</li>
+      </ul>
+      <p>A blended CLV can hide a channel that brings in many low-value one-time buyers, or a smaller channel that attracts customers who return and contribute more. Segment-level analysis makes those differences visible.</p>
+
+      <h2>5. Calculate customer-level historical CLV with SQL</h2>
+      <p>The PostgreSQL example below calculates 365-day net revenue per customer from a cleaned order table. It assumes one row per order in <code>orders_clean</code>, with <code>customer_id</code>, <code>order_id</code>, <code>order_date</code> and <code>net_revenue</code>. The table must already exclude transactions that do not qualify under your documented rules.</p>
+      <pre><code>WITH first_purchase AS (
+    SELECT
+        customer_id,
+        MIN(order_date::date) AS first_order_date
+    FROM orders_clean
+    WHERE customer_id IS NOT NULL
+    GROUP BY customer_id
+),
+customer_value AS (
+    SELECT
+        f.customer_id,
+        f.first_order_date,
+        COUNT(DISTINCT o.order_id) AS orders_365d,
+        SUM(o.net_revenue) AS net_revenue_365d
+    FROM first_purchase f
+    JOIN orders_clean o
+      ON o.customer_id = f.customer_id
+     AND o.order_date::date >= f.first_order_date
+     AND o.order_date::date < f.first_order_date + INTERVAL '365 days'
+    GROUP BY
+        f.customer_id,
+        f.first_order_date
+)
+SELECT
+    customer_id,
+    first_order_date,
+    orders_365d,
+    net_revenue_365d,
+    net_revenue_365d / NULLIF(orders_365d, 0) AS aov_365d
+FROM customer_value
+WHERE first_order_date <= CURRENT_DATE - INTERVAL '365 days'
+ORDER BY net_revenue_365d DESC;</code></pre>
+      <p>The final filter keeps customers whose full 365-day observation window has elapsed. Without it, recent customers would have incomplete windows and appear artificially low. The result is historical first-year revenue, not predicted lifetime value and not profit.</p>
+      <p>For cohort reporting, group this output by the month of <code>first_order_date</code> and compare the average or median 365-day value across cohorts. For a contribution measure, replace <code>net_revenue</code> with a validated order-level contribution field built from documented cost inputs.</p>
+
+      <h2>6. Move from revenue CLV to contribution CLV</h2>
+      <p>Revenue is not the same as the money available to cover acquisition and operating costs. If cost data is available, calculate contribution per order using a consistent definition.</p>
+      <div class="formula-card"><div class="formula-label">ILLUSTRATIVE CONTRIBUTION</div><div class="formula">Net sales − COGS − variable fulfilment − payment fees − other included variable costs</div><p>Document exactly which cost categories are included. Do not subtract fixed overhead unless the analysis explicitly allocates it.</p></div>
+      <p>Then sum order-level contribution for each customer over the same time horizon. This helps distinguish customers who generate high sales from those who generate stronger economics.</p>
+      <p>Compare contribution CLV with customer acquisition cost (CAC) only when the customer group, period and cost definitions are aligned. A 12-month contribution figure should not be compared casually with a CAC measure that omits major acquisition costs or uses a different customer population. Also review CAC payback: a customer can have positive projected lifetime economics while taking too long to repay the initial acquisition spend.</p>
+
+      <h2>7. Use CLV to make better acquisition and retention decisions</h2>
+      <p>CLV is most useful when it changes a decision. Once you have a reliable baseline, use it to investigate questions such as:</p>
+      <ul>
+        <li><strong>Which channels bring higher-value customers?</strong> Compare equal-age cohort contribution, not just first-order revenue or platform-attributed ROAS.</li>
+        <li><strong>Which first products lead to repeat buying?</strong> Compare later purchase rates and contribution by first product or category.</li>
+        <li><strong>Which customers warrant retention attention?</strong> Combine historical value with recency and expected reorder timing. See our <a href="/blog/high-value-at-risk-shopify-klaviyo/">high-value at-risk customer framework</a>.</li>
+        <li><strong>Where should acquisition budgets be reviewed?</strong> Identify channels whose customer contribution and payback do not support current spend, while accounting for sample size and attribution uncertainty.</li>
+        <li><strong>Which lifecycle tests deserve priority?</strong> Test replenishment, education, cross-category recommendations or loyalty interventions with a holdout where practical.</li>
+      </ul>
+      <p>Do not assume that increasing average CLV is automatically the right goal. A strategy that attracts fewer but more valuable customers may reduce total growth, and a high-value segment may already be saturated. Evaluate total contribution, cash flow, capacity and incremental results alongside customer-level metrics.</p>
+
+      <h2>8. When should you use predictive CLV?</h2>
+      <p>Predictive CLV estimates future customer value from observed behaviour. It can be useful when acquisition decisions need an earlier signal than a full-year cohort report can provide, but it is not a shortcut around data quality.</p>
+      <p>Before modelling, establish a dependable historical baseline. Then define the prediction target, such as next-12-month contribution, and create features using information available at the prediction date only. Avoid data leakage from future orders. Validate predictions on later, unseen cohorts and compare predicted value with realised outcomes.</p>
+      <p>For stores with limited order history or sparse repeat purchasing, a transparent historical or cohort-based measure may be more useful than a complex model. A prediction should include a horizon, assumptions and an error assessment, not just a customer score.</p>
+
+      <h2>9. Common CLV mistakes that distort the result</h2>
+      <ul>
+        <li>Calling revenue-based CLV “profit” without subtracting costs.</li>
+        <li>Comparing new and old customers without equal observation windows.</li>
+        <li>Using an assumed customer lifespan without testing its sensitivity.</li>
+        <li>Counting cancelled, test or refunded orders inconsistently.</li>
+        <li>Comparing channels using blended averages that hide cohort differences.</li>
+        <li>Comparing CLV and CAC with mismatched time periods or cost definitions.</li>
+        <li>Presenting a predicted value as if it were already realised revenue.</li>
+        <li>Building a complex model before customer IDs and order data are reliable.</li>
+      </ul>
+
+      <h2>What a useful Shopify CLV analysis should deliver</h2>
+      <p>A decision-ready analysis should show how customer value is defined, which customers and cohorts are being compared, how much value has actually been observed, what the margin data can support, and where acquisition or retention decisions deserve further investigation. It should make the assumptions and limitations visible so the number can be used responsibly.</p>
+      <p>My <a href="/services/">customer value and retention analytics</a> can help establish a validated customer-level baseline, compare repeat-purchase cohorts, identify valuable customer segments and turn the findings into practical priorities. For a focused starting point, see the <a href="/services/">Repeat Revenue Diagnostic</a> and the <a href="/sample-analysis/">worked Shopify analysis</a>.</p>
+      <div class="article-next">
+        <div class="eyebrow">SEE THE ANALYSIS IN PRACTICE</div>
+        <h2>Turn customer history into clearer growth decisions.</h2>
+        <p>Review the <a href="/sample-analysis/">worked Shopify repeat-revenue analysis</a> or explore the <a href="/case-studies/repeat-revenue/">customer-retention case study</a>.</p>
+        <a class="btn" href="/services/">Explore customer analytics services ↗</a>
+      </div>
+      <h2>Frequently asked questions</h2>
+      <h3>What is customer lifetime value in Shopify?</h3><p>Customer lifetime value estimates the revenue or contribution a customer generates over a defined relationship with a Shopify store. Historical CLV measures value already observed; predicted CLV estimates future value and should be labelled as a forecast.</p>
+      <h3>How do I calculate Shopify customer lifetime value?</h3><p>For a simple revenue estimate, multiply average order value by purchase frequency and customer lifespan, using consistent time units. For a more reliable historical view, calculate each customer's cumulative net revenue over a fixed window, such as 90, 180 or 365 days, and compare customers at the same age.</p>
+      <h3>Should CLV be based on revenue or profit?</h3><p>Revenue-based CLV is easier to calculate but does not account for product costs, discounts, refunds, shipping or payment fees. If reliable cost data is available, calculate contribution-based CLV and clearly document which costs are included.</p>
+      <h3>What is the difference between historical and predictive CLV?</h3><p>Historical CLV sums value already observed during a stated period. Predictive CLV estimates future purchases or contribution using a model. Historical value is not a forecast, and predictive estimates should be validated against later outcomes.</p>
+      <h3>How often should a Shopify store calculate CLV?</h3><p>Review CLV on a consistent schedule, such as monthly or quarterly, and compare cohorts at equal ages. The right cadence depends on order volume, buying cycle and how quickly acquisition or retention decisions need to change.</p>
+      <p class="article-author"><strong>About the author:</strong> Nur A Alam is an independent data scientist and analytics consultant working remotely with e-commerce, retail and consumer-focused businesses. His work combines customer analytics, SQL, Python and commercial analysis to make customer and sales data more useful for business decisions. <a href="/work-with-me/">Learn more about working together.</a></p>
+    </div>
+    <aside class="article-sidebar">
+      <div class="sidebar-card"><div class="eyebrow">RELATED SERVICES</div><h3>Customer Value &amp; Retention Analysis</h3><p>Customer-level value, cohort comparisons, segmentation and practical retention priorities.</p><a href="/services/">View scope and pricing ↗</a></div>
+      <div class="sidebar-card"><div class="eyebrow">RELATED READING</div><h3>Shopify repeat purchase rate</h3><p>Understand the repeat-purchase baseline that supports customer value analysis.</p><a href="/blog/shopify-repeat-purchase-rate/">Read the guide ↗</a></div>
+    </aside>
+  </article>
+  <section class="cta"><div class="wrap"><div class="eyebrow cta-eyebrow">HAVE A CUSTOMER VALUE QUESTION?</div><h2>Understand the value behind your customer relationships.</h2><p>Start with your store's customer and order data. Establish what the numbers can reliably tell you before making acquisition or retention decisions.</p><a class="btn" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call ↗</a></div></section>
+</main>
+<footer class="na-footer" aria-label="Site footer">
+  <div class="na-footer-inner">
+    <div class="na-footer-brand">
+      <a href="/" aria-label="Nuralam Analytics home">
+        <img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics" width="200" height="64" loading="lazy" decoding="async">
+      </a>
+      <p class="na-footer-tagline">Clearer evidence. Better commercial decisions.</p>
+    </div>
+    <nav class="na-footer-column" aria-label="Explore">
+      <h2>Explore</h2>
+      <a href="/">Home</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/services/">Services</a>
+      <a href="/case-studies/">Case Studies</a>
+    </nav>
+    <nav class="na-footer-column" aria-label="Connect">
+      <h2>Connect</h2>
+      <a href="/contact/">Contact</a>
+      
+      <a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="mailto:hello@nuralamanalytics.com">Email</a>
+    </nav>
+  </div>
+  <div class="na-footer-bottom">
+    <span>© 2026 Nur A Alam</span>
+    <a href="/privacy/">Privacy</a>
+  </div>
+</footer>
+<script>
+(()=>{const b=document.querySelector(".ds8-menu-toggle"),n=document.querySelector("#ds8-navigation");if(!b||!n)return;const close=()=>{b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open navigation");n.classList.remove("is-open")};b.addEventListener("click",()=>{const open=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",String(open));b.setAttribute("aria-label",open?"Close navigation":"Open navigation");n.classList.toggle("is-open",open)});n.addEventListener("click",e=>{if(e.target.closest("a"))close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});window.addEventListener("resize",()=>{if(innerWidth>900)close()})})();
+</script>
+  <script src="/assets/js/chatbot.js?v=20261218-restore1" defer></script>
+</body>
+</html>
