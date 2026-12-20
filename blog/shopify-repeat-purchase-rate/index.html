@@ -13,8 +13,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/shopify-repeat-purchase-rate/">
-  <title>Shopify Repeat Purchase Rate: Formula &amp; SQL Guide | Nuralam Analytics</title>
-  <meta name="description" content="Calculate Shopify repeat purchase rate with a clear formula, PostgreSQL SQL example, mature customer cohorts and practical retention analysis.">
+  <title>Shopify Repeat Purchase Rate: Formula, Cohorts &amp; SQL | Nuralam Analytics</title>
+  <meta name="description" content="Calculate Shopify repeat purchase rate with clear formulas, native Shopify metric comparisons, a worked 90-day cohort example and PostgreSQL SQL.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,14 +25,14 @@
   <link rel="stylesheet" href="/assets/css/site-brand-system.css?v=20261217-brand3">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Shopify Repeat Purchase Rate: Formula &amp; SQL Guide | Nuralam Analytics">
+  <meta property="og:title" content="Shopify Repeat Purchase Rate: Formula, Cohorts &amp; SQL | Nuralam Analytics">
   <meta property="og:description" content="Calculate Shopify repeat purchase rate with a clear formula, PostgreSQL SQL example, mature customer cohorts and practical retention analysis.">
   <meta property="og:url" content="https://nuralamanalytics.com/blog/shopify-repeat-purchase-rate/">
   <meta property="og:site_name" content="Nuralam Analytics">
   <meta property="og:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta property="og:image:alt" content="Customer cohort analytics and repeat-purchase measurement">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Shopify Repeat Purchase Rate: Formula &amp; SQL Guide | Nuralam Analytics">
+  <meta name="twitter:title" content="Shopify Repeat Purchase Rate: Formula, Cohorts &amp; SQL | Nuralam Analytics">
   <meta name="twitter:description" content="Calculate Shopify repeat purchase rate with a clear formula, PostgreSQL SQL example, mature customer cohorts and practical retention analysis.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png">
   <meta name="twitter:image:alt" content="Customer cohort analytics and repeat-purchase measurement">
@@ -42,7 +42,7 @@
     "@type":"Article",
     "@id":"https://nuralamanalytics.com/blog/shopify-repeat-purchase-rate/#article",
     "headline":"How to Calculate Shopify Repeat Purchase Rate",
-    "description":"A practical guide to calculating repeat purchase rate for Shopify and e-commerce stores, comparing mature cohorts and using customer data to guide retention decisions.",
+    "description":"A practical guide to calculating fixed-window repeat purchase rate, understanding Shopify returning-customer reports, validating PostgreSQL calculations and comparing mature cohorts.",
     "mainEntityOfPage":{"@type":"WebPage","@id":"https://nuralamanalytics.com/blog/shopify-repeat-purchase-rate/"},
     "author":{"@id":"https://nuralamanalytics.com/#person"},
     "publisher":{"@id":"https://nuralamanalytics.com/#person"},
@@ -51,7 +51,7 @@
     "image":"https://nuralamanalytics.com/assets/01-customer-cohort-analytics.png",
     "inLanguage":"en",
     "articleSection":"E-commerce customer retention",
-    "keywords":["Shopify repeat purchase rate","repeat purchase rate formula","Shopify cohort analysis","e-commerce customer retention","PostgreSQL SQL"]
+    "keywords":["Shopify repeat purchase rate","repeat purchase rate formula","90-day repeat purchase rate","Shopify returning customer rate","Shopify cohort analysis","PostgreSQL SQL"]
   }
   </script>
   <script type="application/ld+json">
@@ -160,6 +160,7 @@
 <h3>Where to find customer reports in Shopify</h3>
 <ol><li>Open Shopify admin and go to <strong>Analytics → Reports</strong>.</li><li>Filter the report category to <strong>Customers</strong>.</li><li>Review <strong>New vs returning customers</strong> for the customer mix during a period.</li><li>Open <strong>Returning customers</strong> to inspect customers with at least two orders, including order count and spend.</li><li>Open <strong>Customer cohort analysis</strong> to compare groups by first-order period. Configure the metric and cohort definition to fit your question.</li></ol>
 <p>Report availability and details can vary by Shopify plan and configuration. Check the definition shown in your own admin before comparing it with an external calculation.</p>
+<p><strong>Practical reporting rule:</strong> label each chart with its exact denominator, qualifying-order rule, date range and observation window. For example, “90-day repeat rate among first-time customers with a fully observed 90-day window” is much more informative than simply “repeat rate”.</p>
 <h2>3. Choose the measurement window before calculating</h2>
       <p>A customer who bought for the first time last week has not had the same opportunity to return as someone whose first order was a year ago. Combining both groups in one rate can make recent acquisition look like weak retention.</p>
       <p>Choose a window that makes sense for the store's buying cycle, such as 30, 90, 180 or 365 days. Then include only customers who have had the full window available to them.</p>
@@ -228,6 +229,31 @@ SELECT
     ) AS repeat_purchase_rate_90d_pct
 FROM repeat_flags;</code></pre>
       <p>This example uses PostgreSQL date syntax. Replace <code>CURRENT_DATE</code> with a fixed reporting cutoff date when reproducing a historical result. The denominator includes only customers whose first qualifying order was at least 90 days before that cutoff; the numerator includes customers with another qualifying order during the following 90 days.</p>
+      <h3>Worked SQL example with expected output</h3>
+      <p>Use this small fictional dataset to check the logic before applying it to a store export. The reporting cutoff is 20 December 2026. Customers whose first qualifying order is less than 90 days before that date are not yet eligible for the denominator.</p>
+      <pre><code>WITH orders_clean (customer_id, order_id, order_date, is_qualifying_order) AS (
+    VALUES
+      ('C001', 'O-101', DATE '2026-11-01', TRUE),
+      ('C001', 'O-102', DATE '2026-12-01', TRUE),
+      ('C002', 'O-201', DATE '2026-08-15', TRUE),
+      ('C003', 'O-301', DATE '2026-12-10', TRUE),
+      ('C003', 'O-302', DATE '2026-12-18', TRUE),
+      ('C004', 'O-401', DATE '2026-06-01', TRUE),
+      ('C004', 'O-402', DATE '2026-07-01', TRUE)
+)
+SELECT * FROM orders_clean;</code></pre>
+      <p>For this sample, C001 and C004 each placed a second qualifying order within 90 days of their first. C002 is mature but did not repeat within the window. C003 is excluded because the first purchase is too recent to have a complete 90-day observation period.</p>
+      <table>
+        <thead><tr><th>Customer</th><th>First order</th><th>Second order</th><th>Eligible at cutoff?</th><th>Repeated within 90 days?</th></tr></thead>
+        <tbody>
+          <tr><td>C001</td><td>1 Nov 2026</td><td>1 Dec 2026</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>C002</td><td>15 Aug 2026</td><td>None</td><td>Yes</td><td>No</td></tr>
+          <tr><td>C003</td><td>10 Dec 2026</td><td>18 Dec 2026</td><td>No</td><td>Not yet measurable</td></tr>
+          <tr><td>C004</td><td>1 Jun 2026</td><td>1 Jul 2026</td><td>Yes</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+      <p>Expected result: 3 eligible customers, 2 repeat customers and a 90-day repeat purchase rate of <strong>66.67%</strong>. This deliberately tiny sample demonstrates the calculation only; it is not a meaningful performance benchmark.</p>
+      <p>To reproduce it with the earlier query, replace <code>CURRENT_DATE</code> with <code>DATE '2026-12-20'</code> in the maturity condition and retain the same reporting cutoff throughout the calculation. The query's source relation can be the sample CTE above instead of the production <code>orders_clean</code> table.</p>
       <div class="article-callout">
         <strong>Check the data before trusting the percentage.</strong>
         <p>The query assumes customer IDs are stable across orders, order dates use one timezone, and the cleaned table contains one row per distinct order. If guest checkouts, merged profiles or missing customer IDs are common, report the coverage limitation alongside the rate.</p>
@@ -248,6 +274,9 @@ FROM repeat_flags;</code></pre>
 <p>This illustrative table compares the share of customers who placed a second order within 90 days of their first purchase. It is not an industry benchmark or a claim about actual store performance.</p>
 <table><thead><tr><th>First-purchase cohort</th><th>Eligible customers</th><th>Second order within 90 days</th><th>90-day repeat rate</th></tr></thead><tbody><tr><td>January</td><td>500</td><td>110</td><td>22.0%</td></tr><tr><td>February</td><td>620</td><td>124</td><td>20.0%</td></tr><tr><td>March</td><td>580</td><td>145</td><td>25.0%</td></tr></tbody></table>
 <p>March has the highest rate in this example, but that alone does not prove its acquisition strategy was better. Check product mix, promotions, channel mix, seasonality and customer eligibility rules. Always show customer counts: small cohorts can move sharply with only a few additional orders.</p>
+      <h3>How to interpret a cohort movement</h3>
+      <p>If a later cohort improves, investigate whether its customers entered through different channels, purchased different products, experienced different pricing or had better product availability. If a cohort declines, check whether the measurement window is complete and whether refunds, customer identity matching or order eligibility changed.</p>
+      <p>For a stronger comparison, add time to second order, net revenue per eligible customer and contribution after variable costs. A cohort can have a higher repeat rate but lower commercial value if its repeat orders are smaller or more heavily discounted. Report both the rate and the underlying customer counts.</p>
 
       <h2>6. Do not rely on repeat rate alone</h2>
       <p>Two stores can have the same repeat purchase rate but very different commercial outcomes. One may have customers placing small, low-margin orders; another may have fewer repeat buyers but higher net revenue per customer.</p>
