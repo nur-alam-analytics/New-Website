@@ -45,3 +45,70 @@ html body.ds8-home main#main section#services .service-card-featured:hover .serv
 html body.ds8-home main#main section#services .service-card-featured:hover .service-feature-detail {
   background: rgba(255,255,255,.075) !important;
 }
+
+
+/* Homepage brand alignment: December 2026
+   Keep the homepage on the site's agreed white / deep-navy / orange system. */
+:root{
+  --navy:#10233F;
+  --navy-2:#183454;
+  --blue:#10233F;
+  --orange:#F16B4B;
+  --ink:#10233F;
+  --body:#34445B;
+  --muted:#65748A;
+  --line:#E2E7ED;
+  --soft:#F7F8FA;
+}
+body.ds8-home{background:#FFFFFF;color:#10233F}
+.ds8-home .ds8-hero{
+  background:#10233F;
+  background-image:linear-gradient(112deg,#10233F 0%,#142B49 100%);
+}
+.ds8-home .ds8-hero:before{display:none!important}
+.ds8-home .hero-copy .eyebrow{color:#FFAA92!important}
+.ds8-home .hero-copy h1 span{color:#F7A18A}
+.ds8-home .eyebrow{color:#D65A3D!important}
+.ds8-home .ds8-nav>a:not(.ds8-nav-cta){color:#26364A}
+.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover,
+.ds8-home .ds8-nav>a:not(.ds8-nav-cta):focus-visible,
+.ds8-home .ds8-nav>a[aria-current="page"]:not(.ds8-nav-cta){color:#D9573B}
+.ds8-home .ds8-nav-cta,
+.ds8-home .button-primary{
+  background:#F16B4B;border-color:#F16B4B;color:#FFFFFF!important;
+}
+.ds8-home .ds8-nav-cta:hover,
+.ds8-home .button-primary:hover{background:#D9573B;border-color:#D9573B}
+.ds8-home .ds8-section{background:#FFFFFF}
+.ds8-home .ds8-muted{background:#F7F8FA}
+.ds8-home #why-us{background:#10233F;color:#FFFFFF}
+.ds8-home .service-card{border-color:#E2E7ED;border-top-color:#F16B4B;box-shadow:0 4px 16px rgba(16,35,63,.045)}
+.ds8-home .service-card:nth-child(n){border-top-color:#F16B4B}
+.ds8-home .service-card:hover{border-color:#F16B4B;box-shadow:0 12px 26px rgba(16,35,63,.09)}
+.ds8-home .card-link,
+.ds8-home .section-more,
+.ds8-home .services-section-footer>a{color:#10233F!important}
+.ds8-home .card-link:hover,
+.ds8-home .section-more:hover,
+.ds8-home .services-section-footer>a:hover{color:#D9573B!important}
+.ds8-home .proof-grid{background:#10233F;color:#FFFFFF}
+.ds8-home .proof-grid strong{color:#FFFFFF}
+.ds8-home .proof-grid span{color:#D5DFEA}
+.ds8-home .proof-grid>div{border-top-color:#F16B4B}
+.ds8-home .case-card{border-top-color:#F16B4B}
+.ds8-home .case-card:nth-child(2),
+.ds8-home .case-card:nth-child(3){border-top-color:#F16B4B}
+.ds8-home .case-metric{color:#10233F}
+.ds8-home .ds8-final{background:#10233F}
+.ds8-home .final-inner .eyebrow{color:#FFAA92!important}
+.ds8-home .hero-note{color:#D5DFEA!important;font-size:13px}
+.ds8-home .hero-note span{color:#F16B4B;padding:0 4px}
+.ds8-home .academic-credential p{margin:5px 0 0;color:#65748A;font-size:13px;line-height:1.55}
+.ds8-home a:focus-visible,
+.ds8-home button:focus-visible{outline:3px solid #F16B4B!important;outline-offset:3px}
+@media(max-width:900px){
+  .ds8-home .ds8-nav{background:#FFFFFF}
+}
+@media(prefers-reduced-motion:reduce){
+  .ds8-home *, .ds8-home *::before, .ds8-home *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
