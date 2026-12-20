@@ -126,163 +126,64 @@
       <p>These are starting hypotheses, not universal rules. A replenishment segment makes sense for consumables but may be misleading for furniture or durable goods. A VIP definition that works for a high-frequency beauty brand may be inappropriate for a business selling expensive products purchased once every few years.</p>
 
       <h2>3. The first five segments worth testing</h2>
-      <h3>First-time customers</h3>
-      <p>These customers have placed their first qualifying order but have not yet placed another. The useful question is not simply how many first-time customers the store acquired. It is whether they reach a meaningful next step: product use, a second purchase, a subscription or another relevant action.</p>
-      <p>Separate very recent buyers from customers who have had enough time to make another purchase. A buyer acquired yesterday should not be classified as a failed repeat customer.</p>
-
-      <h3>Repeat customers</h3>
-      <p>Repeat customers have placed at least two qualifying orders. This is a useful starting group, but it can hide important differences. Someone with two orders over three years is not necessarily behaving like someone with six orders in six months. Add purchase frequency, recency, category and value when the decision requires more detail.</p>
-
-      <h3>High-value customers</h3>
-      <p>Define value using the measure that reflects the business objective. Total historical spend is easy to understand, but it is not the same as profit. If possible, account for discounts, refunds, product costs and other variable costs before treating a high-spend customer as highly profitable.</p>
-      <p>Use store-specific thresholds or percentiles as a starting point. A fixed dollar threshold copied from another brand may create a segment that is too large, too small or commercially irrelevant.</p>
-
-      <h3>Approaching-reorder customers</h3>
-      <p>Estimate the normal time between purchases for a product or category, then identify customers approaching that interval. For example, a skincare replenishment product may have a different expected reorder cycle from a premium appliance. Calculate the interval from your own order history and check that the sample is large enough to be useful.</p>
-      <p>Do not use one blanket inactivity rule for every product. A customer who has not reordered a consumable after its typical usage period may deserve attention; a customer who bought a durable item may be behaving exactly as expected.</p>
-
-      <h3>Previously active customers with slowing purchase activity</h3>
-      <p>Look for customers whose time since last purchase has become unusually long relative to their own history or the category's normal buying cycle. This is a screening segment, not proof that a customer has churned. A rules-based segment identifies a pattern to investigate; a predictive churn model requires a defined outcome, historical training data and validation.</p>
-
-      <h3>Worked example: turn a segment into a decision</h3>
-      <p>Consider a fictional skincare store with a cleanser, moisturiser and sunscreen range. The team wants to improve relevant second purchases without sending the same promotion to every new customer. It begins with three groups:</p>
+      <p>Start with a small number of groups that lead to different, useful actions. These five are practical starting points for many Shopify stores:</p>
       <table>
-        <thead><tr><th>Illustrative segment</th><th>Definition to test</th><th>Potential next action</th><th>What to measure</th></tr></thead>
+        <thead><tr><th>Segment</th><th>Working definition</th><th>Decision it supports</th></tr></thead>
         <tbody>
-          <tr><td>First-order cleanser buyers</td><td>One completed cleanser order, with no later qualifying order</td><td>Product-use education, followed by a complementary moisturiser recommendation when appropriate</td><td>Second-order rate and contribution per eligible customer</td></tr>
-          <tr><td>Repeat skincare buyers</td><td>Two or more qualifying orders in the skincare category</td><td>Relevant product discovery, routine bundles or early access to related launches</td><td>Cross-category purchase rate and incremental contribution</td></tr>
-          <tr><td>Replenishment candidates</td><td>Last purchase is approaching the observed reorder interval for the purchased SKU or category</td><td>A timely reminder with product-specific guidance</td><td>Reorder rate, time to reorder and unsubscribe rate</td></tr>
+          <tr><td>First-time buyers</td><td>One qualifying order, with enough time elapsed to assess a second purchase</td><td>Post-purchase education or a relevant next-product journey</td></tr>
+          <tr><td>Repeat buyers</td><td>At least two qualifying orders</td><td>Recognise repeat behavior and explore relevant cross-category purchases</td></tr>
+          <tr><td>High-value buyers</td><td>Customers above a store-specific contribution or value threshold</td><td>Prioritise service and retention investment</td></tr>
+          <tr><td>Replenishment candidates</td><td>Last purchase is near or beyond the observed reorder interval for that product</td><td>Test timely replenishment information</td></tr>
+          <tr><td>Slowing or lapsed buyers</td><td>Purchase activity has slowed relative to the customer's history or product cycle</td><td>Review reactivation opportunities, without assuming churn</td></tr>
         </tbody>
       </table>
-      <p>These definitions are hypotheses, not proven customer truths. Before activation, the analyst checks order eligibility, product mapping, sample size and the time customers have had to qualify. The team then reviews a sample of members and uses a holdout where practical. No uplift should be claimed until the test produces evidence.</p>
-
+      <p>Use mature observation windows: a customer who bought yesterday has not had a fair chance to become a repeat buyer. Set value thresholds from your own customer distribution and economics, not another brand's dollar amount. For replenishment, estimate intervals from eligible historical orders at SKU or category level. A cleanser, sunscreen and coffee machine should not share one arbitrary lapse rule.</p>
+      <p>These groups are hypotheses to test, not permanent labels. For example, a repeat buyer may also be high value and interested in one product category. Keep those dimensions distinct so each can inform a specific decision.</p>
       <h2>4. Choose the right segmentation method</h2>
-      <p>There is no single best segmentation model. Choose the method that answers the business question, then combine methods only when each adds a distinct signal. A customer can be valuable, recently active and interested in skincare at the same time; those are different dimensions, not competing labels.</p>
+      <p>Choose the method that answers the business question. RFM, lifecycle and cohort analysis describe purchase behavior in different ways; demographic or geographic attributes describe customer characteristics. They are not interchangeable.</p>
       <table>
-        <thead><tr><th>Method</th><th>What it groups</th><th>Best used when</th><th>Watch out for</th></tr></thead>
+        <thead><tr><th>Method or lens</th><th>Useful when you need to…</th><th>Key limitation</th></tr></thead>
         <tbody>
-          <tr><td>Lifecycle</td><td>First-time, repeat, active, lapsed and reactivated customers</td><td>You need journeys based on customer progress</td><td>Define windows around the product's buying cycle and allow enough time to qualify</td></tr>
-          <tr><td>RFM</td><td>Recency, frequency and monetary behavior</td><td>You need a transaction-based view of engagement and relative customer value</td><td>Scores depend on the scoring population; monetary value is not profit</td></tr>
-          <tr><td>Product or category affinity</td><td>Customers who buy or show interest in particular products or ranges</td><td>You need relevant cross-sell, replenishment or merchandising ideas</td><td>One purchase may be too little evidence of a durable preference</td></tr>
-          <tr><td>Cohort</td><td>Customers grouped by a shared starting event, often first purchase date</td><td>You need to compare retention or value over equal lifecycle periods</td><td>Recent cohorts have less observation time than older cohorts</td></tr>
-          <tr><td>Value-based</td><td>Customers grouped by historical contribution, CLV estimate or predicted spend tier</td><td>You need to prioritise retention investment and service levels</td><td>Revenue-only rankings can overstate economics; predictions need validation</td></tr>
-          <tr><td>Engagement</td><td>Customers grouped by browsing, email, SMS or other interactions</td><td>You need to tailor communication to observable activity</td><td>Engagement is not proof of purchase intent or marketing consent</td></tr>
+          <tr><td>Lifecycle</td><td>Choose the next action for first-time, repeat, active or lapsed buyers</td><td>Define windows around the product's buying cycle</td></tr>
+          <tr><td>RFM</td><td>Compare purchase recency, frequency and monetary behavior</td><td>Scores are relative to the scoring population; monetary value is not profit</td></tr>
+          <tr><td>Product affinity</td><td>Recommend related products or plan category-specific journeys</td><td>One purchase may not prove a lasting preference</td></tr>
+          <tr><td>Cohorts</td><td>Compare retention or value across first-purchase periods</td><td>Compare equivalent observation windows</td></tr>
+          <tr><td>Value-based</td><td>Prioritise customers using contribution or a validated value estimate</td><td>State the cost assumptions; do not call revenue profit</td></tr>
+          <tr><td>Geographic or declared preferences</td><td>Adapt delivery, market information or content to relevant customer-provided details</td><td>Avoid sensitive inferences and weak proxies</td></tr>
         </tbody>
       </table>
-      <p>Shopify's native RFM analysis uses recency, frequency and monetary value to assign customer scores and groups. Shopify documents five-point scoring dimensions and 11 RFM groups. These are relative classifications based on the store's customer distribution, not universal industry benchmarks or direct measures of profitability. Check the current <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports">Shopify Customers reports documentation</a> for feature availability and definitions.</p>
-      <h3>Six customer-data lenses to consider</h3>
-      <p>Analytical methods such as RFM and cohort analysis are different from the kinds of information used to describe customers. Shopify's current e-commerce guidance discusses demographic, geographic, psychographic, behavioral and value-based segmentation. In omnichannel and lifecycle programs, technographic or channel-preference signals may also be useful when customers have explicitly shared them.</p>
-      <table>
-        <thead><tr><th>Lens</th><th>Possible data</th><th>Example application</th><th>Important limitation</th></tr></thead>
-        <tbody>
-          <tr><td>Behavioral</td><td>Orders, purchase intervals, products bought, browsing events where available, returns and channel interactions</td><td>Recommend a complementary category or identify a replenishment window</td><td>Observed activity can be incomplete and should not be mistaken for intent</td></tr>
-          <tr><td>Value-based</td><td>Net sales, contribution, order frequency, historical CLV or validated predicted value</td><td>Prioritise service benefits or retention investment by economic value</td><td>State the value period and cost assumptions; do not call revenue profit</td></tr>
-          <tr><td>Geographic</td><td>Shipping market, region, language preference or relevant climate context</td><td>Show market-specific delivery, availability or seasonal products</td><td>A shipping address is not necessarily a person's residence or identity</td></tr>
-          <tr><td>Demographic</td><td>Customer-provided attributes, where collected appropriately</td><td>Adapt product information when the attribute is genuinely relevant</td><td>Do not infer sensitive attributes or use weak proxies</td></tr>
-          <tr><td>Psychographic</td><td>Declared interests, preferences, survey responses or stated needs</td><td>Tailor educational content to a preference the customer has shared</td><td>Do not infer values, motivations or identity from a purchase alone</td></tr>
-          <tr><td>Technographic and channel preference</td><td>Declared email or SMS preference, device or technology interactions where lawfully available</td><td>Choose an appropriate communication channel or experience</td><td>Device and channel signals can be incomplete; preference and consent rules still apply</td></tr>
-        </tbody>
-      </table>
-      <p>For most Shopify stores, start with reliable first-party behavioral and transaction data. Add declared preferences or other attributes only when they are relevant, lawfully collected, sufficiently complete and genuinely useful. Avoid targeting or excluding customers based on sensitive traits or speculative inferences.</p>
-      <h3>Combine methods without confusing the segment</h3>
-      <p>A practical segmentation design separates the customer's <em>lifecycle</em>, <em>value</em> and <em>product relationship</em>. This creates a clearer decision framework than one overloaded label.</p>
-      <table>
-        <thead><tr><th>Dimension</th><th>Illustrative value</th><th>Question it answers</th></tr></thead>
-        <tbody>
-          <tr><td>Lifecycle</td><td>First order; repeat; active; overdue for expected reorder</td><td>Where is the customer in the buying relationship?</td></tr>
-          <tr><td>Value</td><td>High, middle or developing contribution band</td><td>What economic value has the customer generated under the chosen definition?</td></tr>
-          <tr><td>Product relationship</td><td>Skincare; home; accessories; subscription product</td><td>Which product context makes an action relevant?</td></tr>
-          <tr><td>Engagement and eligibility</td><td>Email opted in; SMS opted in; suppressed; no valid channel</td><td>Can the business communicate through this channel appropriately?</td></tr>
-        </tbody>
-      </table>
-      <p>For example, “repeat customer” describes lifecycle, “high contribution” describes value, and “skincare buyer” describes product relationship. The combined audience might be high-contribution repeat skincare buyers, but each rule should remain independently documented so the team can diagnose changes and avoid building an opaque segment.</p>
-      <p>Decide whether each audience should be mutually exclusive. Lifecycle stages often need a clear precedence rule so a customer is assigned to one operational stage. Product affinities and value bands can legitimately overlap. If overlapping audiences feed campaigns, define journey priority, exclusions and contact-frequency limits before activation.</p>
-      <p>For a deeper explanation of RFM scoring and lapsed high-value buyers, read our <a href="/blog/high-value-at-risk-shopify-klaviyo/">Shopify and Klaviyo at-risk customer guide</a>. For repeat behavior over time, see <a href="/blog/shopify-repeat-purchase-rate/">how to calculate Shopify repeat purchase rate</a>. For customer-level implementation, continue with our <a href="/blog/customer-segmentation-sql/">PostgreSQL customer segmentation SQL tutorial</a>.</p>
-
-      <h3>Choose a model using a simple decision rule</h3>
-      <ul>
-        <li>Use <strong>lifecycle</strong> when the question is what should happen next in the customer journey.</li>
-        <li>Use <strong>RFM</strong> when you need a relative summary of purchase recency, frequency and monetary behavior.</li>
-        <li>Use <strong>product affinity</strong> when relevance depends on what a customer has bought or explicitly shown interest in.</li>
-        <li>Use <strong>cohorts</strong> when comparing retention or value across acquisition periods or first-purchase groups.</li>
-        <li>Use <strong>value-based segmentation</strong> when allocating service or retention resources according to customer economics.</li>
-        <li>Use <strong>engagement or channel preference</strong> when choosing how to communicate, while keeping consent and suppression separate from engagement scores.</li>
-      </ul>
-      <p>Do not introduce machine-learning clusters simply because the data is available. A transparent rule that can be explained, validated and acted on is often more useful than a complex model whose groups have no clear commercial interpretation.</p>
-
+      <p>Shopify's native RFM analysis groups customers using recency, frequency and monetary value. Its scores are store-relative classifications, not universal benchmarks or direct measures of profitability. Check the current <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports">Shopify Customers reports documentation</a> for definitions and availability.</p>
+      <p>For most stores, start with reliable first-party order and customer data. Add browsing, survey, geographic or channel-preference signals only when they are relevant, sufficiently complete and appropriately collected. Do not infer sensitive traits, motivations or identity from purchase history.</p>
+      <p>A practical design keeps four dimensions separate: <strong>lifecycle</strong> (first order or repeat), <strong>value</strong> (contribution band), <strong>product relationship</strong> (category bought) and <strong>eligibility</strong> (whether a channel can be used). A customer can qualify across several dimensions. Document each rule independently and set campaign priority and exclusions before activation.</p>
+      <p>Use a transparent rule before considering machine-learning clusters. A complex model is not useful unless its groups can be validated, explained and connected to a decision. For deeper RFM and at-risk analysis, see our <a href="/blog/high-value-at-risk-shopify-klaviyo/">Shopify and Klaviyo at-risk customer guide</a>; for SQL implementation, see the <a href="/blog/customer-segmentation-sql/">PostgreSQL segmentation tutorial</a>.</p>
       <h2>5. Build segments in Shopify using clear rules</h2>
-      <p>Shopify's customer segment editor lets you combine filter names, operators and values. You can use templates, modify an existing segment or edit the ShopifyQL query. The exact filters available depend on the data in your store.</p>
-      <p>For example, a segment for customers with at least two orders and at least $250 in recorded spend can use the following condition in the ShopifyQL segment editor:</p>
+      <p>Shopify's segment editor combines supported filter names, operators and values. For example, a simple segment for customers with at least two orders and $250 in recorded spend can use this condition:</p>
       <pre><code>orders &gt;= 2 AND amount_spent &gt;= 250</code></pre>
-      <p>Shopify supplies the required <code>FROM customers</code> and <code>SHOW</code> clauses in the segment editor. You customize the <code>WHERE</code> conditions rather than replacing the full query structure. This is ShopifyQL segment syntax, not PostgreSQL or generic SQL. The $250 threshold is illustrative and should be replaced with a value justified by the store's own customer distribution and economics.</p>
-      <h3>Build and check a segment in Shopify Admin</h3>
+      <p>The editor supplies the <code>FROM customers</code> and <code>SHOW</code> clauses; customize the <code>WHERE</code> conditions. This is ShopifyQL segment syntax, not PostgreSQL. The spend threshold is illustrative, not a recommended benchmark.</p>
+      <h3>Create and validate a segment</h3>
       <ol>
-        <li>Open <strong>Customers</strong> in Shopify Admin, then open <strong>Segments</strong>.</li>
-        <li>Choose <strong>Create segment</strong>, or start from a relevant Shopify template.</li>
-        <li>Use the filter picker or edit the query's <code>WHERE</code> conditions. Confirm that each filter is available for the store's data.</li>
-        <li>Run the query and review both the matching customer count and the actual members. Check several records for unexpected inclusions or exclusions.</li>
-        <li>Review the segment description, give the segment a clear name and save it.</li>
-        <li>When using it for marketing, check the channel's consent and suppression rules and confirm the campaign is appropriate for every included customer.</li>
+        <li>In Shopify Admin, open <strong>Customers</strong>, then <strong>Segments</strong>.</li>
+        <li>Choose <strong>Create segment</strong> or start from a template.</li>
+        <li>Use the filter picker or edit the <code>WHERE</code> conditions. Confirm each field is supported for your store.</li>
+        <li>Run the query, review the count and inspect actual customer records, including edge cases.</li>
+        <li>Name and save the segment. Before activation, check channel consent, suppression and campaign exclusions.</li>
       </ol>
-      <p>Shopify's segment templates and editor can help build the initial rule, but they do not decide whether the rule is commercially sensible. Review the <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/create-customer-segments">official instructions for creating customer segments</a> and the <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/reference-guide">customer segment reference guide</a> for supported filters and operators.</p>
-      <h3>Worked example: design and validate a useful customer audience</h3>
-      <p>Consider a fictional skincare store that wants to improve replenishment without discounting every customer. Its analyst has already reviewed a larger, mature order history and estimated illustrative median reorder intervals of 60 days for cleanser, 75 days for moisturiser and 90 days for sunscreen. These are store-specific working assumptions for this example, not recommended industry thresholds.</p>
-      <p>The following six customer records show how the analyst separates purchase behavior, economic value and channel eligibility. Contribution is illustrative and assumed to be calculated consistently after product costs, discounts and refunds. Days since last order are measured at the same reporting date.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th>Customer</th><th>Category</th><th>Orders</th><th>Days since last order</th><th>Historical contribution</th><th>Marketing status</th></tr></thead>
-        <tbody>
-          <tr><td>A</td><td>Cleanser</td><td>1</td><td>42</td><td>$28</td><td>No channel consent</td></tr>
-          <tr><td>B</td><td>Cleanser</td><td>3</td><td>55</td><td>$142</td><td>Email subscribed</td></tr>
-          <tr><td>C</td><td>Moisturiser</td><td>2</td><td>95</td><td>$96</td><td>Email subscribed</td></tr>
-          <tr><td>D</td><td>Sunscreen</td><td>4</td><td>70</td><td>$210</td><td>Email subscribed</td></tr>
-          <tr><td>E</td><td>Cleanser</td><td>1</td><td>80</td><td>$18</td><td>SMS subscribed</td></tr>
-          <tr><td>F</td><td>Cleanser</td><td>2</td><td>25</td><td>$74</td><td>No channel consent</td></tr>
-        </tbody>
-      </table></div>
-      <p>For this small teaching example, assume a first-order customer is only considered for a second-purchase intervention after at least 45 days, and that the store's high-contribution review threshold has been set at $150 using its wider customer distribution. The resulting analytical interpretation is:</p>
+      <p>See Shopify's official guides to <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/create-customer-segments">creating segments</a> and the <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/reference-guide">segment filter reference</a>. Templates and Sidekick can help draft a rule, but you must verify the resulting filters and members.</p>
+      <h3>Worked example: avoid a one-size-fits-all reorder rule</h3>
+      <p>Imagine a fictional skincare store whose historical data suggests working reorder intervals of 60 days for cleanser, 75 for moisturiser and 90 for sunscreen. These are assumptions for this example, not industry benchmarks.</p>
       <table>
-        <thead><tr><th>Customer</th><th>Lifecycle interpretation</th><th>Reorder interpretation</th><th>Value interpretation</th><th>Next step</th></tr></thead>
+        <thead><tr><th>Customer</th><th>Last category</th><th>Days since order</th><th>Orders</th><th>Interpretation</th></tr></thead>
         <tbody>
-          <tr><td>A</td><td>First order; observation window not yet reached</td><td>Not yet at cleanser interval</td><td>Below illustrative high-value threshold</td><td>Wait; do not label as lapsed</td></tr>
-          <tr><td>B</td><td>Repeat customer</td><td>Near cleanser interval, not yet overdue</td><td>Below illustrative threshold</td><td>Consider useful product education, not an overdue reminder</td></tr>
-          <tr><td>C</td><td>Repeat customer</td><td>20 days beyond the moisturiser interval</td><td>Below illustrative threshold</td><td>Review for a relevant replenishment message</td></tr>
-          <tr><td>D</td><td>Repeat customer</td><td>Within sunscreen interval</td><td>Above illustrative threshold</td><td>Consider a service or loyalty experience, not a premature reorder offer</td></tr>
-          <tr><td>E</td><td>First order; observation window reached</td><td>20 days beyond the cleanser interval</td><td>Below illustrative threshold</td><td>Review for a relevant SMS reminder, subject to consent and policy</td></tr>
-          <tr><td>F</td><td>Repeat customer</td><td>Within cleanser interval</td><td>Below illustrative threshold</td><td>No immediate retention intervention indicated</td></tr>
+          <tr><td>A</td><td>Cleanser</td><td>42</td><td>1</td><td>Not yet at the expected interval</td></tr>
+          <tr><td>B</td><td>Cleanser</td><td>55</td><td>3</td><td>Repeat buyer, approaching but not overdue</td></tr>
+          <tr><td>C</td><td>Moisturiser</td><td>95</td><td>2</td><td>20 days beyond the working interval</td></tr>
+          <tr><td>D</td><td>Sunscreen</td><td>70</td><td>4</td><td>Still within the working interval</td></tr>
+          <tr><td>E</td><td>Cleanser</td><td>80</td><td>1</td><td>20 days beyond the working interval</td></tr>
         </tbody>
       </table>
-      <p>This example illustrates why a single “customers who have not ordered in 60 days” segment is too crude. Customer C may be overdue for moisturiser, while customer D is still within the expected sunscreen cycle. Customer A has not had enough time to qualify for a second-purchase assessment. Customer E may be eligible for an SMS workflow, while A and F have no stated marketing channel consent.</p>
-      <p>In a real store, estimate reorder intervals from eligible historical orders at the SKU or category level, inspect the distribution rather than relying only on an average, and account for pack size, quantity, subscriptions, seasonality and one-off purchases. Use a minimum sample size and a documented observation period. If purchase intervals vary widely, a median or percentile range may be more informative than a single cutoff.</p>
-      <h3>Turn the analysis into a segment specification</h3>
-      <p>Before building the audience in Shopify or an external platform, write a short specification. This prevents the segment name, filter logic and campaign objective from drifting apart.</p>
-      <table>
-        <thead><tr><th>Specification field</th><th>Example for the cleanser replenishment audience</th></tr></thead>
-        <tbody>
-          <tr><td>Business objective</td><td>Help eligible cleanser customers reorder at an appropriate time</td></tr>
-          <tr><td>Inclusion rule</td><td>At least one qualifying cleanser order; days since last qualifying cleanser order at or beyond the store's validated reorder threshold</td></tr>
-          <tr><td>Exclusion rule</td><td>Customer has already reordered; order is cancelled/test; unresolved service issue; invalid or suppressed channel</td></tr>
-          <tr><td>Observation date</td><td>One documented reporting date or a consistently refreshed rolling window</td></tr>
-          <tr><td>Data owner</td><td>Named person responsible for the category mapping and threshold review</td></tr>
-          <tr><td>Activation</td><td>Relevant replenishment information through an eligible, consented channel</td></tr>
-          <tr><td>Success measure</td><td>Incremental contribution per eligible customer versus a suitable holdout, plus unsubscribe and complaint rates</td></tr>
-          <tr><td>Review cadence</td><td>Review threshold and segment quality when product, pack size or buying behavior changes</td></tr>
-        </tbody>
-      </table>
-      <p>Some elements in this specification, such as category-level reorder calculations, contribution and service exclusions, may require a separate analytics dataset or marketing platform. Do not imply that every rule can be expressed as a native Shopify customer segment filter. Use Shopify's current <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/reference-guide">filter reference</a> to confirm which conditions are supported in your store.</p>
-      <h3>Validate the audience before activating it</h3>
-      <ol>
-        <li><strong>Check the count.</strong> Compare the returned customer count with the expected size based on the analysis. A sudden jump or collapse can indicate a changed filter, data delay or incorrect assumption.</li>
-        <li><strong>Inspect individual members.</strong> Review examples from the beginning, middle and edge of the qualifying range. Check why each customer entered the segment.</li>
-        <li><strong>Test exclusions.</strong> Confirm that recent purchasers, test-order-only customers, suppressed profiles and customers outside the intended product group are not included.</li>
-        <li><strong>Check overlap.</strong> Identify whether a customer is already receiving another lifecycle or promotional journey and define which message takes precedence.</li>
-        <li><strong>Confirm freshness.</strong> Record when the underlying data and segment count were last refreshed. Do not treat a displayed count as a real-time campaign guarantee.</li>
-        <li><strong>Save the definition.</strong> Keep the business purpose, owner, inclusion and exclusion rules, threshold version and review date with the segment name or documentation.</li>
-      </ol>
-      <p>Shopify notes that test and deleted orders are excluded from customer segmentation calculations, and a customer can belong to multiple segments when they meet multiple sets of criteria. Segment counts may also update when the segment is viewed or used. These details matter when reconciling counts and coordinating campaigns; see Shopify's <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/manage-customer-segments">customer segment management guidance</a>.</p>
-      <p>Shopify's current segment workflow also supports templates and natural-language assistance through Sidekick. These can speed up drafting, but the resulting filter still needs to be checked against the intended audience, available store data and the actual members returned. A generated segment description is not proof that the rule is commercially or analytically correct. See <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/create-customer-segments">Shopify's instructions for creating customer segments</a>.</p>
-      <p>For more advanced analysis, a separate customer-level dataset can combine order history, product categories, refunds, discounts, acquisition information and cost data. That work may be done in a warehouse or analytics tool. Do not assume that ShopifyQL, PostgreSQL and the Shopify Admin segment editor use the same syntax or expose identical fields.</p>
-      <p>If you want to implement customer-level scoring and segment labels in a database, continue with our hands-on <a href="/blog/customer-segmentation-sql/">PostgreSQL customer segmentation using SQL tutorial</a>. It covers the data preparation, RFM scoring and validation steps separately from Shopify's native segment editor.</p>
-
+      <p>A single “no order in 60 days” rule would treat these customers poorly: C and E may merit review, while A and D are not overdue under the example assumptions. Before using a threshold, inspect the full distribution of eligible reorder intervals and account for pack size, quantity, subscriptions, seasonality and one-off purchases.</p>
+      <p>In the live workflow, also check contribution and channel consent separately. A category-level reorder calculation or contribution threshold may require an external analytics dataset; do not assume every rule can be expressed as a native Shopify segment filter. Shopify notes that customers can belong to multiple segments and that displayed counts may refresh when a segment is viewed or used. See its <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/manage-customer-segments">segment management guidance</a>.</p>
+      <p>For customer-level scoring, RFM calculations and validation in a database, continue with our <a href="/blog/customer-segmentation-sql/">PostgreSQL customer segmentation SQL tutorial</a>. ShopifyQL and PostgreSQL are different languages with different available fields.</p>
       <h2>6. Make segment definitions reliable</h2>
       <p>A segment is only as useful as the data and rules behind it. Before activating a segment, document the following:</p>
       <ul>
@@ -353,29 +254,8 @@
       <p>Use the same contribution definition for both groups. Include discounts, refunds, product costs and relevant campaign costs consistently. If the campaign has delayed effects or the product has a long buying cycle, a 30-day window may be too short to capture the outcome.</p>
       <p>Also monitor negative signals such as unsubscribes, spam complaints, message fatigue and customer support contacts. A segment is not successful if short-term sales come at the cost of customer trust.</p>
 
-      <h2>10. A practical 30-day implementation plan</h2>
-      <ol>
-        <li><strong>Days 1–5: define the commercial question.</strong> Choose one goal, such as improving second purchases or identifying customers for a replenishment reminder.</li>
-        <li><strong>Days 6–10: validate the data.</strong> Review customer identity, order status, refunds, discounts, product categories and marketing eligibility.</li>
-        <li><strong>Days 11–15: create two or three segments.</strong> Write down each rule, its purpose, expected size and the action it should support.</li>
-        <li><strong>Days 16–20: review the members.</strong> Inspect a sample of customer records. Check edge cases, overlapping segments and customers who should be excluded.</li>
-        <li><strong>Days 21–25: run a controlled activation.</strong> Use a relevant message or experience, respect consent and retain a holdout where the audience permits.</li>
-        <li><strong>Days 26–30: evaluate and refine.</strong> Compare the outcome with the baseline, calculate contribution where possible and keep, revise or retire the segment.</li>
-      </ol>
-      <p>This is a starting workflow, not a promise that every store can complete a reliable test in 30 days. Data availability, customer volume, buying cycles and campaign scale determine how quickly evidence can accumulate.</p>
-
-      <h2>11. What a useful segmentation analysis should deliver</h2>
-      <p>A decision-ready customer segmentation review should leave the business with more than a collection of labels. It should provide:</p>
-      <ul>
-        <li>A validated customer-level dataset and documented metric definitions.</li>
-        <li>A manageable set of segments tied to explicit commercial questions.</li>
-        <li>Segment size, purchase behavior and value comparisons.</li>
-        <li>Clear rules for inclusion, exclusion, overlap and refresh.</li>
-        <li>Recommended actions and the measures used to evaluate them.</li>
-        <li>A practical handover so the team can maintain and improve the segments.</li>
-      </ul>
-      <p>If your Shopify data is spread across orders, products and marketing tools, begin with a reliable customer and order baseline before building complex segments. Explore the <a href="/services/">e-commerce analytics services</a> or the <a href="/blog/shopify-customer-lifetime-value/">Shopify customer lifetime value guide</a> for related analysis.</p>
-
+      
+      
       <h2>Frequently asked questions</h2>
       <h3>What is customer segmentation in Shopify?</h3>
       <p>Customer segmentation in Shopify groups customer profiles using shared attributes or behaviors, such as order history, location, marketing subscription status, purchase value or RFM group. Shopify customer segments are dynamic, rule-based lists that update as customer data changes.</p>
