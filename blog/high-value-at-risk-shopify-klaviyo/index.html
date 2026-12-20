@@ -179,32 +179,24 @@
 
 
       <h2>3A. Use Shopify and Klaviyo RFM groups carefully</h2>
-      <p>Both platforms offer recency, frequency and monetary (RFM) analysis, but their scoring systems are not interchangeable.</p>
-      <ul>
-        <li><strong>Shopify:</strong> its RFM customer analysis assigns each dimension a score from 1 to 5 and places customers into 11 predefined groups. Scores are relative to the store's own customer distribution, not an industry benchmark. Shopify's group logic combines the recency score with the average of frequency and monetary scores.</li>
-        <li><strong>Klaviyo:</strong> its RFM report uses scores from 1 to 3. Its default recency bands are based on 180 and 365 days, while frequency and monetary thresholds use customer-data percentiles. The model's selected conversion metric, date range and editable thresholds affect the result.</li>
-      </ul>
-      <p>Use the native groups as a useful starting point, not a universal definition of churn. Shopify's <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports" target="_blank" rel="noopener noreferrer">RFM customer analysis documentation</a> explains its store-relative scoring and group logic. Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/17797937793179" target="_blank" rel="noopener noreferrer">RFM scoring guide</a> describes its own thresholds and model settings. Do not compare a Shopify score such as 244 directly with a Klaviyo score such as 221, or assume the labels mean exactly the same thing.</p>
-      <p>Klaviyo's RFM analysis has access requirements: its current <a href="https://help.klaviyo.com/hc/en-us/articles/17797889315355" target="_blank" rel="noopener noreferrer">setup documentation</a> specifies at least 500 purchasing customers, at least 180 days of order history, orders within the last 30 days and some customers with three or more orders. The feature is part of Advanced KDP and Personalization rather than the standard marketing application. Check your account's current eligibility and model settings before building a workflow around it.</p>
-      <p>For a practical priority list, combine the platform's RFM group with your own product-aware reorder timing, validated revenue or contribution measure, and campaign eligibility. This helps distinguish customers who are valuable but naturally purchase infrequently from customers whose behaviour has changed.</p>
-
+      <p>Shopify and Klaviyo both use recency, frequency and monetary value, but their models are different. Shopify scores each dimension from 1 to 5 and assigns 11 store-relative groups. Klaviyo uses a 1-to-3 scale, with recency bands and frequency/value thresholds based on its model settings. Do not compare a Shopify score such as 244 directly with a Klaviyo score.</p>
+      <p>Use the native groups as a starting point, then add product-aware reorder timing, a clearly defined value measure and campaign eligibility. Shopify explains its scoring in the <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports">RFM customer analysis documentation</a>. Klaviyo explains its model in the <a href="https://help.klaviyo.com/hc/en-us/articles/17797937793179">RFM scoring guide</a>.</p>
+      <p>Klaviyo's current RFM feature requires at least 500 purchasing customers, 180 days of order history, recent orders and customers with three or more orders. It is part of Advanced KDP and Personalization, not the standard marketing application. Check the current <a href="https://help.klaviyo.com/hc/en-us/articles/17797889315355">eligibility and setup requirements</a> before planning automation.</p>
       <h2>3B. Make the inactivity threshold reflect the product cycle</h2>
-      <p>Consider two illustrative customers. Customer A buys a replenishable product about every 45 days. At day 60 without another order, that customer is 15 days beyond the expected cycle and may deserve a review. Customer B buys a durable product about every 120 days. At day 60, that customer is only halfway through the expected cycle and should not be flagged as overdue on that basis alone.</p>
-      <p>These are examples, not recommended universal thresholds. Estimate reorder timing from completed repeat-purchase intervals, preferably within comparable product categories and customer cohorts. Use medians and the distribution of intervals, and check whether subscriptions, bundles, seasonality or stock availability change the expected cadence. Customers with only one purchase do not have an individual repeat interval, so assess them using comparable product or cohort patterns and keep the uncertainty visible.</p>
+      <p>Inactivity only becomes meaningful when compared with a plausible buying cycle. A cleanser buyer who has not reordered after 60 days may deserve review; a customer who bought a durable home product may naturally take much longer. These are product-specific patterns, not universal churn thresholds.</p>
+      <p>Estimate reorder intervals from completed repeat-purchase history within comparable products or categories. Review the median and distribution, and account for pack size, subscriptions, seasonality and one-off purchases. A one-time buyer has no personal repeat interval, so use a comparable cohort and keep the uncertainty visible.</p>
       <h3>Worked example: distinguish overdue customers from naturally infrequent buyers</h3>
-      <p>The fictional examples below show how a category-level rule changes the priority list. “Days overdue” is the number of days since the last order minus the category's expected reorder interval. A positive value means the customer is beyond that screening threshold; it does not mean the customer has churned.</p>
+      <p>Days overdue equals days since last order minus the category's expected interval. A positive number is a screening signal, not proof of churn.</p>
       <table>
-        <thead><tr><th>Customer</th><th>Primary category</th><th>Expected reorder interval</th><th>Days since last order</th><th>Days overdue</th><th>Historical net revenue</th><th>Initial review</th></tr></thead>
+        <thead><tr><th>Customer</th><th>Category</th><th>Expected interval</th><th>Days since order</th><th>Days overdue</th><th>Historical net revenue</th></tr></thead>
         <tbody>
-          <tr><td>A</td><td>Cleanser</td><td>45 days</td><td>63</td><td>18</td><td>$420</td><td>High-value and overdue</td></tr>
-          <tr><td>B</td><td>Home décor</td><td>120 days</td><td>70</td><td>Not overdue</td><td>$680</td><td>Normal buying interval</td></tr>
-          <tr><td>C</td><td>Supplement</td><td>30 days</td><td>38</td><td>8</td><td>$95</td><td>Overdue; lower historical value</td></tr>
-          <tr><td>D</td><td>Cleanser</td><td>45 days</td><td>52</td><td>7</td><td>$510</td><td>High-value and slightly overdue</td></tr>
+          <tr><td>A</td><td>Cleanser</td><td>45 days</td><td>63</td><td>18</td><td>$420</td></tr>
+          <tr><td>B</td><td>Home décor</td><td>120 days</td><td>70</td><td>Not overdue</td><td>$680</td></tr>
+          <tr><td>C</td><td>Supplement</td><td>30 days</td><td>38</td><td>8</td><td>$95</td></tr>
+          <tr><td>D</td><td>Cleanser</td><td>45 days</td><td>52</td><td>7</td><td>$510</td></tr>
         </tbody>
       </table>
-      <p>In this example, A and D merit a high-value review because they are beyond their category interval and have relatively high historical net revenue. C is overdue but may belong in a lower-priority or different treatment group. B should not be treated as overdue simply because 70 days have passed since purchase: its category's typical interval is longer.</p>
-      <p>The next step is not automatically to send a discount. Check each customer's recent orders, returns, service cases, stock availability, subscription status and channel consent. Then choose a relevant test, such as replenishment guidance for A, product education for D, or a separate lower-cost reminder for C. These example thresholds and values are fictional and are not industry benchmarks.</p>
-
+      <p>A and D merit a high-value review because they are beyond their category interval and have stronger historical revenue. C is overdue but lower value. B is not overdue under its longer buying cycle. All figures and intervals are fictional, not industry benchmarks. Before outreach, check recent orders, returns, service issues, stock and consent; do not default to a discount.</p>
       <h2>4. Create a transparent at-risk score</h2>
       <p>A simple rules-based score is often a better starting point than an opaque model. It makes the criteria easy to inspect and gives the team a baseline to test.</p>
       <p>For example, create three separate indicators:</p>
@@ -285,30 +277,17 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
       </table>
       <p>These tiers are operational labels, not predictive probabilities. Define the value threshold and “materially beyond” rule with the business, then evaluate whether each tier produces a useful incremental outcome.</p>
       <h2>7. Turn the list into a controlled retention test</h2>
-      <p>Once the audience is validated, review the customer journey before sending another promotion. A customer may have a service issue, a delayed delivery, a recent return or an active support conversation. Those cases may need a different response or suppression.</p>
-      <ol>
-        <li><strong>Check eligibility and consent.</strong> Respect channel permissions, unsubscribe status, suppression lists and applicable messaging requirements.</li>
-        <li><strong>Exclude recent purchasers.</strong> Refresh the audience before activation so customers who have just ordered do not receive an irrelevant win-back message.</li>
-        <li><strong>Match the message to the reason.</strong> Consider replenishment guidance, product education, new-use ideas or service follow-up before defaulting to a discount.</li>
-        <li><strong>Keep a holdout group.</strong> Where audience size allows, reserve a comparable group that does not receive the intervention.</li>
-        <li><strong>Measure incremental outcomes.</strong> Track repeat orders, net revenue and contribution over a suitable window, comparing the treated group with the holdout.</li>
-      </ol>
-      <p>Do not judge the test only by attributed revenue, opens or clicks. A holdout helps estimate whether the intervention changed purchasing behaviour beyond what would have happened anyway. Check audience size and randomisation quality before interpreting the result.</p>
-      <p>Set the outcome window before launch using the product's normal buying cycle. Report the number of eligible profiles, delivered messages, repeat purchasers, net revenue and contribution for both treatment and holdout groups. If the audience is too small for a reliable split, describe the result as directional rather than presenting it as causal evidence.</p>
-
-
+      <p>Review the customer journey before sending a message. Suppress recent purchasers and customers with unresolved delivery, return or service issues. Respect channel consent and choose a relevant action, such as replenishment guidance, product education or service follow-up, before considering an incentive.</p>
+      <p>Where audience size permits, keep a comparable holdout group. Set the outcome window before launch using the product's buying cycle, then compare repeat orders, net revenue and contribution between treatment and holdout groups. Opens, clicks and attributed revenue alone do not establish incremental impact. If the sample is too small, report the result as directional.</p>
       <h2>7A. Connect the Shopify analysis to Klaviyo safely</h2>
-      <p>A practical handoff should preserve the distinction between transaction truth, profile identity and messaging permission:</p>
       <ol>
-        <li><strong>Validate the Shopify order audience first.</strong> Keep a stable customer identifier, the analysis date, the value definition, the inactivity rule and the reason each customer qualified.</li>
-        <li><strong>Match profiles deliberately.</strong> Use the Shopify-to-Klaviyo integration and verify profile matches. Email addresses can change and duplicate profiles can exist, so do not assume an email-only join is always one-to-one.</li>
-        <li><strong>Pass only the fields needed for activation.</strong> Use an agreed customer key or controlled profile property, plus a segment label or review date. Avoid uploading unnecessary order-level or sensitive information.</li>
-        <li><strong>Recheck consent and suppression in Klaviyo immediately before sending.</strong> A customer appearing in an analytical export does not make them eligible for email or SMS. Apply the relevant channel's subscription, suppression and exclusion rules.</li>
-        <li><strong>Refresh exclusions.</strong> Remove customers who have purchased since the analysis, are in an unresolved service case, have a return or delivery issue requiring a different response, or have already received the same retention treatment.</li>
-        <li><strong>Measure the result.</strong> Preserve a holdout where practical and compare repeat purchase, net revenue and contribution over a purchase-cycle-appropriate window.</li>
+        <li><strong>Validate the Shopify audience.</strong> Keep a stable customer identifier, analysis date, value definition, inactivity rule and reason for inclusion.</li>
+        <li><strong>Match profiles carefully.</strong> Verify Shopify-to-Klaviyo profile matches; email addresses can change and duplicate profiles can exist.</li>
+        <li><strong>Transfer only necessary fields.</strong> Use an agreed customer key, segment label and review date rather than unnecessary order-level data.</li>
+        <li><strong>Recheck consent and suppression in Klaviyo.</strong> An analytical match does not make someone eligible for email or SMS.</li>
+        <li><strong>Refresh exclusions and measure.</strong> Remove recent purchasers and customers needing service follow-up; retain a holdout where practical.</li>
       </ol>
-      <p>Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/115005247088" target="_blank" rel="noopener noreferrer">profile documentation</a> explains how customer information is represented in profiles. Its Shopify integration can sync customer and order data, but the available fields and timing depend on integration settings. Verify the actual event and profile data in the account rather than assuming every historical field or status is present and current.</p>
-
+      <p>Check Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/115005247088">profile documentation</a> and verify the actual synced fields and event timing in the account. Do not assume every historical field or status is present and current.</p>
       <h2>8. Common mistakes to avoid</h2>
       <ul>
         <li>Using one inactivity threshold for every product category.</li>
@@ -319,15 +298,7 @@ ORDER BY c.lifetime_net_revenue DESC;</code></pre>
         <li>Claiming campaign impact from attributed revenue without a holdout or other credible comparison.</li>
       </ul>
 
-      <h2>What a decision-ready retention review should provide</h2>
-      <p>A useful analysis should show which customers are genuinely overdue relative to their buying pattern, how much historical value is at stake, which data limitations matter and what action should be tested first. It should also separate high-value customers who are simply between purchases from those whose behaviour has materially changed.</p>
-      <p>My <a href="/services/">Repeat Revenue Diagnostic</a> establishes the customer and order baseline, repeat-purchase and cohort patterns, customer-value context, findings and priorities, and a handover with next steps. It is a fixed-scope US$1,000 engagement, typically delivered in 7–10 business days after the data check. An NDA can be signed before business data is shared.</p>
-      <div class="article-next">
-        <div class="eyebrow">RELATED PRACTICAL GUIDE</div>
-        <h2>Start with a reliable repeat-purchase baseline.</h2>
-        <p>Read <a href="/blog/shopify-repeat-purchase-rate/">How to calculate your Shopify repeat purchase rate</a> before setting lifecycle inactivity thresholds.</p>
-        <a class="btn" href="/sample-analysis/">View the worked Shopify analysis ↗</a>
-      </div>
+      
       <h2>Frequently asked questions</h2>
       <h3>What makes a Shopify customer high value?</h3>
       <p>It depends on the business model and available cost data. Start with consistent net revenue, order frequency and recency. If product margin, fulfilment and other variable costs are reliable, include contribution. Do not describe revenue as profit.</p>
