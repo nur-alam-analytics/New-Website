@@ -11146,3 +11146,39 @@ body.ds8-home .report-preview-cards .report-preview-number{margin:34px 0 8px!imp
 body.ds8-home .report-preview-artifact-client{border-left-color:#d58b58!important;background:linear-gradient(132deg,#1b2d45 0%,#253d59 58%,#152b45 100%)!important}
 body.ds8-home .report-preview-cards .report-preview-disclosure{grid-column:1/-1!important;max-width:850px!important;margin:0!important;padding-left:13px!important;border-left:2px solid #c36b43!important;color:#687586!important;font-size:12px!important;line-height:1.65!important}
 @media(max-width:760px){body.ds8-home .report-preview-cards{grid-template-columns:1fr!important;max-width:560px!important;width:100%!important;margin-inline:auto!important}}
+
+/* Premium homepage typography: Manrope for editorial headings, Inter for clear body copy. */
+body.ds8-home{
+  --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --display-font:"Manrope","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-family:var(--font)!important;
+}
+body.ds8-home :where(h1,h2,h3,h4,h5,h6){
+  font-family:var(--display-font)!important;
+  font-optical-sizing:auto;
+  font-synthesis:none;
+}
+body.ds8-home :where(p,a,li,button,small,strong,span,label,figcaption,th,td){
+  font-family:var(--font)!important;
+  font-optical-sizing:auto;
+  font-synthesis:none;
+}
+body.ds8-home .hero-copy .eyebrow{
+  max-width:100%;
+  margin-bottom:16px;
+  color:#ffad96!important;
+  font-family:var(--display-font)!important;
+  font-size:11px!important;
+  font-weight:750!important;
+  line-height:1.55!important;
+  letter-spacing:.135em!important;
+  text-wrap:balance;
+}
+@media(max-width:640px){
+  body.ds8-home .hero-copy .eyebrow{
+    max-width:100%;
+    font-size:9.5px!important;
+    letter-spacing:.105em!important;
+    line-height:1.6!important;
+  }
+}
