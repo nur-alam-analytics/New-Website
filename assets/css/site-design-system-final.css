@@ -418,8 +418,8 @@ html body.ds8-home main #experience .academic-takeaway>span{
 
 /* Homepage: refine the three-principle value section without changing its content. */
 html body.ds8-home main #why-us{
-  padding-top:clamp(58px,6vw,76px)!important;
-  padding-bottom:clamp(58px,6vw,76px)!important;
+  
+  
   background:#10233F!important;
   color:#FFFFFF!important;
 }
@@ -475,8 +475,8 @@ html body.ds8-home main #why-us .principle-grid p{
 }
 @media(max-width:600px){
   html body.ds8-home main #why-us{
-    padding-top:48px!important;
-    padding-bottom:48px!important;
+    
+    
   }
   html body.ds8-home main #why-us .section-heading{
     margin-bottom:23px!important;
@@ -501,8 +501,8 @@ html body.ds8-home main #why-us .principle-grid p{
 
 /* Homepage process section: clear, consistent three-step presentation. */
 html body.ds8-home main #how-i-work{
-  padding-top:clamp(58px,6vw,76px)!important;
-  padding-bottom:clamp(58px,6vw,76px)!important;
+  
+  
   background:#F6F8FA!important;
   background-image:none!important;
   color:#10233F!important;
@@ -574,8 +574,8 @@ html body.ds8-home main #how-i-work .process-grid p{
 }
 @media(max-width:600px){
   html body.ds8-home main #how-i-work{
-    padding-top:48px!important;
-    padding-bottom:48px!important;
+    
+    
   }
   html body.ds8-home main #how-i-work .section-heading{
     margin-bottom:23px!important;
@@ -598,8 +598,8 @@ html body.ds8-home main #how-i-work .process-grid p{
 
 /* Homepage insights: align the featured guide and topic cards with the brand system. */
 html body.ds8-home main #insights{
-  padding-top:clamp(58px,6vw,76px)!important;
-  padding-bottom:clamp(58px,6vw,76px)!important;
+  
+  
   background:#FFFFFF!important;
   background-image:none!important;
   color:#10233F!important;
@@ -745,8 +745,8 @@ html body.ds8-home main #insights .section-more:hover{
 }
 @media(max-width:600px){
   html body.ds8-home main #insights{
-    padding-top:48px!important;
-    padding-bottom:48px!important;
+    
+    
   }
   html body.ds8-home main #insights .section-heading{
     margin-bottom:23px!important;
@@ -775,8 +775,8 @@ html body.ds8-home main #insights .section-more:hover{
 
 /* Homepage FAQ: calm, accessible accordion styling consistent with the site system. */
 html body.ds8-home main #faq{
-  padding-top:clamp(58px,6vw,76px)!important;
-  padding-bottom:clamp(58px,6vw,76px)!important;
+  
+  
   background:#F6F8FA!important;
   background-image:none!important;
   color:#10233F!important;
@@ -875,8 +875,8 @@ html body.ds8-home main #faq .ds8-home-faq-list summary:focus-visible{
 }
 @media(max-width:600px){
   html body.ds8-home main #faq{
-    padding-top:48px!important;
-    padding-bottom:48px!important;
+    
+    
   }
   html body.ds8-home main #faq .section-heading{
     margin-bottom:20px!important;
@@ -1105,8 +1105,8 @@ html body.ds8-home{
   --home-soft:#F6F8FA;
 }
 html body.ds8-home main > .ds8-section{
-  padding-top:clamp(58px,6vw,76px)!important;
-  padding-bottom:clamp(58px,6vw,76px)!important;
+  
+  
 }
 html body.ds8-home main .section-heading h2{
   max-width:760px!important;
@@ -1175,8 +1175,8 @@ html body.ds8-home summary:focus-visible{
 }
 @media(max-width:600px){
   html body.ds8-home main > .ds8-section{
-    padding-top:48px!important;
-    padding-bottom:48px!important;
+    
+    
   }
   html body.ds8-home main .section-heading h2{
     font-size:clamp(27px,7vw,32px)!important;
@@ -1192,3 +1192,78 @@ html body.ds8-home summary:focus-visible{
     transition:none!important;
   }
 }
+
+/* Homepage spacing system: one shared rhythm for all major content sections. */
+html body.ds8-home main > section.ds8-section:is(#services,#sample-report-preview,#case-studies,#client-stories,#experience,#why-us,#how-i-work,#insights,#faq){
+  padding-top:clamp(44px,4.7vw,60px)!important;
+  padding-bottom:clamp(44px,4.7vw,60px)!important;
+}
+html body.ds8-home main > section.ds8-capability-strip#tools-methods{
+  padding-top:18px!important;
+  padding-bottom:19px!important;
+}
+html body.ds8-home main > section.ds8-hero{
+  padding-top:54px!important;
+  padding-bottom:50px!important;
+}
+html body.ds8-home main > section.ds8-report-preview#sample-report-preview{
+  padding-top:52px!important;
+  padding-bottom:52px!important;
+}
+html body.ds8-home main #experience .experience-journey{
+  margin-top:26px!important;
+}
+html body.ds8-home main #experience .experience-card{
+  min-height:250px!important;
+}
+html body.ds8-home main #why-us .principle-grid article{
+  min-height:130px!important;
+}
+html body.ds8-home main #how-i-work .process-grid article{
+  min-height:160px!important;
+}
+html body.ds8-home main #insights .insight-topic{
+  min-height:190px!important;
+}
+html body.ds8-home main #services .service-card{
+  min-height:205px!important;
+}
+html body.ds8-home main .section-heading{
+  margin-bottom:25px!important;
+}
+html body.ds8-home main #sample-report-preview .report-preview-inner{
+  gap:clamp(28px,4vw,54px)!important;
+}
+html body.ds8-home main #sample-report-preview .report-preview-cards .report-preview-artifact{
+  min-height:300px!important;
+}
+@media(max-width:600px){
+  html body.ds8-home main > section.ds8-section:is(#services,#sample-report-preview,#case-studies,#client-stories,#experience,#why-us,#how-i-work,#insights,#faq){
+    padding-top:36px!important;
+    padding-bottom:36px!important;
+  }
+  html body.ds8-home main > section.ds8-capability-strip#tools-methods{
+    padding-top:15px!important;
+    padding-bottom:15px!important;
+  }
+  html body.ds8-home main > section.ds8-hero{
+    padding-top:40px!important;
+    padding-bottom:38px!important;
+  }
+  html body.ds8-home main > section.ds8-report-preview#sample-report-preview{
+    padding-top:38px!important;
+    padding-bottom:38px!important;
+  }
+  html body.ds8-home main #experience .experience-card{
+    min-height:0!important;
+  }
+  html body.ds8-home main #services .service-card,
+  html body.ds8-home main #insights .insight-topic,
+  html body.ds8-home main #how-i-work .process-grid article{
+    min-height:0!important;
+  }
+  html body.ds8-home main .section-heading{
+    margin-bottom:20px!important;
+  }
+}
+
