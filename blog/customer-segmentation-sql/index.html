@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://nuralamanalytics.com/blog/customer-segmentation-sql/">
-  <title>Customer Segmentation SQL: PostgreSQL RFM Tutorial &amp; Examples | Nuralam Analytics</title>
-  <meta name="description" content="Build customer segments in PostgreSQL with runnable sample e-commerce data, RFM scoring, customer-level SQL, validation checks and practical segment rules.">
+  <title>Customer Segmentation SQL: PostgreSQL RFM Tutorial | Nuralam Analytics</title>
+  <meta name="description" content="Learn customer segmentation in PostgreSQL with sample e-commerce data, validated customer metrics, RFM scoring, SQL segment rules and practical activation guidance.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,10 +107,10 @@
       <p>The example uses PostgreSQL and an assumed cleaned table named <code>orders_clean</code>. It is not ShopifyQL. Shopify's own customer segment editor uses ShopifyQL, while this tutorial uses standard PostgreSQL syntax against data that has already been loaded into your database. See Shopify's <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/create-customer-segments">customer segment creation guide</a> for the native workflow.</p>
 
       <h2>2. Define the data grain and load a small test dataset</h2>
-      <p>Assume <code>orders_clean</code> contains one row per qualifying order with <code>order_id</code>, <code>customer_id</code>, <code>order_date</code>, <code>net_sales</code> and <code>financial_status</code>. This is an illustrative schema, not a claim about Shopify's raw export column names. Map your actual fields before running the queries.</p>
+      <p>Assume <code>orders_clean</code> contains one row per qualifying order with <code>order_id</code>, <code>customer_id</code>, <code>order_date</code>, <code>net_sales</code> and <code>financial_status</code>. This is an illustrative schema, not a claim about Shopify's raw export column names. Map your actual fields before running the queries. The tutorial uses lifetime qualifying orders and sales up to a fixed reporting date; it does not apply a rolling 12-month window. Choose and document an observation window that matches the decision you need to make.</p>
       <p>The following small dataset makes the tutorial reproducible. Run it in a dedicated test database or development schema, not over a production table. Then use the views in the next sections. The dates are fixed so the expected recency values remain stable; if you rerun the exercise later, keep the reporting date in Section 4 aligned with these sample dates.</p>
       <pre><code>CREATE TABLE orders_clean (
-    order_id          text PRIMARY KEY,
+    order_id          text NOT NULL,
     customer_id       text NOT NULL,
     order_date        date NOT NULL,
     net_sales         numeric(12, 2) NOT NULL,
@@ -151,7 +151,7 @@ SELECT financial_status, COUNT(*) AS orders,
 FROM orders_clean
 GROUP BY financial_status
 ORDER BY orders DESC;</code></pre>
-      <p>Investigate duplicate IDs rather than deleting them automatically. Also resolve missing net sales before aggregation; silently allowing <code>SUM</code> to skip null values can understate customer value. For this tutorial, assume paid orders are eligible and the sample contains no missing values. Adapt that rule to your store and document how partially refunded orders are adjusted.</p>
+      <p>Investigate duplicate IDs rather than deleting them automatically. This check is meaningful on a staging or imported table; a primary-key constraint on a cleaned table would already reject duplicate IDs. Resolve duplicates before calculating revenue, because <code>COUNT(DISTINCT order_id)</code> protects the order count but does not prevent duplicated <code>net_sales</code> from being summed twice. Also resolve missing values before aggregation; silently allowing <code>SUM</code> to skip nulls can understate customer value. For this tutorial, assume paid orders are eligible and the sample contains no missing values. Adapt that rule to your store and document how partially refunded orders are adjusted.</p>
 
       <h2>4. Create one row per customer</h2>
       <p>Aggregate qualifying orders into a customer-level view. Keeping the analysis date in the calculation makes recency reproducible:</p>
@@ -173,9 +173,10 @@ WHERE o.financial_status = 'paid'
   AND o.customer_id IS NOT NULL
   AND o.order_id IS NOT NULL
   AND o.order_date IS NOT NULL
+  AND o.order_date <= p.as_of_date
   AND o.net_sales IS NOT NULL
 GROUP BY o.customer_id, p.as_of_date;</code></pre>
-      <p>This creates one row per customer using a fixed reporting date of 20 December 2026, so the sample's recency values are reproducible. Change that date when refreshing the analysis; do not compare cohorts or runs that use different cutoffs without accounting for the difference. The result is historical net sales, not profit; reliable product and variable-cost data is needed for contribution.</p>
+      <p>This creates one row per customer using a fixed reporting date of 20 December 2026, so the sample's recency values are reproducible. The upper-date filter prevents orders after the reporting date from leaking into the historical metrics. Change the date when refreshing the analysis; do not compare runs with different cutoffs without accounting for the difference. The result is historical net sales, not profit; reliable product and variable-cost data is needed for contribution.</p>
       <h3>Expected customer-level results</h3>
       <p>For the sample data and reporting date above, the customer metrics should be:</p>
       <table>
@@ -191,7 +192,7 @@ GROUP BY o.customer_id, p.as_of_date;</code></pre>
       <p>These are illustrative results from the nine inserted orders, not Shopify benchmark data.</p>
 
       <h2>5. Calculate RFM scores with PostgreSQL window functions</h2>
-      <p>RFM means recency, frequency and monetary value: days since the latest order, qualifying order count and historical net sales. The query below uses <code>NTILE(5)</code> to create five approximately equal-sized groups for each measure.</p>
+      <p>RFM means recency, frequency and monetary value: days since the latest order, qualifying order count and historical net sales. The query below uses <code>NTILE(5)</code> to create five approximately equal-sized groups for each measure. These sample records demonstrate SQL mechanics only. Five customers are far too few for meaningful quintile-based customer ranking or commercial decisions; use a sufficiently large, representative population for real segmentation.</p>
       <pre><code>CREATE OR REPLACE VIEW customer_scores_view AS
 SELECT
     *,
@@ -206,7 +207,7 @@ SELECT
     ) AS monetary_score
 FROM customer_metrics_view;</code></pre>
       <p>All three scores run from 1 (least favorable) to 5 (most favorable). Recency is ordered by days descending so customers with the longest gaps receive the lowest score. Frequency and monetary value are ordered ascending so customers with fewer orders or lower spend receive lower scores, while higher values receive higher scores.</p>
-      <p><code>NTILE</code> distributes rows as evenly as possible and can split customers with tied values across bucket boundaries. The customer ID tie-breaker makes the split deterministic, but does not make the underlying values different. If ties should stay together, consider <code>CUME_DIST()</code> and fixed percentile bands instead; bucket sizes may then be uneven. If the population has fewer than five customers, it cannot produce five populated buckets. Read the <a href="https://www.postgresql.org/docs/current/functions-window.html">PostgreSQL window-function documentation</a> before choosing the method.</p>
+      <p><code>NTILE</code> distributes rows as evenly as possible and can split customers with tied values across bucket boundaries. The customer ID tie-breaker makes the split deterministic, but it can assign different scores to customers with identical behavior. If ties should stay together, use value-based thresholds or percentile bands that preserve peer groups; bucket sizes may then be uneven. A population with fewer than five customers cannot populate all five buckets. For small or highly tied populations, fixed business rules are often easier to explain than forced quintiles. See the <a href="https://www.postgresql.org/docs/current/functions-window.html">PostgreSQL window-function documentation</a>.</p>
 
       <h2>6. Turn scores into readable customer segments</h2>
       <p>Teams need interpretable labels as well as scores. This example applies transparent, mutually exclusive rules to the scored view:</p>
@@ -248,7 +249,7 @@ FROM customer_scores_view;</code></pre>
 FROM customer_segments_view
 GROUP BY customer_segment
 ORDER BY net_sales DESC;</code></pre>
-      <p>These percentages describe the customers in the analysed population, not every email subscriber or store visitor. For the sample data, the summary should contain five customers across five segment labels, with each segment representing 20% of the analysed customers. Investigate unexpected segment sizes and reconcile customer counts and net sales to the source totals before interpreting the result.</p>
+      <p>These percentages describe the customers in the analysed population, not every email subscriber or store visitor. For the sample data, the summary should contain five customers across five segment labels, with each segment representing 20% of the analysed customers. That distribution is an artefact of the tiny example, not a target. Investigate unexpected segment sizes and reconcile customer counts and net sales to the source totals before interpreting the result.</p>
       <h3>Add product-category affinity when it changes the decision</h3>
       <p>RFM does not show which product family a customer prefers. If a validated order-line table is available, calculate category behavior separately:</p>
       <pre><code>SELECT
