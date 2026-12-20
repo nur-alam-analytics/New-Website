@@ -258,6 +258,49 @@ SELECT
 FROM customer_scores
 ORDER BY monetary_score DESC, frequency_score DESC;</code></pre>
       <p>PostgreSQL window functions calculate values across related rows while preserving the individual customer rows. <code>NTILE</code> distributes the ordered population into buckets as evenly as possible. Read the official <a href="https://www.postgresql.org/docs/current/functions-window.html">PostgreSQL window function documentation</a> for its behavior and available functions.</p>
+      <p>There is an important trade-off: <code>NTILE</code> can place customers with the same frequency or monetary value into different buckets when a bucket boundary falls between them. If keeping equal values together matters more than having nearly equal-sized groups, use <code>CUME_DIST()</code> and convert its cumulative proportion into five bands:</p>
+      <pre><code>WITH ranked AS (
+    SELECT
+        customer_id,
+        recency_days,
+        order_count,
+        historical_net_sales,
+        CUME_DIST() OVER (
+            ORDER BY recency_days DESC
+        ) AS recency_position,
+        CUME_DIST() OVER (
+            ORDER BY order_count ASC
+        ) AS frequency_position,
+        CUME_DIST() OVER (
+            ORDER BY historical_net_sales ASC
+        ) AS monetary_position
+    FROM customer_metrics_view
+)
+SELECT
+    *,
+    CASE
+        WHEN recency_position &lt;= 0.20 THEN 1
+        WHEN recency_position &lt;= 0.40 THEN 2
+        WHEN recency_position &lt;= 0.60 THEN 3
+        WHEN recency_position &lt;= 0.80 THEN 4
+        ELSE 5
+    END AS recency_score,
+    CASE
+        WHEN frequency_position &lt;= 0.20 THEN 1
+        WHEN frequency_position &lt;= 0.40 THEN 2
+        WHEN frequency_position &lt;= 0.60 THEN 3
+        WHEN frequency_position &lt;= 0.80 THEN 4
+        ELSE 5
+    END AS frequency_score,
+    CASE
+        WHEN monetary_position &lt;= 0.20 THEN 1
+        WHEN monetary_position &lt;= 0.40 THEN 2
+        WHEN monetary_position &lt;= 0.60 THEN 3
+        WHEN monetary_position &lt;= 0.80 THEN 4
+        ELSE 5
+    END AS monetary_score
+FROM ranked;</code></pre>
+      <p>This alternative assumes <code>customer_metrics_view</code> contains one row per customer and the three metrics shown. It keeps tied values together, but bucket sizes can become uneven, especially when many customers have the same order count. Choose the method that fits the decision, then inspect the resulting score ranges before naming segments.</p>
       <div class="article-callout"><strong>Interpret the score direction correctly</strong><p>In this query, a score of 1 is the least favorable bucket and 5 is the most favorable bucket for all three dimensions. Recency is sorted ascending so the most recent buyers receive higher scores. This convention is not universal: always document the direction before interpreting an RFM code.</p></div>
 
       <h2>6. Turn scores into readable customer segments</h2>
