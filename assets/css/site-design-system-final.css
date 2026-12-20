@@ -192,3 +192,87 @@ html body.ds8-home footer.na-footer .na-footer-bottom a:hover{color:#FFAA92!impo
 html body.ds8-home footer.na-footer .na-footer-bottom{border-top:1px solid rgba(231,237,245,.2)!important}
 html body.ds8-home :is(a,button):focus-visible{outline:3px solid #F16B4B!important;outline-offset:3px!important}
 @media(prefers-reduced-motion:reduce){html body.ds8-home *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Homepage evidence sections: distinguish portfolio analysis from client work. */
+html body.ds8-home main #case-studies .portfolio-confidentiality{
+  max-width:820px!important;
+  margin:20px 0 0!important;
+  padding:14px 17px!important;
+  border:1px solid #DCE4ED!important;
+  border-left:3px solid #F16B4B!important;
+  border-radius:5px!important;
+  background:#F6F8FA!important;
+}
+html body.ds8-home main #case-studies .portfolio-confidentiality p{
+  margin:0!important;
+  color:#526174!important;
+  font-size:12px!important;
+  line-height:1.65!important;
+}
+html body.ds8-home main #case-studies .portfolio-confidentiality strong{
+  color:#10233F!important;
+  font-weight:750!important;
+}
+html body.ds8-home main #case-studies .case-card{
+  border:1px solid #E2E7ED!important;
+  border-top:3px solid #F16B4B!important;
+  border-radius:6px!important;
+  background:#FFFFFF!important;
+  box-shadow:0 5px 18px rgba(16,35,63,.045)!important;
+}
+html body.ds8-home main #case-studies .case-card .case-context{
+  color:#65748A!important;
+}
+html body.ds8-home main #case-studies .case-card .card-link{
+  color:#A94F00!important;
+  font-weight:700!important;
+  text-decoration:underline!important;
+  text-decoration-color:rgba(169,79,0,.35)!important;
+  text-underline-offset:4px!important;
+}
+html body.ds8-home main #case-studies .case-card .card-link:hover{
+  color:#843D00!important;
+  text-decoration-color:#843D00!important;
+}
+html body.ds8-home main #client-stories{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+html body.ds8-home main #client-stories .client-story-heading{
+  max-width:820px!important;
+}
+html body.ds8-home main #client-stories .client-story-heading>p:last-child{
+  max-width:690px!important;
+  color:#526174!important;
+}
+html body.ds8-home main #client-stories .client-story-slide{
+  border:1px solid #E2E7ED!important;
+  border-radius:7px!important;
+  background:#FFFFFF!important;
+  box-shadow:0 8px 26px rgba(16,35,63,.055)!important;
+}
+html body.ds8-home main #client-stories .client-story-slide-heading{
+  border-bottom:1px solid #E8ECF1!important;
+}
+html body.ds8-home main #client-stories .client-story-index{
+  color:#A94F00!important;
+}
+html body.ds8-home main #client-stories .client-story-narrative article{
+  border-top:2px solid #F16B4B!important;
+  box-shadow:none!important;
+}
+html body.ds8-home main #client-stories .client-story-nav{
+  border-color:#D7DEE7!important;
+  color:#10233F!important;
+  background:#FFFFFF!important;
+}
+html body.ds8-home main #client-stories .client-story-nav:not(:disabled):hover{
+  border-color:#F16B4B!important;
+  color:#A94F00!important;
+  background:#FFF8F5!important;
+}
+@media(max-width:760px){
+  html body.ds8-home main #case-studies .portfolio-confidentiality{padding:13px 14px!important;}
+  html body.ds8-home main #client-stories .client-story-slide{border-radius:5px!important;}
+}
