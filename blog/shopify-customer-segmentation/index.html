@@ -63,7 +63,7 @@
   <link rel="stylesheet" href="/assets/css/typography-system.css?v=20261217-orange-system1">
   <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=article-home-alignment-20261218">
   <link rel="stylesheet" href="/assets/css/pages/blog-article-home.css?v=insights-article-ux-20261219-1">
-  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=article-contrast-20261220-1">
+  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=article-editorial-system-20261220-2">
   <link rel="stylesheet" href="/assets/css/chatbot.css?v=20261218-restore1">
 </head>
 <body class="ds8-home ds8-article-page">
@@ -166,6 +166,7 @@ WHERE orders &gt;= 2 AND amount_spent &gt;= 250
 ORDER BY amount_spent DESC</code></pre>
       <p>This is an illustrative ShopifyQL customer-segment query, not standard SQL. The threshold is arbitrary and should be replaced with a value justified by the store's own economics. Check the current <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/create-customer-segments">Shopify instructions for creating customer segments</a> and <a href="https://help.shopify.com/en/manual/customers/customer-segmentation/reference-guide">customer segment reference guide</a> before using filters in a live store.</p>
       <p>For more advanced analysis, a separate customer-level dataset can combine order history, product categories, refunds, discounts, acquisition information and cost data. That work may be done in a warehouse or analytics tool. Do not assume that ShopifyQL, PostgreSQL and the Shopify Admin segment editor use the same syntax or expose identical fields.</p>
+      <p>If you want to implement customer-level scoring and segment labels in a database, continue with our hands-on <a href="/blog/customer-segmentation-sql/">PostgreSQL customer segmentation using SQL tutorial</a>. It covers the data preparation, RFM scoring and validation steps separately from Shopify's native segment editor.</p>
 
       <h2>6. Make segment definitions reliable</h2>
       <p>A segment is only as useful as the data and rules behind it. Before activating a segment, document the following:</p>
@@ -253,13 +254,21 @@ ORDER BY amount_spent DESC</code></pre>
       <p class="article-back-link"><a href="/blog/">← Back to all analytics guides</a></p>
     </div>
     <aside class="article-sidebar">
-      <div class="sidebar-card"><p class="sidebar-label">RELATED GUIDES</p><a href="/blog/high-value-at-risk-shopify-klaviyo/">Identify high-value at-risk customers</a><a href="/blog/shopify-repeat-purchase-rate/">Calculate Shopify repeat purchase rate</a><a href="/blog/shopify-customer-lifetime-value/">Calculate Shopify customer lifetime value</a></div>
+      <div class="sidebar-card"><p class="sidebar-label">RELATED GUIDES</p><a href="/blog/high-value-at-risk-shopify-klaviyo/">Identify high-value at-risk customers</a><a href="/blog/shopify-repeat-purchase-rate/">Calculate Shopify repeat purchase rate</a><a href="/blog/shopify-customer-lifetime-value/">Calculate Shopify customer lifetime value</a><a href="/blog/customer-segmentation-sql/">Build customer segments using PostgreSQL SQL</a></div>
       <div class="sidebar-card"><p class="sidebar-label">NEED A CLEARER CUSTOMER BASELINE?</p><p>Explore the Repeat Revenue Diagnostic for a focused review of customer and order data, repeat purchasing and customer value.</p><a href="/services/">Explore analytics services →</a></div>
     </aside>
   </article>
 </main>
-<footer class="ds8-footer">
-  <div class="ds8-container"><p>© 2026 Nuralam Analytics. Customer intelligence and revenue analytics.</p><p><a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a></p></div>
+<footer class="na-footer" aria-label="Site footer">
+  <div class="na-footer-inner">
+    <div class="na-footer-brand">
+      <a href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics" width="200" height="64" loading="lazy" decoding="async"></a>
+      <p class="na-footer-tagline">Clearer evidence. Better commercial decisions.</p>
+    </div>
+    <nav class="na-footer-column" aria-label="Explore"><h2>Explore</h2><a href="/">Home</a><a href="/work-with-me/">Work With Me</a><a href="/services/">Services</a><a href="/case-studies/">Case Studies</a><a href="/blog/">Insights</a></nav>
+    <nav class="na-footer-column" aria-label="Connect"><h2>Connect</h2><a href="/contact/">Contact</a><a href="https://github.com/nur-alam-analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:hello@nuralamanalytics.com">Email</a></nav>
+  </div>
+  <div class="na-footer-bottom"><span>© 2026 Nur A Alam</span><a href="/privacy/">Privacy</a></div>
 </footer>
 <script src="/assets/js/chatbot.js?v=20261218-restore1" defer></script>
 </body>
