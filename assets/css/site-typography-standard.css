@@ -890,9 +890,9 @@ html body.work-with-me-page main .final-cta .eyebrow {
 html body.work-with-me-page main :is(.offer,.service-grid article,.steps article) {
   border:1px solid #E2E7ED !important;
   border-top:3px solid #F16B4B !important;
-  border-radius:8px !important;
+  border-radius:4px !important;
   background:#FFFFFF !important;
-  box-shadow:0 7px 22px rgba(16,35,63,.045) !important;
+  box-shadow:0 4px 16px rgba(16,35,63,.045) !important;
 }
 html body.work-with-me-page main :is(.offer,.service-grid article,.steps article):hover {
   border-color:#F16B4B !important;
@@ -918,7 +918,7 @@ html body.work-with-me-page main :is(.offer,.service-grid article,.steps article
 }
 @media(max-width:760px) {
   html body.work-with-me-page main :is(.offer,.service-grid article,.steps article) {
-    border-radius:8px !important;
+    border-radius:4px !important;
   }
 }
 
