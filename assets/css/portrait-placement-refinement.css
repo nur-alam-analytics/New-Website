@@ -111,3 +111,80 @@ body.work-with-me-page main .hero .work-portrait figcaption span{
   body.work-with-me-page main .hero .work-portrait{width:min(100%,340px)!important}
   body.work-with-me-page main .hero .work-portrait img{max-height:420px!important}
 }
+
+/* Homepage hero balance: centered composition without reintroducing the portrait. */
+html body.ds8-home main#main > section.ds8-hero{
+  padding:clamp(72px,8.2vw,104px) 0 clamp(68px,7.4vw,92px)!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-inner{
+  display:flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+  width:min(100% - 48px, 1140px)!important;
+  margin-inline:auto!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-copy{
+  width:100%!important;
+  max-width:850px!important;
+  margin:0 auto!important;
+  text-align:center!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-copy .eyebrow{
+  margin:0 auto 18px!important;
+  text-align:center!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-copy h1{
+  max-width:850px!important;
+  margin:0 auto 22px!important;
+  text-align:center!important;
+  text-wrap:balance!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-lede{
+  max-width:730px!important;
+  margin:0 auto!important;
+  text-align:center!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-note{
+  margin:20px auto 0!important;
+  text-align:center!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-actions{
+  justify-content:center!important;
+  gap:24px!important;
+  margin:30px auto 0!important;
+}
+@media(max-width:900px){
+  html body.ds8-home main#main > section.ds8-hero{
+    padding:68px 0 64px!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-copy{max-width:760px!important;}
+}
+@media(max-width:640px){
+  html body.ds8-home main#main > section.ds8-hero{
+    padding:54px 0 50px!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-inner{
+    width:calc(100% - 36px)!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-copy h1{
+    margin-bottom:18px!important;
+    font-size:clamp(36px,9.2vw,46px)!important;
+    line-height:1.08!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-lede{
+    max-width:540px!important;
+    font-size:15px!important;
+    line-height:1.65!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-note{
+    margin-top:16px!important;
+    font-size:12px!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-actions{
+    flex-direction:column!important;
+    align-items:center!important;
+    gap:15px!important;
+    margin-top:24px!important;
+  }
+}
+
