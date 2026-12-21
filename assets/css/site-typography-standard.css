@@ -1704,3 +1704,81 @@ html body.case-studies-index :is(a,button):focus-visible {
   html body.case-studies-index main .study-card { padding:21px !important; }
   html body.case-studies-index main .cta-inner { align-items:flex-start !important; }
 }
+
+
+/* WORK WITH ME HERO — enforce readable contrast across every hero text element. */
+html body.work-with-me-page main > section.hero {
+  background:linear-gradient(112deg,#142542 0%,#172D50 60%,#10213D 100%) !important;
+  color:#FFFFFF !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy,
+html body.work-with-me-page main > section.hero .hero-copy :is(h1,p,span,strong,em) {
+  opacity:1 !important;
+  visibility:visible !important;
+  mix-blend-mode:normal !important;
+  filter:none !important;
+  text-shadow:none !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy h1 {
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy h1 em {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy > .eyebrow {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy > p:not(.eyebrow) {
+  color:#E7EDF5 !important;
+  -webkit-text-fill-color:#E7EDF5 !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy > .hero-lead {
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy .actions .text-link {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+  font-weight:700 !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy .actions .button {
+  background:#F16B4B !important;
+  border-color:#F16B4B !important;
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy .small-note {
+  color:#E7EDF5 !important;
+  -webkit-text-fill-color:#E7EDF5 !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy .hero-meta {
+  border-top-color:rgba(255,255,255,.28) !important;
+}
+html body.work-with-me-page main > section.hero .hero-copy .hero-meta span {
+  color:#D8E2EF !important;
+  -webkit-text-fill-color:#D8E2EF !important;
+}
+html body.work-with-me-page main > section.hero .work-portrait {
+  background:#FFFFFF !important;
+  border-color:#D8E1EA !important;
+}
+html body.work-with-me-page main > section.hero .work-portrait figcaption,
+html body.work-with-me-page main > section.hero .work-portrait figcaption strong {
+  color:#10233F !important;
+  -webkit-text-fill-color:#10233F !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body.work-with-me-page main > section.hero .work-portrait figcaption span {
+  color:#536274 !important;
+  -webkit-text-fill-color:#536274 !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body.work-with-me-page main > section.hero a:focus-visible {
+  outline:3px solid #FFB29D !important;
+  outline-offset:4px !important;
+}
