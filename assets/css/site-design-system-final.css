@@ -3436,3 +3436,17 @@ html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-her
 @media(prefers-reduced-motion:reduce){
   html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.40!important}
 }
+
+/* Premium chart finish: crisp bars, restrained contrast, clear foreground copy. */
+html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{
+  opacity:.58!important;
+  mix-blend-mode:normal!important;
+  filter:none!important;
+}
+html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.60!important;}
+@media(max-width:760px){
+  html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.28!important;}
+}
+@media(prefers-reduced-motion:reduce){
+  html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.42!important;}
+}
