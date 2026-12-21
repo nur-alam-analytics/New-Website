@@ -1,0 +1,17 @@
+/* FINAL SITE-WIDE CONTENT VISIBILITY GUARD
+   Loaded after page styles so essential copy never depends on reveal scripts or animation state.
+   Layout, display, responsive behaviour and intentional hidden states are preserved. */
+html body main :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,small,strong,em,a,button),
+html body main [data-reveal],
+html body main .na-reveal {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+html body main :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,small,strong,em,a,button)[data-reveal],
+html body main :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,small,strong,em,a,button).na-reveal {
+  transform: none !important;
+}
+html body main [hidden],
+html body main [aria-hidden="true"] {
+  visibility: hidden !important;
+}
