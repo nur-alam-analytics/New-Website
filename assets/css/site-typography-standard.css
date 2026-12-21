@@ -1034,6 +1034,33 @@ html body.ds8-services-page :is(a,button,summary):focus-visible {
 }
 
 
+/* SERVICES PAGE — align offer cards with the homepage card system. */
+html body.ds8-services-page main .ds8-offers .ds8-offer {
+  margin:0 0 16px !important;
+  padding:26px 24px !important;
+  border:1px solid #E1E6EC !important;
+  border-top:3px solid #F16B4B !important;
+  border-radius:4px !important;
+  background:#FFFFFF !important;
+  box-shadow:0 5px 18px rgba(20,38,65,.055) !important;
+}
+html body.ds8-services-page main .ds8-offers .ds8-offer:last-child {
+  margin-bottom:0 !important;
+  border-bottom:1px solid #E1E6EC !important;
+}
+html body.ds8-services-page main .ds8-offers .ds8-offer:hover {
+  border-color:#CCD7E3 !important;
+  border-top-color:#F16B4B !important;
+  box-shadow:0 13px 28px rgba(20,38,65,.11) !important;
+}
+@media(max-width:760px) {
+  html body.ds8-services-page main .ds8-offers .ds8-offer {
+    padding:22px 18px !important;
+    margin-bottom:12px !important;
+    border-radius:4px !important;
+  }
+}
+
 /* HOMEPAGE FINAL NORMALIZATION
    Scoped to the homepage so legacy blue/grey theme rules cannot leak into
    navigation, content sections or footer. The hero artwork and chart colours
