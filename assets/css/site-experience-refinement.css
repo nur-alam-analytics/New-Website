@@ -1060,3 +1060,73 @@ html body.ds8-blog-index main#main .ds8-final .eyebrow{color:#FFB477!important}
 @media(prefers-reduced-motion:reduce){
   html body.ds8-blog-index main#main *{scroll-behavior:auto!important}
 }
+
+
+/* SERVICES PAGE: hard visibility and readable foreground fallback.
+   This page uses static editorial content; reveal effects must never hide it. */
+html body.ds8-services-page,
+html body.ds8-services-page main,
+html body.ds8-services-page main > section,
+html body.ds8-services-page main > section *,
+html body.ds8-services-page main .ds8-container,
+html body.ds8-services-page main .ds8-container * {
+  opacity:1!important;
+  visibility:visible!important;
+  filter:none!important;
+  clip:auto!important;
+  clip-path:none!important;
+  text-shadow:none!important;
+}
+html body.ds8-services-page main :is(.ds8-services-hero,.ds8-offers,.ds8-services-faq,.ds8-final),
+html body.ds8-services-page main :is(.ds8-services-hero,.ds8-offers,.ds8-services-faq,.ds8-final) * {
+  transform:none!important;
+  animation:none!important;
+}
+html body.ds8-services-page main .ds8-services-hero .eyebrow,
+html body.ds8-services-page main .ds8-services-hero h1,
+html body.ds8-services-page main .ds8-services-hero h1 span,
+html body.ds8-services-page main .ds8-services-hero .ds8-services-intro,
+html body.ds8-services-page main .ds8-offer-meta,
+html body.ds8-services-page main .ds8-offer-meta span,
+html body.ds8-services-page main .ds8-offer-content h2,
+html body.ds8-services-page main .ds8-offer-content p,
+html body.ds8-services-page main .ds8-offer-content li,
+html body.ds8-services-page main .ds8-offer-bottom,
+html body.ds8-services-page main .ds8-offer-bottom strong,
+html body.ds8-services-page main .ds8-offer-bottom a,
+html body.ds8-services-page main .ds8-services-faq .section-heading h2,
+html body.ds8-services-page main .ds8-faq-list summary,
+html body.ds8-services-page main .ds8-faq-list details p,
+html body.ds8-services-page main .ds8-final h2,
+html body.ds8-services-page main .ds8-final p {
+  display:revert!important;
+  -webkit-text-fill-color:currentColor!important;
+}
+html body.ds8-services-page main .ds8-services-hero h1{color:#10233F!important}
+html body.ds8-services-page main .ds8-services-hero h1 span{color:#F16B4B!important}
+html body.ds8-services-page main .ds8-services-hero .eyebrow,
+html body.ds8-services-page main .ds8-services-faq .eyebrow{color:#A94F36!important}
+html body.ds8-services-page main .ds8-services-intro,
+html body.ds8-services-page main .ds8-offer-content p,
+html body.ds8-services-page main .ds8-offer-content li,
+html body.ds8-services-page main .ds8-faq-list details p,
+html body.ds8-services-page main .ds8-final p{color:#536274!important}
+html body.ds8-services-page main .ds8-offer-content h2,
+html body.ds8-services-page main .ds8-services-faq .section-heading h2,
+html body.ds8-services-page main .ds8-faq-list summary,
+html body.ds8-services-page main .ds8-final h2{color:#10233F!important}
+html body.ds8-services-page main .ds8-offer-meta,
+html body.ds8-services-page main .ds8-offer-meta span{color:#637287!important}
+html body.ds8-services-page main .ds8-offer-meta span:first-child{color:#A94F36!important}
+html body.ds8-services-page main .ds8-offer-bottom strong{color:#10233F!important}
+html body.ds8-services-page main .ds8-offer-bottom a{color:#A94F36!important}
+html body.ds8-services-page main .ds8-final{background:#10233F!important}
+html body.ds8-services-page main .ds8-final h2{color:#FFFFFF!important}
+html body.ds8-services-page main .ds8-final p{color:#E3EAF2!important}
+html body.ds8-services-page main .ds8-final .eyebrow{color:#FFB477!important}
+html body.ds8-services-page main .ds8-services-hero .button-primary,
+html body.ds8-services-page main .ds8-final .button-primary{
+  display:inline-flex!important;visibility:visible!important;opacity:1!important;
+  background:#F16B4B!important;border-color:#F16B4B!important;color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+}
