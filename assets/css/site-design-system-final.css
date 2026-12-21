@@ -3776,3 +3776,61 @@ html body.ds8-home .journey-progress i.is-active{
   html body.ds8-home .journey-heatmap i,
   html body.ds8-home .journey-matrix i{transition:none!important;animation:none!important}
 }
+
+
+/* HOMEPAGE JOURNEY — final signature motion pass */
+html body.ds8-home main > section.ds8-hero .hero-journey{
+  border-color:rgba(214,228,244,.26);
+  box-shadow:0 30px 76px rgba(3,13,29,.32),0 10px 26px rgba(3,13,29,.18),inset 0 1px 0 rgba(255,255,255,.11);
+}
+html body.ds8-home main > section.ds8-hero .hero-journey:after{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  top:0;left:-42%;width:34%;height:100%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.055),transparent);
+  transform:skewX(-18deg);animation:journey-glass-sweep 11s ease-in-out infinite;
+}
+html body.ds8-home .journey-topline,
+html body.ds8-home .journey-stage,
+html body.ds8-home .journey-foot,
+html body.ds8-home .journey-progress{z-index:1}
+html body.ds8-home .journey-stage.is-active .journey-heading>span{
+  animation:journey-heading-arrive .65s cubic-bezier(.2,.7,.2,1) both;
+}
+html body.ds8-home .journey-stage.is-active .journey-table-row{
+  animation:journey-row-arrive .55s cubic-bezier(.2,.7,.2,1) both;
+}
+html body.ds8-home .journey-stage.is-active .journey-table-row:nth-child(2){animation-delay:.07s}
+html body.ds8-home .journey-stage.is-active .journey-table-row:nth-child(3){animation-delay:.14s}
+html body.ds8-home .journey-stage.is-active .journey-table-row:nth-child(4){animation-delay:.21s}
+html body.ds8-home .journey-progress i{position:relative;overflow:hidden}
+html body.ds8-home .journey-progress i.is-active:after{
+  content:"";position:absolute;inset:0;border-radius:inherit;background:#ffad96;
+  transform:scaleX(0);transform-origin:left center;
+  animation:journey-progress-fill 4.6s linear forwards;
+}
+html body.ds8-home .journey-bars i{transition-delay:calc(var(--bar-index,0) * 45ms)}
+html body.ds8-home .journey-stage.is-active .journey-value-callout{
+  animation:journey-value-arrive .7s .12s cubic-bezier(.2,.7,.2,1) both;
+}
+@keyframes journey-glass-sweep{
+  0%,58%{left:-42%;opacity:0}
+  65%{opacity:.8}
+  82%,100%{left:125%;opacity:0}
+}
+@keyframes journey-heading-arrive{
+  from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}
+}
+@keyframes journey-row-arrive{
+  from{opacity:.25;transform:translateX(7px)}to{opacity:1;transform:translateX(0)}
+}
+@keyframes journey-value-arrive{
+  from{opacity:.25;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}
+}
+@keyframes journey-progress-fill{to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home main > section.ds8-hero .hero-journey:after,
+  html body.ds8-home .journey-stage.is-active .journey-heading>span,
+  html body.ds8-home .journey-stage.is-active .journey-table-row,
+  html body.ds8-home .journey-stage.is-active .journey-value-callout,
+  html body.ds8-home .journey-progress i.is-active:after{animation:none!important}
+}
