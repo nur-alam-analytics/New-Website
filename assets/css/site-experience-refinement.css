@@ -172,3 +172,161 @@ html body.ds8-home #services .services-section-footer{
     justify-self:stretch!important;
   }
 }
+
+
+/* Homepage credibility section: a concise, consistent professional timeline. */
+html body.ds8-home main#main #experience{
+  background:#FFFFFF!important;
+  border-top:1px solid #EDF1F5!important;
+}
+html body.ds8-home main#main #experience .experience-intro{
+  max-width:760px!important;
+  margin-bottom:30px!important;
+}
+html body.ds8-home main#main #experience .experience-intro h2{
+  max-width:680px!important;
+  color:#10233F!important;
+  font-size:clamp(32px,3.4vw,42px)!important;
+  line-height:1.13!important;
+  letter-spacing:-.045em!important;
+}
+html body.ds8-home main#main #experience .experience-journey{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:16px!important;
+  margin-top:0!important;
+  align-items:stretch!important;
+}
+html body.ds8-home main#main #experience .experience-card{
+  position:relative!important;
+  min-width:0!important;
+  min-height:235px!important;
+  padding:25px 23px 22px!important;
+  border:1px solid #E2E8EF!important;
+  border-top:3px solid #F16B4B!important;
+  border-radius:8px!important;
+  background:#FFFFFF!important;
+  box-shadow:0 6px 20px rgba(16,35,63,.045)!important;
+}
+html body.ds8-home main#main #experience .experience-card-current{
+  background:#F8FAFC!important;
+  border-top-color:#10233F!important;
+}
+html body.ds8-home main#main #experience .experience-type{
+  color:#718095!important;
+  font-size:9px!important;
+  font-weight:800!important;
+  line-height:1.5!important;
+  letter-spacing:.13em!important;
+}
+html body.ds8-home main#main #experience .experience-name{
+  margin:17px 0 7px!important;
+  color:#10233F!important;
+  font-size:25px!important;
+  line-height:1.15!important;
+  letter-spacing:-.045em!important;
+}
+html body.ds8-home main#main #experience .experience-role{
+  margin:0!important;
+  color:#34465A!important;
+  font-size:14px!important;
+  font-weight:650!important;
+  line-height:1.5!important;
+}
+html body.ds8-home main#main #experience .experience-period{
+  display:inline-flex!important;
+  margin:10px 0 13px!important;
+  padding:4px 8px!important;
+  border:1px solid #E4EAF0!important;
+  border-radius:4px!important;
+  background:#F7F9FB!important;
+  color:#65748A!important;
+  font-size:11px!important;
+  font-weight:700!important;
+  font-variant-numeric:tabular-nums!important;
+}
+html body.ds8-home main#main #experience .experience-description{
+  margin:0!important;
+  color:#5C6B7D!important;
+  font-size:13px!important;
+  line-height:1.7!important;
+}
+html body.ds8-home main#main #experience .academic-foundation{
+  margin-top:30px!important;
+  padding:22px 24px 24px!important;
+  border:1px solid #E2E8EF!important;
+  border-radius:8px!important;
+  background:#F8FAFC!important;
+}
+html body.ds8-home main#main #experience .academic-heading{
+  margin-bottom:17px!important;
+  color:#718095!important;
+  font-size:10px!important;
+  font-weight:800!important;
+  letter-spacing:.13em!important;
+}
+html body.ds8-home main#main #experience .academic-credentials{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:18px!important;
+}
+html body.ds8-home main#main #experience .academic-credential{
+  display:flex!important;
+  min-width:0!important;
+  align-items:flex-start!important;
+  gap:14px!important;
+  padding:5px 0!important;
+}
+html body.ds8-home main#main #experience .academic-abbreviation{
+  display:flex!important;
+  flex:0 0 46px!important;
+  width:46px!important;
+  height:46px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  border:1px solid #E4EAF0!important;
+  border-radius:6px!important;
+  background:#FFFFFF!important;
+  color:#A94F36!important;
+  font-size:11px!important;
+  font-weight:850!important;
+  letter-spacing:.04em!important;
+}
+html body.ds8-home main#main #experience .academic-credential h4{
+  margin:1px 0 5px!important;
+  color:#10233F!important;
+  font-size:14px!important;
+  line-height:1.45!important;
+  letter-spacing:-.015em!important;
+}
+html body.ds8-home main#main #experience .academic-credential p{
+  margin:0!important;
+  color:#65748A!important;
+  font-size:12px!important;
+  line-height:1.55!important;
+}
+@media(max-width:850px){
+  html body.ds8-home main#main #experience .experience-journey{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  html body.ds8-home main#main #experience .experience-card-current{
+    grid-column:1/-1!important;
+    min-height:0!important;
+  }
+}
+@media(max-width:640px){
+  html body.ds8-home main#main #experience .experience-journey,
+  html body.ds8-home main#main #experience .academic-credentials{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+  html body.ds8-home main#main #experience .experience-card,
+  html body.ds8-home main#main #experience .experience-card-current{
+    grid-column:auto!important;
+    min-height:0!important;
+    padding:22px 20px!important;
+  }
+  html body.ds8-home main#main #experience .academic-foundation{
+    margin-top:22px!important;
+    padding:19px 18px 20px!important;
+  }
+}
