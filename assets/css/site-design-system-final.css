@@ -3562,3 +3562,38 @@ html body.ds8-home .journey-progress i.is-active{background:#f16b4b}
 @media(prefers-reduced-motion:reduce){
  html body.ds8-home .journey-stage,html body.ds8-home .journey-bars i,html body.ds8-home .journey-chart svg path,html body.ds8-home .journey-heatmap i{transition:none!important;animation:none!important}
 }
+
+
+/* Final hero alignment correction: make the copy and visual true grid siblings. */
+@media (min-width:901px){
+  html body.ds8-home main > section.ds8-hero > .hero-inner{
+    display:grid!important;
+    grid-template-columns:minmax(0,1.08fr) minmax(360px,.92fr)!important;
+    align-items:center!important;
+    gap:clamp(30px,4vw,58px)!important;
+    width:min(100% - 64px,1240px)!important;
+    margin-inline:auto!important;
+  }
+  html body.ds8-home main > section.ds8-hero > .hero-inner > .hero-copy{
+    min-width:0!important;
+    width:100%!important;
+  }
+  html body.ds8-home main > section.ds8-hero > .hero-inner > .hero-journey{
+    min-width:0!important;
+    width:100%!important;
+    max-width:470px!important;
+    justify-self:end!important;
+  }
+}
+@media (max-width:900px){
+  html body.ds8-home main > section.ds8-hero > .hero-inner{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    width:min(100% - 40px,760px)!important;
+    margin-inline:auto!important;
+  }
+  html body.ds8-home main > section.ds8-hero > .hero-inner > .hero-journey{
+    justify-self:center!important;
+    width:100%!important;
+  }
+}
