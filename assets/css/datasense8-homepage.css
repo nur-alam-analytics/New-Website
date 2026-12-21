@@ -599,3 +599,52 @@ html body.ds8-home #case-studies .portfolio-more-note{
     padding:21px!important;
   }
 }
+
+
+/* Contrast repair: report preview cards use white paper surfaces, so every text
+   element and action must use an explicit dark-ink palette. */
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact{
+  color:#10233F!important;
+  background:#FFFFFF!important;
+  border:1px solid #DCE4EC!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact :is(.report-preview-topline,.report-preview-topline span){
+  color:#68778A!important;
+  -webkit-text-fill-color:#68778A!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact h3{
+  color:#10233F!important;
+  -webkit-text-fill-color:#10233F!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact .report-preview-business{
+  color:#536274!important;
+  -webkit-text-fill-color:#536274!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact .report-preview-rule{
+  background:#E6EBF0!important;
+  border-color:#E6EBF0!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact .report-preview-bottom,
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact .report-preview-bottom span{
+  color:#68778A!important;
+  -webkit-text-fill-color:#68778A!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact .report-preview-open{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:8px!important;
+  color:#A94F36!important;
+  -webkit-text-fill-color:#A94F36!important;
+  font-weight:800!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact .report-preview-open:hover{
+  color:#7F3827!important;
+  -webkit-text-fill-color:#7F3827!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact :is(span,p,h3,a){
+  opacity:1!important;
+  visibility:visible!important;
+  text-shadow:none!important;
+}
