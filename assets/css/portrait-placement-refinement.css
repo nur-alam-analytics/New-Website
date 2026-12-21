@@ -2104,3 +2104,15 @@ html body.ds8-home header.ds8-header .ds8-nav a:focus-visible {
     transition: none !important;
   }
 }
+
+/* Keep the menu toggle hidden on desktop; expose it only at the mobile navigation breakpoint. */
+@media (min-width: 901px) {
+  html body.ds8-home header.ds8-header .ds8-menu-toggle {
+    display: none !important;
+  }
+}
+@media (max-width: 900px) {
+  html body.ds8-home header.ds8-header .ds8-menu-toggle {
+    display: flex !important;
+  }
+}
