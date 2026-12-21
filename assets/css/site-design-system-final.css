@@ -3471,10 +3471,10 @@ html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas){
 }
 
 /* Homepage: four-stage customer-to-retention story animation. */
-html body.ds8-home #main > section.ds8-hero:before,
-html body.ds8-home #main > section.ds8-hero > .hero-particle-canvas{display:none!important}
-html body.ds8-home #main > section.ds8-hero > .hero-inner{grid-template-columns:minmax(0,1.05fr) minmax(350px,.85fr)!important;gap:clamp(28px,4vw,58px)!important}
-html body.ds8-home #main > section.ds8-hero .hero-journey{
+html body.ds8-home main > section.ds8-hero:before,
+html body.ds8-home main > section.ds8-hero > .hero-particle-canvas{display:none!important}
+html body.ds8-home main > section.ds8-hero > .hero-inner{grid-template-columns:minmax(0,1.05fr) minmax(350px,.85fr)!important;gap:clamp(28px,4vw,58px)!important}
+html body.ds8-home main > section.ds8-hero .hero-journey{
   position:relative;z-index:2;justify-self:end;width:100%;max-width:470px;min-height:344px;
   padding:22px 22px 17px;border:1px solid rgba(219,231,244,.22);border-radius:9px;
   background:linear-gradient(150deg,rgba(255,255,255,.105),rgba(255,255,255,.045));
@@ -3545,12 +3545,12 @@ html body.ds8-home .journey-progress{position:absolute;left:22px;right:22px;bott
 html body.ds8-home .journey-progress i{flex:1;border-radius:4px;background:rgba(218,231,245,.2);transition:background .3s}
 html body.ds8-home .journey-progress i.is-active{background:#f16b4b}
 @keyframes journey-cell-in{to{opacity:1;transform:scale(1)}}
-@media(max-width:900px){
- html body.ds8-home #main > section.ds8-hero > .hero-inner{grid-template-columns:minmax(0,1fr)!important}
- html body.ds8-home #main > section.ds8-hero .hero-journey{justify-self:center;max-width:520px;min-height:330px;margin-top:2px}
+@media(max-width:760px){
+ html body.ds8-home main > section.ds8-hero > .hero-inner{grid-template-columns:minmax(0,1fr)!important;gap:26px!important}
+ html body.ds8-home main > section.ds8-hero .hero-journey{justify-self:center;max-width:520px;min-height:330px;margin-top:0}
 }
 @media(max-width:560px){
- html body.ds8-home #main > section.ds8-hero .hero-journey{min-height:320px;padding:17px 15px 14px}
+ html body.ds8-home main > section.ds8-hero .hero-journey{min-height:320px;padding:17px 15px 14px}
  html body.ds8-home .journey-stage{left:15px;right:15px;top:62px;bottom:43px}
  html body.ds8-home .journey-heading{margin-bottom:17px}
  html body.ds8-home .journey-table-head,html body.ds8-home .journey-table-row{padding:8px 7px;gap:5px}
