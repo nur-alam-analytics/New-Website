@@ -63,8 +63,8 @@
 
     /* Colorful animated bar chart. Every column rises and falls independently. */
     var bw=Math.max(5,Math.min(13,w*.014)),gap=Math.max(4,bw*.58);
-    var chartWidth=28*(bw+gap),bx=Math.max(w*.43,w-chartWidth-w*.035),base=h*.84;
-    var maxHeight=Math.min(h*.68,360);
+    var chartWidth=28*(bw+gap),bx=Math.max(w*.55,w-chartWidth-w*.035),base=h*.88;
+    var maxHeight=Math.min(h*.52,270);
     bars.forEach(function(b,i){
       var wave=.5+.5*Math.sin(t*b.speed+b.phase);
       var wave2=.5+.5*Math.sin(t*.62+b.phase*1.7);
@@ -81,15 +81,6 @@
       if(i%4===0)stroke(x+bw/2,base+5,x+bw/2,base+10,rgba(b.color,.36),1);
     });
     stroke(bx-8,base,w*.985,base,"rgba(120,151,183,.34)",1);
-
-    /* Second, smaller bar series to create a layered dashboard feel. */
-    var sx=w*.055,sy=h*.76,smallW=Math.max(4,Math.min(8,w*.008)),smallGap=smallW*.8;
-    for(var s=0;s<14;s++){
-      var phase=s*.83,amp=.5+.5*Math.sin(t*1.1+phase);
-      var sh=h*(.055+.15*amp),color=palette[(s+3)%palette.length];
-      ctx.fillStyle=rgba(color,.28+.18*amp);
-      ctx.fillRect(sx+s*(smallW+smallGap),sy-sh,smallW,sh);
-    }
 
     /* Smooth live trend line and moving orange signal point. */
     var left=w*.055,right=w*.97,top=h*.20,bottom=h*.67;
