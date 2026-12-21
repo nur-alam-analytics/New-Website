@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Repeat Revenue Explorer | Nuralam Analytics</title>
+  <meta name="description" content="Explore an illustrative e-commerce customer dashboard showing repeat purchases, customer value and cohort retention.">
+  <meta name="theme-color" content="#10233F">
+  <link rel="canonical" href="https://nuralamanalytics.com/repeat-revenue-explorer/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&family=Manrope:wght@500;600;650;700;750;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=analytics-card-refinement-20261221-2">
+  <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=single-underline-hover-20261221-7">
+  <link rel="stylesheet" href="/assets/css/chatbot.css?v=chatbot-footer-overlap-fix-20261221-1">
+  <style>
+    :root{--explorer-ink:#10233F;--explorer-orange:#F16B4B;--explorer-muted:#667386;--explorer-line:#E4E9EF;--explorer-wash:#F5F7FA}
+    body.explorer-page{background:#fff;color:var(--explorer-ink)}
+    .ex-wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .ex-hero{padding:72px 0 44px;background:linear-gradient(180deg,#F7F9FC 0%,#fff 100%)}
+    .ex-eyebrow{margin:0 0 14px;color:#D9573B;font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+    .ex-hero h1{max-width:780px;margin:0;font:750 clamp(38px,5vw,58px)/1.08 Manrope,Inter,sans-serif;letter-spacing:-.055em;color:var(--explorer-ink)}
+    .ex-hero h1 span{color:#D9573B}
+    .ex-intro{max-width:700px;margin:18px 0 0;color:#526176;font-size:16px;line-height:1.75}
+    .ex-disclosure{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:9px 12px;border:1px solid #E6D8D2;border-radius:4px;background:#FFF9F6;color:#7A4538;font-size:12px;font-weight:650}
+    .ex-disclosure:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--explorer-orange)}
+    .ex-dashboard{padding:18px 0 76px}
+    .ex-dashboard-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:0 0 18px}
+    .ex-dashboard-head h2{margin:0;font:700 22px/1.25 Manrope,sans-serif;letter-spacing:-.03em}
+    .ex-dashboard-head p{margin:6px 0 0;color:var(--explorer-muted);font-size:12px}
+    .ex-controls{display:flex;align-items:center;gap:7px;padding:4px;border:1px solid var(--explorer-line);border-radius:6px;background:#fff}
+    .ex-controls button{border:0;border-radius:4px;padding:9px 13px;background:transparent;color:#536176;font:650 12px Inter,sans-serif;cursor:pointer}
+    .ex-controls button[aria-pressed=true]{background:var(--explorer-ink);color:#fff}
+    .ex-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    .ex-kpi{min-height:130px;padding:20px;border:1px solid var(--explorer-line);border-radius:7px;background:#fff;box-shadow:0 5px 18px rgba(16,35,63,.035)}
+    .ex-kpi-label{display:block;color:#69778A;font-size:11px;font-weight:650;letter-spacing:.035em}
+    .ex-kpi strong{display:block;margin:14px 0 5px;font:750 clamp(25px,3vw,34px)/1 Manrope,sans-serif;letter-spacing:-.05em;color:var(--explorer-ink)}
+    .ex-kpi small{color:#788496;font-size:11px;line-height:1.5}
+    .ex-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(290px,.85fr);gap:14px;margin-top:14px}
+    .ex-panel{padding:22px;border:1px solid var(--explorer-line);border-radius:7px;background:#fff;box-shadow:0 5px 18px rgba(16,35,63,.035)}
+    .ex-panel-head{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-bottom:18px}
+    .ex-panel h3{margin:0;font:700 15px/1.35 Manrope,sans-serif}
+    .ex-panel-head p{margin:5px 0 0;color:var(--explorer-muted);font-size:11px;line-height:1.5}
+    .ex-tag{padding:5px 8px;border-radius:3px;background:#F1F4F8;color:#536176;font-size:10px;font-weight:700;white-space:nowrap}
+    .ex-chart{width:100%;height:auto;display:block;overflow:visible}
+    .ex-chart text{font:10px Inter,sans-serif;fill:#7B8796}
+    .ex-chart .gridline{stroke:#E9EDF2;stroke-width:1}
+    .ex-chart .area{fill:rgba(241,107,75,.10)}
+    .ex-chart .line{fill:none;stroke:#E96C50;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .ex-chart .dot{fill:#fff;stroke:#E96C50;stroke-width:2}
+    .ex-cohort-list{display:grid;gap:14px}
+    .ex-cohort-row{display:grid;grid-template-columns:64px 1fr 40px;align-items:center;gap:10px}
+    .ex-cohort-row span{color:#58667A;font-size:11px}
+    .ex-track{height:9px;border-radius:20px;background:#EEF1F5;overflow:hidden}
+    .ex-track i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#F5A08A,#E96C50)}
+    .ex-cohort-row strong{font-size:11px;text-align:right;color:var(--explorer-ink)}
+    .ex-insight{display:flex;gap:13px;align-items:flex-start;margin-top:14px;padding:17px;border-left:3px solid var(--explorer-orange);background:#FFF8F5}
+    .ex-insight b{display:block;margin-bottom:4px;font-size:12px}
+    .ex-insight p{margin:0;color:#655A58;font-size:12px;line-height:1.6}
+    .ex-insight-mark{display:grid;place-items:center;flex:0 0 27px;width:27px;height:27px;border-radius:50%;background:#FCE4DC;color:#B84F37;font-weight:800}
+    .ex-segments{margin-top:14px}
+    .ex-segment-table{width:100%;border-collapse:collapse}
+    .ex-segment-table th,.ex-segment-table td{padding:13px 10px;border-bottom:1px solid #EDF0F4;text-align:left;font-size:12px}
+    .ex-segment-table th{color:#718095;font-size:10px;letter-spacing:.06em;text-transform:uppercase;font-weight:750}
+    .ex-segment-table td{color:#34445B}
+    .ex-segment-table td:last-child{font-weight:700;color:var(--explorer-ink)}
+    .ex-footnote{margin:14px 0 0;color:#788496;font-size:11px;line-height:1.6}
+    .ex-cta{padding:48px 0;background:var(--explorer-ink);color:#fff}
+    .ex-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .ex-cta h2{max-width:620px;margin:0;font:700 clamp(24px,3vw,34px)/1.2 Manrope,sans-serif;letter-spacing:-.035em}
+    .ex-cta p{margin:10px 0 0;color:rgba(255,255,255,.72);font-size:13px;line-height:1.65}
+    .ex-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:4px;background:var(--explorer-orange);color:#10233F;text-decoration:none;font-size:12px;font-weight:800;white-space:nowrap}
+    @media(max-width:800px){.ex-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ex-grid{grid-template-columns:1fr}.ex-dashboard-head{align-items:start;flex-direction:column}.ex-cta-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.ex-wrap{width:min(100% - 32px,1160px)}.ex-hero{padding:48px 0 30px}.ex-kpi{min-height:116px;padding:15px}.ex-panel{padding:17px}.ex-controls{width:100%}.ex-controls button{flex:1;padding:9px 5px}.ex-segment-table th,.ex-segment-table td{padding:11px 6px;font-size:10px}}
+    @media(prefers-reduced-motion:reduce){.ex-track i{transition:none}}
+  </style>
+</head>
+<body class="ds8-home explorer-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="ds8-header">
+  <div class="ds8-container header-inner">
+    <a class="ds8-brand" href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics logo" width="48" height="48"></a>
+    <button class="ds8-menu-toggle" type="button" aria-expanded="false" aria-controls="ds8-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="ds8-nav" id="ds8-navigation" aria-label="Main navigation">
+      <a href="/">Home</a><a href="/services/">Services</a><a href="/case-studies/">Case Studies</a><a href="/blog/">Insights</a><a href="/work-with-me/">Work With Me</a><a href="/contact/">Contact</a>
+      <a class="ds8-nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="ex-hero">
+    <div class="ex-wrap">
+      <p class="ex-eyebrow">INTERACTIVE ANALYTICS / CUSTOMER RETENTION</p>
+      <h1>Explore the signals behind <span>repeat revenue.</span></h1>
+      <p class="ex-intro">A hands-on look at how customer behaviour, repeat-purchase timing and cohort patterns can shape better retention questions. Change the customer view to explore how the dashboard responds.</p>
+      <span class="ex-disclosure">Illustrative synthetic data · Not client results</span>
+    </div>
+  </section>
+  <section class="ex-dashboard" aria-labelledby="dashboard-title">
+    <div class="ex-wrap">
+      <div class="ex-dashboard-head">
+        <div><h2 id="dashboard-title">Customer performance overview</h2><p>Example store · 12-month observation period · USD</p></div>
+        <div class="ex-controls" role="group" aria-label="Select customer group">
+          <button type="button" data-view="all" aria-pressed="true">All customers</button>
+          <button type="button" data-view="first" aria-pressed="false">First-time</button>
+          <button type="button" data-view="repeat" aria-pressed="false">Repeat</button>
+        </div>
+      </div>
+      <div class="ex-kpis" aria-live="polite">
+        <article class="ex-kpi"><span class="ex-kpi-label">CUSTOMERS</span><strong id="kpi-customers">8,420</strong><small id="kpi-customers-note">Unique customers in the example</small></article>
+        <article class="ex-kpi"><span class="ex-kpi-label">REPEAT PURCHASE RATE</span><strong id="kpi-repeat">32.4%</strong><small>Customers with 2+ orders</small></article>
+        <article class="ex-kpi"><span class="ex-kpi-label">AVERAGE ORDER VALUE</span><strong id="kpi-aov">$64.80</strong><small>Revenue per order</small></article>
+        <article class="ex-kpi"><span class="ex-kpi-label">REVENUE SHARE</span><strong id="kpi-revenue">100%</strong><small id="kpi-revenue-note">Share of example store revenue</small></article>
+      </div>
+      <div class="ex-grid">
+        <article class="ex-panel">
+          <div class="ex-panel-head"><div><h3>Repeat-purchase activity</h3><p>Illustrative cumulative share of customers placing another order</p></div><span class="ex-tag">FOLLOW-UP WINDOW</span></div>
+          <svg class="ex-chart" viewBox="0 0 620 250" role="img" aria-label="Illustrative repeat purchase curve rising across 30, 60, 90, 180 and 365 days.">
+            <line class="gridline" x1="48" y1="25" x2="600" y2="25"/><line class="gridline" x1="48" y1="75" x2="600" y2="75"/><line class="gridline" x1="48" y1="125" x2="600" y2="125"/><line class="gridline" x1="48" y1="175" x2="600" y2="175"/>
+            <text x="8" y="29">40%</text><text x="8" y="79">30%</text><text x="8" y="129">20%</text><text x="8" y="179">10%</text>
+            <path id="curve-area" class="area" d="M55 168 L185 143 L315 120 L445 91 L575 62 L575 190 L55 190 Z"/>
+            <path id="curve-line" class="line" d="M55 168 L185 143 L315 120 L445 91 L575 62"/>
+            <g id="curve-dots"><circle class="dot" cx="55" cy="168" r="4"/><circle class="dot" cx="185" cy="143" r="4"/><circle class="dot" cx="315" cy="120" r="4"/><circle class="dot" cx="445" cy="91" r="4"/><circle class="dot" cx="575" cy="62" r="4"/></g>
+            <text x="55" y="220" text-anchor="middle">30 days</text><text x="185" y="220" text-anchor="middle">60 days</text><text x="315" y="220" text-anchor="middle">90 days</text><text x="445" y="220" text-anchor="middle">180 days</text><text x="575" y="220" text-anchor="middle">365 days</text>
+          </svg>
+          <p class="ex-footnote" id="curve-note">The curve helps identify when a meaningful share of second orders occurs. A fair comparison requires consistent observation windows.</p>
+        </article>
+        <article class="ex-panel">
+          <div class="ex-panel-head"><div><h3>Repeat purchase by cohort</h3><p>Share of each acquisition cohort returning</p></div><span class="ex-tag">COHORT VIEW</span></div>
+          <div class="ex-cohort-list" id="cohort-list">
+            <div class="ex-cohort-row"><span>Jan–Mar</span><div class="ex-track"><i style="width:28%"></i></div><strong>28%</strong></div>
+            <div class="ex-cohort-row"><span>Apr–Jun</span><div class="ex-track"><i style="width:32%"></i></div><strong>32%</strong></div>
+            <div class="ex-cohort-row"><span>Jul–Sep</span><div class="ex-track"><i style="width:35%"></i></div><strong>35%</strong></div>
+            <div class="ex-cohort-row"><span>Oct–Dec</span><div class="ex-track"><i style="width:30%"></i></div><strong>30%</strong></div>
+          </div>
+          <div class="ex-insight"><span class="ex-insight-mark">i</span><div><b>What to investigate</b><p id="insight-copy">Compare cohorts using the same follow-up period before interpreting differences as a change in retention.</p></div></div>
+        </article>
+      </div>
+      <article class="ex-panel ex-segments">
+        <div class="ex-panel-head"><div><h3>Customer value snapshot</h3><p>Example segments to help frame retention priorities</p></div><span class="ex-tag">SEGMENT VIEW</span></div>
+        <table class="ex-segment-table">
+          <thead><tr><th>Customer group</th><th>Customers</th><th>Avg. orders</th><th>Revenue share</th></tr></thead>
+          <tbody id="segment-body">
+            <tr><td>High-value repeat</td><td>842</td><td>5.2</td><td>38%</td></tr>
+            <tr><td>Developing repeat</td><td>1,885</td><td>2.6</td><td>34%</td></tr>
+            <tr><td>One-time customers</td><td>5,693</td><td>1.0</td><td>28%</td></tr>
+          </tbody>
+        </table>
+        <p class="ex-footnote">Segment labels and values are illustrative. In a real engagement, segment definitions are validated against the available order history, margins and business context.</p>
+      </article>
+    </div>
+  </section>
+  <section class="ex-cta">
+    <div class="ex-wrap ex-cta-inner">
+      <div><h2>Want to understand what your own customer data is telling you?</h2><p>The Repeat Revenue Diagnostic turns customer and order data into a validated baseline, customer-value insights and practical priorities.</p></div>
+      <a href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call ↗</a>
+    </div>
+  </section>
+</main>
+<footer class="na-footer" aria-label="Site footer">
+  <div class="na-footer-inner">
+    <div class="na-footer-brand"><a href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics" width="200" height="64" loading="lazy"></a><p class="na-footer-tagline">Clearer evidence. Better commercial decisions.</p></div>
+    <nav class="na-footer-column" aria-label="Explore"><h2>Explore</h2><a href="/">Home</a><a href="/services/">Services</a><a href="/case-studies/">Case Studies</a></nav>
+    <nav class="na-footer-column" aria-label="Connect"><h2>Connect</h2><a href="/contact/">Contact</a><a href="mailto:hello@nuralamanalytics.com">Email</a></nav>
+  </div>
+  <div class="na-footer-bottom"><span>© 2026 Nur A Alam</span><a href="/privacy/">Privacy</a></div>
+</footer>
+<script>
+(() => {
+  const button = document.querySelector('.ds8-menu-toggle');
+  const nav = document.querySelector('#ds8-navigation');
+  if (button && nav) {
+    const close = () => { button.setAttribute('aria-expanded','false'); button.setAttribute('aria-label','Open navigation'); nav.classList.remove('is-open'); };
+    button.addEventListener('click', () => { const open = button.getAttribute('aria-expanded') !== 'true'; button.setAttribute('aria-expanded',String(open)); button.setAttribute('aria-label',open?'Close navigation':'Open navigation'); nav.classList.toggle('is-open',open); });
+    nav.addEventListener('click',e => { if(e.target.closest('a')) close(); });
+    document.addEventListener('keydown',e => { if(e.key==='Escape') close(); });
+    window.addEventListener('resize',() => { if(window.innerWidth>900) close(); });
+  }
+  const views = {
+    all:{customers:'8,420',repeat:'32.4%',aov:'$64.80',revenue:'100%',customerNote:'Unique customers in the example',revenueNote:'Share of example store revenue',curve:[4,9,14,22,31],cohorts:[28,32,35,30],segments:[['High-value repeat','842','5.2','38%'],['Developing repeat','1,885','2.6','34%'],['One-time customers','5,693','1.0','28%']],insight:'Compare cohorts using the same follow-up period before interpreting differences as a change in retention.'},
+    first:{customers:'5,693',repeat:'0%',aov:'$58.20',revenue:'28%',customerNote:'Customers with one recorded order',revenueNote:'Illustrative revenue share',curve:[0,0,0,0,0],cohorts:[18,21,24,20],segments:[['Newly acquired','2,050','1.0','11%'],['Recent one-time','1,940','1.0','9%'],['Older one-time','1,703','1.0','8%']],insight:'A first order is the start of the relationship. Review the time to second purchase and the product or channel that introduced each customer.'},
+    repeat:{customers:'2,727',repeat:'100%',aov:'$78.60',revenue:'72%',customerNote:'Customers with 2 or more orders',revenueNote:'Illustrative revenue share',curve:[8,18,28,39,48],cohorts:[42,46,49,44],segments:[['High-value repeat','842','5.2','38%'],['Developing repeat','1,885','2.6','34%'],['Frequent buyers','310','7.1','19%']],insight:'Repeat customers contribute a larger share of example revenue. Compare order frequency and value to identify groups that merit distinct retention treatment.'}
+  };
+  const $ = id => document.getElementById(id);
+  const points = [[55,185],[185,145],[315,105],[445,65],[575,25]];
+  function render(view){
+    const d=views[view];
+    $('kpi-customers').textContent=d.customers;$('kpi-repeat').textContent=d.repeat;$('kpi-aov').textContent=d.aov;$('kpi-revenue').textContent=d.revenue;
+    $('kpi-customers-note').textContent=d.customerNote;$('kpi-revenue-note').textContent=d.revenueNote;
+    const coords=d.curve.map((v,i)=>[points[i][0],190-(v/50)*165]);
+    const line=coords.map((p,i)=>(i?'L':'M')+p[0]+' '+p[1]).join(' ');
+    $('curve-line').setAttribute('d',line);$('curve-area').setAttribute('d',line+' L575 190 L55 190 Z');
+    $('curve-dots').innerHTML=coords.map(p=>'<circle class="dot" cx="'+p[0]+'" cy="'+p[1]+'" r="4"/>').join('');
+    $('cohort-list').innerHTML=d.cohorts.map((v,i)=>'<div class="ex-cohort-row"><span>'+['Jan–Mar','Apr–Jun','Jul–Sep','Oct–Dec'][i]+'</span><div class="ex-track"><i style="width:'+v+'%"></i></div><strong>'+v+'%</strong></div>').join('');
+    $('segment-body').innerHTML=d.segments.map(row=>'<tr>'+row.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('');
+    $('insight-copy').textContent=d.insight;
+    $('curve-note').textContent=view==='first'?'This view isolates customers with one recorded order. Their next-order timing is a useful question, not an assumed outcome.':view==='repeat'?'This view focuses on customers who have already returned. Compare value and frequency to understand which repeat buyers may need different treatment.':'The curve helps identify when a meaningful share of second orders occurs. A fair comparison requires consistent observation windows.';
+    document.querySelectorAll('[data-view]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.view===view)));
+  }
+  document.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>render(btn.dataset.view)));
+})();
+</script>
+<script src="/assets/js/chatbot.js?v=chatbot-footer-overlap-fix-20261221-1" defer></script>
+</body>
+</html>
