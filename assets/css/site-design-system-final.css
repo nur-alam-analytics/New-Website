@@ -3450,3 +3450,22 @@ html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-her
 @media(prefers-reduced-motion:reduce){
   html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.42!important;}
 }
+
+
+/* FINAL DASHBOARD VISUAL: the analytics panel is visible but stays behind page copy. */
+html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{
+  z-index:1!important;
+  opacity:.96!important;
+  mix-blend-mode:normal!important;
+  filter:none!important;
+}
+html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas){
+  position:relative!important;
+  z-index:2!important;
+}
+@media(max-width:760px){
+  html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.52!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.94!important}
+}
