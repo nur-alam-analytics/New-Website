@@ -62,3 +62,43 @@ body :is(.metric-value,.price,.price strong,.kpi-value,.stat-value) {
   body { font-size: 15px; }
   body main :is(p,li,dd,blockquote) { line-height: 1.65; }
 }
+
+
+/* Brand consistency overrides for legacy page-specific visual systems.
+   Preserve component layout, data-series colours and the homepage hero animation. */
+body.home-page,
+body.work-with-me-page,
+body.services-page {
+  font-family: var(--na-font-body) !important;
+}
+body.home-page :is(h1,h2,h3,h4,h5,h6),
+body.work-with-me-page :is(h1,h2,h3,h4,h5,h6),
+body.services-page :is(h1,h2,h3,h4,h5,h6) {
+  font-family: var(--na-font-heading) !important;
+}
+body.home-page :is(p,li,a,button),
+body.work-with-me-page :is(p,li,a,button),
+body.services-page :is(p,li,a,button) {
+  font-family: var(--na-font-body) !important;
+}
+body.services-page {
+  --page-accent: #F16B4B !important;
+  --cyan: #F16B4B !important;
+  --violet: #F16B4B !important;
+  --brand-violet: #F16B4B !important;
+}
+body.services-page main :is(.text-link,.visual-heading>span,.signal-value,.deliverables-head,.deliverables-foot,.card-top,.process-grid article>span,.footer-grid>div>b,.eyebrow,.hero-note),
+body.services-page .site-footer .foot-heading {
+  color: #F16B4B !important;
+}
+body.home-page .site-footer,
+body.work-with-me-page .site-footer,
+body.services-page .site-footer {
+  background: #10233F !important;
+  color: #E7EDF5 !important;
+}
+body.home-page .site-footer .foot-heading,
+body.work-with-me-page .site-footer .foot-heading,
+body.services-page .site-footer .foot-heading {
+  color: #F16B4B !important;
+}
