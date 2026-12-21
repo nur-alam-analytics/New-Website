@@ -3389,3 +3389,28 @@ html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas) {
     opacity:.72 !important;
   }
 }
+
+
+/* Unified high-contrast chart treatment for Home, Services and Insights. */
+html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion {
+  position:relative !important;
+  isolation:isolate !important;
+  overflow:hidden !important;
+}
+html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > canvas.na-hero-data-canvas {
+  z-index:1 !important;
+  opacity:1 !important;
+  mix-blend-mode:normal !important;
+  filter:saturate(1.75) contrast(1.22) !important;
+}
+html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > :not(.na-hero-data-canvas) {
+  position:relative !important;
+  z-index:2 !important;
+}
+html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion::after {
+  display:none !important;
+  animation:none !important;
+}
+@media(max-width:760px) {
+  html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > canvas.na-hero-data-canvas { opacity:.92 !important; }
+}
