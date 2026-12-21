@@ -3246,3 +3246,30 @@ html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog
 @media (prefers-reduced-motion:reduce) {
   html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero) > .na-page-data-canvas { opacity:.62 !important; }
 }
+
+
+/* Shared data-science motion across every main content section. */
+html body main > section.na-data-motion-section {
+  position:relative !important;
+  isolation:isolate !important;
+}
+html body main > section.na-data-motion-section > .na-data-motion-canvas {
+  position:absolute !important;
+  inset:0 !important;
+  z-index:1 !important;
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  opacity:.72 !important;
+  pointer-events:none !important;
+}
+html body main > section.na-data-motion-section > :not(.na-data-motion-canvas) {
+  position:relative !important;
+  z-index:2 !important;
+}
+@media(max-width:760px) {
+  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.52 !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.36 !important; }
+}
