@@ -1221,3 +1221,19 @@ html body.ds8-home #main > section.ds8-hero .hero-visual {
     gap: 13px !important;
   }
 }
+
+/* Homepage chart values moved out of inline styles. */
+html body.ds8-home .journey-bars > i:nth-child(1) { --bar:36%; }
+html body.ds8-home .journey-bars > i:nth-child(2) { --bar:52%; }
+html body.ds8-home .journey-bars > i:nth-child(3) { --bar:44%; }
+html body.ds8-home .journey-bars > i:nth-child(4) { --bar:66%; }
+html body.ds8-home .journey-bars > i:nth-child(5) { --bar:59%; }
+html body.ds8-home .journey-bars > i:nth-child(6) { --bar:78%; }
+html body.ds8-home .journey-bars > i:nth-child(7) { --bar:70%; }
+html body.ds8-home .journey-bars > i:nth-child(8) { --bar:94%; }
+html body.ds8-home #case-studies .signal-bars > span:nth-child(1) > i > em { width:43.7%; }
+html body.ds8-home #case-studies .signal-bars > span:nth-child(2) > i > em { width:44%; }
+html body.ds8-home #case-studies .signal-bars > span:nth-child(3) > i > em { width:82%; }
+html body.ds8-home #case-studies .signal-bars > span:nth-child(4) > i > em { width:100%; }
+html body.ds8-home #case-studies .signal-compare > span:nth-child(1) > i > em { width:100%; }
+html body.ds8-home #case-studies .signal-compare > span:nth-child(2) > i > em { width:90.1%; }
