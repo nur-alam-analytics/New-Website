@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-commerce Data Readiness Checker | Nuralam Analytics</title>
+<meta name="description" content="Check whether your e-commerce customer and order data is ready for a repeat revenue and retention analysis.">
+<link rel="canonical" href="https://nuralamanalytics.com/data-readiness-checker/">
+<meta name="theme-color" content="#10233F"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&family=Manrope:wght@600;700;750;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=analytics-card-refinement-20261221-2">
+<link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=single-underline-hover-20261221-7">
+<link rel="stylesheet" href="/assets/css/chatbot.css?v=chatbot-footer-overlap-fix-20261221-1">
+<style>
+:root{--dr-ink:#10233F;--dr-orange:#F16B4B;--dr-muted:#68778A;--dr-line:#E4E9EF}
+body.dr-page{background:#fff;color:var(--dr-ink)}
+.dr-wrap{width:min(980px,calc(100% - 44px));margin:auto}
+.dr-hero{padding:66px 0 40px;background:linear-gradient(180deg,#F6F8FB,#fff)}
+.dr-eyebrow{font-size:10px;letter-spacing:.15em;font-weight:800;color:#D9573B}
+.dr-hero h1{max-width:740px;margin:12px 0;font:750 clamp(36px,5vw,54px)/1.1 Manrope,sans-serif;letter-spacing:-.05em}
+.dr-hero h1 span{color:#D9573B}
+.dr-hero p{max-width:700px;color:#59697E;line-height:1.75;font-size:15px}
+.dr-shell{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:18px;padding:30px 0 70px;align-items:start}
+.dr-main,.dr-score{border:1px solid var(--dr-line);border-radius:7px;background:#fff;box-shadow:0 8px 24px rgba(16,35,63,.045)}
+.dr-main{padding:26px}
+.dr-main h2{margin:0 0 6px;font:700 19px Manrope,sans-serif;letter-spacing:-.025em}
+.dr-sub{margin:0 0 22px;color:var(--dr-muted);font-size:12px;line-height:1.6}
+.dr-group{padding:18px 0;border-top:1px solid #EDF0F4}
+.dr-group h3{margin:0 0 12px;font:700 13px Manrope,sans-serif}
+.dr-check{display:flex;align-items:flex-start;gap:11px;padding:10px 0;color:#405067;font-size:13px;line-height:1.5;cursor:pointer}
+.dr-check input{width:17px;height:17px;margin:1px 0 0;accent-color:var(--dr-orange);flex:0 0 auto}
+.dr-score{position:sticky;top:20px;padding:22px}
+.dr-score-label{color:#718095;font-size:10px;font-weight:800;letter-spacing:.1em}
+.dr-score strong{display:block;margin:10px 0 5px;font:800 42px/1 Manrope,sans-serif;letter-spacing:-.06em}
+.dr-progress{height:7px;border-radius:20px;background:#EDF0F4;overflow:hidden;margin:14px 0}
+.dr-progress i{display:block;width:0;height:100%;background:var(--dr-orange);transition:width .2s ease}
+.dr-score p{color:#617086;font-size:12px;line-height:1.65}
+.dr-status{display:inline-block;padding:6px 8px;border-radius:3px;background:#F3F5F8;color:#526176;font-size:10px;font-weight:750}
+.dr-reset{margin-top:14px;border:1px solid #DCE2E9;border-radius:4px;padding:9px 12px;background:#fff;color:#526176;font-weight:650;font-size:11px;cursor:pointer}
+.dr-note{padding:14px 15px;margin-top:18px;background:#FFF8F5;border-left:3px solid var(--dr-orange);color:#69534D;font-size:12px;line-height:1.65}
+.dr-next{margin-top:18px;padding:18px;border-radius:5px;background:var(--dr-ink);color:#fff}
+.dr-next h3{margin:0 0 7px;font:700 15px Manrope,sans-serif}
+.dr-next p{margin:0 0 14px;color:#D6DFEA;font-size:12px;line-height:1.6}
+.dr-next a{display:inline-flex;padding:11px 13px;border-radius:4px;background:var(--dr-orange);color:#10233F;text-decoration:none;font-size:11px;font-weight:800}
+.dr-foot{padding:0 0 55px;color:#788496;font-size:11px;line-height:1.65}
+@media(max-width:760px){.dr-shell{grid-template-columns:1fr}.dr-score{position:static;grid-row:1}.dr-main{padding:20px}.dr-hero{padding:48px 0 28px}}
+</style>
+</head>
+<body class="ds8-home dr-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="ds8-header"><div class="ds8-container header-inner">
+<a class="ds8-brand" href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics" width="48" height="48"></a>
+<button class="ds8-menu-toggle" type="button" aria-expanded="false" aria-controls="dr-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+<nav class="ds8-nav" id="dr-navigation" aria-label="Main navigation"><a href="/">Home</a><a href="/services/">Services</a><a href="/case-studies/">Case Studies</a><a href="/blog/">Insights</a><a href="/work-with-me/">Work With Me</a><a href="/contact/">Contact</a><a class="ds8-nav-cta" href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call</a></nav>
+</div></header>
+<main id="main">
+<section class="dr-hero"><div class="dr-wrap"><p class="dr-eyebrow">A PRACTICAL DATA CHECK / REPEAT REVENUE</p><h1>Is your customer data ready for <span>retention analysis?</span></h1><p>Use this short checklist to assess the information typically needed for a Repeat Revenue Diagnostic. You do not need every item to start a conversation. The data review confirms what can be measured reliably.</p></div></section>
+<section class="dr-wrap dr-shell">
+<div class="dr-main">
+<h2>Your data readiness checklist</h2><p class="dr-sub">Select the items you currently have access to. Your selections stay in this page and are not uploaded or sent anywhere.</p>
+<div class="dr-group"><h3>Customer records</h3>
+<label class="dr-check"><input type="checkbox" data-weight="2"><span>A consistent customer ID that links a customer's orders together</span></label>
+<label class="dr-check"><input type="checkbox" data-weight="1"><span>Customer creation or first-purchase dates</span></label>
+</div>
+<div class="dr-group"><h3>Order history</h3>
+<label class="dr-check"><input type="checkbox" data-weight="2"><span>Order IDs and order dates</span></label>
+<label class="dr-check"><input type="checkbox" data-weight="2"><span>Order-level revenue or item totals</span></label>
+<label class="dr-check"><input type="checkbox" data-weight="1"><span>Order status, including cancelled or unpaid orders</span></label>
+</div>
+<div class="dr-group"><h3>Adjustments and context</h3>
+<label class="dr-check"><input type="checkbox" data-weight="2"><span>Refunds, returns or cancelled-order records</span></label>
+<label class="dr-check"><input type="checkbox" data-weight="1"><span>Product or SKU details for each order line</span></label>
+<label class="dr-check"><input type="checkbox" data-weight="1"><span>At least 6–12 months of order history, where available</span></label>
+</div>
+<div class="dr-note"><strong>Good to know:</strong> A data export can be imperfect. Missing fields, duplicate records, guest checkout and inconsistent customer IDs are issues to assess, not reasons to assume analysis is impossible.</div>
+</div>
+<aside class="dr-score" aria-live="polite">
+<span class="dr-score-label">YOUR READINESS CHECK</span><strong id="dr-score">0%</strong><span class="dr-status" id="dr-status">Not assessed yet</span>
+<div class="dr-progress"><i id="dr-progress"></i></div>
+<p id="dr-summary">Select the items you have to see how much of the typical data foundation is available.</p>
+<div class="dr-next"><h3>Need a second opinion?</h3><p>We can review the business question and available data before confirming whether the diagnostic is a fit.</p><a href="https://calendar.app.google/LdCVdnU4sUNcJBuE7" target="_blank" rel="noopener noreferrer">Book a free 20-minute call ↗</a></div>
+<button class="dr-reset" type="button" id="dr-reset">Reset checklist</button>
+</aside>
+</section>
+<p class="dr-wrap dr-foot">This is an educational checklist, not an automated data-quality audit or guarantee of analytical suitability. Actual readiness depends on file structure, record quality, observation periods and the business question.</p>
+</main>
+<footer class="na-footer" aria-label="Site footer"><div class="na-footer-inner">
+<div class="na-footer-brand"><a href="/" aria-label="Nuralam Analytics home"><img src="/assets/N%20Logo.png?v=20261219-brand-refresh" alt="Nuralam Analytics" width="200" height="64" loading="lazy"></a><p class="na-footer-tagline">Clearer evidence. Better commercial decisions.</p></div>
+<nav class="na-footer-column" aria-label="Explore"><h2>Explore</h2><a href="/">Home</a><a href="/services/">Services</a><a href="/case-studies/">Case Studies</a></nav>
+<nav class="na-footer-column" aria-label="Connect"><h2>Connect</h2><a href="/contact/">Contact</a><a href="mailto:hello@nuralamanalytics.com">Email</a></nav>
+</div><div class="na-footer-bottom"><span>© 2026 Nur A Alam</span><a href="/privacy/">Privacy</a></div></footer>
+<script>
+(()=>{const checks=[...document.querySelectorAll('[data-weight]')],total=checks.reduce((s,c)=>s+Number(c.dataset.weight),0),score=document.getElementById('dr-score'),bar=document.getElementById('dr-progress'),status=document.getElementById('dr-status'),summary=document.getElementById('dr-summary');function update(){const n=checks.filter(c=>c.checked).reduce((s,c)=>s+Number(c.dataset.weight),0),pct=Math.round(n/total*100);score.textContent=pct+'%';bar.style.width=pct+'%';if(!n){status.textContent='Not assessed yet';summary.textContent='Select the items you have to see how much of the typical data foundation is available.'}else if(pct<40){status.textContent='Early-stage data foundation';summary.textContent='Some important fields may still need to be located or assembled. A short review can clarify what is available and what alternatives may work.'}else if(pct<75){status.textContent='Promising starting point';summary.textContent='You appear to have several useful building blocks. Check how customer IDs, dates, revenue and refunds connect across files.'}else{status.textContent='Strong starting point';summary.textContent='You have many of the typical ingredients. The next step is to validate consistency, coverage, duplicates and the observation window.'}}checks.forEach(c=>c.addEventListener('change',update));document.getElementById('dr-reset').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);update()});const b=document.querySelector('.ds8-menu-toggle'),nav=document.querySelector('#dr-navigation');if(b&&nav){const close=()=>{b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open navigation');nav.classList.remove('is-open')};b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close navigation':'Open navigation');nav.classList.toggle('is-open',open)});nav.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()})}update()})();
+</script>
+<script src="/assets/js/chatbot.js?v=chatbot-footer-overlap-fix-20261221-1" defer></script>
+</body></html>
