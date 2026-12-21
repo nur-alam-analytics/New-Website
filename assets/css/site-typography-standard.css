@@ -1600,3 +1600,107 @@ html body.work-with-me-page main section.hero .hero-copy h1 em{
   mix-blend-mode:normal!important;
   filter:none!important;
 }
+
+
+/* CASE STUDIES — final contrast and component alignment with the site design system. */
+html body.case-studies-index main > .hero {
+  background:linear-gradient(112deg,#142542 0%,#172D50 60%,#10213D 100%) !important;
+  color:#FFFFFF !important;
+}
+html body.case-studies-index main > .hero .eyebrow {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+}
+html body.case-studies-index main > .hero h1 {
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+  font-family:var(--na-font-heading) !important;
+}
+html body.case-studies-index main > .hero h1 em {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+}
+html body.case-studies-index main > .hero .lead {
+  color:#E7EDF5 !important;
+  -webkit-text-fill-color:#E7EDF5 !important;
+}
+html body.case-studies-index main > .hero .disclosure {
+  color:#34445B !important;
+  -webkit-text-fill-color:#34445B !important;
+  background:#F7F9FB !important;
+  border:1px solid #D7E0EA !important;
+  border-left:3px solid #F16B4B !important;
+}
+html body.case-studies-index main > .hero .disclosure strong {
+  color:#10233F !important;
+  -webkit-text-fill-color:#10233F !important;
+}
+html body.case-studies-index main .section-heading h2,
+html body.case-studies-index main .study-card h3 {
+  color:#10233F !important;
+  -webkit-text-fill-color:#10233F !important;
+  font-family:var(--na-font-heading) !important;
+}
+html body.case-studies-index main .study-card {
+  background:#FFFFFF !important;
+  border:1px solid #D8E1EA !important;
+  border-radius:6px !important;
+  box-shadow:0 5px 18px rgba(16,35,63,.055) !important;
+}
+html body.case-studies-index main .study-card.featured {
+  border-top:3px solid #F16B4B !important;
+}
+html body.case-studies-index main .study-card:hover {
+  border-color:#E3A18E !important;
+  box-shadow:0 12px 28px rgba(16,35,63,.09) !important;
+}
+html body.case-studies-index main :is(.card-top,.study-methods span,.metrics strong,.card-link,.text-link) {
+  color:#A9472F !important;
+  -webkit-text-fill-color:#A9472F !important;
+}
+html body.case-studies-index main :is(.study-card>p:not(.insight),.metrics span,.insight,.section-heading>p) {
+  color:#536274 !important;
+  -webkit-text-fill-color:#536274 !important;
+}
+html body.case-studies-index main .study-card .study-methods {
+  color:#536274 !important;
+  -webkit-text-fill-color:#536274 !important;
+  border-top-color:#E3E9F0 !important;
+}
+html body.case-studies-index main :is(.hero-actions .button,.cta-inner .button) {
+  background:#F16B4B !important;
+  border-color:#F16B4B !important;
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+}
+html body.case-studies-index main :is(.hero-actions .button:hover,.cta-inner .button:hover) {
+  background:#D95739 !important;
+  border-color:#D95739 !important;
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+}
+html body.case-studies-index main .cta-section {
+  background:#10233F !important;
+  color:#FFFFFF !important;
+}
+html body.case-studies-index main .cta-inner .eyebrow {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+}
+html body.case-studies-index main .cta-inner h2 {
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+}
+html body.case-studies-index main .cta-inner p:not(.eyebrow) {
+  color:#E3EAF2 !important;
+  -webkit-text-fill-color:#E3EAF2 !important;
+}
+html body.case-studies-index :is(a,button):focus-visible {
+  outline:3px solid rgba(241,107,75,.55) !important;
+  outline-offset:4px !important;
+}
+@media(max-width:760px) {
+  html body.case-studies-index main > .hero { padding:48px 0 44px !important; }
+  html body.case-studies-index main .study-card { padding:21px !important; }
+  html body.case-studies-index main .cta-inner { align-items:flex-start !important; }
+}
