@@ -2261,3 +2261,89 @@ html body.ds8-home main#main a {
     line-height:1.68;
   }
 }
+
+
+/* Hero data-to-insight animation: quiet customer network + cohort curves. */
+html body.ds8-home main#main > section.ds8-hero {
+  isolation:isolate !important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-data-animation {
+  position:absolute !important;
+  z-index:0 !important;
+  top:0 !important;
+  right:0 !important;
+  bottom:0 !important;
+  width:min(76%,920px) !important;
+  overflow:hidden !important;
+  pointer-events:none !important;
+  opacity:.48 !important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 14%,#000 48%,#000 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 14%,#000 48%,#000 100%);
+}
+html body.ds8-home main#main > section.ds8-hero .hero-data-animation svg {
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  overflow:visible !important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-inner {
+  position:relative !important;
+  z-index:1 !important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-network-lines {
+  opacity:.34;
+  animation:heroNetworkBreathe 9s ease-in-out infinite alternate;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle {
+  fill:#DCEBFA;
+  stroke:#75A9DE;
+  stroke-width:1.5;
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:heroNodePulse 4.8s ease-in-out infinite;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle:nth-child(3n) { animation-delay:-1.6s; }
+html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle:nth-child(3n + 1) { animation-delay:-3.1s; }
+html body.ds8-home main#main > section.ds8-hero .hero-cohort-curve {
+  stroke-dasharray:8 12;
+  stroke-dashoffset:0;
+  opacity:.85;
+  animation:heroCurveDrift 16s linear infinite;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-cohort-curve--orange {
+  animation-duration:21s;
+  animation-direction:reverse;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-moving-points circle {
+  fill:#DDEBFA;
+  stroke:#78A9DB;
+  stroke-width:2;
+  filter:drop-shadow(0 0 7px rgba(157,199,242,.65));
+}
+@keyframes heroNetworkBreathe { from { opacity:.22; } to { opacity:.52; } }
+@keyframes heroNodePulse { 0%,100% { opacity:.52; transform:scale(.82); } 50% { opacity:1; transform:scale(1.28); } }
+@keyframes heroCurveDrift { to { stroke-dashoffset:-160; } }
+@media (max-width:900px) {
+  html body.ds8-home main#main > section.ds8-hero .hero-data-animation {
+    width:100% !important;
+    opacity:.34 !important;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 20%,#000 100%);
+    mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 20%,#000 100%);
+  }
+}
+@media (max-width:640px) {
+  html body.ds8-home main#main > section.ds8-hero .hero-data-animation {
+    width:100% !important;
+    opacity:.24 !important;
+    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.75),transparent 92%);
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.75),transparent 92%);
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  html body.ds8-home main#main > section.ds8-hero .hero-network-lines,
+  html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle,
+  html body.ds8-home main#main > section.ds8-hero .hero-cohort-curve {
+    animation:none !important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-moving-points { display:none !important; }
+}
