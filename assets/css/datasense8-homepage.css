@@ -691,3 +691,20 @@ html body.ds8-home main#main section#sample-report-preview .report-preview-artif
   background:#E2E8EF!important;
   border-color:#E2E8EF!important;
 }
+
+
+/* Homepage CTA reassurance: concise supporting copy beneath the primary action. */
+html body.ds8-home main .ds8-hero .hero-call-reassurance{
+  margin:10px 0 0;
+  max-width:540px;
+  color:#cbd5e1;
+  font-size:12px;
+  line-height:1.55;
+  font-weight:500;
+}
+@media(max-width:640px){
+  html body.ds8-home main .ds8-hero .hero-call-reassurance{
+    max-width:100%;
+    font-size:11px;
+  }
+}
