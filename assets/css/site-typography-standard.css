@@ -275,3 +275,63 @@ body.case-studies-index .na-footer :is(.foot-heading,.footer-heading),
 body.work-with-me-page .na-footer :is(.foot-heading,.footer-heading) {
   color: #F5A184 !important;
 }
+
+
+/* Detail pages and analytics tools: unify legacy typography without changing
+   their layouts, data visualisations, or dark/light section structure. */
+body.story-case-study,
+body.rr-case,
+body.cedarcoast-case,
+body.customer-economics-dashboard,
+body.sample-diagnostic-page,
+body.explorer-page,
+body.sample-analysis-page {
+  --na-font-heading: Manrope, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --na-font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --na-ink: #10233F;
+  --na-copy: #536274;
+  --na-accent: #F16B4B;
+  --na-accent-hover: #D95739;
+}
+body.story-case-study :is(h1,h2,h3,h4,h5,h6),
+body.rr-case :is(h1,h2,h3,h4,h5,h6),
+body.cedarcoast-case :is(h1,h2,h3,h4,h5,h6),
+body.customer-economics-dashboard :is(h1,h2,h3,h4,h5,h6),
+body.sample-diagnostic-page :is(h1,h2,h3,h4,h5,h6),
+body.explorer-page :is(h1,h2,h3,h4,h5,h6),
+body.sample-analysis-page :is(h1,h2,h3,h4,h5,h6) {
+  font-family: var(--na-font-heading) !important;
+}
+body.story-case-study,
+body.rr-case,
+body.cedarcoast-case,
+body.customer-economics-dashboard,
+body.sample-diagnostic-page,
+body.explorer-page,
+body.sample-analysis-page {
+  font-family: var(--na-font-body) !important;
+}
+body.story-case-study :is(p,li,a,button,label,input,select,textarea),
+body.customer-economics-dashboard :is(p,li,a,button,label,input,select,textarea),
+body.sample-diagnostic-page :is(p,li,a,button,label,input,select,textarea),
+body.explorer-page :is(p,li,a,button,label,input,select,textarea),
+body.sample-analysis-page :is(p,li,a,button,label,input,select,textarea) {
+  font-family: var(--na-font-body) !important;
+}
+/* Replace legacy blue/copper text accents on detail-page controls only. */
+body.story-case-study :is(.eyebrow,.text-link,.case-link,.button-primary),
+body.customer-economics-dashboard :is(.eyebrow,.text-link,.button-primary),
+body.sample-diagnostic-page :is(.eyebrow,.text-link,.button-primary),
+body.explorer-page :is(.eyebrow,.text-link,.button-primary),
+body.sample-analysis-page :is(.eyebrow,.text-link,.button-primary) {
+  color: #F16B4B !important;
+}
+body.story-case-study :is(.button-primary,button.button-primary),
+body.customer-economics-dashboard :is(.button-primary,button.button-primary),
+body.sample-diagnostic-page :is(.button-primary,button.button-primary),
+body.explorer-page :is(.button-primary,button.button-primary),
+body.sample-analysis-page :is(.button-primary,button.button-primary) {
+  background-color: #F16B4B !important;
+  border-color: #F16B4B !important;
+  color: #FFFFFF !important;
+}
