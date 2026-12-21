@@ -102,3 +102,176 @@ body.work-with-me-page .site-footer .foot-heading,
 body.services-page .site-footer .foot-heading {
   color: #F16B4B !important;
 }
+
+
+/* FINAL BRAND CONSISTENCY PASS — align legacy page themes with the approved
+   Nuralam Analytics system: white surfaces, navy ink, coral-orange accents. */
+:root {
+  --na-ink: #10233F;
+  --na-copy: #536274;
+  --na-muted: #68788B;
+  --na-accent: #F16B4B;
+  --na-accent-hover: #D95739;
+  --na-line: #E3E9F0;
+  --na-soft: #F7F9FB;
+}
+
+/* Keep heading and reading typography identical even where legacy page CSS
+   declares its own font stack. */
+body.ds8-home,
+body.ds8-services-page,
+body.ds8-blog-index,
+body.case-studies-index,
+body.work-with-me-page {
+  font-family: var(--na-font-body) !important;
+}
+body.ds8-home :is(h1,h2,h3,h4,h5,h6),
+body.ds8-services-page :is(h1,h2,h3,h4,h5,h6),
+body.ds8-blog-index :is(h1,h2,h3,h4,h5,h6),
+body.case-studies-index :is(h1,h2,h3,h4,h5,h6),
+body.work-with-me-page :is(h1,h2,h3,h4,h5,h6) {
+  font-family: var(--na-font-heading) !important;
+}
+body.ds8-home :is(p,li,a,button),
+body.ds8-services-page :is(p,li,a,button),
+body.ds8-blog-index :is(p,li,a,button),
+body.case-studies-index :is(p,li,a,button),
+body.work-with-me-page :is(p,li,a,button) {
+  font-family: var(--na-font-body) !important;
+}
+
+/* Homepage and Services use the same coral-orange accent and navy ink. */
+body.ds8-home,
+body.ds8-services-page {
+  --page-accent: #F16B4B !important;
+}
+body.ds8-home main :is(.brand-eyebrow,.journey-index,.journey-kicker,.journey-footnote,.orbit-topline,.orbit-caption,.orbit-label,.proof-asset-type,.proof-report-tag),
+body.ds8-home main :is(.brand-text-link,.proof-asset-copy a,.explore-links a),
+body.ds8-services-page main :is(.eyebrow,.text-link,.visual-heading>span,.signal-value,.deliverables-head,.deliverables-foot,.card-top,.process-grid article>span,.footer-grid>div>b,.hero-note) {
+  color: #F16B4B !important;
+  -webkit-text-fill-color: #F16B4B !important;
+}
+body.ds8-services-page main :is(.ds8-services-hero h1 span,.ds8-offer-meta span:first-child,.ds8-offer-bottom a,.ds8-faq-list summary:after) {
+  color: #F16B4B !important;
+}
+body.ds8-services-page main .ds8-final {
+  background: #10233F !important;
+}
+
+/* Insights: remove the separate burnt-orange/charcoal palette. */
+body.ds8-blog-index main .blog-hero,
+body.ds8-blog-index main .ds8-final {
+  background: #10233F !important;
+}
+body.ds8-blog-index main :is(.blog-hero-copy .eyebrow,.blog-panel-heading,.blog-topic>span,.blog-aside-label,.ds8-final .eyebrow) {
+  color: #F5A184 !important;
+}
+body.ds8-blog-index main .blog-hero-copy .eyebrow:before,
+body.ds8-blog-index main .blog-feature,
+body.ds8-blog-index main .blog-question-card,
+body.ds8-blog-index main .blog-principles article {
+  border-top-color: #F16B4B !important;
+}
+body.ds8-blog-index main :is(.blog-hero-copy h1 span,.blog-read-link,.blog-decision strong,.blog-principles article>span) {
+  color: #B94F35 !important;
+}
+body.ds8-blog-index main .blog-hero-copy .button-primary,
+body.ds8-blog-index main .ds8-final .button-primary {
+  background: #F16B4B !important;
+  border-color: #F16B4B !important;
+  color: #FFFFFF !important;
+}
+body.ds8-blog-index main .blog-hero-copy .button-primary:hover,
+body.ds8-blog-index main .ds8-final .button-primary:hover {
+  background: #D95739 !important;
+  border-color: #D95739 !important;
+}
+body.ds8-blog-index main :is(.section-heading .eyebrow,.blog-label,.blog-read-link,.blog-question-card .blog-decision strong,.blog-decision strong) {
+  color: #A9472F !important;
+}
+body.ds8-blog-index main :is(.blog-hero-panel,.blog-feature-aside) {
+  border-left-color: #F16B4B !important;
+}
+
+/* Work With Me: align its legacy copper palette with the site's coral-orange. */
+body.work-with-me-page {
+  --blue: #F16B4B !important;
+  --ink: #10233F !important;
+  --muted: #536274 !important;
+  --line: #E3E9F0 !important;
+  --soft: #F7F9FB !important;
+  color: #10233F !important;
+  background: #FFFFFF !important;
+}
+body.work-with-me-page :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.hero h1 em,.text-link,.service-grid article>a,.example-link a,.pricing-note a) {
+  color: #F16B4B !important;
+}
+body.work-with-me-page :is(.hero h1,.section-head h2,.fit h2,.offer-main h3,.service-grid h3,.steps h3,.price strong) {
+  color: #10233F !important;
+}
+body.work-with-me-page :is(.hero-copy>p:not(.eyebrow),.section-head>p,.offer-main>p:not(.mono),.service-grid p,.fit ul) {
+  color: #536274 !important;
+}
+body.work-with-me-page :is(.button,header.site-header nav#site-navigation>a.nav-cta,main a.button) {
+  background: #F16B4B !important;
+  border-color: #F16B4B !important;
+  color: #FFFFFF !important;
+}
+body.work-with-me-page :is(.button:hover,header.site-header nav#site-navigation>a.nav-cta:hover,main a.button:hover) {
+  background: #D95739 !important;
+  border-color: #D95739 !important;
+}
+body.work-with-me-page .final-cta {
+  background: #10233F !important;
+}
+body.work-with-me-page .final-cta .eyebrow {
+  color: #F5A184 !important;
+}
+
+/* Case Studies: keep its editorial layout while aligning links and accents. */
+body.case-studies-index main :is(.hero h1 em,.card-link:hover) {
+  color: #F16B4B !important;
+}
+body.case-studies-index main :is(.eyebrow,.study-methods span) {
+  color: #A9472F !important;
+}
+body.case-studies-index main .hero-actions .button,
+body.case-studies-index main .cta-inner .button {
+  background: #F16B4B !important;
+  border-color: #F16B4B !important;
+  color: #FFFFFF !important;
+}
+body.case-studies-index main .cta-section {
+  background: #10233F !important;
+}
+
+/* All major pages share the same dark footer, type and accent treatment. */
+body.ds8-home .na-footer,
+body.ds8-services-page .na-footer,
+body.ds8-blog-index .na-footer,
+body.case-studies-index .na-footer,
+body.work-with-me-page .na-footer {
+  background: #10233F !important;
+  color: #E7EDF5 !important;
+}
+body.ds8-home .na-footer :is(p,a),
+body.ds8-services-page .na-footer :is(p,a),
+body.ds8-blog-index .na-footer :is(p,a),
+body.case-studies-index .na-footer :is(p,a),
+body.work-with-me-page .na-footer :is(p,a) {
+  color: #D4DEE9 !important;
+}
+body.ds8-home .na-footer a:hover,
+body.ds8-services-page .na-footer a:hover,
+body.ds8-blog-index .na-footer a:hover,
+body.case-studies-index .na-footer a:hover,
+body.work-with-me-page .na-footer a:hover {
+  color: #F5A184 !important;
+}
+body.ds8-home .na-footer :is(.foot-heading,.footer-heading),
+body.ds8-services-page .na-footer :is(.foot-heading,.footer-heading),
+body.ds8-blog-index .na-footer :is(.foot-heading,.footer-heading),
+body.case-studies-index .na-footer :is(.foot-heading,.footer-heading),
+body.work-with-me-page .na-footer :is(.foot-heading,.footer-heading) {
+  color: #F5A184 !important;
+}
