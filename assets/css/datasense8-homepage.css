@@ -523,3 +523,79 @@ body.ds8-home .report-preview-bottom span{
   line-height:1.6!important;
   letter-spacing:.11em!important;
 }
+
+
+/* Homepage refinement: make the analytics workflow the only hero graphic
+   and give portfolio evidence a calmer editorial hierarchy. */
+html body.ds8-home .ds8-hero::before{
+  display:none!important;
+  background-image:none!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-copy{
+  max-width:470px!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-cards{
+  align-items:stretch!important;
+  gap:16px!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-artifact{
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:flex-start!important;
+  border:1px solid #E2E7ED!important;
+  border-radius:8px!important;
+  box-shadow:0 8px 24px rgba(16,35,63,.055)!important;
+  background:#FFFFFF!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-topline{
+  color:#68778A!important;
+  letter-spacing:.11em!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-artifact h3{
+  color:#10233F!important;
+  letter-spacing:-.035em!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-business{
+  color:#58677B!important;
+}
+html body.ds8-home #case-studies .case-grid{
+  gap:18px!important;
+}
+html body.ds8-home #case-studies .case-card{
+  padding:25px!important;
+  border:1px solid #E2E7ED!important;
+  border-top:3px solid #F16B4B!important;
+  border-radius:8px!important;
+  box-shadow:0 7px 22px rgba(16,35,63,.045)!important;
+}
+html body.ds8-home #case-studies .case-card:hover{
+  box-shadow:0 13px 30px rgba(16,35,63,.085)!important;
+}
+html body.ds8-home #case-studies .case-context{
+  display:block!important;
+  margin-top:7px!important;
+  font-size:10px!important;
+  font-weight:700!important;
+  letter-spacing:.075em!important;
+}
+html body.ds8-home #case-studies .case-signal{
+  margin:18px 0!important;
+  padding:13px 0 8px!important;
+  border-top:1px solid #EDF0F4!important;
+  border-bottom:1px solid #EDF0F4!important;
+}
+html body.ds8-home #case-studies .metric-caption{
+  min-height:48px!important;
+}
+html body.ds8-home #case-studies .portfolio-more-note{
+  margin-top:25px!important;
+  color:#68778A!important;
+}
+@media(max-width:640px){
+  html body.ds8-home #sample-report-preview .report-preview-cards{
+    gap:12px!important;
+  }
+  html body.ds8-home #case-studies .case-card{
+    padding:21px!important;
+  }
+}
