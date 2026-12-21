@@ -3309,3 +3309,23 @@ html body main > section.na-hero-data-motion :is(
     opacity:.12 !important;
   }
 }
+
+
+/* GLOBAL CONTENT VISIBILITY FAILSAFE
+   Reveal motion must never determine whether page content is readable.
+   Keep content visible even if an observer is delayed, interrupted, or fails. */
+html body main [data-reveal],
+html body main [data-reveal].is-visible,
+html body main .na-reveal,
+html body main .na-reveal.is-visible,
+html body main .diagnostic-story .diagnostic-heading,
+html body main .diagnostic-story .diagnostic-console-top,
+html body main .diagnostic-story .diagnostic-step,
+html body main .diagnostic-story .diagnostic-detail,
+html body main .diagnostic-story .diagnostic-console-foot,
+html body main .diagnostic-story .diagnostic-disclaimer{
+  opacity:1!important;
+  visibility:visible!important;
+  transform:none!important;
+  filter:none!important;
+}
