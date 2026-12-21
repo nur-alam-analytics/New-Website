@@ -2282,13 +2282,8 @@ html body.ds8-home main#main > section.ds8-hero {
   background:linear-gradient(112deg,#10233F 0%,#142B49 58%,#10233F 100%) !important;
 }
 html body.ds8-home main#main > section.ds8-hero > .hero-inner {
-  display:grid !important;
-  grid-template-columns:minmax(0,1fr) !important;
-  width:min(100% - 48px,980px) !important;
-  max-width:980px !important;
-  margin-inline:auto !important;
-  align-items:center !important;
-  justify-items:start !important;
+  /* Positioning retained here; responsive grid, width and alignment are defined
+     once in the authoritative desktop/tablet layout rules below. */
   position:relative !important;
   z-index:3 !important;
 }
@@ -2377,9 +2372,6 @@ html body.ds8-home main#main > section.ds8-hero > .hero-data-overlay {
 @media(max-width:640px) {
   html body.ds8-home main#main > section.ds8-hero {
     padding:54px 0 !important;
-  }
-  html body.ds8-home main#main > section.ds8-hero > .hero-inner {
-    width:calc(100% - 36px) !important;
   }
   html body.ds8-home main#main > section.ds8-hero .hero-copy h1 {
     font-size:clamp(38px,10vw,48px) !important;
