@@ -2116,3 +2116,76 @@ html body.ds8-home header.ds8-header .ds8-nav a:focus-visible {
     display: flex !important;
   }
 }
+
+
+/* Final CTA and footer transition: finish the homepage in the established navy system. */
+html body.ds8-home main#main > section.ds8-final {
+  position: relative !important;
+  overflow: hidden !important;
+  padding: 66px 0 !important;
+  background: linear-gradient(112deg,#10233F 0%,#142B49 100%) !important;
+  color: #FFFFFF !important;
+}
+html body.ds8-home main#main > section.ds8-final::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  pointer-events: none !important;
+  background: radial-gradient(ellipse at 78% 45%,rgba(255,255,255,.055),transparent 58%) !important;
+}
+html body.ds8-home main#main > section.ds8-final .final-inner {
+  position: relative !important;
+  z-index: 1 !important;
+  gap: 22px !important;
+}
+html body.ds8-home main#main > section.ds8-final .final-inner h2 {
+  max-width: 760px !important;
+  color: #FFFFFF !important;
+}
+html body.ds8-home main#main > section.ds8-final .final-inner p:not(.eyebrow) {
+  color: #DCE6F0 !important;
+}
+html body.ds8-home main#main > section.ds8-final .final-inner .eyebrow {
+  color: #FFB49C !important;
+}
+html body.ds8-home main#main > section.ds8-final .button-primary {
+  min-height: 50px !important;
+  padding-inline: 23px !important;
+}
+html body.ds8-home footer.na-footer {
+  background: #0D1E35 !important;
+  border-top: 1px solid #263B56 !important;
+  color: #FFFFFF !important;
+}
+html body.ds8-home footer.na-footer :is(h2,h3,strong) {
+  color: #FFFFFF !important;
+}
+html body.ds8-home footer.na-footer :is(p,small,span) {
+  color: #C5D1DF !important;
+}
+html body.ds8-home footer.na-footer a {
+  color: #DCE6F0 !important;
+  text-decoration-color: transparent !important;
+  text-underline-offset: 4px !important;
+  transition: color .18s ease,text-decoration-color .18s ease !important;
+}
+html body.ds8-home footer.na-footer a:hover {
+  color: #FFB49C !important;
+  text-decoration: underline !important;
+  text-decoration-color: #FFB49C !important;
+}
+@media (max-width: 640px) {
+  html body.ds8-home main#main > section.ds8-final {
+    padding: 48px 0 !important;
+  }
+  html body.ds8-home main#main > section.ds8-final .final-inner {
+    align-items: stretch !important;
+    text-align: left !important;
+  }
+  html body.ds8-home main#main > section.ds8-final .final-inner h2 {
+    font-size: clamp(30px,8vw,36px) !important;
+  }
+  html body.ds8-home main#main > section.ds8-final .button-primary {
+    width: 100% !important;
+  }
+}
