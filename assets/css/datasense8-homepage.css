@@ -510,3 +510,16 @@ body.ds8-home .report-preview-open{
   body.ds8-home .report-preview-topline,
   body.ds8-home .report-preview-bottom{gap:8px!important}
 }
+
+
+/* Keep each report card's category descriptor as one readable line. */
+body.ds8-home .report-preview-bottom{
+  display:block!important;
+  text-align:left!important;
+}
+body.ds8-home .report-preview-bottom span{
+  display:block!important;
+  text-align:left!important;
+  line-height:1.6!important;
+  letter-spacing:.11em!important;
+}
