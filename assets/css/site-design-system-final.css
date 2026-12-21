@@ -3006,3 +3006,174 @@ html body.ds8-home main#main #services .service-card-featured .card-link:focus-v
   color:#14243A!important;
   text-decoration-color:rgba(20,36,58,.35)!important;
 }
+
+
+/* --------------------------------------------------------------------------
+   NURALAM ANALYTICS — canonical site-wide visual alignment
+   Shared colours, type, navigation, cards and footer. Keep page content,
+   analytical chart palettes and intentional dark feature panels unchanged.
+--------------------------------------------------------------------------- */
+:root{
+  --na-brand-ink:#14243A;
+  --na-brand-muted:#455B75;
+  --na-brand-blue:#2864B4;
+  --na-brand-blue-hover:#174A8A;
+  --na-brand-orange:#F16B4B;
+  --na-brand-orange-hover:#D9573B;
+  --na-brand-paper:#FFFFFF;
+  --na-brand-soft:#F2F6FF;
+  --na-brand-line:#E1E7EF;
+  --na-premium-ink:#14243A;
+  --na-premium-body:#455B75;
+  --na-premium-muted:#718096;
+  --na-premium-paper:#FFFFFF;
+  --na-premium-soft:#F2F6FF;
+  --na-premium-line:#E1E7EF;
+  --na-premium-radius:12px;
+}
+html body:not(.ds8-home){
+  color:#455B75;
+  background-color:#FFFFFF;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+html body:not(.ds8-home) main :is(p,li){
+  color:#455B75;
+}
+html body:not(.ds8-home) main :is(small,.muted,.meta,.caption,.helper-text){
+  color:#718096;
+}
+html body:not(.ds8-home) main :is(h1,h2,h3,h4,h5,h6){
+  font-family:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:#14243A;
+}
+html body:not(.ds8-home) main a:not(.button):not(.btn):not(.nav-cta):not(.ds8-nav-cta){
+  text-decoration-thickness:1px;
+  text-underline-offset:4px;
+}
+html body:not(.ds8-home) :is(header.site-header,.ds8-header){
+  background:#FFFFFF!important;
+  border-bottom:1px solid #E1E7EF!important;
+  box-shadow:0 2px 12px rgba(20,36,58,.035)!important;
+}
+html body:not(.ds8-home) header.site-header :is(.brand,.brand-name,.navlinks a,.primary-nav a,.menu a),
+html body.ds8-services-page .ds8-header :is(.ds8-brand,.ds8-nav-link){
+  color:#14243A!important;
+}
+html body:not(.ds8-home) header.site-header :is(.nav-cta,a.nav-cta),
+html body.ds8-services-page .ds8-header .ds8-nav-cta{
+  background:#F16B4B!important;
+  border:1px solid #F16B4B!important;
+  color:#FFFFFF!important;
+  border-radius:7px!important;
+  box-shadow:none!important;
+}
+html body:not(.ds8-home) header.site-header :is(.nav-cta,a.nav-cta):hover,
+html body.ds8-services-page .ds8-header .ds8-nav-cta:hover{
+  background:#D9573B!important;
+  border-color:#D9573B!important;
+  color:#FFFFFF!important;
+}
+html body:not(.ds8-home) main :is(.eyebrow,.kicker,.section-kicker,.case-label,.card-index,.work-type,.case-kicker,.cs-kicker,.article-kicker,.blog-kicker,.post-category,.blog-category,.article-category){
+  color:#2864B4!important;
+}
+html body:not(.ds8-home) main :is(.button,.btn,.button-primary,.btn-primary,.rr-button,.nav-cta){
+  background:#F16B4B;
+  border-color:#F16B4B;
+  color:#FFFFFF;
+  border-radius:7px;
+  box-shadow:none;
+}
+html body:not(.ds8-home) main :is(.button,.btn,.button-primary,.btn-primary,.rr-button):hover{
+  background:#D9573B;
+  border-color:#D9573B;
+  color:#FFFFFF;
+}
+html body:not(.ds8-home) main :is(.study-card,.contact-card,.service-card,.offer,.price,.deliverables,.fit-grid>*,.steps>*,.cta-grid>*,.blog-question-card,.blog-feature,.sample-report-card,.ds8-offer,.ds8-services-note){
+  border:1px solid #E1E7EF;
+  border-radius:12px;
+  box-shadow:0 4px 16px rgba(20,36,58,.045);
+}
+html body.case-studies-index main .study-card,
+html body.contact-page main .contact-card,
+html body.work-with-me-page main :is(.offer,.price,.deliverables,.fit-grid>*,.steps>*,.cta-grid>*),
+html body.ds8-services-page main :is(.ds8-offer,.ds8-services-note){
+  background:#FFFFFF;
+}
+html body:not(.ds8-home) main :is(.study-card,.contact-card,.service-card,.offer,.price,.blog-question-card):hover{
+  border-color:#C8D6E8;
+  box-shadow:0 10px 26px rgba(20,36,58,.075);
+}
+html body:not(.ds8-home) footer.na-footer,
+html body:not(.ds8-home) footer.site-footer,
+html body:not(.ds8-home) footer{
+  background:#10233F!important;
+  color:#FFFFFF!important;
+  border-top:1px solid #233B59!important;
+}
+html body:not(.ds8-home) footer :is(h2,h3,h4,strong,.na-footer-brand,.na-footer-tagline){
+  color:#FFFFFF!important;
+}
+html body:not(.ds8-home) footer :is(a,p,small,span,li){
+  color:#D7E2EE!important;
+}
+html body:not(.ds8-home) footer a:hover{
+  color:#FFB29D!important;
+}
+html body:not(.ds8-home) :is(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline:3px solid rgba(40,100,180,.42)!important;
+  outline-offset:3px!important;
+}
+
+/* Services uses shared homepage markup but keeps its own page identity. */
+html body.ds8-services-page{
+  color:#455B75;
+  background:#FFFFFF;
+}
+html body.ds8-services-page main :is(h1,h2,h3,h4,h5,h6){color:#14243A!important}
+html body.ds8-services-page main :is(p,li){color:#455B75}
+html body.ds8-services-page main :is(.eyebrow,.section-kicker){color:#2864B4!important}
+html body.ds8-services-page main .ds8-offer{
+  background:#FFFFFF!important;
+  border:1px solid #E1E7EF!important;
+  border-radius:12px!important;
+  box-shadow:0 4px 16px rgba(20,36,58,.045)!important;
+}
+html body.ds8-services-page main .ds8-offer-meta{color:#2864B4!important}
+
+/* Case studies retain their analytical layouts; only unify brand accents. */
+html body.story-case-study{
+  --na-color-brand:#F16B4B;
+  --na-color-brand-hover:#D9573B;
+  --na-brand-orange:#F16B4B;
+  --na-brand-orange-hover:#D9573B;
+  --na-home-orange:#F16B4B;
+  --na-home-orange-hover:#D9573B;
+  --na-premium-ink:#14243A;
+  --na-premium-body:#455B75;
+  --na-premium-muted:#718096;
+}
+html body.story-case-study main :is(.hero h1 em,.article-hero h1 em,.metric strong,.metrics .metric strong,.hero-metric strong,.result-number,.kpi-value){
+  color:#F16B4B!important;
+}
+html body.story-case-study main :is(.text-link,.card-link,.section-more,.source a,.article-body a,.article-sidebar a,.rr-text-link){
+  color:#2864B4!important;
+  text-decoration-color:rgba(40,100,180,.4)!important;
+}
+html body.story-case-study main :is(.btn,.button,.rr-button,.cta .btn,.cta .button,.final-cta .btn,.rr-cta .rr-button){
+  background:#F16B4B!important;
+  border-color:#F16B4B!important;
+  color:#FFFFFF!important;
+  border-radius:7px!important;
+}
+html body.story-case-study main :is(.btn,.button,.rr-button,.cta .btn,.cta .button,.final-cta .btn,.rr-cta .rr-button):hover{
+  background:#D9573B!important;
+  border-color:#D9573B!important;
+}
+html body.story-case-study :is(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline-color:rgba(40,100,180,.5)!important;
+}
+@media(max-width:760px){
+  html body:not(.ds8-home) main :is(.study-card,.contact-card,.service-card,.offer,.price,.deliverables,.blog-question-card,.ds8-offer){
+    border-radius:10px;
+  }
+}
