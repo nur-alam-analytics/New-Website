@@ -1782,3 +1782,30 @@ html body.work-with-me-page main > section.hero a:focus-visible {
   outline:3px solid #FFB29D !important;
   outline-offset:4px !important;
 }
+
+
+/* Work With Me portrait: remove the white panel so the transparent cut-out
+   sits naturally against the same navy hero background. */
+html body.work-with-me-page main > section.hero .work-portrait{
+  position:relative!important;
+  isolation:isolate!important;
+  background:
+    radial-gradient(ellipse at 52% 38%,rgba(104,137,174,.22) 0%,rgba(104,137,174,.08) 38%,transparent 72%),
+    linear-gradient(112deg,#142542 0%,#172D50 60%,#10213D 100%)!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+html body.work-with-me-page main > section.hero .work-portrait picture,
+html body.work-with-me-page main > section.hero .work-portrait img{
+  background:transparent!important;
+}
+html body.work-with-me-page main > section.hero .work-portrait figcaption,
+html body.work-with-me-page main > section.hero .work-portrait figcaption strong{
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+}
+html body.work-with-me-page main > section.hero .work-portrait figcaption span{
+  color:#D8E2EF!important;
+  -webkit-text-fill-color:#D8E2EF!important;
+}
