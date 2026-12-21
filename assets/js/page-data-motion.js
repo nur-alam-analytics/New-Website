@@ -28,7 +28,7 @@
       progress.forEach(function(dot,i){dot.classList.toggle("is-active",i===active);});
     }
     function stop(){if(timer){clearInterval(timer);timer=null;}}
-    function start(){if(!reduce&&visible&&!document.hidden&&!timer)timer=setInterval(function(){activate(active+1);},3600);}
+    function start(){if(!reduce&&visible&&!document.hidden&&!timer)timer=setInterval(function(){activate(active+1);},4600);}
     if("IntersectionObserver"in window){
       var observer=new IntersectionObserver(function(entries){visible=entries[0].isIntersecting;if(visible)start();else stop();},{threshold:0});
       observer.observe(hero);
