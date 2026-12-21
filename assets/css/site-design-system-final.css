@@ -2283,3 +2283,30 @@ html body.ds8-home footer.na-footer .na-footer-bottom a:hover{
     padding-left:0!important;
   }
 }
+
+
+/* Final homepage accent restraint: remove decorative orange rules and edge stripes.
+   Keep orange for primary calls to action, subtle text accents and keyboard focus. */
+html body.ds8-home main :is(.service-card,.case-card,.experience-card,.principle-grid>article){
+  border-top-color:#E7ECF2!important;
+}
+html body.ds8-home main :is(.service-card,.case-card,.experience-card,.principle-grid>article):hover{
+  border-top-color:#D5DEE8!important;
+}
+html body.ds8-home main .report-preview-artifact{
+  border-left-color:rgba(255,255,255,.18)!important;
+}
+html body.ds8-home main .ds8-insights-section .insight-featured{
+  border-left:1px solid #E1E6EC!important;
+}
+html body.ds8-home main .proof-grid>div{
+  border-top-color:transparent!important;
+}
+html body.ds8-home footer.na-footer,
+html body.ds8-home footer.ds8-footer,
+html body.ds8-home footer.site-footer{
+  border-top:1px solid rgba(255,255,255,.14)!important;
+}
+html body.ds8-home main :is(.service-card,.case-card,.experience-card,.principle-grid>article,.report-preview-artifact,.insight-featured){
+  outline-color:transparent;
+}
