@@ -544,3 +544,31 @@ html body.ds8-home main#main > section.ds8-hero .hero-insight-panel:before{
     transform:none!important;
   }
 }
+
+
+/* Make the analytical signal visibly move while keeping the layout calm. */
+@media (prefers-reduced-motion: no-preference) {
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-bottomline {
+    position:relative;
+    height:3px;
+    background:rgba(255,255,255,.16);
+  }
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-bottomline span {
+    width:26%;
+    transform:none;
+    background:linear-gradient(90deg,rgba(241,107,75,.35),#F16B4B 55%,#FFD0C3);
+    box-shadow:0 0 10px rgba(241,107,75,.42);
+    animation:na-signal-travel 3.1s cubic-bezier(.45,0,.25,1) infinite;
+  }
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-status i {
+    width:8px;
+    height:8px;
+    box-shadow:0 0 0 4px rgba(131,199,165,.16),0 0 12px rgba(131,199,165,.38);
+  }
+}
+@keyframes na-signal-travel {
+  0% { transform:translateX(-5%); opacity:.45; }
+  12% { opacity:1; }
+  88% { opacity:1; }
+  100% { transform:translateX(300%); opacity:.45; }
+}
