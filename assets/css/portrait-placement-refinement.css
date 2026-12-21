@@ -1027,10 +1027,6 @@ html body.ds8-home main#main #how-i-work .process-grid>article{
     flex-direction:column!important;
     gap:14px!important;
   }
-  html body.ds8-home main#main > section.ds8-hero .hero-actions .button-primary{
-    width:100%!important;
-    justify-content:center!important;
-  }
   html body.ds8-home #tools-methods{
     padding:22px 0!important;
   }
@@ -1177,14 +1173,6 @@ html body.ds8-home main#main > section.ds8-hero .hero-insight-panel{
   background:linear-gradient(145deg,#10233F 0%,#173653 100%)!important;
   box-shadow:0 22px 48px rgba(0,0,0,.20)!important;
 }
-html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-panel-title h2,
-html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-panel-metric strong{
-  color:#FFFFFF!important;
-}
-html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-panel-title p,
-html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-metric-source{
-  color:#D8E2EE!important;
-}
 @media (min-width:901px){
   html body.ds8-home main#main > section.ds8-hero .hero-inner{
     display:grid!important;
@@ -1265,11 +1253,6 @@ html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-met
   html body.ds8-home main#main > section.ds8-hero .hero-lede{
     font-size:15px!important;
     line-height:1.65!important;
-  }
-  html body.ds8-home main#main > section.ds8-hero .hero-actions{
-    align-items:flex-start!important;
-    flex-direction:column!important;
-    gap:14px!important;
   }
   html body.ds8-home main#main > section.ds8-hero .hero-actions .button-primary{
     width:100%!important;
@@ -2253,12 +2236,6 @@ html body.ds8-home main#main a {
   html body.ds8-home main#main .section-heading > p:not(.eyebrow) {
     font-size:14px;
     line-height:1.7;
-  }
-  html body.ds8-home main#main .service-card p,
-  html body.ds8-home main#main .case-card p,
-  html body.ds8-home main#main .client-story-narrative p {
-    font-size:14px;
-    line-height:1.68;
   }
 }
 
