@@ -3197,12 +3197,11 @@ html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog
 }
 /* Dark page introductions retain the cyan-on-navy treatment. */
 html body.case-studies-index main .hero::after,
-html body.work-with-me-page main .hero::after,
 html body.ds8-blog-index main .blog-hero::after {
   opacity:.52 !important;
 }
 /* Light page introductions use a softer blue particle treatment. */
-html body:is(.ds8-services-page,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.ds8-pricing-hero,.contact-hero)::after {
+html body:is(.ds8-services-page,.work-with-me-page,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.ds8-pricing-hero,.contact-hero)::after {
   opacity:.18 !important;
   background-image:
     radial-gradient(circle,rgba(45,132,190,.65) 0 .9px,transparent 1.7px),
@@ -3222,7 +3221,7 @@ html body.contact-page main .contact-hero::after { animation:none !important; op
     mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.2) 28%,#000 100%) !important;
     -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.2) 28%,#000 100%) !important;
   }
-  html body:is(.ds8-services-page,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.ds8-pricing-hero,.contact-hero)::after { opacity:.12 !important; }
+  html body:is(.ds8-services-page,.work-with-me-page,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.ds8-pricing-hero,.contact-hero)::after { opacity:.12 !important; }
 }
 @media (prefers-reduced-motion:reduce) {
   html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero)::after { animation:none !important; }
