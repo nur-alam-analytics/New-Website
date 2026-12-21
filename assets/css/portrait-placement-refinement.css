@@ -2050,3 +2050,57 @@ html body.ds8-home main#main .client-story-controls .client-story-nav {
     transition: none !important;
   }
 }
+
+
+/* Final navigation and link-state refinement. */
+html body.ds8-home header.ds8-header .ds8-menu-toggle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  width: 44px !important;
+  height: 44px !important;
+  padding: 0 !important;
+  border: 1px solid #D8E1EB !important;
+  border-radius: 7px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 3px rgba(16,35,63,.04) !important;
+  transition: background-color .18s ease,border-color .18s ease,box-shadow .18s ease !important;
+}
+html body.ds8-home header.ds8-header .ds8-menu-toggle:hover {
+  border-color: #B9C9DA !important;
+  background: #F5F8FC !important;
+  box-shadow: 0 3px 8px rgba(16,35,63,.07) !important;
+}
+html body.ds8-home header.ds8-header .ds8-menu-toggle span {
+  width: 18px !important;
+  height: 2px !important;
+  border-radius: 2px !important;
+  background: #243B56 !important;
+}
+html body.ds8-home header.ds8-header .ds8-nav.is-open {
+  padding: 10px 20px 20px !important;
+  border-top: 1px solid #EEF2F6 !important;
+  box-shadow: 0 14px 26px rgba(16,35,63,.10) !important;
+}
+html body.ds8-home header.ds8-header .ds8-nav.is-open > a:not(.ds8-nav-cta) {
+  min-height: 46px !important;
+  display: flex !important;
+  align-items: center !important;
+  border-bottom: 1px solid #EDF1F5 !important;
+  color: #243B56 !important;
+}
+html body.ds8-home header.ds8-header .ds8-nav.is-open > a[aria-current="page"]:not(.ds8-nav-cta) {
+  color: #BD4E32 !important;
+  font-weight: 750 !important;
+}
+html body.ds8-home header.ds8-header .ds8-menu-toggle:focus-visible,
+html body.ds8-home header.ds8-header .ds8-nav a:focus-visible {
+  outline: 3px solid rgba(216,95,61,.42) !important;
+  outline-offset: 3px !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html body.ds8-home header.ds8-header .ds8-menu-toggle {
+    transition: none !important;
+  }
+}
