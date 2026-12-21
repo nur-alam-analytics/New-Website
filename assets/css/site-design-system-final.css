@@ -3420,3 +3420,19 @@ html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacit
 html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.30!important;filter:none!important}
 @media(max-width:760px){html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.18!important}}
 @media(prefers-reduced-motion:reduce){html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.22!important}}
+
+/* Balanced visibility: chart details should be noticeable without overpowering the headline. */
+html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{
+  opacity:.52!important;
+  mix-blend-mode:normal!important;
+  filter:none!important;
+}
+html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > canvas.na-hero-data-canvas{
+  opacity:.54!important;
+}
+@media(max-width:760px){
+  html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.30!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.40!important}
+}
