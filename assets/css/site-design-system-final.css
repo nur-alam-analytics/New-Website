@@ -2905,3 +2905,37 @@ html body.ds8-home main#main > section.ds8-muted:not(#why-us) :is(.service-card,
   background:#FFFFFF;
   border-color:#DCE6F5;
 }
+
+
+/* Refined premium palette: deep ink leads, vibrant blue is a deliberate accent. */
+:root{
+  --na-brand-ink:#14243A;
+  --na-brand-muted:#455B75;
+  --na-premium-ink:#14243A;
+  --na-premium-body:#455B75;
+  --na-premium-muted:#718096;
+  --na-premium-paper:#F2F6FF;
+  --na-premium-accent:#F16B4B;
+}
+html body{color:#14243A;}
+html body main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) :is(h1,h2,h3,h4,h5,h6){
+  color:#14243A;
+}
+html body main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) :is(p,li){
+  color:#455B75;
+}
+html body main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) :is(small,.muted,.meta,.caption,.helper-text){
+  color:#718096;
+}
+/* Use blue for interactive emphasis, not every heading or paragraph. */
+html body main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) a:not(.button):not(.btn):not(.button-primary):not(.btn-primary){
+  color:#2864B4;
+}
+html body.ds8-home main#main > section.ds8-muted:not(#why-us){
+  background:#F2F6FF!important;
+  background-color:#F2F6FF!important;
+}
+html body.ds8-home main#main > section.ds8-muted:not(#why-us) :is(.case-card,.client-story-card,.process-card,.faq-item,.service-card){
+  background:#FFFFFF;
+  border-color:#DCE6F5;
+}
