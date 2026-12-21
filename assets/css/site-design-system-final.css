@@ -3162,3 +3162,68 @@ html body.story-case-study :is(a,button,input,select,textarea,[tabindex]):focus-
     border-radius:10px;
   }
 }
+
+
+/* Sitewide data-motion language: restrained variations of the homepage particle field. */
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero) {
+  position:relative !important;
+  isolation:isolate !important;
+  overflow:hidden !important;
+}
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero)::after {
+  content:"" !important;
+  position:absolute !important;
+  z-index:0 !important;
+  top:0 !important;
+  right:0 !important;
+  bottom:0 !important;
+  width:64% !important;
+  pointer-events:none !important;
+  opacity:.34 !important;
+  background-image:
+    radial-gradient(circle,rgba(107,224,247,.92) 0 1px,transparent 1.7px),
+    radial-gradient(circle,rgba(68,151,224,.82) 0 1px,transparent 1.8px),
+    linear-gradient(158deg,transparent 0 42%,rgba(66,170,225,.16) 42.2%,transparent 42.8% 57%,rgba(76,190,231,.12) 57.2%,transparent 57.8%),
+    radial-gradient(ellipse at 78% 48%,rgba(39,129,195,.20),transparent 62%) !important;
+  background-size:34px 34px,51px 51px,100% 100%,100% 100% !important;
+  background-position:0 0,18px 12px,0 0,0 0 !important;
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 22%,#000 100%) !important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 22%,#000 100%) !important;
+  animation:na-page-data-drift 24s ease-in-out infinite alternate !important;
+}
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero) > :is(.ds8-container,.wrap,.blog-hero-inner) {
+  position:relative !important;
+  z-index:1 !important;
+}
+/* Dark page introductions retain the cyan-on-navy treatment. */
+html body.case-studies-index main .hero::after,
+html body.work-with-me-page main .hero::after,
+html body.ds8-blog-index main .blog-hero::after {
+  opacity:.52 !important;
+}
+/* Light page introductions use a softer blue particle treatment. */
+html body:is(.ds8-services-page,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.ds8-pricing-hero,.contact-hero)::after {
+  opacity:.18 !important;
+  background-image:
+    radial-gradient(circle,rgba(45,132,190,.65) 0 .9px,transparent 1.7px),
+    radial-gradient(circle,rgba(84,172,218,.55) 0 .9px,transparent 1.8px),
+    linear-gradient(158deg,transparent 0 42%,rgba(62,147,202,.10) 42.2%,transparent 42.8% 57%,rgba(76,164,213,.08) 57.2%,transparent 57.8%),
+    radial-gradient(ellipse at 78% 48%,rgba(39,129,195,.10),transparent 62%) !important;
+}
+html body.contact-page main .contact-hero::after { animation:none !important; opacity:.13 !important; }
+@keyframes na-page-data-drift {
+  0% { background-position:0 0,18px 12px,0 0,0 0; transform:translate3d(0,0,0); }
+  100% { background-position:34px -24px,-14px 36px,0 0,0 0; transform:translate3d(8px,0,0); }
+}
+@media (max-width:760px) {
+  html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero)::after {
+    width:82% !important;
+    opacity:.22 !important;
+    mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.2) 28%,#000 100%) !important;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.2) 28%,#000 100%) !important;
+  }
+  html body:is(.ds8-services-page,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.ds8-pricing-hero,.contact-hero)::after { opacity:.12 !important; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero)::after { animation:none !important; }
+}
