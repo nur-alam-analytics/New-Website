@@ -1936,3 +1936,117 @@ html body.ds8-home main#main .client-story-count {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Premium homepage button system: one clear primary action, restrained secondary actions. */
+html body.ds8-home #ds8-navigation .ds8-nav-cta,
+html body.ds8-home main#main .button-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  min-height: 49px !important;
+  padding: 0 21px !important;
+  border: 1px solid #D85F3D !important;
+  border-radius: 6px !important;
+  background: #D85F3D !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+  line-height: 1.2 !important;
+  letter-spacing: .005em !important;
+  text-decoration: none !important;
+  text-align: center !important;
+  box-shadow: 0 3px 8px rgba(16,35,63,.10), inset 0 1px 0 rgba(255,255,255,.12) !important;
+  transition: background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease !important;
+}
+html body.ds8-home #ds8-navigation .ds8-nav-cta {
+  min-height: 40px !important;
+  padding: 0 16px !important;
+  font-size: 12px !important;
+  border-radius: 5px !important;
+  white-space: nowrap !important;
+}
+html body.ds8-home #ds8-navigation .ds8-nav-cta:hover,
+html body.ds8-home main#main .button-primary:hover {
+  background: #BD4E32 !important;
+  border-color: #BD4E32 !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  box-shadow: 0 6px 14px rgba(16,35,63,.14) !important;
+  transform: translateY(-1px) !important;
+}
+html body.ds8-home #ds8-navigation .ds8-nav-cta:active,
+html body.ds8-home main#main .button-primary:active {
+  background: #A9432B !important;
+  border-color: #A9432B !important;
+  box-shadow: 0 1px 3px rgba(16,35,63,.12) !important;
+  transform: translateY(0) !important;
+}
+html body.ds8-home main#main .hero-actions .text-link,
+html body.ds8-home main#main .report-preview-open {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 44px !important;
+  padding: 0 4px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #DCE8F5 !important;
+  -webkit-text-fill-color: #DCE8F5 !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  line-height: 1.35 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  transition: color .18s ease,transform .18s ease !important;
+}
+html body.ds8-home main#main .report-preview-open {
+  color: #244B78 !important;
+  -webkit-text-fill-color: #244B78 !important;
+}
+html body.ds8-home main#main .hero-actions .text-link:hover,
+html body.ds8-home main#main .report-preview-open:hover {
+  color: #F2A17F !important;
+  -webkit-text-fill-color: #F2A17F !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+  transform: translateY(-1px) !important;
+}
+html body.ds8-home main#main .report-preview-open:hover {
+  color: #BD4E32 !important;
+  -webkit-text-fill-color: #BD4E32 !important;
+}
+html body.ds8-home main#main :is(.button-primary,.ds8-nav-cta,.client-story-nav,.report-preview-open,.hero-actions .text-link):focus-visible {
+  outline: 3px solid rgba(216,95,61,.48) !important;
+  outline-offset: 3px !important;
+}
+html body.ds8-home main#main .client-story-controls .client-story-nav {
+  min-width: 102px !important;
+  min-height: 40px !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+}
+@media (max-width: 680px) {
+  html body.ds8-home main#main .hero-actions {
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+  html body.ds8-home main#main .hero-actions .button-primary {
+    width: 100% !important;
+  }
+  html body.ds8-home #ds8-navigation .ds8-nav-cta {
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 46px !important;
+    margin-top: 8px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body.ds8-home #ds8-navigation .ds8-nav-cta,
+  html body.ds8-home main#main :is(.button-primary,.report-preview-open,.hero-actions .text-link) {
+    transition: none !important;
+  }
+}
