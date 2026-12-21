@@ -1,163 +1,114 @@
-/* Nuralam Analytics: restrained, data-science-led hero motion.
-   Visual language: cohort matrix, model signal, trend curve and forecast bars.
-   This script animates hero backgrounds only. It never hides or animates page copy. */
+/* Nuralam Analytics | Site-wide analytical hero visualisation
+   Animated bars, cohort heatmaps, retention curves and forecast signals.
+   Canvas is decorative only: page content remains readable and interactive. */
 (function(){
   "use strict";
-  var motionQuery=window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
-  var reduce=!!(motionQuery&&motionQuery.matches);
-  var heroSelectors=[
-    "main > .ds8-hero",
-    "main > .ds8-services-hero",
-    "main > .hero",
-    "main > .blog-hero",
-    "main > .ds8-pricing-hero",
-    "main > .contact-hero"
+  if(window.__naDataVisualsLoaded)return;
+  window.__naDataVisualsLoaded=true;
+  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var selectors=[
+    "main > .ds8-hero","main > .ds8-services-hero","main > .hero",
+    "main > .blog-hero","main > .article-hero","main > .rr-hero",
+    "main > .hero-card","main > .ds8-pricing-hero","main > .contact-hero",
+    "main > .article-intro","main > section:first-of-type",
+    "main > .wrap:first-child"
   ];
   var hero=null;
-  for(var i=0;i<heroSelectors.length&&!hero;i++) hero=document.querySelector(heroSelectors[i]);
-  if(!hero||hero.querySelector(".hero-particle-canvas")||hero.querySelector(".na-hero-data-canvas")) return;
-
+  for(var i=0;i<selectors.length&&!hero;i++)hero=document.querySelector(selectors[i]);
+  if(!hero)return;
+  var old=hero.querySelector(".hero-particle-canvas,.na-hero-data-canvas");
+  if(old)old.remove();
   hero.classList.add("na-hero-data-motion");
-  if(!hero.style.position) hero.style.position="relative";
+  if(!hero.style.position)hero.style.position="relative";
   hero.style.isolation="isolate";
-
   var canvas=document.createElement("canvas");
   canvas.className="na-hero-data-canvas";
   canvas.setAttribute("aria-hidden","true");
-  Object.assign(canvas.style,{
-    position:"absolute",inset:"0",width:"100%",height:"100%",
-    display:"block",pointerEvents:"none",zIndex:"0"
-  });
+  Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",display:"block",pointerEvents:"none",zIndex:"0"});
   hero.insertBefore(canvas,hero.firstChild);
-  Array.prototype.forEach.call(hero.children,function(child){
-    if(child!==canvas){child.style.position="relative";child.style.zIndex="1";}
+  Array.prototype.forEach.call(hero.children,function(el){
+    if(el!==canvas){if(!el.style.position)el.style.position="relative";el.style.zIndex="1";}
   });
-
-  var ctx=canvas.getContext("2d");
-  if(!ctx) return;
-  var w=1,h=1,dpr=1,raf=0,visible=false,phase=0;
-  var nodes=[],bars=[],matrix=[];
-  var navy="rgba(112,164,205,";
-  var orange="rgba(241,107,75,";
-
+  var ctx=canvas.getContext("2d");if(!ctx)return;
+  var w=1,h=1,dpr=1,raf=0,visible=true;
+  var bars=[],cells=[],points=[];
+  var blue="rgba(105,151,194,",orange="rgba(241,107,75,";
   function rand(a,b){return a+Math.random()*(b-a);}
   function build(){
-    nodes=[];bars=[];matrix=[];
-    var count=w<620?22:38;
-    for(var n=0;n<count;n++){
-      nodes.push({x:rand(.04,.96),y:rand(.12,.88),r:rand(1,1.8),p:rand(0,6.28)});
+    bars=[];cells=[];points=[];
+    for(var n=0;n<18;n++)bars.push({v:rand(.18,.88),p:rand(0,6.28)});
+    for(var y=0;y<6;y++)for(var x=0;x<12;x++)cells.push({x:x,y:y,v:rand(.08,.95),p:rand(0,6.28)});
+    for(var k=0;k<34;k++)points.push({x:rand(.04,.96),y:rand(.12,.88),p:rand(0,6.28)});
+  }
+  function line(x1,y1,x2,y2,a,width,color){
+    ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=(color||blue)+a+")";ctx.lineWidth=width||1;ctx.stroke();
+  }
+  function draw(ms,staticFrame){
+    var t=staticFrame?0:ms*.00035;
+    ctx.clearRect(0,0,w,h);
+    var step=w<600?38:52;
+    for(var gx=0;gx<w;gx+=step)line(gx,0,gx,h,.035,.6);
+    for(var gy=0;gy<h;gy+=step)line(0,gy,w,gy,.03,.6);
+    /* Cohort heatmap, upper-right. */
+    var cellSize=Math.max(3,Math.min(8,w*.009)),mx=w*.69,my=h*.13;
+    cells.forEach(function(c){
+      var pulse=.72+.28*Math.sin(t*1.7+c.p);
+      ctx.fillStyle=blue+(c.v*pulse*.24)+")";
+      ctx.fillRect(mx+c.x*(cellSize+4),my+c.y*(cellSize+4),cellSize,cellSize);
+    });
+    /* Animated bar chart, right side, with a highlighted current period. */
+    var bx=w*.68,by=h*.83,bw=Math.max(3,Math.min(9,w*.012)),gap=Math.max(4,bw*.8);
+    bars.forEach(function(b,i){
+      var height=(h*.12+h*.22*b.v)*(.91+.09*Math.sin(t*1.25+b.p));
+      var x=bx+i*(bw+gap);
+      ctx.fillStyle=(i===12?orange:blue)+(i===12?".62)":".25)");
+      ctx.fillRect(x,by-height,bw,height);
+      if(i%3===0)line(x,by+5,x,by+9,.16,.7);
+    });
+    line(bx-5,by,w*.98,by,.18,.8);
+    /* Retention / revenue trend curve. */
+    var lx=w*.06,rx=w*.95,top=h*.24,bottom=h*.70;
+    ctx.beginPath();
+    for(var j=0;j<=100;j++){
+      var q=j/100;
+      var val=.56-.22*q-.075*Math.sin(q*5.8+t*1.3)-.025*Math.sin(q*15-t*.7);
+      var px=lx+q*(rx-lx),py=top+val*(bottom-top);
+      if(j===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);
     }
-    for(var b=0;b<16;b++){
-      bars.push({x:.62+b*.021,height:rand(.08,.36),p:rand(0,6.28)});
+    ctx.strokeStyle=blue+".36)";ctx.lineWidth=1.5;ctx.stroke();
+    var q=.12+((t*.065)%1)*.78;
+    var val=.56-.22*q-.075*Math.sin(q*5.8+t*1.3)-.025*Math.sin(q*15-t*.7);
+    var sx=lx+q*(rx-lx),sy=top+val*(bottom-top);
+    ctx.beginPath();ctx.arc(sx,sy,3.2,0,Math.PI*2);ctx.fillStyle=orange+".95)";ctx.fill();
+    ctx.beginPath();ctx.arc(sx,sy,9,0,Math.PI*2);ctx.strokeStyle=orange+".25)";ctx.lineWidth=1;ctx.stroke();
+    /* Data observations and subtle connecting paths. */
+    points.forEach(function(p,i){
+      var x=p.x*w,y=p.y*h,alpha=.14+.12*(.5+.5*Math.sin(t*1.3+p.p));
+      ctx.beginPath();ctx.arc(x,y,1.2,0,Math.PI*2);ctx.fillStyle=blue+alpha+")";ctx.fill();
+      if(i%5===0){var n=points[(i+7)%points.length];line(x,y,n.x*w,n.y*h,.055,.65);}
+    });
+    /* Soft moving scan across the chart area. */
+    if(!staticFrame){
+      var scan=((t*.13)%1)*w,grad=ctx.createLinearGradient(scan-28,0,scan+28,0);
+      grad.addColorStop(0,"rgba(241,107,75,0)");grad.addColorStop(.5,"rgba(241,107,75,.045)");grad.addColorStop(1,"rgba(241,107,75,0)");
+      ctx.fillStyle=grad;ctx.fillRect(scan-28,0,56,h);
     }
-    for(var row=0;row<5;row++){
-      for(var col=0;col<10;col++){
-        matrix.push({x:.045+col*.018,y:.22+row*.075,v:rand(.12,.82),p:rand(0,6.28)});
-      }
-    }
+    if(!staticFrame&&visible&&!reduce&&!document.hidden)raf=requestAnimationFrame(draw);
   }
   function resize(){
-    var rect=hero.getBoundingClientRect();
-    w=Math.max(1,rect.width);h=Math.max(1,rect.height);
+    var r=hero.getBoundingClientRect();w=Math.max(1,r.width);h=Math.max(1,r.height);
     dpr=Math.min(window.devicePixelRatio||1,1.5);
     canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    build();
-    draw(0,true);
-  }
-  function line(x1,y1,x2,y2,alpha,width){
-    ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);
-    ctx.strokeStyle=navy+alpha+")";ctx.lineWidth=width||1;ctx.stroke();
-  }
-  function draw(time,still){
-    if(!ctx)return;
-    var t=still?0:time*.00022;
-    ctx.clearRect(0,0,w,h);
-
-    /* Quiet analytical grid, fading before the copy area. */
-    var gridStep=w<620?34:46;
-    for(var gx=0;gx<w;gx+=gridStep) line(gx,0,gx,h,.055,.65);
-    for(var gy=0;gy<h;gy+=gridStep) line(0,gy,w,gy,.045,.65);
-
-    /* Cohort-style matrix: small, varied cells rather than decorative stars. */
-    matrix.forEach(function(cell){
-      var pulse=.72+.28*Math.sin(t*2.2+cell.p);
-      var alpha=cell.v*pulse*.20;
-      ctx.fillStyle=navy+alpha+")";
-      ctx.fillRect(cell.x*w,cell.y*h,Math.max(2,w*.0032),Math.max(2,w*.0032));
-    });
-
-    /* Smooth trend line with one moving signal point. */
-    var left=w*.04,right=w*.96,top=h*.20,bottom=h*.76;
-    ctx.beginPath();
-    for(var k=0;k<=100;k++){
-      var x=k/100;
-      var y=.53-.19*x-.055*Math.sin(x*8.4+t*1.8)-.025*Math.sin(x*18-t);
-      var px=left+x*(right-left),py=top+y*(bottom-top);
-      if(k===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);
-    }
-    ctx.strokeStyle=navy+".32)";ctx.lineWidth=1.35;ctx.stroke();
-
-    var signalX=.18+((t*.055)%1)*.72;
-    var signalY=top+(.53-.19*signalX-.055*Math.sin(signalX*8.4+t*1.8)-.025*Math.sin(signalX*18-t))*(bottom-top);
-    ctx.beginPath();ctx.arc(left+signalX*(right-left),signalY,3.2,0,Math.PI*2);
-    ctx.fillStyle=orange+".92)";ctx.fill();
-    ctx.beginPath();ctx.arc(left+signalX*(right-left),signalY,10,0,Math.PI*2);
-    ctx.strokeStyle=orange+".20)";ctx.lineWidth=1;ctx.stroke();
-
-    /* Forecast / demand bars: restrained movement, aligned to a shared baseline. */
-    var base=h*.86,barW=Math.max(2,w*.004);
-    bars.forEach(function(bar,index){
-      var pulse=.82+.18*Math.sin(t*1.7+bar.p);
-      var bh=h*bar.height*pulse;
-      var x=bar.x*w;
-      ctx.fillStyle=index===10?orange+".46)":navy+".19)";
-      ctx.fillRect(x,base-bh,barW,bh);
-      if(index%4===0)line(x,base+5,x,base+9,.16,.7);
-    });
-    line(w*.60,base,w*.97,base,.16,.8);
-
-    /* Connected observations, kept subtle and away from text. */
-    nodes.forEach(function(node,index){
-      var x=node.x*w,y=node.y*h;
-      var pulse=.78+.22*Math.sin(t*2+node.p);
-      ctx.beginPath();ctx.arc(x,y,node.r*pulse,0,Math.PI*2);
-      ctx.fillStyle=navy+(.43*pulse)+")";ctx.fill();
-      if(index%3===0){
-        var next=nodes[(index+5)%nodes.length];
-        var dx=x-next.x*w,dy=y-next.y*h;
-        if(Math.sqrt(dx*dx+dy*dy)<w*.17)line(x,y,next.x*w,next.y*h,.085,.65);
-      }
-    });
-
-    /* A slow scan gives the visualization life without competing with the headline. */
-    if(!still){
-      var scan=((t*.16)%1)*w;
-      var gradient=ctx.createLinearGradient(scan-34,0,scan+34,0);
-      gradient.addColorStop(0,"rgba(241,107,75,0)");
-      gradient.addColorStop(.5,"rgba(241,107,75,.055)");
-      gradient.addColorStop(1,"rgba(241,107,75,0)");
-      ctx.fillStyle=gradient;ctx.fillRect(scan-34,0,68,h);
-    }
-    if(!still&&visible&&!reduce&&!document.hidden) raf=requestAnimationFrame(draw);
+    ctx.setTransform(dpr,0,0,dpr,0,0);build();draw(0,true);
   }
   function stop(){if(raf)cancelAnimationFrame(raf);raf=0;}
   function start(){if(!reduce&&visible&&!raf&&!document.hidden)raf=requestAnimationFrame(draw);}
-  if("IntersectionObserver" in window){
-    var observer=new IntersectionObserver(function(entries){
-      visible=!!entries[0].isIntersecting;
-      if(visible)start();else stop();
-    },{threshold:0});
-    observer.observe(hero);
-  }else{visible=true;}
-  if("ResizeObserver" in window)new ResizeObserver(resize).observe(hero);
+  if("IntersectionObserver"in window){
+    var io=new IntersectionObserver(function(entries){visible=entries[0].isIntersecting;if(visible)start();else stop();},{threshold:0});
+    io.observe(hero);
+  }
+  if("ResizeObserver"in window)new ResizeObserver(resize).observe(hero);
   else window.addEventListener("resize",resize,{passive:true});
   document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else start();});
-  if(motionQuery&&motionQuery.addEventListener){
-    motionQuery.addEventListener("change",function(event){
-      reduce=event.matches;stop();draw(0,true);start();
-    });
-  }
-  resize();
-  if(reduce)draw(0,true);else start();
+  resize();if(!reduce)start();
 })();
