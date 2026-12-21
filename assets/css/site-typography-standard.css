@@ -1034,6 +1034,54 @@ html body.ds8-services-page :is(a,button,summary):focus-visible {
 }
 
 
+/* SERVICES PAGE — data-readiness callout, using shared page tokens. */
+html body.ds8-services-page main .ds8-readiness-section {
+  padding:34px 0 !important;
+}
+html body.ds8-services-page main .ds8-readiness-panel {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  padding:24px 28px;
+  border:1px solid #E3E9F0;
+  border-radius:4px;
+  background:#F7F9FB;
+}
+html body.ds8-services-page main .ds8-readiness-panel .eyebrow {
+  margin:0 0 7px;
+}
+html body.ds8-services-page main .ds8-readiness-panel h2 {
+  margin:0 0 6px;
+  font-size:22px;
+  line-height:1.25;
+}
+html body.ds8-services-page main .ds8-readiness-panel .ds8-readiness-copy {
+  margin:0;
+  color:#536274 !important;
+  font-size:13px;
+  line-height:1.6;
+}
+html body.ds8-services-page main .ds8-readiness-panel .button-primary {
+  flex:0 0 auto;
+  white-space:nowrap;
+  text-decoration:none;
+}
+@media(max-width:760px) {
+  html body.ds8-services-page main .ds8-readiness-panel {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:16px;
+    padding:22px 18px;
+  }
+  html body.ds8-services-page main .ds8-readiness-panel h2 {
+    font-size:20px;
+  }
+  html body.ds8-services-page main .ds8-readiness-panel .button-primary {
+    white-space:normal;
+  }
+}
+
 /* SERVICES PAGE — align offer cards with the homepage card system. */
 html body.ds8-services-page main .ds8-offers .ds8-offer {
   margin:0 0 16px !important;
