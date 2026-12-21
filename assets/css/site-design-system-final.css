@@ -2060,3 +2060,89 @@ html body.ds8-home .ds8-section a:focus-visible,
 html body.ds8-home .ds8-footer a:focus-visible{
   outline-color:#F16B4B!important;
 }
+
+
+/* Unified Nuralam Analytics colour system — December 2026.
+   Apply the same restrained palette across all pages without changing layouts. */
+:root{
+  --na-navy:#10233F;
+  --na-ink:#172B45;
+  --na-body:#34445B;
+  --na-secondary:#526276;
+  --na-muted:#64748B;
+  --na-orange:#F16B4B;
+  --na-orange-hover:#D9573B;
+  --na-paper:#FFFFFF;
+  --na-surface:#F5F7FA;
+  --na-border:#E2E8F0;
+  --na-on-dark:#FFFFFF;
+  --na-on-dark-muted:#D8E2EE;
+  --na-brand-blue:#173B63;
+  --na-brand-blue-hover:#10233F;
+  --na-brand-ink:#172B45;
+  --na-brand-muted:#526276;
+  --na-brand-line:#E2E8F0;
+  --na-brand-footer:#10233F;
+}
+html body{
+  color:var(--na-ink);
+  background:var(--na-paper);
+}
+html body main{
+  color:var(--na-body);
+}
+html body main :is(h1,h2,h3,h4){
+  color:var(--na-ink);
+}
+html body main :is(p,li){
+  color:var(--na-body);
+}
+html body main :is(small,.eyebrow,.meta,.metadata,.muted,.caption){
+  color:var(--na-muted);
+}
+html body main a:not(.button):not(.btn):not([class*="cta"]){
+  color:var(--na-brand-blue);
+}
+html body main a:not(.button):not(.btn):not([class*="cta"]):hover{
+  color:var(--na-orange-hover);
+}
+html body :is(header.site-header,header.ds8-header) nav a[aria-current="page"]:not(.nav-cta):not(.ds8-nav-cta),
+html body :is(header.site-header,header.ds8-header) nav a:not(.nav-cta):not(.ds8-nav-cta):hover{
+  color:var(--na-orange-hover)!important;
+}
+html body :is(button,.button,.btn,[class*="cta"],input[type="submit"]){
+  accent-color:var(--na-orange);
+}
+html body :is(a.nav-cta,a.ds8-nav-cta,.button-primary,.btn-primary,.cta-button){
+  background:var(--na-orange)!important;
+  border-color:var(--na-orange)!important;
+  color:#FFFFFF!important;
+}
+html body :is(a.nav-cta,a.ds8-nav-cta,.button-primary,.btn-primary,.cta-button):hover{
+  background:var(--na-orange-hover)!important;
+  border-color:var(--na-orange-hover)!important;
+  color:#FFFFFF!important;
+}
+html body :is(input,select,textarea):focus-visible,
+html body :is(button,a):focus-visible{
+  outline-color:var(--na-orange)!important;
+}
+html body :is(hr,.divider,.card,.panel,.service-card,.case-card,.faq-item){
+  border-color:var(--na-border);
+}
+html body :is(.soft,.muted-section,.section-soft,.surface-soft){
+  background-color:var(--na-surface);
+}
+html body :is(.dark-section,.dark,.navy-section,.final-cta,.ds8-final,#why-us){
+  color:var(--na-on-dark);
+}
+html body :is(.dark-section,.dark,.navy-section,.final-cta,.ds8-final,#why-us) :is(h1,h2,h3,h4){
+  color:var(--na-on-dark)!important;
+}
+html body :is(.dark-section,.dark,.navy-section,.final-cta,.ds8-final,#why-us) :is(p,li,small){
+  color:var(--na-on-dark-muted);
+}
+html body :is(footer.site-footer,footer.ds8-footer,footer.na-footer){
+  background:var(--na-navy)!important;
+  border-top-color:rgba(241,107,75,.72)!important;
+}
