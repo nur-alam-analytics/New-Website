@@ -3353,3 +3353,20 @@ html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog
   position:relative !important;
   z-index:1 !important;
 }
+
+
+/* Color-rich analytics canvas: stronger chart contrast, without competing with copy. */
+html body main > section.na-hero-data-motion > .na-hero-data-canvas {
+  opacity:.58 !important;
+  mix-blend-mode:multiply;
+}
+@media(max-width:760px) {
+  html body main > section.na-hero-data-motion > .na-hero-data-canvas {
+    opacity:.38 !important;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  html body main > section.na-hero-data-motion > .na-hero-data-canvas {
+    opacity:.30 !important;
+  }
+}
