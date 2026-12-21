@@ -363,3 +363,23 @@ body.ds8-home .ds8-insights-section .insight-featured-framework p {
     padding-bottom:54px!important;
   }
 }
+
+
+/* Separate the client proof section from the portfolio band for a clearer page rhythm. */
+body.ds8-home main#main > section#client-stories.ds8-section {
+  background:#FFFFFF !important;
+  border-top:1px solid #E8EDF3;
+  border-bottom:1px solid #E8EDF3;
+}
+@media (min-width:901px) {
+  body.ds8-home main#main > section#client-stories.ds8-section {
+    padding-top:58px !important;
+    padding-bottom:62px !important;
+  }
+}
+@media (max-width:900px) {
+  body.ds8-home main#main > section#client-stories.ds8-section {
+    padding-top:48px !important;
+    padding-bottom:52px !important;
+  }
+}
