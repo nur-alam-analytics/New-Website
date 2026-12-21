@@ -1784,23 +1784,38 @@ html body.work-with-me-page main > section.hero a:focus-visible {
 }
 
 
-/* Work With Me portrait: remove the white panel so the transparent cut-out
-   sits naturally against the same navy hero background. */
+/* Work With Me portrait: premium studio background behind the existing transparent PNG. */
 html body.work-with-me-page main > section.hero .work-portrait{
   position:relative!important;
   isolation:isolate!important;
+  overflow:hidden!important;
   background:
-    radial-gradient(ellipse at 52% 38%,rgba(104,137,174,.22) 0%,rgba(104,137,174,.08) 38%,transparent 72%),
-    linear-gradient(112deg,#142542 0%,#172D50 60%,#10213D 100%)!important;
-  border:0!important;
-  border-radius:0!important;
-  box-shadow:none!important;
+    radial-gradient(ellipse at 52% 27%,rgba(105,148,196,.46) 0%,rgba(70,112,159,.25) 30%,rgba(25,49,80,.08) 62%,transparent 78%),
+    radial-gradient(ellipse at 50% 72%,rgba(39,70,108,.24) 0%,transparent 66%),
+    linear-gradient(145deg,#1C3557 0%,#142A49 48%,#0D1B31 100%)!important;
+  border:1px solid rgba(214,229,247,.16)!important;
+  border-radius:22px!important;
+  box-shadow:0 22px 54px rgba(3,13,28,.24),inset 0 1px 0 rgba(255,255,255,.06)!important;
 }
-html body.work-with-me-page main > section.hero .work-portrait picture,
-html body.work-with-me-page main > section.hero .work-portrait img{
+html body.work-with-me-page main > section.hero .work-portrait picture{
+  position:relative!important;
+  z-index:1!important;
+  display:block!important;
   background:transparent!important;
 }
-html body.work-with-me-page main > section.hero .work-portrait figcaption,
+html body.work-with-me-page main > section.hero .work-portrait img{
+  display:block!important;
+  position:relative!important;
+  z-index:1!important;
+  background:transparent!important;
+}
+html body.work-with-me-page main > section.hero .work-portrait figcaption{
+  position:relative!important;
+  z-index:2!important;
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  padding:14px 18px 18px!important;
+}
 html body.work-with-me-page main > section.hero .work-portrait figcaption strong{
   color:#FFFFFF!important;
   -webkit-text-fill-color:#FFFFFF!important;
