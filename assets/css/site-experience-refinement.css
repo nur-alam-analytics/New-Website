@@ -988,3 +988,75 @@ html body.ds8-home main#main #case-studies a.section-more{
 @media(prefers-reduced-motion:reduce){
   html body.ds8-home main#main #case-studies .case-card{transition:none!important}
 }
+
+
+/* INSIGHTS PAGE VISIBILITY SAFEGUARD — keep editorial copy readable above global effects. */
+html body.ds8-blog-index main#main .blog-hero,
+html body.ds8-blog-index main#main .blog-hero * ,
+html body.ds8-blog-index main#main .ds8-section,
+html body.ds8-blog-index main#main .ds8-section *,
+html body.ds8-blog-index main#main .ds8-final,
+html body.ds8-blog-index main#main .ds8-final * {
+  visibility:visible!important;
+  opacity:1!important;
+  clip:auto!important;
+  clip-path:none!important;
+  filter:none!important;
+  text-indent:0!important;
+}
+html body.ds8-blog-index main#main .blog-hero-copy,
+html body.ds8-blog-index main#main .blog-hero-copy *,
+html body.ds8-blog-index main#main .blog-hero-panel,
+html body.ds8-blog-index main#main .blog-hero-panel *,
+html body.ds8-blog-index main#main .blog-feature,
+html body.ds8-blog-index main#main .blog-feature *,
+html body.ds8-blog-index main#main .blog-question-card,
+html body.ds8-blog-index main#main .blog-question-card *,
+html body.ds8-blog-index main#main .blog-principles,
+html body.ds8-blog-index main#main .blog-principles *,
+html body.ds8-blog-index main#main .section-heading,
+html body.ds8-blog-index main#main .section-heading *,
+html body.ds8-blog-index main#main .final-inner,
+html body.ds8-blog-index main#main .final-inner * {
+  animation:none!important;
+  transform:none!important;
+  text-shadow:none!important;
+}
+html body.ds8-blog-index main#main .blog-hero-copy .eyebrow,
+html body.ds8-blog-index main#main .blog-panel-heading,
+html body.ds8-blog-index main#main .blog-topic>span,
+html body.ds8-blog-index main#main .blog-topic strong,
+html body.ds8-blog-index main#main .blog-topic small,
+html body.ds8-blog-index main#main .blog-hero-copy h1,
+html body.ds8-blog-index main#main .blog-hero-copy h1 span,
+html body.ds8-blog-index main#main .blog-hero-copy .hero-lede,
+html body.ds8-blog-index main#main .blog-hero-copy .text-link {
+  display:revert!important;
+  -webkit-text-fill-color:currentColor!important;
+}
+html body.ds8-blog-index main#main .blog-hero-copy h1{color:#fff!important}
+html body.ds8-blog-index main#main .blog-hero-copy h1 span{color:#FFB477!important}
+html body.ds8-blog-index main#main .blog-hero-copy .hero-lede{color:#E1E6EB!important}
+html body.ds8-blog-index main#main .blog-topic strong{color:#fff!important}
+html body.ds8-blog-index main#main .blog-topic small{color:#D6DDE5!important}
+html body.ds8-blog-index main#main .blog-panel-heading,
+html body.ds8-blog-index main#main .blog-topic>span{color:#FFB477!important}
+html body.ds8-blog-index main#main .blog-feature h3,
+html body.ds8-blog-index main#main .blog-feature h3 a,
+html body.ds8-blog-index main#main .blog-question-card h3,
+html body.ds8-blog-index main#main .blog-principles h3,
+html body.ds8-blog-index main#main .section-heading h2{color:#202329!important}
+html body.ds8-blog-index main#main .blog-feature-main>p,
+html body.ds8-blog-index main#main .blog-question-card>p,
+html body.ds8-blog-index main#main .blog-decision p,
+html body.ds8-blog-index main#main .blog-decision ul,
+html body.ds8-blog-index main#main .blog-principles p,
+html body.ds8-blog-index main#main .section-heading>p:not(.eyebrow){color:#535C65!important}
+html body.ds8-blog-index main#main .blog-read-link,
+html body.ds8-blog-index main#main .blog-feature h3 a:hover{color:#A94F00!important}
+html body.ds8-blog-index main#main .ds8-final h2{color:#fff!important}
+html body.ds8-blog-index main#main .ds8-final p:not(.eyebrow){color:#E1E6EB!important}
+html body.ds8-blog-index main#main .ds8-final .eyebrow{color:#FFB477!important}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-blog-index main#main *{scroll-behavior:auto!important}
+}
