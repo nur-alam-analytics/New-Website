@@ -1283,3 +1283,50 @@ html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-met
     padding:20px 18px!important;
   }
 }
+
+/* Featured Repeat Revenue Diagnostic: stable navy card, no hover animation. */
+html body.ds8-home main#main section#services .service-card-featured,
+html body.ds8-home main#main section#services .service-card-featured:hover,
+html body.ds8-home main#main section#services .service-card-featured:focus-within{
+  background:#10233F!important;
+  background-image:none!important;
+  color:#F4F7FB!important;
+  border:1px solid #29435F!important;
+  box-shadow:0 8px 24px rgba(16,35,63,.12)!important;
+  transform:none!important;
+  transition:none!important;
+}
+html body.ds8-home main#main section#services .service-card-featured :is(h3,.service-card-price,.service-card-price span,.service-card-outcome,.service-card-data,.service-feature-list li,.service-feature-timing strong){
+  color:#F4F7FB!important;
+  -webkit-text-fill-color:#F4F7FB!important;
+}
+html body.ds8-home main#main section#services .service-card-featured .service-card-kicker{
+  color:#D6E1ED!important;
+  background:rgba(255,255,255,.08)!important;
+  border-color:rgba(255,255,255,.16)!important;
+}
+html body.ds8-home main#main section#services .service-card-featured .service-card-offer{
+  color:#172B42!important;
+  -webkit-text-fill-color:#172B42!important;
+  background:#F7B29A!important;
+}
+html body.ds8-home main#main section#services .service-card-featured .service-feature-label{
+  color:#F7B29A!important;
+  -webkit-text-fill-color:#F7B29A!important;
+}
+html body.ds8-home main#main section#services .service-card-featured .service-feature-detail{
+  background:transparent!important;
+  border-top-color:rgba(255,255,255,.18)!important;
+}
+html body.ds8-home main#main section#services .service-card-featured .card-link,
+html body.ds8-home main#main section#services .service-card-featured .card-link:hover,
+html body.ds8-home main#main section#services .service-card-featured .card-link:focus-visible{
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  text-decoration:none!important;
+  opacity:1!important;
+}
+html body.ds8-home main#main section#services .service-card-featured:hover :is(h3,.service-card-price,.service-card-outcome,.service-card-data,.service-feature-list li,.service-feature-timing strong,.service-card-kicker,.service-feature-label,.card-link){
+  color:inherit!important;
+  opacity:1!important;
+}
