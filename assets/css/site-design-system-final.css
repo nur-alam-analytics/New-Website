@@ -3469,3 +3469,96 @@ html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas){
 @media(prefers-reduced-motion:reduce){
   html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.94!important}
 }
+
+/* Homepage: four-stage customer-to-retention story animation. */
+html body.ds8-home #main > section.ds8-hero:before,
+html body.ds8-home #main > section.ds8-hero > .hero-particle-canvas{display:none!important}
+html body.ds8-home #main > section.ds8-hero > .hero-inner{grid-template-columns:minmax(0,1.05fr) minmax(350px,.85fr)!important;gap:clamp(28px,4vw,58px)!important}
+html body.ds8-home #main > section.ds8-hero .hero-journey{
+  position:relative;z-index:2;justify-self:end;width:100%;max-width:470px;min-height:344px;
+  padding:22px 22px 17px;border:1px solid rgba(219,231,244,.22);border-radius:9px;
+  background:linear-gradient(150deg,rgba(255,255,255,.105),rgba(255,255,255,.045));
+  box-shadow:0 24px 60px rgba(3,13,29,.24);backdrop-filter:blur(12px);overflow:hidden;color:#fff;
+}
+html body.ds8-home .journey-topline{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid rgba(224,235,247,.16);font-size:9px;letter-spacing:.14em;font-weight:750;color:#bdcadd}
+html body.ds8-home .journey-live{display:flex;align-items:center;gap:7px;color:#d9e8f4;letter-spacing:.08em}
+html body.ds8-home .journey-live i{width:6px;height:6px;border-radius:50%;background:#72c9a5;box-shadow:0 0 0 4px rgba(114,201,165,.13)}
+html body.ds8-home .journey-stage{position:absolute;left:22px;right:22px;top:68px;bottom:48px;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease,visibility .55s;pointer-events:none}
+html body.ds8-home .journey-stage.is-active{opacity:1;visibility:visible;transform:translateY(0)}
+html body.ds8-home .journey-heading{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+html body.ds8-home .journey-heading>span{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(255,255,255,.24);border-radius:6px;color:#ffad96;font-size:11px;font-weight:800}
+html body.ds8-home .journey-heading strong{display:block;color:#fff;font-size:16px;line-height:1.3;letter-spacing:-.02em}
+html body.ds8-home .journey-heading small{display:block;margin-top:3px;color:#c5d2e1;font-size:10px;line-height:1.4}
+html body.ds8-home .journey-data-table{border:1px solid rgba(218,231,245,.16);border-radius:6px;overflow:hidden;background:rgba(6,20,40,.22)}
+html body.ds8-home .journey-table-head,.journey-table-row{display:grid;grid-template-columns:.8fr 1.2fr .9fr 18px;align-items:center;gap:8px;padding:9px 11px}
+html body.ds8-home .journey-table-head{background:rgba(255,255,255,.07);color:#9eb1c7;font-size:8px;letter-spacing:.1em;font-weight:750}
+html body.ds8-home .journey-table-row{border-top:1px solid rgba(218,231,245,.1);color:#eaf0f7;font-size:10px}
+html body.ds8-home .journey-table-row b{color:#a9c4df;font-size:9px}
+html body.ds8-home .journey-table-row strong{font-size:10px;font-weight:650}
+html body.ds8-home .status-dot{width:6px;height:6px;border-radius:50%;background:#79c9a5;box-shadow:0 0 0 3px rgba(121,201,165,.12)}
+html body.ds8-home .journey-segment-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:18px;margin-top:4px}
+html body.ds8-home .journey-matrix{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;padding:12px;border:1px solid rgba(218,231,245,.14);border-radius:6px;background:rgba(6,20,40,.18)}
+html body.ds8-home .journey-matrix i{aspect-ratio:1;border-radius:3px;background:#416b91;opacity:.75;transform:scale(.85);animation:journey-cell-in .45s ease forwards}
+html body.ds8-home .journey-matrix i:nth-child(3n){background:#f18a6c}
+html body.ds8-home .journey-matrix i:nth-child(4n){background:#7ca8b9}
+html body.ds8-home .journey-matrix i:nth-child(5n){background:#294e75}
+html body.ds8-home .journey-segment-labels{display:grid;gap:12px}
+html body.ds8-home .journey-segment-labels span{position:relative;padding-left:13px}
+html body.ds8-home .journey-segment-labels span>i{position:absolute;left:0;top:4px;width:6px;height:6px;border-radius:2px;background:#f18a6c}
+html body.ds8-home .journey-segment-labels span:nth-child(2)>i{background:#7ca8b9}
+html body.ds8-home .journey-segment-labels span:nth-child(3)>i{background:#9aacc3}
+html body.ds8-home .journey-segment-labels b{display:block;color:#fff;font-size:10px}
+html body.ds8-home .journey-segment-labels small{display:block;color:#b9c8d9;font-size:8px;margin-top:2px}
+html body.ds8-home .journey-revenue{position:relative;padding:0 2px}
+html body.ds8-home .journey-metric{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+html body.ds8-home .journey-metric span{font-size:8px;letter-spacing:.1em;color:#a9bbcf;font-weight:750}
+html body.ds8-home .journey-metric strong{font-size:19px;color:#fff;letter-spacing:-.04em}
+html body.ds8-home .journey-metric em{font-size:8px;color:#b5c5d6;font-style:normal}
+html body.ds8-home .journey-chart{position:relative;height:112px;padding:8px 7px 0 0}
+html body.ds8-home .journey-y-lines{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between}
+html body.ds8-home .journey-y-lines i{border-top:1px dashed rgba(215,230,246,.17)}
+html body.ds8-home .journey-bars{position:absolute;inset:0 5px 0 5px;display:flex;align-items:flex-end;justify-content:space-around;gap:8px}
+html body.ds8-home .journey-bars i{position:relative;z-index:1;width:7%;height:var(--bar);border-radius:3px 3px 0 0;background:linear-gradient(180deg,#83a9c9,rgba(74,119,160,.45));transform:scaleY(.05);transform-origin:bottom;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+html body.ds8-home .journey-stage.is-active .journey-bars i{transform:scaleY(1)}
+html body.ds8-home .journey-bars i:last-child{background:linear-gradient(180deg,#ff9b7e,rgba(241,107,75,.48))}
+html body.ds8-home .journey-chart svg{position:absolute;z-index:2;inset:0;width:100%;height:100%;overflow:visible}
+html body.ds8-home .journey-chart svg path{fill:none;stroke:#ffb196;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.35s ease .2s}
+html body.ds8-home .journey-stage.is-active .journey-chart svg path{stroke-dashoffset:0}
+html body.ds8-home .journey-axis{display:flex;justify-content:space-between;margin-top:7px;color:#9fb2c8;font-size:8px}
+html body.ds8-home .journey-retention{display:grid;grid-template-columns:1.1fr .9fr;gap:15px;align-items:center}
+html body.ds8-home .journey-heatmap-wrap{padding:10px;border:1px solid rgba(218,231,245,.14);border-radius:6px;background:rgba(6,20,40,.18)}
+html body.ds8-home .journey-heatmap-labels{display:flex;justify-content:space-between;margin-bottom:8px;color:#a9bbcf;font-size:7px;letter-spacing:.08em}
+html body.ds8-home .journey-heatmap{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+html body.ds8-home .journey-heatmap i{aspect-ratio:1.25;border-radius:2px;background:#2d4f70;opacity:.4;transform:scale(.8);transition:opacity .5s ease,transform .5s ease}
+html body.ds8-home .journey-heatmap i:nth-child(6n+1){background:#8db2cb}
+html body.ds8-home .journey-heatmap i:nth-child(6n+2){background:#5c8eaf}
+html body.ds8-home .journey-heatmap i:nth-child(6n+3){background:#47799c}
+html body.ds8-home .journey-heatmap i:nth-child(6n+4){background:#365d7f}
+html body.ds8-home .journey-heatmap i:nth-child(6n+5){background:#f18a6c}
+html body.ds8-home .journey-stage.is-active .journey-heatmap i{opacity:.95;transform:scale(1)}
+html body.ds8-home .journey-value-callout{padding:10px 0}
+html body.ds8-home .journey-value-callout span{font-size:8px;letter-spacing:.1em;color:#ffb196;font-weight:750}
+html body.ds8-home .journey-value-callout strong{display:block;margin:8px 0;color:#fff;font-size:12px;line-height:1.5}
+html body.ds8-home .journey-value-callout b{color:#b7c8da;font-size:8px;font-weight:600}
+html body.ds8-home .journey-foot{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding-top:10px;border-top:1px solid rgba(218,231,245,.14);color:#9eb1c7;font-size:8px;letter-spacing:.1em;font-weight:700}
+html body.ds8-home .journey-progress{position:absolute;left:22px;right:22px;bottom:17px;display:flex;gap:5px;height:2px}
+html body.ds8-home .journey-progress i{flex:1;border-radius:4px;background:rgba(218,231,245,.2);transition:background .3s}
+html body.ds8-home .journey-progress i.is-active{background:#f16b4b}
+@keyframes journey-cell-in{to{opacity:1;transform:scale(1)}}
+@media(max-width:900px){
+ html body.ds8-home #main > section.ds8-hero > .hero-inner{grid-template-columns:minmax(0,1fr)!important}
+ html body.ds8-home #main > section.ds8-hero .hero-journey{justify-self:center;max-width:520px;min-height:330px;margin-top:2px}
+}
+@media(max-width:560px){
+ html body.ds8-home #main > section.ds8-hero .hero-journey{min-height:320px;padding:17px 15px 14px}
+ html body.ds8-home .journey-stage{left:15px;right:15px;top:62px;bottom:43px}
+ html body.ds8-home .journey-heading{margin-bottom:17px}
+ html body.ds8-home .journey-table-head,html body.ds8-home .journey-table-row{padding:8px 7px;gap:5px}
+ html body.ds8-home .journey-segment-layout{gap:10px}
+ html body.ds8-home .journey-retention{gap:9px}
+ html body.ds8-home .journey-value-callout strong{font-size:10px}
+ html body.ds8-home .journey-progress{left:15px;right:15px;bottom:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ html body.ds8-home .journey-stage,html body.ds8-home .journey-bars i,html body.ds8-home .journey-chart svg path,html body.ds8-home .journey-heatmap i{transition:none!important;animation:none!important}
+}
