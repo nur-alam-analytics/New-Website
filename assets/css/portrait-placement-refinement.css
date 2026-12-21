@@ -1056,3 +1056,109 @@ html body.ds8-home main#main #how-i-work .process-grid>article{
     transform:none!important;
   }
 }
+
+
+/* Homepage finishing pass: consistent hierarchy and balanced proof sections. */
+html body.ds8-home #tools-methods .credentials-tools{
+  padding-left:clamp(18px,2.4vw,32px)!important;
+  border-left:1px solid #E7ECF2!important;
+}
+html body.ds8-home #tools-methods .tools-strip-label{
+  color:#8491A2!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-inner{
+  align-items:center!important;
+  gap:clamp(30px,4.2vw,58px)!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-copy{
+  max-width:390px!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-dashboard-link{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:8px!important;
+  margin-top:22px!important;
+  text-decoration:none!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-cards{
+  align-items:stretch!important;
+  gap:16px!important;
+}
+html body.ds8-home #sample-report-preview .report-preview-artifact{
+  display:flex!important;
+  flex-direction:column!important;
+  min-height:290px!important;
+}
+html body.ds8-home #case-studies .portfolio-intro{
+  max-width:690px!important;
+}
+html body.ds8-home #case-studies .portfolio-more-note{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  gap:8px 12px!important;
+  color:#53647A!important;
+  font-size:12px!important;
+}
+html body.ds8-home #case-studies .portfolio-more-note span{
+  color:#718096!important;
+  font-size:10px!important;
+  font-weight:800!important;
+  letter-spacing:.12em!important;
+}
+html body.ds8-home #client-stories .client-story-slide-heading{
+  max-width:760px!important;
+  margin-bottom:22px!important;
+}
+html body.ds8-home #client-stories .client-story-layout{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr)!important;
+  align-items:stretch!important;
+  gap:22px!important;
+}
+html body.ds8-home #client-stories .client-story-narrative{
+  min-width:0!important;
+}
+html body.ds8-home #client-stories .client-story-quote{
+  min-width:0!important;
+  padding:clamp(22px,2.5vw,30px)!important;
+}
+html body.ds8-home #experience .experience-journey{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:16px!important;
+  align-items:stretch!important;
+}
+html body.ds8-home #experience .experience-card{
+  min-width:0!important;
+  height:100%!important;
+}
+html body.ds8-home #experience .academic-credentials{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:14px!important;
+}
+html body.ds8-home #experience .academic-credential{
+  min-width:0!important;
+}
+@media(max-width:900px){
+  html body.ds8-home #tools-methods .credentials-tools{
+    padding-left:0!important;
+    padding-top:18px!important;
+    border-left:0!important;
+    border-top:1px solid #E7ECF2!important;
+  }
+  html body.ds8-home #client-stories .client-story-layout{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
+@media(max-width:680px){
+  html body.ds8-home #sample-report-preview .report-preview-cards{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+  html body.ds8-home #experience .experience-journey,
+  html body.ds8-home #experience .academic-credentials{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
