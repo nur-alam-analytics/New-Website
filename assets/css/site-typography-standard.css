@@ -1411,3 +1411,32 @@ html body footer.na-footer .na-footer-bottom a:focus-visible {
   color:#FFB29D !important;
   -webkit-text-fill-color:#FFB29D !important;
 }
+
+/* WORK WITH ME — force final call-to-action text to remain readable on navy. */
+html body.work-with-me-page main section.final-cta,
+html body.work-with-me-page main section.final-cta .cta-grid,
+html body.work-with-me-page main section.final-cta .cta-grid > div {
+  background-color:#10233F !important;
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body.work-with-me-page main section.final-cta .cta-grid > div > p.eyebrow {
+  color:#FFB49C !important;
+  -webkit-text-fill-color:#FFB49C !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body.work-with-me-page main section.final-cta .cta-grid > div > h2,
+html body.work-with-me-page main section.final-cta .cta-grid > div > p:not(.eyebrow) {
+  color:#FFFFFF !important;
+  -webkit-text-fill-color:#FFFFFF !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  text-shadow:none !important;
+}
+html body.work-with-me-page main section.final-cta .cta-grid > div > :is(p,h2) {
+  mix-blend-mode:normal !important;
+  filter:none !important;
+}
