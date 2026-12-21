@@ -1563,3 +1563,171 @@ html body.ds8-home #client-stories .client-story-slide.is-active .client-story-p
     font-size: 11.5px !important;
   }
 }
+
+
+/* Unified premium text-box system across the homepage. */
+html body.ds8-home main#main :is(
+  #services .service-card:not(.service-card-featured),
+  #case-studies .case-card,
+  #experience .experience-card,
+  #client-stories .client-story-narrative article,
+  .process-grid > article,
+  #faq .ds8-home-faq-list details
+) {
+  position: relative !important;
+  min-width: 0 !important;
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 10px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 3px 12px rgba(16,35,63,.045) !important;
+  transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease !important;
+}
+html body.ds8-home main#main :is(
+  #services .service-card:not(.service-card-featured),
+  #case-studies .case-card,
+  #experience .experience-card,
+  #client-stories .client-story-narrative article
+) {
+  padding: 24px !important;
+}
+html body.ds8-home main#main :is(
+  #services .service-card:not(.service-card-featured),
+  #case-studies .case-card,
+  #experience .experience-card,
+  #client-stories .client-story-narrative article,
+  #faq .ds8-home-faq-list details
+):hover {
+  border-color: #C7D5E6 !important;
+  box-shadow: 0 12px 28px rgba(16,35,63,.085) !important;
+  transform: translateY(-2px) !important;
+}
+html body.ds8-home main#main :is(
+  #services .service-card:not(.service-card-featured),
+  #case-studies .case-card,
+  #experience .experience-card,
+  #client-stories .client-story-narrative article,
+  .process-grid > article,
+  #faq .ds8-home-faq-list details
+):focus-within {
+  outline: 2px solid rgba(40,100,180,.28) !important;
+  outline-offset: 3px !important;
+}
+html body.ds8-home main#main #services .service-card:not(.service-card-featured) {
+  border-top: 3px solid #D7E2F0 !important;
+}
+html body.ds8-home main#main #services .service-card:not(.service-card-featured) h3,
+html body.ds8-home main#main #case-studies .case-card h3,
+html body.ds8-home main#main #experience .experience-card h3,
+html body.ds8-home main#main #client-stories .client-story-narrative article h3,
+html body.ds8-home main#main .process-grid > article h3 {
+  color: #14243A !important;
+  letter-spacing: -.025em !important;
+}
+html body.ds8-home main#main #services .service-card:not(.service-card-featured) p,
+html body.ds8-home main#main #case-studies .case-card p,
+html body.ds8-home main#main #experience .experience-card p,
+html body.ds8-home main#main #client-stories .client-story-narrative article p,
+html body.ds8-home main#main .process-grid > article p {
+  color: #526174 !important;
+}
+html body.ds8-home main#main #case-studies .case-card {
+  border-top: 3px solid #D7E2F0 !important;
+}
+html body.ds8-home main#main #case-studies .case-card .case-metric {
+  color: #1E5798 !important;
+}
+html body.ds8-home main#main #experience .experience-card {
+  border-top: 3px solid #D7E2F0 !important;
+  background: #FFFFFF !important;
+}
+html body.ds8-home main#main #experience .experience-card-current {
+  border-top-color: #2864B4 !important;
+  background: #F7FAFE !important;
+}
+html body.ds8-home main#main #client-stories .client-story-narrative {
+  gap: 12px !important;
+}
+html body.ds8-home main#main #client-stories .client-story-narrative article {
+  border-top: 3px solid #D7E2F0 !important;
+  border-bottom: 1px solid #E2E8F0 !important;
+  background: #FFFFFF !important;
+}
+html body.ds8-home main#main #client-stories .client-story-narrative article:last-child {
+  border-top: 3px solid #2864B4 !important;
+  background: #F7FAFE !important;
+}
+html body.ds8-home main#main .process-grid > article {
+  padding: 22px 22px 23px !important;
+  border-top: 3px solid #D7E2F0 !important;
+  background: #FFFFFF !important;
+}
+html body.ds8-home main#main .process-grid .process-step {
+  display: inline-flex !important;
+  margin-bottom: 13px !important;
+  color: #2864B4 !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  letter-spacing: .12em !important;
+}
+html body.ds8-home main#main #faq .ds8-home-faq-list {
+  display: grid !important;
+  gap: 10px !important;
+}
+html body.ds8-home main#main #faq .ds8-home-faq-list details {
+  padding: 0 20px !important;
+  overflow: hidden !important;
+}
+html body.ds8-home main#main #faq .ds8-home-faq-list details[open] {
+  border-color: #C7D5E6 !important;
+  background: #F8FAFD !important;
+  box-shadow: 0 8px 22px rgba(16,35,63,.06) !important;
+}
+html body.ds8-home main#main #faq .ds8-home-faq-list summary {
+  padding: 18px 28px 18px 0 !important;
+  color: #14243A !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+}
+html body.ds8-home main#main #faq .ds8-home-faq-list details p {
+  padding: 0 0 18px !important;
+  color: #526174 !important;
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+}
+html body.ds8-home main#main :is(
+  #services .service-card:not(.service-card-featured),
+  #case-studies .case-card,
+  #experience .experience-card,
+  #client-stories .client-story-narrative article,
+  .process-grid > article,
+  #faq .ds8-home-faq-list details
+) * {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  html body.ds8-home main#main :is(
+    #services .service-card:not(.service-card-featured),
+    #case-studies .case-card,
+    #experience .experience-card,
+    #client-stories .client-story-narrative article,
+    .process-grid > article
+  ) {
+    padding: 19px !important;
+    border-radius: 9px !important;
+  }
+  html body.ds8-home main#main #faq .ds8-home-faq-list details {
+    padding-inline: 16px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body.ds8-home main#main :is(
+    #services .service-card:not(.service-card-featured),
+    #case-studies .case-card,
+    #experience .experience-card,
+    #client-stories .client-story-narrative article,
+    #faq .ds8-home-faq-list details
+  ) {
+    transition: none !important;
+  }
+}
