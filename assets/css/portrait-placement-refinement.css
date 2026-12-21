@@ -1396,3 +1396,38 @@ html body.ds8-home #client-stories .client-story-permission {
     padding-left: 0 !important;
   }
 }
+
+
+/* Stack the client testimonial in the intended reading order: label, quote, attribution, note. */
+html body.ds8-home #client-stories .client-story-quote {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  row-gap: 0 !important;
+  align-items: start !important;
+}
+html body.ds8-home #client-stories .client-story-quote-label,
+html body.ds8-home #client-stories .client-story-quote blockquote,
+html body.ds8-home #client-stories .client-story-attribution,
+html body.ds8-home #client-stories .client-story-permission {
+  grid-column: 1 !important;
+  grid-row: auto !important;
+}
+html body.ds8-home #client-stories .client-story-attribution {
+  margin-top: 14px !important;
+  padding: 12px 0 0 !important;
+  border-top: 1px solid rgba(255,255,255,.2) !important;
+  border-left: 0 !important;
+}
+html body.ds8-home #client-stories .client-story-permission {
+  margin: 6px 0 0 !important;
+  padding-left: 43px !important;
+}
+@media (max-width: 760px) {
+  html body.ds8-home #client-stories .client-story-attribution {
+    margin-top: 12px !important;
+    padding-top: 11px !important;
+  }
+  html body.ds8-home #client-stories .client-story-permission {
+    padding-left: 0 !important;
+  }
+}
