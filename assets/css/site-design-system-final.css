@@ -3834,3 +3834,23 @@ html body.ds8-home .journey-stage.is-active .journey-value-callout{
   html body.ds8-home .journey-stage.is-active .journey-value-callout,
   html body.ds8-home .journey-progress i.is-active:after{animation:none!important}
 }
+
+
+/* SITE-WIDE CONTENT VISIBILITY BASELINE
+   Essential copy must never depend on reveal scripts, animation state, or scroll position.
+   Keep display/layout rules untouched so accordions, tabs, menus and responsive grids retain their behaviour. */
+html body main :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,small,strong,em,a,button),
+html body main [data-reveal],
+html body main .na-reveal {
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body main :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,small,strong,em,a,button)[data-reveal],
+html body main :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,small,strong,em,a,button).na-reveal {
+  transform:none !important;
+}
+/* Explicitly hidden elements remain hidden; this baseline does not override display or [hidden]. */
+html body main [hidden],
+html body main [aria-hidden="true"] {
+  visibility:hidden !important;
+}
