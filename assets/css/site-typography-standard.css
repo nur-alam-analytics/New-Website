@@ -1516,3 +1516,69 @@ html body.work-with-me-page main :is(a,button):focus-visible{
     border-top-color:#CBD5E1;
   }
 }
+
+
+/* Work With Me: final text-surface and edge-contrast pass. */
+html body.work-with-me-page main .offer{
+  background:#FFFFFF!important;
+  border:1px solid #C7D2DF!important;
+  border-radius:8px!important;
+  box-shadow:0 5px 18px rgba(16,35,63,.055)!important;
+}
+html body.work-with-me-page main :is(.price,.deliverables){
+  border:1px solid #D1DAE5!important;
+  border-radius:8px!important;
+  box-shadow:none!important;
+}
+html body.work-with-me-page main .price{
+  background:#F6F8FA!important;
+}
+html body.work-with-me-page main .deliverables{
+  background:#F6F8FA!important;
+}
+html body.work-with-me-page main :is(.service-grid article,.steps article){
+  background:#FFFFFF!important;
+  border:1px solid #CBD5E1!important;
+  border-radius:8px!important;
+  box-shadow:0 4px 14px rgba(16,35,63,.045)!important;
+}
+html body.work-with-me-page main .scope-note{
+  background:#F3F6FA!important;
+  border-color:#CBD5E1!important;
+  border-left:4px solid #F16B4B!important;
+}
+html body.work-with-me-page main :is(.hero-copy>p:not(.eyebrow),.section-head>p,.offer-main>p:not(.mono),.deliverables li span,.service-grid p,.steps p,.fit-grid>div:last-child>p,.fit-grid li,.small-note,.price span,.portrait figcaption span){
+  color:#536274!important;
+  -webkit-text-fill-color:#536274!important;
+  opacity:1!important;
+}
+html body.work-with-me-page main :is(h1,h2,h3,.deliverables li strong,.price strong,.portrait figcaption strong,.scope-note strong){
+  color:#10233F;
+  -webkit-text-fill-color:#10233F;
+}
+html body.work-with-me-page main :is(.eyebrow,.mono,.hero-meta span,.deliverable-title,.service-grid article>span,.steps b,.deliverables li>b){
+  color:#963D29!important;
+  -webkit-text-fill-color:#963D29!important;
+}
+html body.work-with-me-page main :is(.text-link,.example-link a,.pricing-note a,.service-grid article>a){
+  color:#873B2A!important;
+  -webkit-text-fill-color:#873B2A!important;
+}
+html body.work-with-me-page main :is(a,button):focus-visible{
+  outline:3px solid #963D29!important;
+  outline-offset:4px!important;
+  box-shadow:0 0 0 3px rgba(150,61,41,.14)!important;
+}
+@media(max-width:760px){
+  html body.work-with-me-page main .offer{
+    padding:22px!important;
+    gap:24px!important;
+  }
+  html body.work-with-me-page main .deliverables{
+    padding:20px!important;
+  }
+  html body.work-with-me-page main .service-grid article,
+  html body.work-with-me-page main .steps article{
+    padding:20px!important;
+  }
+}
