@@ -648,3 +648,46 @@ html body.ds8-home main#main #sample-report-preview .report-preview-artifact :is
   visibility:visible!important;
   text-shadow:none!important;
 }
+
+
+/* FINAL report-preview visibility fix: override legacy dark-card and reveal rules
+   with the same section-level specificity used by the earlier theme overrides. */
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact,
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact * {
+  opacity:1!important;
+  visibility:visible!important;
+  text-shadow:none!important;
+  filter:none!important;
+  -webkit-text-fill-color:currentColor!important;
+  animation:none!important;
+}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact {
+  color:#10233F!important;
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-topline,
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-topline span,
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-bottom,
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-bottom span {
+  color:#59697D!important;
+  -webkit-text-fill-color:#59697D!important;
+}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact h3 {
+  color:#10233F!important;
+  -webkit-text-fill-color:#10233F!important;
+}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-business {
+  color:#46566B!important;
+  -webkit-text-fill-color:#46566B!important;
+}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-open,
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-open span {
+  color:#A9472F!important;
+  -webkit-text-fill-color:#A9472F!important;
+  display:inline-flex!important;
+}
+html body.ds8-home main#main section#sample-report-preview .report-preview-artifact .report-preview-rule {
+  background:#E2E8EF!important;
+  border-color:#E2E8EF!important;
+}
