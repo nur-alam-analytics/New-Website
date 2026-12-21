@@ -24,7 +24,7 @@
   var canvas=document.createElement("canvas");
   canvas.className="na-hero-data-canvas";
   canvas.setAttribute("aria-hidden","true");
-  Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",display:"block",pointerEvents:"none",zIndex:"0"});
+  Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",display:"block",pointerEvents:"none",zIndex:"0",opacity:".32"});
   hero.insertBefore(canvas,hero.firstChild);
   Array.prototype.forEach.call(hero.children,function(el){
     if(el!==canvas){if(!el.style.position)el.style.position="relative";el.style.zIndex="1";}
