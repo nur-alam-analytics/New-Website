@@ -2857,3 +2857,25 @@ body.blog-index-page main .blog-feature{
     grid-template-columns:repeat(2,minmax(0,1fr));
   }
 }
+
+
+/* Refined typography palette — deep ink, readable slate, quiet secondary text. */
+:root{
+  --na-brand-ink:#14243A;
+  --na-brand-muted:#526174;
+  --na-premium-ink:#14243A;
+  --na-premium-body:#526174;
+  --na-premium-muted:#718096;
+}
+body{
+  color:#14243A;
+}
+main :is(h1,h2,h3,h4,h5,h6){
+  color:#14243A;
+}
+main :is(p,li){
+  color:#526174;
+}
+main :is(small,.muted,.meta,.caption,.helper-text){
+  color:#718096;
+}
