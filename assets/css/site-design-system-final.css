@@ -2586,3 +2586,207 @@ html body.ds8-home main#main :is(#services .service-card,#case-studies .case-car
 html body.ds8-home main#main #why-us .principle-grid>article{
   border-top-color:rgba(255,255,255,.13)!important;
 }
+
+
+/* --------------------------------------------------------------------------
+   Nuralam Analytics — shared premium component system.
+   Quiet, editorial surfaces; consistent cards, panels, metrics and controls.
+   -------------------------------------------------------------------------- */
+:root{
+  --na-premium-ink:#172B45;
+  --na-premium-navy:#10233F;
+  --na-premium-body:#46566B;
+  --na-premium-muted:#68788B;
+  --na-premium-line:#E3E9F0;
+  --na-premium-line-strong:#CFD8E3;
+  --na-premium-paper:#F6F8FA;
+  --na-premium-white:#FFFFFF;
+  --na-premium-accent:#F16B4B;
+  --na-premium-shadow:0 5px 18px rgba(16,35,63,.045);
+  --na-premium-shadow-hover:0 14px 32px rgba(16,35,63,.085);
+  --na-premium-radius:10px;
+}
+body{
+  color:var(--na-premium-ink);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+main :is(p,li,dd){
+  color:inherit;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-feature,.blog-question-card,.sample-report-card,.rr-insight,
+ .rr-metrics,.ds8-price-row,.price,.deliverables,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card){
+  border:1px solid var(--na-premium-line)!important;
+  border-top:1px solid var(--na-premium-line)!important;
+  border-radius:var(--na-premium-radius)!important;
+  box-shadow:var(--na-premium-shadow)!important;
+  background-color:var(--na-premium-white);
+  background-image:none;
+  transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card):hover{
+  border-color:var(--na-premium-line-strong)!important;
+  border-top-color:var(--na-premium-line-strong)!important;
+  box-shadow:var(--na-premium-shadow-hover)!important;
+  transform:translateY(-2px);
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card):focus-within{
+  border-color:var(--na-premium-line-strong)!important;
+  box-shadow:0 0 0 3px rgba(16,35,63,.07),var(--na-premium-shadow)!important;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-feature,.blog-question-card,.sample-report-card,.rr-insight,
+ .rr-metrics,.ds8-price-row,.price,.deliverables,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card) :is(h2,h3,h4){
+  color:var(--na-premium-ink);
+  letter-spacing:-.025em;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-feature,.blog-question-card,.sample-report-card,.rr-insight,
+ .rr-metrics,.ds8-price-row,.price,.deliverables,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card) :is(p,li,small){
+  color:var(--na-premium-body);
+}
+main :is(.eyebrow,.card-index,.card-top,.report-number,.report-meta,.metric-label,
+ .case-label,.study-label,.work-type,.process-kicker,.step-label){
+  color:var(--na-premium-muted)!important;
+  letter-spacing:.11em;
+  font-weight:700;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card) :is(.tag,.badge,.pill,.chip){
+  border:1px solid var(--na-premium-line)!important;
+  border-radius:999px!important;
+  background:#F7F9FB!important;
+  color:#53647A!important;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card) :is(a:not(.button):not(.btn)){
+  color:#173B63;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card) :is(a:not(.button):not(.btn)):hover{
+  color:#D9573B;
+}
+main :is(.button,.btn,.button-primary,.btn-primary,.nav-cta,.contact-btn){
+  border-radius:6px!important;
+  font-weight:650!important;
+  letter-spacing:0!important;
+  box-shadow:none;
+  transition:background-color .18s ease,border-color .18s ease,transform .18s ease;
+}
+main :is(.button,.btn,.button-primary,.btn-primary,.contact-btn):hover{
+  transform:translateY(-1px);
+}
+main :is(input,select,textarea){
+  border:1px solid var(--na-premium-line-strong)!important;
+  border-radius:7px!important;
+  background:#fff!important;
+  color:var(--na-premium-ink)!important;
+  box-shadow:none!important;
+}
+main :is(input,select,textarea):focus{
+  border-color:#71869F!important;
+  outline:3px solid rgba(16,35,63,.09)!important;
+}
+main :is(table,.data-table,.comparison-table){
+  border-color:var(--na-premium-line)!important;
+  border-collapse:separate;
+  border-spacing:0;
+}
+main :is(th,td){
+  border-color:var(--na-premium-line)!important;
+}
+main :is(th){
+  background:#F6F8FA!important;
+  color:#34465C!important;
+  font-weight:700!important;
+}
+main :is(.faq-list,.ds8-faq-list,.ds8-price-faq-list) details,
+main :is(.faq-list,.ds8-faq-list,.ds8-price-faq-list) .faq-item{
+  border-bottom:1px solid var(--na-premium-line)!important;
+}
+main :is(.faq-list,.ds8-faq-list,.ds8-price-faq-list) summary{
+  color:var(--na-premium-ink)!important;
+  font-weight:650!important;
+}
+main :is(.section-intro,.section-heading>p,.lead,.hero-lede){
+  color:var(--na-premium-body);
+}
+main :is(.section-kicker,.eyebrow){
+  font-weight:700;
+}
+main :is(.study-card,.blog-question-card,.contact-card,.service-card,.case-card,
+ .experience-card,.process-card,.fit-card,.testimonial-card,.client-story-card){
+  overflow:hidden;
+}
+main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+ .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+ .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+ .insight-card,.report-card,.service-item,.profile-card,.faq-card):hover{
+  z-index:1;
+}
+@media(max-width:760px){
+  main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+   .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+   .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+   .insight-card,.report-card,.service-item,.profile-card,.faq-card){
+    border-radius:8px!important;
+    box-shadow:0 3px 12px rgba(16,35,63,.04)!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+   .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+   .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+   .insight-card,.report-card,.service-item,.profile-card,.faq-card){
+    transition:none!important;
+  }
+  main :is(.service-card,.case-card,.experience-card,.study-card,.contact-card,
+   .blog-question-card,.ds8-price-row,.price,.fit-card,.process-card,
+   .testimonial-card,.client-story-card,.feature-card,.metric-card,.proof-card,
+   .insight-card,.report-card,.service-item,.profile-card,.faq-card):hover{
+    transform:none!important;
+  }
+}
+
+/* Page-specific components using the same quiet surface language. */
+body.case-studies-index main .study-card,
+body.contact-page main .contact-card,
+body.work-with-me-page main :is(.price,.deliverables,.service-card,.steps>*,.fit-grid>*,.cta-grid>*),
+body.ds8-services-page main :is(.ds8-service-card,.service-card,.service-option,.ds8-services-note),
+body.ds8-pricing-page main :is(.ds8-price-row,.ds8-price-note),
+body.sample-analysis-page main .sample-report-card,
+body.blog-index-page main :is(.blog-feature,.blog-question-card){
+  border:1px solid var(--na-premium-line)!important;
+  border-top:1px solid var(--na-premium-line)!important;
+  border-radius:var(--na-premium-radius)!important;
+  box-shadow:var(--na-premium-shadow)!important;
+}
+body.case-studies-index main .study-card:hover,
+body.contact-page main .contact-card:hover,
+body.work-with-me-page main :is(.price,.service-card,.steps>*,.fit-grid>*,.cta-grid>*):hover,
+body.blog-index-page main .blog-question-card:hover{
+  border-color:var(--na-premium-line-strong)!important;
+  box-shadow:var(--na-premium-shadow-hover)!important;
+  transform:translateY(-2px);
+}
