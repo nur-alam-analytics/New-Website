@@ -246,21 +246,11 @@ html body.ds8-home main #client-stories .client-story-heading>p:last-child{
   max-width:690px!important;
   color:#526174!important;
 }
-html body.ds8-home main #client-stories .client-story-slide{
-  border:1px solid #E2E7ED!important;
-  border-radius:7px!important;
-  background:#FFFFFF!important;
-  box-shadow:0 8px 26px rgba(16,35,63,.055)!important;
-}
 html body.ds8-home main #client-stories .client-story-slide-heading{
   border-bottom:1px solid #E8ECF1!important;
 }
 html body.ds8-home main #client-stories .client-story-index{
   color:#A94F00!important;
-}
-html body.ds8-home main #client-stories .client-story-narrative article{
-  border-top:2px solid #F16B4B!important;
-  box-shadow:none!important;
 }
 html body.ds8-home main #client-stories .client-story-nav{
   border-color:#D7DEE7!important;
@@ -274,7 +264,6 @@ html body.ds8-home main #client-stories .client-story-nav:not(:disabled):hover{
 }
 @media(max-width:760px){
   html body.ds8-home main #case-studies .portfolio-confidentiality{padding:13px 14px!important;}
-  html body.ds8-home main #client-stories .client-story-slide{border-radius:5px!important;}
 }
 
 
@@ -1387,10 +1376,6 @@ html body.ds8-home main #why-us .principle-grid article {
 html body.ds8-home main #how-i-work .process-grid article,
 html body.ds8-home main #insights .insight-topic {
   box-shadow:0 4px 16px rgba(16,35,63,.035)!important;
-}
-html body.ds8-home main #client-stories .client-story-narrative article:last-child {
-  border-top:1px solid #E1E6ED!important;
-  background:#FFFFFF!important;
 }
 html body.ds8-home main .proof-grid>div {
   border-top:1px solid rgba(255,255,255,.22)!important;
