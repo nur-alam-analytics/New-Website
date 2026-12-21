@@ -3273,3 +3273,39 @@ html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas) {
 @media(prefers-reduced-motion:reduce) {
   html body main > section.na-hero-data-motion > .na-hero-data-canvas { opacity:.38 !important; }
 }
+
+/* Hero priority pass: readable copy is the foreground; data motion is secondary. */
+html body main > section.na-hero-data-motion {
+  isolation:isolate !important;
+}
+html body main > section.na-hero-data-motion > .na-hero-data-canvas {
+  z-index:0 !important;
+  opacity:.20 !important;
+}
+html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas) {
+  position:relative !important;
+  z-index:2 !important;
+  visibility:visible !important;
+  opacity:1 !important;
+}
+html body main > section.na-hero-data-motion :is(
+  .hero-inner,
+  .hero-copy,
+  .hero-grid,
+  .ds8-container,
+  .wrap,
+  .blog-hero-inner,
+  .blog-hero-copy,
+  .contact-grid,
+  h1,h2,p,a,button
+) {
+  position:relative;
+  z-index:2;
+  visibility:visible !important;
+  opacity:1 !important;
+}
+@media(max-width:760px) {
+  html body main > section.na-hero-data-motion > .na-hero-data-canvas {
+    opacity:.12 !important;
+  }
+}
