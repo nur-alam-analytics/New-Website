@@ -182,3 +182,48 @@ body.ds8-home .report-preview-artifact:hover{
   body.ds8-home .service-card,
   body.ds8-home .case-card{border-radius:8px}
 }
+
+
+/* Homepage section balance: keep the report explanation and report previews side by side. */
+@media (min-width: 901px) {
+  body.ds8-home .report-preview-inner {
+    display: grid !important;
+    grid-template-columns: minmax(290px, .78fr) minmax(0, 1.22fr) !important;
+    align-items: center !important;
+    gap: clamp(30px, 4.2vw, 58px) !important;
+  }
+  body.ds8-home .report-preview-copy {
+    max-width: 460px !important;
+  }
+  body.ds8-home .report-preview-copy h2 {
+    max-width: 16ch !important;
+  }
+  body.ds8-home .report-preview-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+    min-width: 0 !important;
+  }
+  body.ds8-home .report-preview-cards .report-preview-artifact {
+    min-width: 0 !important;
+    min-height: 330px !important;
+    padding-inline: 18px !important;
+  }
+}
+@media (max-width: 900px) {
+  body.ds8-home .report-preview-inner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 28px !important;
+  }
+  body.ds8-home .report-preview-copy {
+    max-width: 760px !important;
+  }
+  body.ds8-home .report-preview-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+}
+@media (max-width: 560px) {
+  body.ds8-home .report-preview-cards {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
