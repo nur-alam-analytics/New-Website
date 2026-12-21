@@ -2205,3 +2205,59 @@ html body.ds8-home footer.na-footer a:hover {
     justify-self:center !important;
   }
 }
+
+/* Homepage editorial typography: consistent reading rhythm and natural word wrapping. */
+html body.ds8-home main#main h1,
+html body.ds8-home main#main h2,
+html body.ds8-home main#main h3,
+html body.ds8-home main#main h4 {
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  hyphens:none !important;
+  text-wrap:balance;
+}
+html body.ds8-home main#main p,
+html body.ds8-home main#main li {
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  hyphens:auto;
+}
+html body.ds8-home main#main p {
+  line-height:1.7;
+}
+html body.ds8-home main#main .section-heading > p:not(.eyebrow) {
+  max-width:66ch;
+  margin-left:auto;
+  margin-right:auto;
+  color:#526174;
+  font-size:15px;
+  line-height:1.72;
+}
+html body.ds8-home main#main .service-card p,
+html body.ds8-home main#main .case-card p,
+html body.ds8-home main#main .client-story-narrative p {
+  font-size:14px;
+  line-height:1.68;
+}
+html body.ds8-home main#main .service-card h3,
+html body.ds8-home main#main .case-card h3,
+html body.ds8-home main#main .client-story-narrative h3 {
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+  text-wrap:balance;
+}
+html body.ds8-home main#main a {
+  overflow-wrap:anywhere;
+}
+@media (max-width:640px) {
+  html body.ds8-home main#main .section-heading > p:not(.eyebrow) {
+    font-size:14px;
+    line-height:1.7;
+  }
+  html body.ds8-home main#main .service-card p,
+  html body.ds8-home main#main .case-card p,
+  html body.ds8-home main#main .client-story-narrative p {
+    font-size:14px;
+    line-height:1.68;
+  }
+}
