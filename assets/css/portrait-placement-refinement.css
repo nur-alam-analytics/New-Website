@@ -2450,3 +2450,12 @@ html body.ds8-home main#main > section.ds8-hero > .hero-data-overlay {
     margin:0!important;
   }
 }
+
+
+/* Work With Me portrait caption: dark text on the transparent white-page surface. */
+body.work-with-me-page main .hero .work-portrait figcaption strong {
+  color: #10233F !important;
+}
+body.work-with-me-page main .hero .work-portrait figcaption span {
+  color: #536274 !important;
+}
