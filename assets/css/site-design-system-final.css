@@ -3248,28 +3248,28 @@ html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog
 }
 
 
-/* Shared data-science motion across every main content section. */
-html body main > section.na-data-motion-section {
+/* Hero-only data animation. Content stays above the canvas; other sections remain untouched. */
+html body main > section.na-hero-data-motion {
   position:relative !important;
   isolation:isolate !important;
 }
-html body main > section.na-data-motion-section > .na-data-motion-canvas {
+html body main > section.na-hero-data-motion > .na-hero-data-canvas {
   position:absolute !important;
   inset:0 !important;
-  z-index:1 !important;
+  z-index:0 !important;
   display:block !important;
   width:100% !important;
   height:100% !important;
-  opacity:.94 !important;
+  opacity:.78 !important;
   pointer-events:none !important;
 }
-html body main > section.na-data-motion-section > :not(.na-data-motion-canvas) {
+html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas) {
   position:relative !important;
-  z-index:2 !important;
+  z-index:1 !important;
 }
 @media(max-width:760px) {
-  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.82 !important; }
+  html body main > section.na-hero-data-motion > .na-hero-data-canvas { opacity:.62 !important; }
 }
 @media(prefers-reduced-motion:reduce) {
-  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.62 !important; }
+  html body main > section.na-hero-data-motion > .na-hero-data-canvas { opacity:.38 !important; }
 }
