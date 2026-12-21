@@ -1379,3 +1379,20 @@ html body.ds8-home #client-stories .client-story-permission {
     margin-top: 5px !important;
   }
 }
+
+
+/* Align the testimonial permission note directly beneath the attribution column. */
+html body.ds8-home #client-stories .client-story-permission {
+  grid-column: 2 !important;
+  grid-row: 3 !important;
+  align-self: start !important;
+  margin: 7px 0 0 !important;
+  padding-left: 16px !important;
+}
+@media (max-width: 760px) {
+  html body.ds8-home #client-stories .client-story-permission {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    padding-left: 0 !important;
+  }
+}
