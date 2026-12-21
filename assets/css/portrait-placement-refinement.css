@@ -1,0 +1,104 @@
+/* Portrait placement refinement: homepage stays concise; Work With Me provides the fuller introduction. */
+body.ds8-home main#main > section.ds8-hero .hero-inner{
+  grid-template-columns:minmax(0,1.15fr) minmax(240px,.65fr)!important;
+  gap:clamp(32px,5vw,68px)!important;
+  align-items:center!important;
+}
+body.ds8-home main#main > section.ds8-hero .hero-visual{
+  width:min(100%,320px)!important;
+  height:auto!important;
+  min-height:0!important;
+  justify-self:center!important;
+  align-self:center!important;
+  overflow:visible!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+body.ds8-home main#main > section.ds8-hero .hero-visual:before{display:none!important}
+body.ds8-home main#main > section.ds8-hero .hero-portrait-picture{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  flex:0 0 auto!important;
+}
+body.ds8-home main#main > section.ds8-hero .hero-portrait-picture img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:390px!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+}
+body.ds8-home main#main > section.ds8-hero .hero-visual-caption{
+  position:static!important;
+  display:flex!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:8px auto 0!important;
+  padding:0!important;
+  align-items:center!important;
+  text-align:center!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+body.ds8-home main#main > section.ds8-hero .hero-visual-caption strong{color:#fff!important;font-size:13px!important}
+body.ds8-home main#main > section.ds8-hero .hero-visual-caption span{color:#d5dfEA!important;font-size:11px!important}
+body.work-with-me-page main .hero .hero-grid{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.2fr) minmax(270px,.8fr)!important;
+  align-items:center!important;
+  gap:clamp(34px,6vw,78px)!important;
+}
+body.work-with-me-page main .hero .hero-copy{max-width:820px!important}
+body.work-with-me-page main .hero .work-portrait{
+  width:min(100%,390px)!important;
+  margin:0 auto!important;
+  padding:12px!important;
+  border:1px solid #e5e7eb!important;
+  border-radius:6px!important;
+  background:#fff!important;
+  box-shadow:0 16px 38px rgba(32,35,41,.09)!important;
+}
+body.work-with-me-page main .hero .work-portrait img{
+  display:block!important;
+  width:100%!important;
+  max-height:480px!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+}
+body.work-with-me-page main .hero .work-portrait figcaption{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:3px!important;
+  margin-top:10px!important;
+  padding:13px 5px 3px!important;
+  border-top:1px solid #e5e7eb!important;
+}
+body.work-with-me-page main .hero .work-portrait figcaption strong{
+  color:#202329!important;
+  font-size:17px!important;
+  font-weight:700!important;
+}
+body.work-with-me-page main .hero .work-portrait figcaption span{
+  color:#626a73!important;
+  font-size:12px!important;
+}
+@media(max-width:760px){
+  body.ds8-home main#main > section.ds8-hero .hero-inner{
+    grid-template-columns:1fr!important;
+    gap:20px!important;
+  }
+  body.ds8-home main#main > section.ds8-hero .hero-visual{width:min(100%,290px)!important}
+  body.ds8-home main#main > section.ds8-hero .hero-portrait-picture img{max-height:340px!important}
+  body.work-with-me-page main .hero .hero-grid{
+    grid-template-columns:1fr!important;
+    gap:28px!important;
+  }
+  body.work-with-me-page main .hero .work-portrait{width:min(100%,340px)!important}
+  body.work-with-me-page main .hero .work-portrait img{max-height:420px!important}
+}
