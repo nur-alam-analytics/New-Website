@@ -240,3 +240,21 @@ body.ds8-blog-index :where(a,button):focus-visible{outline:3px solid rgba(198,93
  body.ds8-blog-index .blog-question-card{transition:none}
  body.ds8-blog-index .blog-question-card:hover{transform:none}
 }
+
+
+/* Insights page: remove the decorative network / particle animation from the hero. */
+html body.ds8-blog-index main > .blog-hero::before,
+html body.ds8-blog-index main > .blog-hero::after,
+html body.ds8-blog-index main > .blog-hero > .hero-particle-canvas,
+html body.ds8-blog-index main > .blog-hero > .na-page-data-canvas,
+html body.ds8-blog-index main > .blog-hero > .na-hero-data-canvas {
+  content:none !important;
+  display:none !important;
+  animation:none !important;
+  background:none !important;
+  opacity:0 !important;
+}
+html body.ds8-blog-index main > .blog-hero {
+  background-image:none !important;
+  isolation:auto !important;
+}
