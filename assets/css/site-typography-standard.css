@@ -335,3 +335,108 @@ body.sample-analysis-page :is(.button-primary,button.button-primary) {
   border-color: #F16B4B !important;
   color: #FFFFFF !important;
 }
+
+
+/* ACCESSIBLE BRAND + PAGE CONSISTENCY — final source-level correction.
+   Coral remains the brand accent; use a darker coral for text and filled
+   controls where white-background contrast matters. Keep chart series intact. */
+:root {
+  --na-accent-text: #A9472F;
+  --na-accent-button: #B94F35;
+  --na-accent-button-hover: #963D29;
+}
+html body.work-with-me-page {
+  --blue: #A9472F !important;
+  --ink: #10233F !important;
+  --muted: #536274 !important;
+  --line: #E3E9F0 !important;
+  --soft: #F7F9FB !important;
+}
+html body.work-with-me-page :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.hero h1 em,.text-link,.service-grid article>a,.example-link a,.pricing-note a,.steps b) {
+  color: #A9472F !important;
+  -webkit-text-fill-color: #A9472F !important;
+}
+html body.work-with-me-page :is(.hero h1,.section-head h2,.fit h2,.offer-main h3,.service-grid h3,.steps h3,.price strong) {
+  color: #10233F !important;
+}
+html body.work-with-me-page :is(.hero-copy>p:not(.eyebrow),.section-head>p,.offer-main>p:not(.mono),.service-grid p,.fit ul,.fit-grid>div:last-child>p) {
+  color: #536274 !important;
+}
+html body.work-with-me-page :is(.button,header.site-header nav#site-navigation>a.nav-cta,main a.button) {
+  background: #B94F35 !important;
+  border-color: #B94F35 !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+html body.work-with-me-page :is(.button:hover,header.site-header nav#site-navigation>a.nav-cta:hover,main a.button:hover) {
+  background: #963D29 !important;
+  border-color: #963D29 !important;
+}
+html body.work-with-me-page .final-cta { background: #10233F !important; }
+html body.work-with-me-page .final-cta .eyebrow { color: #FFB29D !important; }
+
+/* Services: remove remaining brown text accents while retaining its layout. */
+html body.ds8-services-page main :is(.eyebrow,.text-link,.visual-heading>span,.signal-value,.deliverables-head,.deliverables-foot,.card-top,.process-grid article>span,.footer-grid>div>b,.hero-note,.ds8-faq-list summary:after,.ds8-offer-meta span:first-child,.ds8-offer-bottom a) {
+  color: #A9472F !important;
+  -webkit-text-fill-color: #A9472F !important;
+}
+html body.ds8-services-page main :is(h1,h2,h3,h4,h5,h6) { color: #10233F; }
+html body.ds8-services-page main :is(p,li,dd) { color: #536274; }
+html body.ds8-services-page main .ds8-final { background: #10233F !important; }
+html body.ds8-services-page main .ds8-final :is(h1,h2,h3,h4,h5,h6) { color: #FFFFFF !important; }
+html body.ds8-services-page main .ds8-final :is(p,li) { color: #E3EAF2 !important; }
+html body.ds8-services-page main .ds8-final .eyebrow { color: #FFB29D !important; }
+
+/* Insights: consistent white-surface text and legible light accents on navy. */
+html body.ds8-blog-index main .blog-hero,
+html body.ds8-blog-index main .ds8-final { background: #10233F !important; }
+html body.ds8-blog-index main .blog-hero-copy h1 { color: #FFFFFF !important; }
+html body.ds8-blog-index main .blog-hero-copy h1 span,
+html body.ds8-blog-index main :is(.blog-panel-heading,.blog-topic>span,.blog-aside-label,.ds8-final .eyebrow) {
+  color: #FFB29D !important;
+  -webkit-text-fill-color: #FFB29D !important;
+}
+html body.ds8-blog-index main :is(.blog-feature h3 a,.blog-question-card h3,.blog-principles h3) { color: #10233F !important; }
+html body.ds8-blog-index main :is(.blog-read-link,.blog-decision strong,.blog-label,.section-heading .eyebrow) {
+  color: #A9472F !important;
+  -webkit-text-fill-color: #A9472F !important;
+}
+html body.ds8-blog-index main :is(.blog-feature,.blog-question-card,.blog-principles article) { border-top-color: #F16B4B !important; }
+html body.ds8-blog-index main .blog-feature-aside { background: #10233F !important; }
+html body.ds8-blog-index main .blog-feature-aside :is(p,li) { color: #E3EAF2 !important; }
+html body.ds8-blog-index main .ds8-final :is(h1,h2,h3,h4,h5,h6) { color: #FFFFFF !important; }
+html body.ds8-blog-index main .ds8-final p:not(.eyebrow) { color: #E3EAF2 !important; }
+
+/* Case studies: standardise legacy copper and blue accents without recolouring charts. */
+html body.case-studies-index main :is(.hero h1 em,.eyebrow,.card-top,.study-methods span,.metrics strong,.text-link,.card-link) {
+  color: #A9472F !important;
+  -webkit-text-fill-color: #A9472F !important;
+}
+html body.case-studies-index main .hero h1 { color: #10233F !important; }
+html body.case-studies-index main .hero .lead,
+html body.case-studies-index main .study-card>p:not(.insight),
+html body.case-studies-index main .metrics span,
+html body.case-studies-index main .insight,
+html body.case-studies-index main .section-heading>p { color: #536274 !important; }
+html body.case-studies-index main .study-card.featured { border-top-color: #F16B4B !important; }
+html body.case-studies-index main .study-card:hover { border-color: #E3A18E !important; }
+html body.case-studies-index main :is(.hero-actions .button,.cta-inner .button) {
+  background: #B94F35 !important;
+  border-color: #B94F35 !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+html body.case-studies-index main :is(.hero-actions .button:hover,.cta-inner .button:hover) {
+  background: #963D29 !important;
+  border-color: #963D29 !important;
+}
+html body.case-studies-index main .cta-section { background: #10233F !important; }
+html body.case-studies-index main .cta-inner :is(h1,h2,h3,h4,h5,h6) { color: #FFFFFF !important; }
+html body.case-studies-index main .cta-inner p:not(.eyebrow) { color: #E3EAF2 !important; }
+html body.case-studies-index main .cta-inner .eyebrow { color: #FFB29D !important; }
+
+/* Consistent body copy and heading font assignment on all named page families. */
+html body :is(p,li,dd,blockquote,figcaption,label,summary,th,td,a,button,input,select,textarea,small) {
+  font-family: var(--na-font-body) !important;
+}
+html body :is(h1,h2,h3,h4,h5,h6) { font-family: var(--na-font-heading) !important; }
