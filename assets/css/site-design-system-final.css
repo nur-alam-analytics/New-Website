@@ -2577,3 +2577,12 @@ html body.ds8-home main :is(.service-card,.case-card,.experience-card,.principle
     padding:22px 19px!important;
   }
 }
+
+
+/* Keep card top borders neutral after the global card refinement. */
+html body.ds8-home main#main :is(#services .service-card,#case-studies .case-card,#experience .experience-card,#how-i-work .process-grid>article){
+  border-top-color:#E5EAF0!important;
+}
+html body.ds8-home main#main #why-us .principle-grid>article{
+  border-top-color:rgba(255,255,255,.13)!important;
+}
