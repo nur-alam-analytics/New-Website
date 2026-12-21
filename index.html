@@ -30,7 +30,7 @@
   <meta name="twitter:title" content="Customer &amp; Revenue Analytics Consultant | Nuralam Analytics">
   <meta name="twitter:description" content="Turn e-commerce customer and order data into clearer decisions about repeat revenue, customer value and retention.">
   <meta name="twitter:image" content="https://nuralamanalytics.com/assets/N%20Logo.png?v=20261219-brand-refresh">
-  <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=hero-network-only-20261221-11">
+  <link rel="stylesheet" href="/assets/css/datasense8-homepage.css?v=hero-particle-canvas-20261221-12">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -56,9 +56,9 @@
     ]
   }
   </script>
-<link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=hero-network-only-20261221-11">
-  <link rel="stylesheet" href="/assets/css/chatbot.css?v=hero-network-only-20261221-11">
-  <link rel="stylesheet" href="/assets/css/portrait-placement-refinement.css?v=hero-network-only-20261221-11">
+<link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=hero-particle-canvas-20261221-12">
+  <link rel="stylesheet" href="/assets/css/chatbot.css?v=hero-particle-canvas-20261221-12">
+  <link rel="stylesheet" href="/assets/css/portrait-placement-refinement.css?v=hero-particle-canvas-20261221-12">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -220,24 +220,8 @@
 
 <main id="main">
   <section class="ds8-hero">
-    <div class="hero-data-animation" aria-hidden="true">
-    <svg viewBox="0 0 900 520" preserveAspectRatio="xMidYMid slice" focusable="false">
-      
-      <g class="hero-network-lines" fill="none" stroke="#9FC6F1" stroke-width="1">
-        <path d="M80 90 190 145 300 95 410 170 535 115 655 180 790 110"/>
-        <path d="M80 90 125 270 260 315 410 170 455 350 610 300 655 180 790 110"/>
-        <path d="M125 270 70 420 260 430 455 350 610 420 760 350 790 110"/>
-        <path d="M190 145 260 315 410 170 535 115 610 300 760 350"/>
-      </g>
-      <g class="hero-network-nodes">
-        <circle cx="80" cy="90" r="4"/><circle cx="190" cy="145" r="3"/><circle cx="300" cy="95" r="4"/>
-        <circle cx="410" cy="170" r="5"/><circle cx="535" cy="115" r="3"/><circle cx="655" cy="180" r="4"/>
-        <circle cx="790" cy="110" r="4"/><circle cx="125" cy="270" r="4"/><circle cx="260" cy="315" r="5"/>
-        <circle cx="455" cy="350" r="4"/><circle cx="610" cy="300" r="5"/><circle cx="760" cy="350" r="3"/>
-        <circle cx="70" cy="420" r="3"/><circle cx="260" cy="430" r="3"/><circle cx="610" cy="420" r="4"/>
-      </g>
-    </svg>
-  </div>
+    <canvas class="hero-particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-data-overlay" aria-hidden="true"></div>
   <div class="ds8-container hero-inner">
       <div class="hero-copy">
         <p class="eyebrow">CUSTOMER INTELLIGENCE &amp; REVENUE ANALYTICS</p>
@@ -744,6 +728,86 @@
   });
 })();
 </script>
-  <script src="/assets/js/chatbot.js?v=hero-network-only-20261221-11" defer></script>
+
+<script>
+(() => {
+  const hero = document.querySelector('.ds8-hero');
+  const canvas = hero && hero.querySelector('.hero-particle-canvas');
+  if (!hero || !canvas || !canvas.getContext) return;
+  const ctx = canvas.getContext('2d', { alpha: true });
+  if (!ctx) return;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let width = 0, height = 0, dpr = 1, frame = 0, visible = true, particles = [], last = 0;
+  const curves = [
+    [.43,.18,.61,.02,.78,.27,.99,.12],
+    [.40,.40,.58,.23,.76,.56,1.02,.38],
+    [.42,.63,.60,.42,.77,.83,1.03,.67],
+    [.48,.88,.63,.67,.82,1.02,1.04,.88],
+    [.56,.02,.69,.20,.83,.02,1.02,.22]
+  ];
+  const rand = (a,b) => a + Math.random() * (b-a);
+  function resize() {
+    const rect = hero.getBoundingClientRect();
+    width = Math.max(1, rect.width); height = Math.max(1, rect.height);
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    canvas.width = Math.round(width*dpr); canvas.height = Math.round(height*dpr);
+    canvas.style.width = width+'px'; canvas.style.height = height+'px';
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    const count = width < 640 ? 95 : width < 900 ? 145 : 235;
+    particles = Array.from({length:count}, () => ({
+      x:rand(.48,1.04), y:rand(-.04,1.04), r:rand(.45,1.65),
+      a:rand(.22,.82), speed:rand(.0015,.008), phase:rand(0,Math.PI*2),
+      drift:rand(.002,.012), cyan:Math.random()>.24
+    }));
+    draw(performance.now(), true);
+  }
+  function point(curve,t) {
+    const x0=curve[0]*width,y0=curve[1]*height,x1=curve[2]*width,y1=curve[3]*height;
+    const x2=curve[4]*width,y2=curve[5]*height,x3=curve[6]*width,y3=curve[7]*height,u=1-t;
+    return {x:u*u*u*x0+3*u*u*t*x1+3*u*t*t*x2+t*t*t*x3,y:u*u*u*y0+3*u*u*t*y1+3*u*t*t*y2+t*t*t*y3};
+  }
+  function draw(now, still=false) {
+    ctx.clearRect(0,0,width,height);
+    const time = still ? 0 : now*.001;
+    // Fine cyan particles gather toward the right side of the hero.
+    for (const p of particles) {
+      const drift = still ? 0 : Math.sin(time*.42+p.phase)*p.drift;
+      const x = (p.x + drift)*width;
+      const y = (p.y + (still?0:Math.sin(time*.3+p.phase)*.008))*height;
+      const alpha = p.a*(.76+.24*Math.sin(time*1.2+p.phase));
+      ctx.beginPath(); ctx.arc(x,y,p.r,0,Math.PI*2);
+      ctx.fillStyle = p.cyan ? 'rgba(83,220,246,'+alpha+')' : 'rgba(103,157,255,'+(alpha*.78)+')';
+      ctx.shadowBlur = p.r>1.15 ? 8 : 3;
+      ctx.shadowColor = p.cyan ? 'rgba(68,214,246,.65)' : 'rgba(81,139,255,.55)';
+      ctx.fill();
+    }
+    ctx.shadowBlur=0;
+    // Curved blue data trails, with restrained cyan highlights.
+    curves.forEach((curve,i) => {
+      ctx.beginPath(); const start=point(curve,0); ctx.moveTo(start.x,start.y);
+      for(let n=1;n<=42;n++){const p=point(curve,n/42);ctx.lineTo(p.x,p.y);}
+      ctx.strokeStyle = i%2===0 ? 'rgba(57,137,255,.24)' : 'rgba(58,202,238,.18)';
+      ctx.lineWidth = i===1||i===2 ? 1.35 : .85; ctx.stroke();
+      if(!reducedMotion.matches) {
+        const t = ((time*(.055+i*.009)+i*.19)%1);
+        const p=point(curve,t);
+        const glow=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,12);
+        glow.addColorStop(0,'rgba(105,229,255,.9)');glow.addColorStop(1,'rgba(69,155,255,0)');
+        ctx.fillStyle=glow;ctx.beginPath();ctx.arc(p.x,p.y,12,0,Math.PI*2);ctx.fill();
+        ctx.fillStyle='rgba(172,245,255,.95)';ctx.beginPath();ctx.arc(p.x,p.y,1.8,0,Math.PI*2);ctx.fill();
+      }
+    });
+    if (!still && visible && !reducedMotion.matches) frame=requestAnimationFrame(draw);
+  }
+  function stop(){ if(frame) cancelAnimationFrame(frame); frame=0; }
+  function start(){ if(!visible||reducedMotion.matches||frame) return; frame=requestAnimationFrame(draw); }
+  const observer = new IntersectionObserver(entries => { visible=entries[0].isIntersecting; if(visible) start(); else stop(); },{threshold:0});
+  observer.observe(hero);
+  if ('ResizeObserver' in window) new ResizeObserver(resize).observe(hero); else window.addEventListener('resize',resize,{passive:true});
+  reducedMotion.addEventListener?.('change',()=>{stop();draw(performance.now(),true);start();});
+  resize(); start();
+})();
+</script>
+  <script src="/assets/js/chatbot.js?v=hero-particle-canvas-20261221-12" defer></script>
 </body>
 </html>
