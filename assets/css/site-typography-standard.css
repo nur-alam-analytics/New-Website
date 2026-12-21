@@ -1582,3 +1582,21 @@ html body.work-with-me-page main :is(a,button):focus-visible{
     padding:20px!important;
   }
 }
+
+
+/* Work With Me hero headline: dark-page heading overrides must not hide text on the light hero. */
+html body.work-with-me-page main section.hero .hero-copy h1{
+  color:#10233F!important;
+  -webkit-text-fill-color:#10233F!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+html body.work-with-me-page main section.hero .hero-copy h1 em{
+  color:#A9472F!important;
+  -webkit-text-fill-color:#A9472F!important;
+  font-style:normal!important;
+  opacity:1!important;
+  visibility:visible!important;
+  mix-blend-mode:normal!important;
+  filter:none!important;
+}
