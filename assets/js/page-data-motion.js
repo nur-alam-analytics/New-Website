@@ -24,7 +24,7 @@
   var canvas=document.createElement("canvas");
   canvas.className="na-hero-data-canvas";
   canvas.setAttribute("aria-hidden","true");
-  Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",display:"block",pointerEvents:"none",zIndex:"0",opacity:".58"});
+  Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",display:"block",pointerEvents:"none",zIndex:"0",opacity:".92"});
   hero.insertBefore(canvas,hero.firstChild);
   Array.prototype.forEach.call(hero.children,function(el){
     if(el!==canvas){if(!el.style.position)el.style.position="relative";el.style.zIndex="1";}
@@ -64,16 +64,16 @@
     /* Colorful animated bar chart. Every column rises and falls independently. */
     var bw=Math.max(5,Math.min(13,w*.014)),gap=Math.max(4,bw*.58);
     var chartWidth=28*(bw+gap),bx=Math.max(w*.43,w-chartWidth-w*.035),base=h*.84;
-    var maxHeight=Math.min(h*.47,230);
+    var maxHeight=Math.min(h*.58,300);
     bars.forEach(function(b,i){
       var wave=.5+.5*Math.sin(t*b.speed+b.phase);
       var wave2=.5+.5*Math.sin(t*.62+b.phase*1.7);
-      var height=maxHeight*(.16+b.base*.48+wave*.25+wave2*.11);
+      var height=maxHeight*(.20+b.base*.48+wave*.30+wave2*.14);
       var x=bx+i*(bw+gap),y=base-height;
-      var alpha=.48+.18*wave;
+      var alpha=.86+.10*wave;
       var grad=ctx.createLinearGradient(0,y,0,base);
       grad.addColorStop(0,rgba(b.color,alpha));
-      grad.addColorStop(1,rgba(b.color,.10));
+      grad.addColorStop(1,rgba(b.color,.24));
       ctx.fillStyle=grad;
       ctx.fillRect(x,y,bw,height);
       ctx.fillStyle=rgba(b.color,.75);
@@ -100,7 +100,7 @@
       var px=left+q*(right-left),py=top+val*(bottom-top);
       if(j===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);
     }
-    ctx.strokeStyle="rgba(82,151,205,.62)";ctx.lineWidth=2;ctx.stroke();
+    ctx.strokeStyle="rgba(54,126,194,.92)";ctx.lineWidth=2.4;ctx.stroke();
     var q=.08+((t*.075)%1)*.84;
     var val=.53-.20*q-.085*Math.sin(q*5.4+t*.8)-.035*Math.sin(q*14-t*.55);
     var px=left+q*(right-left),py=top+val*(bottom-top);
@@ -110,7 +110,7 @@
     /* Floating observations with very fine connections. */
     dots.forEach(function(p,i){
       var x=p.x*w,y=p.y*h,alpha=.12+.13*(.5+.5*Math.sin(t+p.phase));
-      ctx.beginPath();ctx.arc(x,y,1.35,0,Math.PI*2);ctx.fillStyle="rgba(107,157,201,"+alpha+")";ctx.fill();
+      ctx.beginPath();ctx.arc(x,y,1.35,0,Math.PI*2);ctx.fillStyle="rgba(65,132,190,"+(alpha*.95)+")";ctx.fill();
       if(i%6===0){var n=dots[(i+9)%dots.length];stroke(x,y,n.x*w,n.y*h,"rgba(108,151,194,.09)",.7);}
     });
     if(!staticFrame){
