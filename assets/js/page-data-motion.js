@@ -12,6 +12,8 @@
 
   var isHome=hero.classList.contains("ds8-hero");
   var journey=hero.querySelector(".hero-journey");
+  /* The four-stage journey is homepage-only. Do not inject the old repeat-purchase canvas on interior pages. */
+  if(!isHome)return;
   if(isHome&&journey){
     var stages=Array.prototype.slice.call(journey.querySelectorAll(".journey-stage"));
     var progress=Array.prototype.slice.call(journey.querySelectorAll(".journey-progress i"));
