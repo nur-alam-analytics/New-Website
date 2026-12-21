@@ -1,9 +1,9 @@
 (function(){
   "use strict";
   var reduce=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var sections=document.querySelectorAll("main > section:not(.ds8-hero)");
+  var sections=document.querySelectorAll("main > section");
   sections.forEach(function(section){
-    if(section.querySelector(".na-data-motion-canvas")) return;
+    if(section.querySelector(".hero-particle-canvas") || section.querySelector(".na-data-motion-canvas")) return;
     section.classList.add("na-data-motion-section");
     section.style.position="relative";
     section.style.isolation="isolate";
