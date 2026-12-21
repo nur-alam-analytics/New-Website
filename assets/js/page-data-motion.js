@@ -10,6 +10,32 @@
   for(var i=0;i<selectors.length&&!hero;i++)hero=document.querySelector(selectors[i]);
   if(!hero)return;
 
+  var isHome=hero.classList.contains("ds8-hero");
+  var journey=hero.querySelector(".hero-journey");
+  if(isHome&&journey){
+    var stages=Array.prototype.slice.call(journey.querySelectorAll(".journey-stage"));
+    var progress=Array.prototype.slice.call(journey.querySelectorAll(".journey-progress i"));
+    var active=0,timer=null,visible=true;
+    function activate(next){
+      active=next%stages.length;
+      stages.forEach(function(stage,i){
+        var on=i===active;
+        stage.classList.toggle("is-active",on);
+        stage.setAttribute("aria-hidden",on?"false":"true");
+      });
+      progress.forEach(function(dot,i){dot.classList.toggle("is-active",i===active);});
+    }
+    function stop(){if(timer){clearInterval(timer);timer=null;}}
+    function start(){if(!reduce&&visible&&!document.hidden&&!timer)timer=setInterval(function(){activate(active+1);},3600);}
+    if("IntersectionObserver"in window){
+      var observer=new IntersectionObserver(function(entries){visible=entries[0].isIntersecting;if(visible)start();else stop();},{threshold:0});
+      observer.observe(hero);
+    }
+    document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else start();});
+    activate(0);start();
+    return;
+  }
+
   var oldCanvas=hero.querySelector(".hero-particle-canvas,.na-hero-data-canvas");
   if(oldCanvas)oldCanvas.remove();
   hero.classList.add("na-hero-data-motion");
