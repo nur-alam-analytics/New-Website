@@ -2790,3 +2790,70 @@ body.blog-index-page main .blog-question-card:hover{
   box-shadow:var(--na-premium-shadow-hover)!important;
   transform:translateY(-2px);
 }
+
+
+/* Clean-up pass: preserve intentionally dark / grouped visual components.
+   The sample report is a navy document mockup, not a generic white card.
+   The repeat-revenue metric row is a grid of metrics, not one large panel. */
+body.sample-analysis-page main .sample-report-card{
+  background:linear-gradient(145deg,#10233F 0%,#173451 100%)!important;
+  color:#FFFFFF!important;
+  border:1px solid rgba(255,255,255,.14)!important;
+  border-radius:10px!important;
+  box-shadow:0 18px 42px rgba(16,35,63,.16)!important;
+}
+body.sample-analysis-page main .sample-report-card :is(h2,p,.sample-label,.report-number,.report-meta){
+  color:#FFFFFF!important;
+}
+body.sample-analysis-page main .sample-report-card .report-rule{
+  background:rgba(255,255,255,.18)!important;
+}
+body.sample-analysis-page main .sample-report-card .report-meta{
+  color:#D7E2EE!important;
+}
+body.rr-case main .rr-metrics{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+body.rr-case main .rr-metrics>div{
+  min-width:0;
+  padding:17px 16px!important;
+  border:1px solid #E3E9F0!important;
+  border-radius:8px!important;
+  background:#FFFFFF!important;
+  box-shadow:none!important;
+}
+body.rr-case main .rr-insight{
+  background:#F6F8FA!important;
+  border:1px solid #E3E9F0!important;
+  border-left:3px solid #AAB8C8!important;
+  box-shadow:none!important;
+}
+body.work-with-me-page main .deliverables{
+  background:#F6F8FA!important;
+  border:1px solid #E3E9F0!important;
+  border-radius:10px!important;
+  box-shadow:none!important;
+}
+body.work-with-me-page main .price{
+  background:#F6F8FA!important;
+  border:1px solid #E3E9F0!important;
+  border-radius:8px!important;
+  box-shadow:none!important;
+}
+body.blog-index-page main .blog-feature{
+  background:#FFFFFF!important;
+  border:1px solid #E3E9F0!important;
+  box-shadow:var(--na-premium-shadow)!important;
+}
+@media(max-width:760px){
+  body.rr-case main .rr-metrics{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
