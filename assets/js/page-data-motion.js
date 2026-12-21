@@ -1,6 +1,6 @@
-/* Nuralam Analytics | Site-wide analytical hero visualisation
-   Animated bars, cohort heatmaps, retention curves and forecast signals.
-   Canvas is decorative only: page content remains readable and interactive. */
+/* Nuralam Analytics | Animated data dashboard for every page
+   Colorful rising/falling bars, cohort matrix and live analytical trend.
+   Decorative canvas stays inside the page hero; all copy remains in front. */
 (function(){
   "use strict";
   if(window.__naDataVisualsLoaded)return;
@@ -24,74 +24,99 @@
   var canvas=document.createElement("canvas");
   canvas.className="na-hero-data-canvas";
   canvas.setAttribute("aria-hidden","true");
-  Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",display:"block",pointerEvents:"none",zIndex:"0",opacity:".32"});
+  Object.assign(canvas.style,{position:"absolute",inset:"0",width:"100%",height:"100%",display:"block",pointerEvents:"none",zIndex:"0",opacity:".58"});
   hero.insertBefore(canvas,hero.firstChild);
   Array.prototype.forEach.call(hero.children,function(el){
     if(el!==canvas){if(!el.style.position)el.style.position="relative";el.style.zIndex="1";}
   });
   var ctx=canvas.getContext("2d");if(!ctx)return;
-  var w=1,h=1,dpr=1,raf=0,visible=true;
-  var bars=[],cells=[],points=[];
-  var blue="rgba(105,151,194,",orange="rgba(241,107,75,";
+  var w=1,h=1,dpr=1,raf=0,visible=true,bars=[],cells=[],dots=[];
+  var palette=[
+    [77,132,204],[44,174,190],[119,111,213],[241,107,75],
+    [70,166,135],[93,105,180],[239,166,76],[70,151,190]
+  ];
+  function rgba(rgb,a){return "rgba("+rgb[0]+","+rgb[1]+","+rgb[2]+","+a+")";}
   function rand(a,b){return a+Math.random()*(b-a);}
   function build(){
-    bars=[];cells=[];points=[];
-    for(var n=0;n<18;n++)bars.push({v:rand(.18,.88),p:rand(0,6.28)});
-    for(var y=0;y<6;y++)for(var x=0;x<12;x++)cells.push({x:x,y:y,v:rand(.08,.95),p:rand(0,6.28)});
-    for(var k=0;k<34;k++)points.push({x:rand(.04,.96),y:rand(.12,.88),p:rand(0,6.28)});
+    bars=[];cells=[];dots=[];
+    for(var n=0;n<28;n++)bars.push({base:rand(.2,.82),phase:rand(0,6.28),speed:rand(.65,1.5),color:palette[n%palette.length]});
+    for(var y=0;y<6;y++)for(var x=0;x<13;x++)cells.push({x:x,y:y,v:rand(.1,1),phase:rand(0,6.28),color:palette[(x+y*2)%palette.length]});
+    for(var k=0;k<42;k++)dots.push({x:rand(.03,.97),y:rand(.08,.92),phase:rand(0,6.28)});
   }
-  function line(x1,y1,x2,y2,a,width,color){
-    ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=(color||blue)+a+")";ctx.lineWidth=width||1;ctx.stroke();
+  function stroke(x1,y1,x2,y2,color,width){
+    ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=color;ctx.lineWidth=width||1;ctx.stroke();
   }
   function draw(ms,staticFrame){
-    var t=staticFrame?0:ms*.00035;
+    var t=staticFrame?0:ms*.001;
     ctx.clearRect(0,0,w,h);
-    var step=w<600?38:52;
-    for(var gx=0;gx<w;gx+=step)line(gx,0,gx,h,.035,.6);
-    for(var gy=0;gy<h;gy+=step)line(0,gy,w,gy,.03,.6);
-    /* Cohort heatmap, upper-right. */
-    var cellSize=Math.max(3,Math.min(8,w*.009)),mx=w*.69,my=h*.13;
+    var grid= w<620?42:58;
+    for(var gx=0;gx<w;gx+=grid)stroke(gx,0,gx,h,"rgba(105,139,177,.075)",.65);
+    for(var gy=0;gy<h;gy+=grid)stroke(0,gy,w,gy,"rgba(105,139,177,.065)",.65);
+
+    /* Soft cohort matrix in the upper-right. */
+    var cell=Math.max(4,Math.min(9,w*.009)),mx=w*.70,my=h*.12;
     cells.forEach(function(c){
-      var pulse=.72+.28*Math.sin(t*1.7+c.p);
-      ctx.fillStyle=blue+(c.v*pulse*.24)+")";
-      ctx.fillRect(mx+c.x*(cellSize+4),my+c.y*(cellSize+4),cellSize,cellSize);
+      var pulse=.38+.62*(.5+.5*Math.sin(t*1.25+c.phase));
+      ctx.fillStyle=rgba(c.color,.12+c.v*pulse*.32);
+      ctx.fillRect(mx+c.x*(cell+4),my+c.y*(cell+4),cell,cell);
     });
-    /* Animated bar chart, right side, with a highlighted current period. */
-    var bx=w*.68,by=h*.83,bw=Math.max(3,Math.min(9,w*.012)),gap=Math.max(4,bw*.8);
+
+    /* Colorful animated bar chart. Every column rises and falls independently. */
+    var bw=Math.max(5,Math.min(13,w*.014)),gap=Math.max(4,bw*.58);
+    var chartWidth=28*(bw+gap),bx=Math.max(w*.43,w-chartWidth-w*.035),base=h*.84;
+    var maxHeight=Math.min(h*.47,230);
     bars.forEach(function(b,i){
-      var height=(h*.12+h*.22*b.v)*(.91+.09*Math.sin(t*1.25+b.p));
-      var x=bx+i*(bw+gap);
-      ctx.fillStyle=(i===12?orange:blue)+(i===12?".62)":".25)");
-      ctx.fillRect(x,by-height,bw,height);
-      if(i%3===0)line(x,by+5,x,by+9,.16,.7);
+      var wave=.5+.5*Math.sin(t*b.speed+b.phase);
+      var wave2=.5+.5*Math.sin(t*.62+b.phase*1.7);
+      var height=maxHeight*(.16+b.base*.48+wave*.25+wave2*.11);
+      var x=bx+i*(bw+gap),y=base-height;
+      var alpha=.48+.18*wave;
+      var grad=ctx.createLinearGradient(0,y,0,base);
+      grad.addColorStop(0,rgba(b.color,alpha));
+      grad.addColorStop(1,rgba(b.color,.10));
+      ctx.fillStyle=grad;
+      ctx.fillRect(x,y,bw,height);
+      ctx.fillStyle=rgba(b.color,.75);
+      ctx.fillRect(x,y,bw,2);
+      if(i%4===0)stroke(x+bw/2,base+5,x+bw/2,base+10,rgba(b.color,.36),1);
     });
-    line(bx-5,by,w*.98,by,.18,.8);
-    /* Retention / revenue trend curve. */
-    var lx=w*.06,rx=w*.95,top=h*.24,bottom=h*.70;
+    stroke(bx-8,base,w*.985,base,"rgba(120,151,183,.34)",1);
+
+    /* Second, smaller bar series to create a layered dashboard feel. */
+    var sx=w*.055,sy=h*.76,smallW=Math.max(4,Math.min(8,w*.008)),smallGap=smallW*.8;
+    for(var s=0;s<14;s++){
+      var phase=s*.83,amp=.5+.5*Math.sin(t*1.1+phase);
+      var sh=h*(.055+.15*amp),color=palette[(s+3)%palette.length];
+      ctx.fillStyle=rgba(color,.28+.18*amp);
+      ctx.fillRect(sx+s*(smallW+smallGap),sy-sh,smallW,sh);
+    }
+
+    /* Smooth live trend line and moving orange signal point. */
+    var left=w*.055,right=w*.97,top=h*.20,bottom=h*.67;
     ctx.beginPath();
-    for(var j=0;j<=100;j++){
-      var q=j/100;
-      var val=.56-.22*q-.075*Math.sin(q*5.8+t*1.3)-.025*Math.sin(q*15-t*.7);
-      var px=lx+q*(rx-lx),py=top+val*(bottom-top);
+    for(var j=0;j<=110;j++){
+      var q=j/110;
+      var val=.53-.20*q-.085*Math.sin(q*5.4+t*.8)-.035*Math.sin(q*14-t*.55);
+      var px=left+q*(right-left),py=top+val*(bottom-top);
       if(j===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);
     }
-    ctx.strokeStyle=blue+".36)";ctx.lineWidth=1.5;ctx.stroke();
-    var q=.12+((t*.065)%1)*.78;
-    var val=.56-.22*q-.075*Math.sin(q*5.8+t*1.3)-.025*Math.sin(q*15-t*.7);
-    var sx=lx+q*(rx-lx),sy=top+val*(bottom-top);
-    ctx.beginPath();ctx.arc(sx,sy,3.2,0,Math.PI*2);ctx.fillStyle=orange+".95)";ctx.fill();
-    ctx.beginPath();ctx.arc(sx,sy,9,0,Math.PI*2);ctx.strokeStyle=orange+".25)";ctx.lineWidth=1;ctx.stroke();
-    /* Data observations and subtle connecting paths. */
-    points.forEach(function(p,i){
-      var x=p.x*w,y=p.y*h,alpha=.14+.12*(.5+.5*Math.sin(t*1.3+p.p));
-      ctx.beginPath();ctx.arc(x,y,1.2,0,Math.PI*2);ctx.fillStyle=blue+alpha+")";ctx.fill();
-      if(i%5===0){var n=points[(i+7)%points.length];line(x,y,n.x*w,n.y*h,.055,.65);}
+    ctx.strokeStyle="rgba(82,151,205,.62)";ctx.lineWidth=2;ctx.stroke();
+    var q=.08+((t*.075)%1)*.84;
+    var val=.53-.20*q-.085*Math.sin(q*5.4+t*.8)-.035*Math.sin(q*14-t*.55);
+    var px=left+q*(right-left),py=top+val*(bottom-top);
+    ctx.beginPath();ctx.arc(px,py,4,0,Math.PI*2);ctx.fillStyle="rgba(241,107,75,.98)";ctx.fill();
+    ctx.beginPath();ctx.arc(px,py,11,0,Math.PI*2);ctx.strokeStyle="rgba(241,107,75,.34)";ctx.lineWidth=1.4;ctx.stroke();
+
+    /* Floating observations with very fine connections. */
+    dots.forEach(function(p,i){
+      var x=p.x*w,y=p.y*h,alpha=.12+.13*(.5+.5*Math.sin(t+p.phase));
+      ctx.beginPath();ctx.arc(x,y,1.35,0,Math.PI*2);ctx.fillStyle="rgba(107,157,201,"+alpha+")";ctx.fill();
+      if(i%6===0){var n=dots[(i+9)%dots.length];stroke(x,y,n.x*w,n.y*h,"rgba(108,151,194,.09)",.7);}
     });
-    /* Soft moving scan across the chart area. */
     if(!staticFrame){
-      var scan=((t*.13)%1)*w,grad=ctx.createLinearGradient(scan-28,0,scan+28,0);
-      grad.addColorStop(0,"rgba(241,107,75,0)");grad.addColorStop(.5,"rgba(241,107,75,.045)");grad.addColorStop(1,"rgba(241,107,75,0)");
-      ctx.fillStyle=grad;ctx.fillRect(scan-28,0,56,h);
+      var scan=((t*.10)%1)*w,grad=ctx.createLinearGradient(scan-34,0,scan+34,0);
+      grad.addColorStop(0,"rgba(241,107,75,0)");grad.addColorStop(.5,"rgba(241,107,75,.07)");grad.addColorStop(1,"rgba(241,107,75,0)");
+      ctx.fillStyle=grad;ctx.fillRect(scan-34,0,68,h);
     }
     if(!staticFrame&&visible&&!reduce&&!document.hidden)raf=requestAnimationFrame(draw);
   }
