@@ -2146,3 +2146,140 @@ html body :is(footer.site-footer,footer.ds8-footer,footer.na-footer){
   background:var(--na-navy)!important;
   border-top-color:rgba(241,107,75,.72)!important;
 }
+
+
+/* Premium homepage polish — restrained accents, quieter surfaces, cleaner contrast.
+   Layout and copy remain unchanged. */
+html body.ds8-home{
+  --na-navy:#10233F;
+  --na-ink:#172B45;
+  --na-body:#34445B;
+  --na-secondary:#526276;
+  --na-muted:#64748B;
+  --na-orange:#F16B4B;
+  --na-orange-hover:#D9573B;
+  --na-paper:#FFFFFF;
+  --na-surface:#F6F8FA;
+  --na-border:#E7ECF2;
+}
+html body.ds8-home main .ds8-hero{
+  background:linear-gradient(118deg,#10233F 0%,#142B49 100%)!important;
+}
+html body.ds8-home main .ds8-hero::before{
+  content:none!important;
+  display:none!important;
+  background-image:none!important;
+}
+html body.ds8-home main .ds8-hero .hero-copy h1{
+  letter-spacing:-.045em!important;
+}
+html body.ds8-home main .ds8-hero .hero-copy .eyebrow{
+  color:#F2B19F!important;
+}
+html body.ds8-home main .ds8-hero .hero-copy h1 span{
+  color:#F4B5A2!important;
+}
+html body.ds8-home main .ds8-hero .hero-visual{
+  border-color:rgba(255,255,255,.14)!important;
+  border-radius:8px!important;
+  box-shadow:0 18px 44px rgba(0,0,0,.16)!important;
+}
+html body.ds8-home main .ds8-proof{
+  background:#10233F!important;
+}
+html body.ds8-home main .proof-grid>div{
+  border-top:0!important;
+  padding-top:7px!important;
+}
+html body.ds8-home main .proof-grid>div+div{
+  border-left:1px solid rgba(255,255,255,.14)!important;
+  padding-left:22px!important;
+}
+html body.ds8-home main .proof-grid strong{
+  color:#FFFFFF!important;
+}
+html body.ds8-home main .proof-grid span{
+  color:#D6E0EC!important;
+}
+html body.ds8-home main .ds8-section{
+  background:#FFFFFF;
+}
+html body.ds8-home main .ds8-section.ds8-muted{
+  background:#F6F8FA!important;
+}
+html body.ds8-home main .section-heading .eyebrow,
+html body.ds8-home main .eyebrow{
+  color:#64748B!important;
+}
+html body.ds8-home main .service-card,
+html body.ds8-home main .case-card,
+html body.ds8-home main .experience-card,
+html body.ds8-home main .principle-grid>article{
+  border:1px solid #E7ECF2!important;
+  border-top:1px solid #E7ECF2!important;
+  border-radius:8px!important;
+  box-shadow:0 3px 14px rgba(16,35,63,.035)!important;
+}
+html body.ds8-home main .service-card:hover,
+html body.ds8-home main .case-card:hover,
+html body.ds8-home main .experience-card:hover{
+  border-color:#D5DEE8!important;
+  box-shadow:0 10px 26px rgba(16,35,63,.075)!important;
+  transform:translateY(-2px);
+}
+html body.ds8-home main .service-card .card-number,
+html body.ds8-home main .case-card .case-metric{
+  color:#173B63!important;
+}
+html body.ds8-home main .service-card .card-link,
+html body.ds8-home main .case-card .card-link,
+html body.ds8-home main .section-more{
+  color:#173B63!important;
+}
+html body.ds8-home main .service-card .card-link:hover,
+html body.ds8-home main .case-card .card-link:hover,
+html body.ds8-home main .section-more:hover{
+  color:#D9573B!important;
+}
+html body.ds8-home main .ds8-final{
+  background:#10233F!important;
+  background-image:none!important;
+}
+html body.ds8-home main .button-primary,
+html body.ds8-home header.ds8-header .ds8-nav-cta{
+  border-radius:5px!important;
+  box-shadow:none!important;
+}
+html body.ds8-home main a:focus-visible,
+html body.ds8-home main button:focus-visible,
+html body.ds8-home header.ds8-header a:focus-visible,
+html body.ds8-home header.ds8-header button:focus-visible{
+  outline:2px solid #F16B4B!important;
+  outline-offset:3px!important;
+}
+html body.ds8-home footer.na-footer{
+  background:#10233F!important;
+  border-top:1px solid rgba(255,255,255,.14)!important;
+}
+html body.ds8-home footer.na-footer .na-footer-column h2{
+  color:#FFFFFF!important;
+}
+html body.ds8-home footer.na-footer .na-footer-column a,
+html body.ds8-home footer.na-footer .na-footer-bottom a,
+html body.ds8-home footer.na-footer .na-footer-tagline,
+html body.ds8-home footer.na-footer .na-footer-bottom,
+html body.ds8-home footer.na-footer .na-footer-bottom span{
+  color:#D8E2EE!important;
+  -webkit-text-fill-color:#D8E2EE!important;
+}
+html body.ds8-home footer.na-footer .na-footer-column a:hover,
+html body.ds8-home footer.na-footer .na-footer-bottom a:hover{
+  color:#F4B5A2!important;
+  -webkit-text-fill-color:#F4B5A2!important;
+}
+@media(max-width:760px){
+  html body.ds8-home main .proof-grid>div+div{
+    border-left:0!important;
+    padding-left:0!important;
+  }
+}
