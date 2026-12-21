@@ -1961,3 +1961,102 @@ html body.contact-page main>.contact-hero{
   background-color:#10233F!important;
   background-image:linear-gradient(112deg,#10233F 0%,#10233F 68%,#142B4B 100%)!important;
 }
+
+/* Homepage colour and readability system — December 2026.
+   One ink, body, muted and accent palette across the homepage. */
+html body.ds8-home{
+  color:#172B45!important;
+  background:#FFFFFF!important;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(.ds8-final){
+  color:#34445B;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(.ds8-final) .section-heading h2,
+html body.ds8-home main#main > section:not(.ds8-hero):not(.ds8-final) h2{
+  color:#172B45!important;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(.ds8-final) .section-heading > p:last-child{
+  color:#526276!important;
+}
+html body.ds8-home #services .service-card h3,
+html body.ds8-home #case-studies .case-card h3,
+html body.ds8-home #experience .experience-name,
+html body.ds8-home .ds8-insights-section .insight-featured-copy h3{
+  color:#172B45!important;
+}
+html body.ds8-home #services .service-card-outcome,
+html body.ds8-home #services .service-card-detail,
+html body.ds8-home #services .service-card-data,
+html body.ds8-home #case-studies .case-card > p,
+html body.ds8-home #experience .experience-card > p,
+html body.ds8-home .ds8-insights-section .insight-featured-copy > p{
+  color:#526276!important;
+}
+html body.ds8-home .service-card-kicker,
+html body.ds8-home .case-label,
+html body.ds8-home .case-context,
+html body.ds8-home .experience-type{
+  color:#64748B!important;
+}
+html body.ds8-home .section-heading .eyebrow,
+html body.ds8-home .service-card-offer,
+html body.ds8-home .ds8-insights-section .insight-featured-copy > span{
+  color:#C45A40!important;
+}
+html body.ds8-home #services .card-link,
+html body.ds8-home #case-studies .section-more,
+html body.ds8-home .services-section-footer > a,
+html body.ds8-home .ds8-insights-section .card-link{
+  color:#173B63!important;
+}
+html body.ds8-home #services .card-link:hover,
+html body.ds8-home #case-studies .section-more:hover,
+html body.ds8-home .services-section-footer > a:hover,
+html body.ds8-home .ds8-insights-section .card-link:hover{
+  color:#D9573B!important;
+}
+html body.ds8-home #why-us,
+html body.ds8-home #why-us .section-heading h2,
+html body.ds8-home #why-us .principle-grid h3{
+  color:#FFFFFF!important;
+}
+html body.ds8-home #why-us .section-heading > p:last-child,
+html body.ds8-home #why-us .principle-grid p{
+  color:#D8E2EE!important;
+}
+html body.ds8-home .ds8-final,
+html body.ds8-home .ds8-final h2{
+  color:#FFFFFF!important;
+}
+html body.ds8-home .ds8-final .final-inner p:not(.eyebrow){
+  color:#E3EBF5!important;
+}
+html body.ds8-home .report-preview-artifact,
+html body.ds8-home .report-preview-artifact h3,
+html body.ds8-home .report-preview-artifact p,
+html body.ds8-home .report-preview-artifact .report-preview-topline,
+html body.ds8-home .report-preview-artifact .report-preview-bottom{
+  color:#FFFFFF!important;
+}
+html body.ds8-home .ds8-footer{
+  background:#10233F!important;
+  color:#D8E2EE!important;
+}
+html body.ds8-home .ds8-footer .footer-brand,
+html body.ds8-home .ds8-footer h3{
+  color:#FFFFFF!important;
+}
+html body.ds8-home .ds8-footer a{
+  color:#E7EDF5!important;
+}
+html body.ds8-home .ds8-footer a:hover{
+  color:#FFAA92!important;
+}
+html body.ds8-home .ds8-footer .footer-bottom{
+  color:#B9C7D8!important;
+  border-top-color:rgba(255,255,255,.16)!important;
+}
+html body.ds8-home .ds8-section a:focus-visible,
+html body.ds8-home .ds8-footer a:focus-visible{
+  outline-color:#F16B4B!important;
+}
