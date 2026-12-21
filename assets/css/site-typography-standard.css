@@ -599,3 +599,77 @@ html body.story-case-study main :is(.btn:hover,.button:hover,.rr-button:hover,.b
   background:#963D29 !important;
   border-color:#963D29 !important;
 }
+
+
+/* SECOND-PASS FINISH — align legacy surfaces with the current navy/coral identity. */
+html body.work-with-me-page :is(.hero,.process,.diagnostic,.scope-note) {
+  background-color:#F7F9FB !important;
+}
+html body.work-with-me-page .final-cta {
+  background:#10233F !important;
+  color:#FFFFFF !important;
+}
+html body.work-with-me-page .final-cta :is(h2,p) {
+  color:#FFFFFF !important;
+}
+html body.work-with-me-page .final-cta .eyebrow {
+  color:#FFB29D !important;
+}
+html body.ds8-blog-index main .blog-feature-aside {
+  background:linear-gradient(145deg,#10233F,#172D4B) !important;
+  border-left-color:#F16B4B !important;
+}
+html body.ds8-blog-index main :is(.blog-feature,.blog-question-card,.blog-principles article) {
+  border-color:#E3E9F0 !important;
+  border-top-color:#F16B4B !important;
+}
+html body.ds8-blog-index main .blog-label {
+  border-color:#F2C9BC !important;
+  background:#FFF4F0 !important;
+  color:#A9472F !important;
+}
+html body.ds8-blog-index main .blog-decision {
+  border-top-color:#E3E9F0 !important;
+}
+html body.story-case-study {
+  --cs-bg:#0B1728;
+  --cs-alt:#10233F;
+  --cs-panel:#142943;
+  --cs-panel2:#19324F;
+  --cs-line:#30445D;
+  --cs-ink:#F5F7FA;
+  --cs-copy:#D7E0EA;
+  --cs-muted:#AEBBCB;
+  --cs-blue:#F16B4B;
+  --cs-blue-soft:#FFB29D;
+  background:#0B1728 !important;
+  color:#D7E0EA !important;
+}
+html body.story-case-study main {
+  background:#0B1728 !important;
+  color:#D7E0EA !important;
+}
+html body.story-case-study main :is(.hero,.rr-hero) {
+  background:linear-gradient(135deg,#10233F 0%,#0B1728 78%) !important;
+  border-bottom-color:#30445D !important;
+}
+html body.story-case-study main :is(.panel,.mini,.step,.validation,.limit,.story-item,.hero-card,.ss-insight,.ss-method,.ss-detail-panel,.ss-deliverables,.ss-data-grid,.ss-formula,.ss-equation,.walkthrough-shell,.walkthrough-detail,.walkthrough-rail,.story-boundary) {
+  background-color:#142943 !important;
+  border-color:#30445D !important;
+}
+html body.story-case-study main :is(.eyebrow,.story-kicker,.rr-kicker,.rr-overline,.topline) {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+}
+html body.story-case-study main :is(.hero h1 em,.rr-hero h1 em,.text-link,.rr-text-link,.case-link,.artifact-grid a,.story-item a,.rr-actions a,.rr-inline-cta a) {
+  color:#FFB29D !important;
+  -webkit-text-fill-color:#FFB29D !important;
+}
+html body.story-case-study main :is(.btn,.button,.rr-button,.button-primary,.cta>a) {
+  background:#B94F35 !important;
+  border-color:#B94F35 !important;
+}
+html body.story-case-study :is(.site-footer,footer) {
+  background:#081426 !important;
+  border-top-color:#30445D !important;
+}
