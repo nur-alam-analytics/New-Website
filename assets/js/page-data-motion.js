@@ -10,7 +10,7 @@
   for(var i=0;i<selectors.length&&!hero;i++)hero=document.querySelector(selectors[i]);
   if(!hero)return;
 
-  var isHome=hero.classList.contains("ds8-hero");
+  var isHome=document.body.classList.contains("ds8-home");
   var journey=hero.querySelector(".hero-journey");
   /* The four-stage journey is homepage-only. Do not inject the old repeat-purchase canvas on interior pages. */
   if(!isHome)return;
