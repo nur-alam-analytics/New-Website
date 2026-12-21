@@ -3414,3 +3414,9 @@ html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-her
 @media(max-width:760px) {
   html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > canvas.na-hero-data-canvas { opacity:.92 !important; }
 }
+
+/* FINAL RESTRAINT PASS: decorative hero chart stays quiet and secondary to copy. */
+html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.28!important;mix-blend-mode:normal!important;filter:none!important}
+html body:is(.ds8-home,.ds8-services-page,.ds8-blog-index) main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.30!important;filter:none!important}
+@media(max-width:760px){html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.18!important}}
+@media(prefers-reduced-motion:reduce){html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas{opacity:.22!important}}
