@@ -2360,7 +2360,17 @@ html body.ds8-home main#main > section.ds8-hero .hero-copy .hero-actions a {
   visibility:visible !important;
   opacity:1 !important;
 }
-html body.ds8-home main#main > section.ds8-hero > .hero-particle-canvas,
+/* Keep the homepage's data canvas visible; hide only the obsolete overlay layer. */
+html body.ds8-home main#main > section.ds8-hero > .hero-particle-canvas {
+  display:block !important;
+  position:absolute !important;
+  inset:0 !important;
+  width:100% !important;
+  height:100% !important;
+  opacity:.20 !important;
+  pointer-events:none !important;
+  z-index:0 !important;
+}
 html body.ds8-home main#main > section.ds8-hero > .hero-data-overlay {
   display:none !important;
 }
