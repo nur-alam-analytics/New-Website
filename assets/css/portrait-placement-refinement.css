@@ -1,9 +1,10 @@
 /* Portrait placement refinement: homepage stays concise; Work With Me provides the fuller introduction. */
 body.ds8-home main#main > section.ds8-hero .hero-inner{
-  grid-template-columns:minmax(0,1.15fr) minmax(240px,.65fr)!important;
-  gap:clamp(32px,5vw,68px)!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:0!important;
   align-items:center!important;
 }
+body.ds8-home main#main > section.ds8-hero .hero-visual{display:none!important;}
 body.ds8-home main#main > section.ds8-hero .hero-visual{
   width:min(100%,320px)!important;
   height:auto!important;
@@ -56,6 +57,9 @@ body.work-with-me-page main .hero .hero-grid{
 }
 body.work-with-me-page main .hero .hero-copy{max-width:820px!important}
 body.work-with-me-page main .hero .work-portrait{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
   width:min(100%,390px)!important;
   margin:0 auto!important;
   padding:0!important;
@@ -74,24 +78,29 @@ body.work-with-me-page main .hero .work-portrait img{
 body.work-with-me-page main .hero .work-portrait figcaption{
   display:flex!important;
   flex-direction:column!important;
-  gap:3px!important;
-  margin-top:10px!important;
-  padding:10px 5px 3px!important;
-  border-top:0!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:4px!important;
+  width:100%!important;
+  margin:12px auto 0!important;
+  padding:0 8px!important;
+  border:0!important;
+  text-align:center!important;
+  box-sizing:border-box!important;
 }
 body.work-with-me-page main .hero .work-portrait figcaption strong{
-  color:#202329!important;
+  color:#ffffff!important;
   font-size:17px!important;
   font-weight:700!important;
 }
 body.work-with-me-page main .hero .work-portrait figcaption span{
-  color:#626a73!important;
+  color:#ffffff!important;
   font-size:12px!important;
 }
 @media(max-width:760px){
   body.ds8-home main#main > section.ds8-hero .hero-inner{
     grid-template-columns:1fr!important;
-    gap:20px!important;
+    gap:0!important;
   }
   body.ds8-home main#main > section.ds8-hero .hero-visual{width:min(100%,290px)!important}
   body.ds8-home main#main > section.ds8-hero .hero-portrait-picture img{max-height:340px!important}
