@@ -2395,3 +2395,58 @@ html body.ds8-home main#main > section.ds8-hero > .hero-data-overlay {
     gap:16px !important;
   }
 }
+
+
+/* Authoritative homepage hero layout: override the legacy text-only single-column rule above. */
+@media (min-width:901px){
+  html body.ds8-home main#main > section.ds8-hero > .hero-inner{
+    display:grid!important;
+    grid-template-columns:minmax(0,1.02fr) minmax(360px,.88fr)!important;
+    align-items:center!important;
+    justify-items:stretch!important;
+    gap:clamp(30px,4vw,56px)!important;
+    width:min(1160px,calc(100% - 56px))!important;
+    max-width:1160px!important;
+    margin-inline:auto!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero > .hero-inner > .hero-copy{
+    max-width:660px!important;
+    width:100%!important;
+    margin:0!important;
+    text-align:left!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero > .hero-inner > .hero-journey{
+    display:block!important;
+    position:relative!important;
+    width:100%!important;
+    max-width:470px!important;
+    min-width:0!important;
+    justify-self:end!important;
+    align-self:center!important;
+    margin:0!important;
+    visibility:visible!important;
+    opacity:1!important;
+  }
+}
+@media (max-width:900px){
+  html body.ds8-home main#main > section.ds8-hero > .hero-inner{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    justify-items:stretch!important;
+    gap:28px!important;
+    width:min(100% - 40px,760px)!important;
+    max-width:760px!important;
+    margin-inline:auto!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero > .hero-inner > .hero-copy{
+    max-width:100%!important;
+    text-align:left!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero > .hero-inner > .hero-journey{
+    display:block!important;
+    width:100%!important;
+    max-width:520px!important;
+    justify-self:center!important;
+    margin:0!important;
+  }
+}
