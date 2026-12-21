@@ -188,3 +188,43 @@ html body.ds8-home main#main > section.ds8-hero .hero-actions{
   }
 }
 
+
+
+/* Final homepage layout overrides: loaded after the shared design system. */
+@media (min-width: 901px){
+  html body.ds8-home main#main > section.ds8-hero{
+    min-height:0!important;
+    padding:76px 0 70px!important;
+  }
+  html body.ds8-home main#main > section.ds8-section{
+    padding-top:60px!important;
+    padding-bottom:60px!important;
+  }
+  html body.ds8-home main#main > section.ds8-section .section-heading{
+    margin-bottom:26px!important;
+  }
+  html body.ds8-home main#main #why-us .principle-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:28px!important;
+  }
+}
+@media (min-width: 641px) and (max-width: 900px){
+  html body.ds8-home main#main > section.ds8-hero{
+    min-height:0!important;
+    padding:60px 0 56px!important;
+  }
+  html body.ds8-home main#main > section.ds8-section{
+    padding-top:52px!important;
+    padding-bottom:52px!important;
+  }
+}
+@media (max-width: 640px){
+  html body.ds8-home main#main > section.ds8-hero{
+    min-height:0!important;
+    padding:46px 0 42px!important;
+  }
+  html body.ds8-home main#main > section.ds8-section{
+    padding-top:44px!important;
+    padding-bottom:44px!important;
+  }
+}
