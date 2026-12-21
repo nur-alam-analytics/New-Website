@@ -331,3 +331,35 @@ body.ds8-home .ds8-insights-section .insight-featured-framework p {
     margin-bottom: 8px;
   }
 }
+
+
+/* Homepage spacing and column-balance refinement — December 2026. */
+@media (min-width: 901px){
+  body.ds8-home main#main > section.ds8-hero{
+    min-height:0!important;
+    padding-top:78px!important;
+    padding-bottom:76px!important;
+  }
+  body.ds8-home main#main > section.ds8-section{
+    padding-top:62px!important;
+    padding-bottom:62px!important;
+  }
+  body.ds8-home main#main > section.ds8-section .section-heading{
+    margin-bottom:25px!important;
+  }
+  body.ds8-home #why-us .principle-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:28px!important;
+  }
+}
+@media (min-width:641px) and (max-width:900px){
+  body.ds8-home main#main > section.ds8-hero{
+    min-height:0!important;
+    padding-top:64px!important;
+    padding-bottom:60px!important;
+  }
+  body.ds8-home main#main > section.ds8-section{
+    padding-top:54px!important;
+    padding-bottom:54px!important;
+  }
+}
