@@ -1824,3 +1824,32 @@ html body.work-with-me-page main > section.hero .work-portrait figcaption span{
   color:#D8E2EF!important;
   -webkit-text-fill-color:#D8E2EF!important;
 }
+
+
+/* Services offer footer: stack price and actions with clear, consistent spacing. */
+html body.ds8-services-page main .ds8-offer-bottom{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:flex-start!important;
+  gap:12px!important;
+  row-gap:12px!important;
+  column-gap:12px!important;
+  padding-top:18px!important;
+}
+html body.ds8-services-page main .ds8-offer-bottom strong{
+  display:block!important;
+  flex:0 0 auto!important;
+  margin:0 0 2px!important;
+}
+html body.ds8-services-page main .ds8-offer-bottom a,
+html body.ds8-services-page main .ds8-offer-bottom a+a{
+  display:inline-flex!important;
+  width:fit-content!important;
+  min-height:30px!important;
+  align-items:center!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  white-space:normal!important;
+}
