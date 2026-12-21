@@ -86,6 +86,7 @@
   elements.forEach(element=>{
    if(element.closest('header,footer'))return;
    element.classList.add('na-reveal');
+   element.classList.add('is-visible');
    if(element.matches(cards)){
     const siblings=[...element.parentElement.children].filter(node=>node.matches('article,.service-card,.work-card,.portfolio-card,.offer,.problem,.tool-item,.case-card,.study,.engagement,.deliverable,.focus,.step'));
     element.style.setProperty('--na-reveal-delay',Math.max(0,siblings.indexOf(element))*75+'ms');
