@@ -2939,3 +2939,54 @@ html body.ds8-home main#main > section.ds8-muted:not(#why-us) :is(.case-card,.cl
   background:#FFFFFF;
   border-color:#DCE6F5;
 }
+
+
+/* Homepage component polish: consistent cards, quieter borders and measured depth. */
+html body.ds8-home main#main :is(
+  #services .service-card,
+  #case-studies .case-card,
+  #experience .experience-card,
+  #how-i-work .process-grid>article
+){
+  border:1px solid #E1E7EF!important;
+  border-top:1px solid #E1E7EF!important;
+  border-radius:12px!important;
+  background:#FFFFFF!important;
+  box-shadow:0 3px 14px rgba(20,36,58,.045)!important;
+  transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease!important;
+}
+html body.ds8-home main#main :is(
+  #services .service-card,
+  #case-studies .case-card,
+  #experience .experience-card,
+  #how-i-work .process-grid>article
+):hover{
+  border-color:#C8D6E8!important;
+  box-shadow:0 10px 26px rgba(20,36,58,.075)!important;
+  transform:translateY(-2px)!important;
+}
+html body.ds8-home main#main #case-studies .case-metric{
+  color:#2864B4!important;
+}
+html body.ds8-home main#main :is(#services .card-link,#case-studies .card-link){
+  color:#2864B4!important;
+  text-decoration-color:rgba(40,100,180,.3)!important;
+}
+html body.ds8-home main#main :is(#services .card-link,#case-studies .card-link):hover{
+  color:#174A8A!important;
+  text-decoration-color:#174A8A!important;
+}
+html body.ds8-home main#main #how-i-work .process-grid>article{
+  padding:25px!important;
+}
+html body.ds8-home main#main #faq .ds8-home-faq-list details{
+  border-bottom:1px solid #E2E8F0!important;
+}
+html body.ds8-home main#main #faq .ds8-home-faq-list summary{
+  color:#14243A!important;
+}
+@media(max-width:640px){
+  html body.ds8-home main#main :is(#services .service-card,#case-studies .case-card,#experience .experience-card,#how-i-work .process-grid>article){
+    border-radius:10px!important;
+  }
+}
