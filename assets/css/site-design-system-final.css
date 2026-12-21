@@ -3268,8 +3268,8 @@ html body main > section.na-data-motion-section > :not(.na-data-motion-canvas) {
   z-index:2 !important;
 }
 @media(max-width:760px) {
-  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.52 !important; }
+  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.74 !important; }
 }
 @media(prefers-reduced-motion:reduce) {
-  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.36 !important; }
+  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.52 !important; }
 }
