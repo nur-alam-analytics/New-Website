@@ -572,3 +572,198 @@ html body.ds8-home main#main > section.ds8-hero .hero-insight-panel:before{
   88% { opacity:1; }
   100% { transform:translateX(300%); opacity:.45; }
 }
+
+
+/* Homepage consistency pass — one authoritative visual system.
+   Keep the existing content and section order; resolve legacy cascade conflicts here. */
+html body.ds8-home{
+  --na-home-ink:#14243A;
+  --na-home-body:#455B75;
+  --na-home-muted:#718096;
+  --na-home-blue:#2864B4;
+  --na-home-orange:#F16B4B;
+  --na-home-paper:#FFFFFF;
+  --na-home-soft:#F2F6FF;
+  --na-home-line:#E1E7EF;
+  color:var(--na-home-ink)!important;
+  background:var(--na-home-paper)!important;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final){
+  color:var(--na-home-ink)!important;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) :is(h1,h2,h3,h4,h5,h6){
+  color:var(--na-home-ink)!important;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) :is(p,li){
+  color:var(--na-home-body)!important;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) :is(small,.muted,.meta,.caption,.helper-text){
+  color:var(--na-home-muted)!important;
+}
+html body.ds8-home main#main > section:not(.ds8-hero):not(#why-us):not(.ds8-final) a:not(.button-primary):not(.text-link){
+  color:var(--na-home-blue)!important;
+}
+html body.ds8-home main#main > section.ds8-muted:not(#why-us){
+  background:var(--na-home-soft)!important;
+  background-color:var(--na-home-soft)!important;
+}
+html body.ds8-home main#main > section.ds8-section:not(.ds8-muted){
+  background:var(--na-home-paper)!important;
+  background-color:var(--na-home-paper)!important;
+}
+html body.ds8-home main#main #why-us{
+  background:linear-gradient(135deg,#10233F 0%,#152D4A 100%)!important;
+}
+html body.ds8-home main#main .ds8-final{
+  background:linear-gradient(115deg,#10233F 0%,#173451 100%)!important;
+}
+
+/* A single, stable two-column desktop hero; stack cleanly on smaller screens. */
+html body.ds8-home main#main > section.ds8-hero{
+  background:linear-gradient(112deg,#142542 0%,#172D50 60%,#10213D 100%)!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-inner{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.02fr) minmax(340px,.88fr)!important;
+  align-items:center!important;
+  gap:clamp(30px,4.5vw,64px)!important;
+  width:min(1160px,calc(100% - 56px))!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-copy{
+  width:auto!important;
+  max-width:650px!important;
+  margin:0!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-copy .eyebrow{
+  margin:0 0 18px!important;
+  text-align:left!important;
+  color:#FF9B80!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-copy h1{
+  max-width:660px!important;
+  margin:0 0 20px!important;
+  text-align:left!important;
+  color:#FFFFFF!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-copy h1 span{color:#FFB29D!important}
+html body.ds8-home main#main > section.ds8-hero .hero-lede{
+  max-width:620px!important;
+  color:#E8EDF5!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-note{
+  color:#CBD5E1!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-actions{
+  justify-content:flex-start!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-insight-panel{
+  display:flex!important;
+  visibility:visible!important;
+  justify-self:stretch!important;
+  width:100%!important;
+  max-width:460px!important;
+  min-height:390px!important;
+  margin:0 0 0 auto!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-insight-panel :is(.insight-panel-kicker,.insight-panel-status,.insight-panel-title>span,.insight-panel-footer,.insight-metric-label,.insight-metric-source){
+  color:inherit;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-panel-title h2,
+html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-panel-metric strong{
+  color:#FFFFFF!important;
+}
+html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-panel-title p,
+html body.ds8-home main#main > section.ds8-hero .hero-insight-panel .insight-metric-source{
+  color:#D8E2EE!important;
+}
+
+/* Unified card treatment. The featured fixed-scope offer remains deliberately static. */
+html body.ds8-home main#main :is(
+  #services .service-card,
+  #case-studies .case-card,
+  #experience .experience-card,
+  #how-i-work .process-grid>article
+){
+  border:1px solid var(--na-home-line)!important;
+  border-top:1px solid var(--na-home-line)!important;
+  border-radius:10px!important;
+  background:#FFFFFF!important;
+  box-shadow:0 3px 14px rgba(20,36,58,.045)!important;
+}
+html body.ds8-home main#main :is(
+  #services .service-card:not(.service-card-featured),
+  #case-studies .case-card,
+  #experience .experience-card,
+  #how-i-work .process-grid>article
+){
+  transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease!important;
+}
+html body.ds8-home main#main :is(
+  #services .service-card:not(.service-card-featured),
+  #case-studies .case-card,
+  #experience .experience-card,
+  #how-i-work .process-grid>article
+):hover{
+  border-color:#C8D6E8!important;
+  box-shadow:0 8px 22px rgba(20,36,58,.065)!important;
+  transform:translateY(-1px)!important;
+}
+html body.ds8-home main#main #services .service-card-featured,
+html body.ds8-home main#main #services .service-card-featured:hover{
+  border-color:var(--na-home-line)!important;
+  box-shadow:0 3px 14px rgba(20,36,58,.045)!important;
+  transform:none!important;
+}
+html body.ds8-home main#main #services .service-card-featured .card-link,
+html body.ds8-home main#main #services .service-card-featured .card-link:hover{
+  color:var(--na-home-ink)!important;
+}
+html body.ds8-home main#main :is(#services .card-link,#case-studies .card-link){
+  color:var(--na-home-blue)!important;
+}
+html body.ds8-home main#main :is(#services .card-link,#case-studies .card-link):hover{
+  color:#174A8A!important;
+}
+
+/* Consistent section rhythm and mobile behaviour. */
+html body.ds8-home main#main > section.ds8-section{
+  padding-top:clamp(46px,5.2vw,64px)!important;
+  padding-bottom:clamp(46px,5.2vw,64px)!important;
+}
+html body.ds8-home main#main .section-heading{margin-bottom:26px!important}
+html body.ds8-home main#main .section-heading h2{
+  color:var(--na-home-ink)!important;
+  line-height:1.18!important;
+}
+@media(max-width:900px){
+  html body.ds8-home main#main > section.ds8-hero .hero-inner{
+    grid-template-columns:minmax(0,1fr) minmax(280px,.85fr)!important;
+    gap:26px!important;
+    width:calc(100% - 44px)!important;
+  }
+}
+@media(max-width:680px){
+  html body.ds8-home main#main > section.ds8-hero .hero-inner{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:28px!important;
+    width:calc(100% - 36px)!important;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-copy{max-width:100%!important}
+  html body.ds8-home main#main > section.ds8-hero .hero-insight-panel{
+    width:100%!important;
+    max-width:none!important;
+    min-height:0!important;
+    margin:0!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home main#main > section.ds8-hero :is(.hero-copy,.hero-insight-panel,.insight-panel-head,.insight-panel-title,.insight-panel-metrics,.insight-panel-footer,.insight-panel-status i,.insight-panel-bottomline span,.hero-insight-panel:before){
+    animation:none!important;
+    transform:none!important;
+  }
+}
