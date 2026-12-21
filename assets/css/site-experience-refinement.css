@@ -1130,3 +1130,38 @@ html body.ds8-services-page main .ds8-final .button-primary{
   background:#F16B4B!important;border-color:#F16B4B!important;color:#FFFFFF!important;
   -webkit-text-fill-color:#FFFFFF!important;
 }
+
+
+/* FINAL HOMEPAGE READABILITY + TYPE SYSTEM
+   Body/UI: Inter. Headings: Manrope. Preserve dedicated wordmark and data-label styling. */
+html body.ds8-home{
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+}
+html body.ds8-home main :is(h1,h2,h3,h4,h5,h6){
+  font-family:Manrope,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+  font-synthesis:none;
+}
+html body.ds8-home main :is(p,li,dt,dd,blockquote,figcaption,label,button,input,select,textarea),
+html body.ds8-home .ds8-nav,
+html body.ds8-home .ds8-nav a,
+html body.ds8-home .button-primary,
+html body.ds8-home .text-link{
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+}
+
+/* Client-story copy previously began at opacity:0 and relied on carousel state.
+   Keep the current slide readable even if its entrance animation or script fails. */
+html body.ds8-home main#main #client-stories .client-story-slide.is-active .client-story-slide-heading,
+html body.ds8-home main#main #client-stories .client-story-slide.is-active .client-story-narrative,
+html body.ds8-home main#main #client-stories .client-story-slide.is-active .client-story-quote{
+  opacity:1!important;
+  visibility:visible!important;
+  transform:none!important;
+  filter:none!important;
+}
+html body.ds8-home main#main #client-stories .client-story-slide.is-active .client-story-slide-heading *,
+html body.ds8-home main#main #client-stories .client-story-slide.is-active .client-story-narrative *,
+html body.ds8-home main#main #client-stories .client-story-slide.is-active .client-story-quote *{
+  opacity:1!important;
+  visibility:visible!important;
+}
