@@ -474,3 +474,73 @@ html body.ds8-home main#main > section.ds8-hero .hero-insight-panel:before{
   .insight-metric-label{font-size:7px}
   .insight-metric-source{font-size:7px}
 }
+
+
+/* Refined hero motion: a calm analytical signal, not decorative movement. */
+@media (prefers-reduced-motion: no-preference) {
+  html body.ds8-home main#main > section.ds8-hero .hero-copy {
+    animation: na-hero-copy-in 720ms cubic-bezier(.2,.7,.2,1) both;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-insight-panel {
+    animation: na-hero-panel-in 900ms 100ms cubic-bezier(.2,.7,.2,1) both;
+  }
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-head,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-title,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-metrics,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-footer {
+    animation: na-hero-content-in 650ms both;
+  }
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-title { animation-delay: 260ms; }
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-metrics { animation-delay: 390ms; }
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-footer { animation-delay: 500ms; }
+
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-status i {
+    animation: na-status-breathe 3.2s ease-in-out infinite;
+  }
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-bottomline span {
+    animation: na-signal-sweep 4.8s cubic-bezier(.45,0,.25,1) infinite;
+    transform-origin:left center;
+  }
+  html body.ds8-home main#main > section.ds8-hero .hero-insight-panel:before {
+    animation: na-orbit-drift 18s ease-in-out infinite alternate;
+  }
+}
+@keyframes na-hero-copy-in {
+  from { opacity:0; transform:translate3d(0,16px,0); }
+  to { opacity:1; transform:translate3d(0,0,0); }
+}
+@keyframes na-hero-panel-in {
+  from { opacity:0; transform:translate3d(0,20px,0) scale(.985); }
+  to { opacity:1; transform:translate3d(0,0,0) scale(1); }
+}
+@keyframes na-hero-content-in {
+  from { opacity:0; transform:translate3d(0,9px,0); }
+  to { opacity:1; transform:translate3d(0,0,0); }
+}
+@keyframes na-status-breathe {
+  0%,100% { box-shadow:0 0 0 3px rgba(131,199,165,.10); opacity:.82; }
+  50% { box-shadow:0 0 0 6px rgba(131,199,165,.04); opacity:1; }
+}
+@keyframes na-signal-sweep {
+  0%,12% { transform:scaleX(.18); opacity:.55; }
+  58%,82% { transform:scaleX(1); opacity:1; }
+  100% { transform:scaleX(.18); opacity:.55; }
+}
+@keyframes na-orbit-drift {
+  from { transform:translate3d(0,0,0) scale(.96); }
+  to { transform:translate3d(-14px,12px,0) scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body.ds8-home main#main > section.ds8-hero .hero-copy,
+  html body.ds8-home main#main > section.ds8-hero .hero-insight-panel,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-head,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-title,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-metrics,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-footer,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-status i,
+  html body.ds8-home main#main > section.ds8-hero .insight-panel-bottomline span,
+  html body.ds8-home main#main > section.ds8-hero .hero-insight-panel:before {
+    animation:none!important;
+    transform:none!important;
+  }
+}
