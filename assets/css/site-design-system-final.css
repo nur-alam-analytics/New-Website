@@ -3329,3 +3329,27 @@ html body main .diagnostic-story .diagnostic-disclaimer{
   transform:none!important;
   filter:none!important;
 }
+
+
+/* EMERGENCY PAGE CONTENT SAFETY
+   On interior pages, content must never fade out or become transparent.
+   Keep every main-content element readable while decorative motion runs only in the hero. */
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main,
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main * {
+  opacity:1 !important;
+  visibility:visible !important;
+}
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main > :not(.na-hero-data-canvas) {
+  position:relative;
+}
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main > section.na-hero-data-motion > .na-hero-data-canvas {
+  position:absolute !important;
+  inset:0 !important;
+  z-index:0 !important;
+  opacity:.18 !important;
+  pointer-events:none !important;
+}
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main > section.na-hero-data-motion > :not(.na-hero-data-canvas) {
+  position:relative !important;
+  z-index:1 !important;
+}
