@@ -1897,3 +1897,67 @@ header.ds8-header nav.ds8-nav>a[aria-current="page"]:not(.ds8-nav-cta){
   text-underline-offset:7px!important;
   text-decoration-skip-ink:auto!important;
 }
+
+/* Nuralam Analytics brand alignment: one consistent deep-navy foundation.
+   Preserve white editorial/content surfaces and existing component layouts. */
+:root{
+  --na-brand-navy:#10233F;
+  --na-brand-footer:#10233F;
+  --na-brand-ink:#172B45;
+  --na-brand-orange:#F16B4B;
+  --na-brand-orange-hover:#D9573B;
+  --na-brand-line:#E2E8F0;
+}
+html body footer.site-footer,
+html body footer.ds8-footer,
+html body footer.na-footer{
+  background:#10233F!important;
+  background-color:#10233F!important;
+  background-image:none!important;
+  color:#F4F7FB!important;
+  border-top-color:rgba(241,107,75,.72)!important;
+}
+html body footer.site-footer :is(h1,h2,h3,h4,p,small,span,li),
+html body footer.ds8-footer :is(h1,h2,h3,h4,p,small,span,li),
+html body footer.na-footer :is(h1,h2,h3,h4,p,small,span,li){
+  color:#DCE5F0!important;
+  -webkit-text-fill-color:#DCE5F0!important;
+}
+html body footer.site-footer a,
+html body footer.ds8-footer a,
+html body footer.na-footer a{
+  color:#F4F7FB!important;
+  -webkit-text-fill-color:#F4F7FB!important;
+}
+html body footer.site-footer a:hover,
+html body footer.ds8-footer a:hover,
+html body footer.na-footer a:hover{
+  color:#F7A18B!important;
+  -webkit-text-fill-color:#F7A18B!important;
+}
+html body footer.site-footer :is(.foot-heading,.footer-heading),
+html body footer.ds8-footer :is(.foot-heading,.footer-heading),
+html body footer.na-footer :is(.foot-heading,.footer-heading){
+  color:#F7A18B!important;
+  -webkit-text-fill-color:#F7A18B!important;
+}
+html body footer.na-footer .na-footer-inner,
+html body footer.na-footer .na-footer-bottom{
+  background:transparent!important;
+}
+html body footer.na-footer .na-footer-tagline,
+html body footer.na-footer .na-footer-bottom,
+html body footer.na-footer .na-footer-bottom span{
+  color:#DCE5F0!important;
+  -webkit-text-fill-color:#DCE5F0!important;
+}
+html body.ds8-home #why-us{
+  background:#10233F!important;
+  background-color:#10233F!important;
+}
+html body.work-with-me-page main>.hero,
+html body.contact-page main>.contact-hero{
+  background:#10233F!important;
+  background-color:#10233F!important;
+  background-image:linear-gradient(112deg,#10233F 0%,#10233F 68%,#142B4B 100%)!important;
+}
