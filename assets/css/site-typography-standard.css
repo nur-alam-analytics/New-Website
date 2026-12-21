@@ -1440,3 +1440,79 @@ html body.work-with-me-page main section.final-cta .cta-grid > div > :is(p,h2) {
   mix-blend-mode:normal !important;
   filter:none !important;
 }
+
+
+/* WORK WITH ME — text contrast and card-edge clarity refinement. */
+html body.work-with-me-page{
+  --ink:#10233F;
+  --muted:#536274;
+  --line:#CBD5E1;
+}
+html body.work-with-me-page main :is(p,li,.small-note,.section-head>p,.hero-copy>p:not(.eyebrow),.offer-main>p:not(.mono),.service-grid p,.steps p,.fit ul,.fit-grid>div:last-child>p){
+  color:#536274;
+  -webkit-text-fill-color:#536274;
+}
+html body.work-with-me-page main :is(.eyebrow,.mono,.hero-meta span,.deliverable-title,.service-grid article>span,.steps b,.deliverables li>b){
+  color:#A9472F;
+  -webkit-text-fill-color:#A9472F;
+}
+html body.work-with-me-page main :is(.text-link,.example-link a,.pricing-note a,.service-grid article>a){
+  color:#963D29;
+  -webkit-text-fill-color:#963D29;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+}
+html body.work-with-me-page main :is(.offer,.service-grid article,.steps article,.portrait){
+  border:1px solid #CBD5E1;
+  box-shadow:0 4px 16px rgba(16,35,63,.055);
+}
+html body.work-with-me-page main .offer{
+  border-radius:7px;
+}
+html body.work-with-me-page main .deliverables{
+  border-left-color:#CBD5E1;
+}
+html body.work-with-me-page main .deliverables li{
+  border-bottom-color:#D8E0E9;
+}
+html body.work-with-me-page main .scope-note{
+  background:#F3F6FA;
+  border:1px solid #D5DEE8;
+  border-left:4px solid #F16B4B;
+  border-radius:4px;
+  color:#10233F;
+}
+html body.work-with-me-page main .scope-note strong{
+  color:#10233F;
+  -webkit-text-fill-color:#10233F;
+}
+html body.work-with-me-page main .scope-note span{
+  color:#536274;
+  -webkit-text-fill-color:#536274;
+}
+html body.work-with-me-page main .button{
+  background:#F16B4B;
+  border-color:#F16B4B;
+  color:#10233F;
+  -webkit-text-fill-color:#10233F;
+  font-weight:700;
+}
+html body.work-with-me-page main .button:hover{
+  background:#D95739;
+  border-color:#D95739;
+  color:#FFFFFF;
+  -webkit-text-fill-color:#FFFFFF;
+}
+html body.work-with-me-page main :is(.offer,.service-grid article,.steps article,.scope-note) :is(h3,strong){
+  color:#10233F;
+  -webkit-text-fill-color:#10233F;
+}
+html body.work-with-me-page main :is(a,button):focus-visible{
+  outline:3px solid #963D29!important;
+  outline-offset:4px!important;
+}
+@media(max-width:760px){
+  html body.work-with-me-page main .deliverables{
+    border-top-color:#CBD5E1;
+  }
+}
