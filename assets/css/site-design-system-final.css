@@ -2990,3 +2990,19 @@ html body.ds8-home main#main #faq .ds8-home-faq-list summary{
     border-radius:10px!important;
   }
 }
+
+
+/* Featured Repeat Revenue Diagnostic card: static surface and navy link. */
+html body.ds8-home main#main #services .service-card-featured,
+html body.ds8-home main#main #services .service-card-featured:hover{
+  border-color:#E1E7EF!important;
+  border-top-color:#E1E7EF!important;
+  box-shadow:0 3px 14px rgba(20,36,58,.045)!important;
+  transform:none!important;
+}
+html body.ds8-home main#main #services .service-card-featured .card-link,
+html body.ds8-home main#main #services .service-card-featured .card-link:hover,
+html body.ds8-home main#main #services .service-card-featured .card-link:focus-visible{
+  color:#14243A!important;
+  text-decoration-color:rgba(20,36,58,.35)!important;
+}
