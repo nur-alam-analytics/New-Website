@@ -1431,3 +1431,42 @@ html body.ds8-home #client-stories .client-story-permission {
     padding-left: 0 !important;
   }
 }
+
+
+/* Improve readability of the client attribution and permission note. */
+html body.ds8-home #client-stories .client-story-attribution strong {
+  color: #FFFFFF !important;
+  font-size: 15px !important;
+  font-weight: 750 !important;
+  line-height: 1.45 !important;
+}
+html body.ds8-home #client-stories .client-story-attribution small {
+  color: #F0F4F8 !important;
+  font-size: 13px !important;
+  font-weight: 550 !important;
+  line-height: 1.6 !important;
+  opacity: 1 !important;
+}
+html body.ds8-home #client-stories .client-story-permission {
+  color: #DCE6F0 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 1.6 !important;
+  opacity: 1 !important;
+}
+html body.ds8-home #client-stories .client-story-quote-label {
+  color: #F3C7A8 !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+}
+@media (max-width: 760px) {
+  html body.ds8-home #client-stories .client-story-attribution strong {
+    font-size: 14px !important;
+  }
+  html body.ds8-home #client-stories .client-story-attribution small {
+    font-size: 12.5px !important;
+  }
+  html body.ds8-home #client-stories .client-story-permission {
+    font-size: 11.5px !important;
+  }
+}
