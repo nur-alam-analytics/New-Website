@@ -806,12 +806,16 @@ html body.work-with-me-page :is(.hero-copy>p:not(.eyebrow),.section-head>p,.offe
 html body.work-with-me-page :is(.hero h1,.section-head h2,.fit h2,.final-cta h2,.offer-main h3,.service-grid h3,.steps h3,.price strong,.portrait figcaption strong) {
   color:#10233F !important;
 }
-html body.work-with-me-page :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.steps b,.text-link,.service-grid article>a,.example-link a,.pricing-note a,.navlinks a[aria-current="page"]) {
-  color:#F16B4B !important;
-  -webkit-text-fill-color:#F16B4B !important;
+html body.work-with-me-page :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.steps b) {
+  color:#A6533D !important;
+  -webkit-text-fill-color:#A6533D !important;
+}
+html body.work-with-me-page :is(.text-link,.service-grid article>a,.example-link a,.pricing-note a) {
+  color:#984832 !important;
+  -webkit-text-fill-color:#984832 !important;
 }
 html body.work-with-me-page :is(a:not(.button):not(.nav-cta)) {
-  text-decoration-color:rgba(241,107,75,.35);
+  text-decoration-color:rgba(152,72,50,.35);
 }
 html body.work-with-me-page :is(.button,main a.button,header.site-header nav#site-navigation>a.nav-cta) {
   background:#F16B4B !important;
