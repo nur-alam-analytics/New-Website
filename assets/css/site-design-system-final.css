@@ -3226,3 +3226,23 @@ html body.contact-page main .contact-hero::after { animation:none !important; op
 @media (prefers-reduced-motion:reduce) {
   html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero)::after { animation:none !important; }
 }
+
+
+/* Visible, data-led canvas layer. Keep it above the hero background and below content. */
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero) > .na-page-data-canvas {
+  position:absolute !important; inset:0 !important; z-index:1 !important;
+  display:block !important; width:100% !important; height:100% !important;
+  opacity:1 !important; pointer-events:none !important;
+}
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero)::after {
+  display:none !important;
+}
+html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero) > :not(.na-page-data-canvas) {
+  position:relative !important; z-index:2 !important;
+}
+@media (max-width:760px) {
+  html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero) > .na-page-data-canvas { opacity:.78 !important; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html body:is(.ds8-services-page,.work-with-me-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main :is(.ds8-services-hero,.hero,.blog-hero,.ds8-pricing-hero,.contact-hero) > .na-page-data-canvas { opacity:.62 !important; }
+}
