@@ -2265,67 +2265,54 @@ html body.ds8-home main#main a {
 
 
 
-/* Hero animation: a clean, flowing customer-data network, inspired by direction A. */
+
+
+/* Hero particle field: dense cyan data points flowing into curved blue trails. */
 html body.ds8-home main#main > section.ds8-hero {
+  position:relative !important;
   isolation:isolate !important;
+  overflow:hidden !important;
+  background:linear-gradient(112deg,#07172D 0%,#0A1D36 55%,#0B2140 100%) !important;
 }
-html body.ds8-home main#main > section.ds8-hero .hero-data-animation {
+html body.ds8-home main#main > section.ds8-hero::before { display:none !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-particle-canvas {
   position:absolute !important;
   z-index:0 !important;
-  top:0 !important;
-  right:0 !important;
-  bottom:0 !important;
-  width:min(76%,920px) !important;
-  overflow:hidden !important;
-  pointer-events:none !important;
-  opacity:.48 !important;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 14%,#000 48%,#000 100%);
-  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 14%,#000 48%,#000 100%);
-}
-html body.ds8-home main#main > section.ds8-hero .hero-data-animation svg {
+  inset:0 0 0 auto !important;
   display:block !important;
   width:100% !important;
   height:100% !important;
+  pointer-events:none !important;
+  opacity:.96 !important;
 }
-html body.ds8-home main#main > section.ds8-hero .hero-inner {
-  position:relative !important;
-  z-index:1 !important;
+html body.ds8-home main#main > section.ds8-hero .hero-data-overlay {
+  position:absolute !important;
+  z-index:0 !important;
+  inset:0 !important;
+  pointer-events:none !important;
+  background:linear-gradient(90deg,rgba(7,23,45,.99) 0%,rgba(7,23,45,.96) 31%,rgba(7,23,45,.78) 49%,rgba(7,23,45,.22) 76%,rgba(7,23,45,.08) 100%),linear-gradient(0deg,rgba(7,23,45,.30),transparent 40%,rgba(7,23,45,.12)) !important;
 }
-html body.ds8-home main#main > section.ds8-hero .hero-network-lines {
-  opacity:.34;
-  animation:heroNetworkBreathe 9s ease-in-out infinite alternate;
-}
-html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle {
-  fill:#DCEBFA;
-  stroke:#75A9DE;
-  stroke-width:1.5;
-  transform-box:fill-box;
-  transform-origin:center;
-  animation:heroNodePulse 4.8s ease-in-out infinite;
-}
-html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle:nth-child(3n) { animation-delay:-1.6s; }
-html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle:nth-child(3n + 1) { animation-delay:-3.1s; }
-@keyframes heroNetworkBreathe { from { opacity:.22; } to { opacity:.52; } }
-@keyframes heroNodePulse { 0%,100% { opacity:.52; transform:scale(.82); } 50% { opacity:1; transform:scale(1.28); } }
+html body.ds8-home main#main > section.ds8-hero .hero-inner { position:relative !important; z-index:1 !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-copy { max-width:680px !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-copy h1 { color:#FFFFFF !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-copy h1 span { color:#B9E9F5 !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-copy .eyebrow { color:#7DDCF0 !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-lede { color:#E0EAF4 !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-note { color:#B8C9DB !important; }
+html body.ds8-home main#main > section.ds8-hero .hero-actions .text-link { color:#F3F7FC !important; border-color:rgba(210,229,245,.55) !important; }
 @media (max-width:900px) {
-  html body.ds8-home main#main > section.ds8-hero .hero-data-animation {
-    width:100% !important;
-    opacity:.34 !important;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 20%,#000 100%);
-    mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.18) 20%,#000 100%);
+  html body.ds8-home main#main > section.ds8-hero .hero-data-overlay {
+    background:linear-gradient(90deg,rgba(7,23,45,.97) 0%,rgba(7,23,45,.87) 48%,rgba(7,23,45,.38) 100%),linear-gradient(0deg,rgba(7,23,45,.26),transparent 60%) !important;
   }
 }
 @media (max-width:640px) {
-  html body.ds8-home main#main > section.ds8-hero .hero-data-animation {
-    width:100% !important;
-    opacity:.24 !important;
-    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.75),transparent 92%);
-    mask-image:linear-gradient(180deg,rgba(0,0,0,.75),transparent 92%);
+  html body.ds8-home main#main > section.ds8-hero .hero-particle-canvas { opacity:.65 !important; }
+  html body.ds8-home main#main > section.ds8-hero .hero-data-overlay {
+    background:linear-gradient(180deg,rgba(7,23,45,.72) 0%,rgba(7,23,45,.94) 45%,rgba(7,23,45,.99) 100%),linear-gradient(90deg,rgba(7,23,45,.38),transparent) !important;
   }
+  html body.ds8-home main#main > section.ds8-hero .hero-copy h1 { font-size:clamp(36px,9vw,44px) !important; }
+  html body.ds8-home main#main > section.ds8-hero .hero-actions { gap:15px !important; }
 }
 @media (prefers-reduced-motion:reduce) {
-  html body.ds8-home main#main > section.ds8-hero .hero-network-lines,
-  html body.ds8-home main#main > section.ds8-hero .hero-network-nodes circle {
-    animation:none !important;
-  }
+  html body.ds8-home main#main > section.ds8-hero .hero-particle-canvas { opacity:.72 !important; }
 }
