@@ -3260,7 +3260,7 @@ html body main > section.na-data-motion-section > .na-data-motion-canvas {
   display:block !important;
   width:100% !important;
   height:100% !important;
-  opacity:.72 !important;
+  opacity:.94 !important;
   pointer-events:none !important;
 }
 html body main > section.na-data-motion-section > :not(.na-data-motion-canvas) {
@@ -3268,8 +3268,8 @@ html body main > section.na-data-motion-section > :not(.na-data-motion-canvas) {
   z-index:2 !important;
 }
 @media(max-width:760px) {
-  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.74 !important; }
+  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.82 !important; }
 }
 @media(prefers-reduced-motion:reduce) {
-  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.52 !important; }
+  html body main > section.na-data-motion-section > .na-data-motion-canvas { opacity:.62 !important; }
 }
