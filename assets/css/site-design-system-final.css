@@ -2879,3 +2879,29 @@ main :is(p,li){
 main :is(small,.muted,.meta,.caption,.helper-text){
   color:#718096;
 }
+
+
+/* More vivid editorial palette: confident blue typography with a cool, airy section tint. */
+:root{
+  --na-brand-ink:#183F78;
+  --na-brand-muted:#455B75;
+  --na-premium-ink:#183F78;
+  --na-premium-body:#455B75;
+  --na-premium-muted:#71839B;
+  --na-premium-paper:#F2F6FF;
+}
+body{color:#183F78;}
+main :is(h1,h2,h3,h4,h5,h6){color:#183F78;}
+main :is(p,li){color:#455B75;}
+main :is(small,.muted,.meta,.caption,.helper-text){color:#71839B;}
+
+/* Restrained pale-blue surfaces on selected homepage sections.
+   The navy proof section and dark hero remain unchanged. */
+html body.ds8-home main#main > section.ds8-muted:not(#why-us){
+  background:#F2F6FF!important;
+  background-color:#F2F6FF!important;
+}
+html body.ds8-home main#main > section.ds8-muted:not(#why-us) :is(.service-card,.case-card,.client-story-card,.process-card,.faq-item){
+  background:#FFFFFF;
+  border-color:#DCE6F5;
+}
