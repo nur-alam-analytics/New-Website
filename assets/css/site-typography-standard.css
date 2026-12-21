@@ -1853,3 +1853,42 @@ html body.ds8-services-page main .ds8-offer-bottom a+a{
   border:0!important;
   white-space:normal!important;
 }
+
+
+/* Work With Me portrait identity caption: refined executive nameplate. */
+html body.work-with-me-page main > section.hero .work-portrait figcaption{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:6px!important;
+  margin:0 16px 16px!important;
+  padding:17px 20px 18px!important;
+  border:1px solid rgba(219,232,247,.18)!important;
+  border-top:2px solid #F16B4B!important;
+  border-radius:12px!important;
+  background:linear-gradient(112deg,rgba(255,255,255,.12) 0%,rgba(255,255,255,.065) 100%)!important;
+  box-shadow:0 10px 28px rgba(2,12,27,.18),inset 0 1px 0 rgba(255,255,255,.07)!important;
+  backdrop-filter:blur(12px)!important;
+  -webkit-backdrop-filter:blur(12px)!important;
+}
+html body.work-with-me-page main > section.hero .work-portrait figcaption strong{
+  font-family:Manrope,Inter,sans-serif!important;
+  font-size:20px!important;
+  font-weight:800!important;
+  line-height:1.25!important;
+  letter-spacing:-.025em!important;
+}
+html body.work-with-me-page main > section.hero .work-portrait figcaption span{
+  font-family:Inter,sans-serif!important;
+  font-size:12px!important;
+  font-weight:500!important;
+  line-height:1.55!important;
+  letter-spacing:.015em!important;
+}
+@media(max-width:760px){
+  html body.work-with-me-page main > section.hero .work-portrait figcaption{
+    margin:0 10px 10px!important;
+    padding:15px 16px!important;
+  }
+  html body.work-with-me-page main > section.hero .work-portrait figcaption strong{font-size:18px!important}
+}
