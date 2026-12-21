@@ -3370,3 +3370,22 @@ html body main > section.na-hero-data-motion > .na-hero-data-canvas {
     opacity:.30 !important;
   }
 }
+
+
+/* FINAL COLOR / VISIBILITY OVERRIDE: vivid chart colors remain legible on light and dark hero backgrounds. */
+html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas {
+  opacity:.92 !important;
+  mix-blend-mode:normal !important;
+  filter:saturate(1.35) contrast(1.08) !important;
+}
+html body:is(.ds8-services-page,.case-studies-index,.ds8-blog-index,.ds8-pricing-page,.contact-page) main > section.na-hero-data-motion > canvas.na-hero-data-canvas {
+  opacity:.88 !important;
+}
+html body main > section.na-hero-data-motion > :not(.na-hero-data-canvas) {
+  z-index:2 !important;
+}
+@media(max-width:760px) {
+  html body main > section.na-hero-data-motion > canvas.na-hero-data-canvas {
+    opacity:.72 !important;
+  }
+}
