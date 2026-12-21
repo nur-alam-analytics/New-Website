@@ -796,6 +796,7 @@ html body.work-with-me-page {
 html body.work-with-me-page :is(h1,h2,h3,h4,h5,h6) {
   color:#10233F !important;
   font-family:var(--na-font-heading) !important;
+  font-weight:750 !important;
 }
 html body.work-with-me-page :is(p,li,dd,blockquote,figcaption,label,summary,th,td,a,button,input,select,textarea,small,strong,em,b,span) {
   font-family:var(--na-font-body) !important;
@@ -806,16 +807,16 @@ html body.work-with-me-page :is(.hero-copy>p:not(.eyebrow),.section-head>p,.offe
 html body.work-with-me-page :is(.hero h1,.section-head h2,.fit h2,.final-cta h2,.offer-main h3,.service-grid h3,.steps h3,.price strong,.portrait figcaption strong) {
   color:#10233F !important;
 }
-html body.work-with-me-page :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.steps b) {
-  color:#A6533D !important;
-  -webkit-text-fill-color:#A6533D !important;
+html body.work-with-me-page :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.steps b,.navlinks a[aria-current="page"]) {
+  color:#A9472F !important;
+  -webkit-text-fill-color:#A9472F !important;
 }
 html body.work-with-me-page :is(.text-link,.service-grid article>a,.example-link a,.pricing-note a) {
-  color:#984832 !important;
-  -webkit-text-fill-color:#984832 !important;
+  color:#A9472F !important;
+  -webkit-text-fill-color:#A9472F !important;
 }
 html body.work-with-me-page :is(a:not(.button):not(.nav-cta)) {
-  text-decoration-color:rgba(152,72,50,.35);
+  text-decoration-color:rgba(169,71,47,.35);
 }
 html body.work-with-me-page :is(.button,main a.button,header.site-header nav#site-navigation>a.nav-cta) {
   background:#F16B4B !important;
@@ -1017,16 +1018,16 @@ html body.ds8-home header.ds8-header .ds8-nav a:not(.ds8-nav-cta):hover {
 }
 html body.ds8-home header.ds8-header .ds8-nav .ds8-nav-cta,
 html body.ds8-home main .button-primary {
-  background: #B94F35 !important;
-  border-color: #B94F35 !important;
+  background: #F16B4B !important;
+  border-color: #F16B4B !important;
   color: #FFFFFF !important;
   -webkit-text-fill-color: #FFFFFF !important;
   font-family: var(--na-font-body) !important;
 }
 html body.ds8-home header.ds8-header .ds8-nav .ds8-nav-cta:hover,
 html body.ds8-home main .button-primary:hover {
-  background: #963D29 !important;
-  border-color: #963D29 !important;
+  background: #D95739 !important;
+  border-color: #D95739 !important;
   color: #FFFFFF !important;
   -webkit-text-fill-color: #FFFFFF !important;
 }
@@ -1065,7 +1066,7 @@ html body.ds8-home .na-footer a:hover {
   -webkit-text-fill-color: #FFB29D !important;
 }
 html body.ds8-home :is(a,button):focus-visible {
-  outline: 3px solid rgba(185,79,53,.35) !important;
+  outline: 3px solid rgba(241,107,75,.35) !important;
   outline-offset: 4px !important;
 }
 
