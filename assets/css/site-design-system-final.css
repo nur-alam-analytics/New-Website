@@ -3597,3 +3597,182 @@ html body.ds8-home .journey-progress i.is-active{background:#f16b4b}
     width:100%!important;
   }
 }
+
+
+/* HOMEPAGE JOURNEY — premium motion and visual finish */
+html body.ds8-home main > section.ds8-hero .hero-journey{
+  isolation:isolate;
+  min-height:356px;
+  padding:23px 23px 18px;
+  border:1px solid rgba(210,224,242,.22);
+  border-radius:12px;
+  background:
+    radial-gradient(ellipse at 92% 0%,rgba(241,107,75,.13),transparent 43%),
+    linear-gradient(145deg,rgba(24,43,66,.97),rgba(13,29,49,.97) 62%,rgba(16,35,63,.98));
+  box-shadow:0 28px 70px rgba(3,13,29,.30),0 8px 22px rgba(3,13,29,.16),inset 0 1px 0 rgba(255,255,255,.09);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+}
+html body.ds8-home main > section.ds8-hero .hero-journey:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  pointer-events:none;
+  border-radius:inherit;
+  opacity:.23;
+  background-image:linear-gradient(rgba(220,232,246,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(220,232,246,.10) 1px,transparent 1px);
+  background-size:34px 34px;
+  -webkit-mask-image:linear-gradient(125deg,transparent 8%,#000 100%);
+  mask-image:linear-gradient(125deg,transparent 8%,#000 100%);
+}
+html body.ds8-home .journey-topline{
+  position:relative;
+  padding-bottom:15px;
+  border-bottom-color:rgba(220,232,246,.13);
+  color:#c7d3e1;
+  font-size:9px;
+  letter-spacing:.16em;
+}
+html body.ds8-home .journey-live{
+  color:#e3ecef;
+  font-size:8px;
+  letter-spacing:.12em;
+}
+html body.ds8-home .journey-live i{
+  width:5px;height:5px;
+  background:#8ac6ad;
+  box-shadow:0 0 0 4px rgba(138,198,173,.10),0 0 12px rgba(138,198,173,.25);
+}
+html body.ds8-home .journey-stage{
+  top:67px;
+  bottom:49px;
+  transform:translate3d(0,12px,0);
+  transition:opacity .68s cubic-bezier(.2,.7,.2,1),transform .68s cubic-bezier(.2,.7,.2,1),visibility .68s;
+}
+html body.ds8-home .journey-stage.is-active{transform:translate3d(0,0,0)}
+html body.ds8-home .journey-heading{gap:13px;margin-bottom:21px}
+html body.ds8-home .journey-heading>span{
+  width:35px;height:35px;
+  border-color:rgba(241,107,75,.48);
+  border-radius:8px;
+  background:rgba(241,107,75,.09);
+  color:#ffad96;
+  font-size:10px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+}
+html body.ds8-home .journey-heading strong{
+  font-size:16px;
+  font-weight:750;
+  letter-spacing:-.025em;
+}
+html body.ds8-home .journey-heading small{
+  color:#bdcad8;
+  font-size:10px;
+  letter-spacing:.005em;
+}
+html body.ds8-home .journey-data-table,
+html body.ds8-home .journey-matrix,
+html body.ds8-home .journey-heatmap-wrap{
+  border-color:rgba(207,224,242,.15);
+  border-radius:8px;
+  background:rgba(5,18,34,.34);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);
+}
+html body.ds8-home .journey-table-head{
+  background:rgba(255,255,255,.055);
+  color:#aebfd0;
+  letter-spacing:.13em;
+}
+html body.ds8-home .journey-table-row{
+  border-top-color:rgba(207,224,242,.085);
+  color:#edf2f8;
+}
+html body.ds8-home .journey-table-row b{color:#b8cce0}
+html body.ds8-home .journey-table-row strong{color:#fff;font-weight:700}
+html body.ds8-home .journey-matrix{gap:6px;padding:13px}
+html body.ds8-home .journey-matrix i{
+  border-radius:3px;
+  background:#567b9c;
+  opacity:.82;
+  animation:journey-premium-cell .55s cubic-bezier(.2,.7,.2,1) both;
+}
+html body.ds8-home .journey-matrix i:nth-child(3n){background:#e98b70}
+html body.ds8-home .journey-matrix i:nth-child(4n){background:#83a8b7}
+html body.ds8-home .journey-matrix i:nth-child(5n){background:#355c7e}
+html body.ds8-home .journey-matrix i:nth-child(2n){animation-delay:.045s}
+html body.ds8-home .journey-matrix i:nth-child(3n){animation-delay:.09s}
+html body.ds8-home .journey-matrix i:nth-child(4n){animation-delay:.135s}
+html body.ds8-home .journey-segment-labels{gap:13px}
+html body.ds8-home .journey-segment-labels b{font-size:10px;font-weight:700}
+html body.ds8-home .journey-segment-labels small{color:#c0ccda;font-size:8px}
+html body.ds8-home .journey-metric{gap:11px;margin-bottom:13px}
+html body.ds8-home .journey-metric span{color:#b7c8d9;letter-spacing:.13em}
+html body.ds8-home .journey-metric strong{
+  color:#fff;
+  font-size:21px;
+  font-weight:750;
+  letter-spacing:-.055em;
+  font-variant-numeric:tabular-nums;
+}
+html body.ds8-home .journey-metric em{color:#aebfd0}
+html body.ds8-home .journey-chart{height:116px}
+html body.ds8-home .journey-y-lines i{border-top-color:rgba(215,230,246,.13)}
+html body.ds8-home .journey-bars i{
+  border-radius:3px 3px 0 0;
+  background:linear-gradient(180deg,#91b4d0 0%,rgba(91,133,169,.38) 100%);
+  transition:transform 1s cubic-bezier(.18,.72,.2,1);
+}
+html body.ds8-home .journey-bars i:last-child{
+  background:linear-gradient(180deg,#ffad96 0%,rgba(241,107,75,.45) 100%);
+}
+html body.ds8-home .journey-chart svg path{
+  stroke:#ffad96;
+  stroke-width:2;
+  filter:drop-shadow(0 0 4px rgba(241,107,75,.22));
+  transition:stroke-dashoffset 1.55s cubic-bezier(.2,.7,.2,1) .18s;
+}
+html body.ds8-home .journey-axis{color:#aebfd0;letter-spacing:.08em}
+html body.ds8-home .journey-heatmap{gap:5px}
+html body.ds8-home .journey-heatmap i{
+  border-radius:3px;
+  transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);
+}
+html body.ds8-home .journey-heatmap i:nth-child(6n+5){background:#df9279}
+html body.ds8-home .journey-value-callout span{color:#ffad96;letter-spacing:.13em}
+html body.ds8-home .journey-value-callout strong{font-size:12px;line-height:1.55;letter-spacing:-.01em}
+html body.ds8-home .journey-value-callout b{color:#c2cfdd}
+html body.ds8-home .journey-foot{
+  border-top-color:rgba(207,224,242,.13);
+  color:#aebfd0;
+  font-size:8px;
+  letter-spacing:.12em;
+}
+html body.ds8-home .journey-progress{gap:6px;height:3px}
+html body.ds8-home .journey-progress i{
+  border-radius:8px;
+  background:rgba(207,224,242,.18);
+}
+html body.ds8-home .journey-progress i.is-active{
+  background:#f16b4b;
+  box-shadow:0 0 9px rgba(241,107,75,.26);
+}
+@keyframes journey-premium-cell{
+  from{opacity:.25;transform:translateY(5px) scale(.88)}
+  to{opacity:.86;transform:translateY(0) scale(1)}
+}
+@media(max-width:900px){
+  html body.ds8-home main > section.ds8-hero .hero-journey{min-height:350px}
+}
+@media(max-width:560px){
+  html body.ds8-home main > section.ds8-hero .hero-journey{min-height:326px;padding:17px 15px 14px}
+  html body.ds8-home .journey-stage{left:15px;right:15px;top:62px;bottom:43px}
+  html body.ds8-home .journey-heading{margin-bottom:17px}
+}
+@media(prefers-reduced-motion:reduce){
+  html body.ds8-home .journey-stage,
+  html body.ds8-home .journey-bars i,
+  html body.ds8-home .journey-chart svg path,
+  html body.ds8-home .journey-heatmap i,
+  html body.ds8-home .journey-matrix i{transition:none!important;animation:none!important}
+}
