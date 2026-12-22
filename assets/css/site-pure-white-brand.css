@@ -1,0 +1,63 @@
+/* Nuralam Analytics — pure-white surface system
+   White content surfaces, deep-navy text/borders, orange brand accents.
+   Preserve intentional navy hero/footer areas and orange calls to action. */
+:root{
+  --na-surface:#FFFFFF;
+  --na-surface-muted:#FFFFFF;
+  --na-border:rgba(16,35,63,.20);
+  --na-ink:#10233F;
+  --na-accent:#F16B4B;
+  --soft:#FFFFFF;
+  --line:rgba(16,35,63,.20);
+  --na-ex-soft:#FFFFFF;
+  --na-ex-line:rgba(16,35,63,.20);
+  --na-brand-line:rgba(16,35,63,.20);
+}
+html body{background:#FFFFFF}
+html body :is(main,.page-content,.page-shell,.content-wrap,.content-shell){background-color:#FFFFFF}
+html body :is(
+  .section-alt,.section-muted,.section-soft,.soft-section,.light-section,
+  .bg-light,.bg-soft,.background-light,.surface-muted,.surface-soft,
+  .content-panel,.content-card,.service-card,.case-card,.insight-card,
+  .pricing-card,.metric-card,.faq-item,.faq-card,.process-card,
+  .deliverable-card,.feature-card,.tool-card,.contact-card,.info-card,
+  .step-card,.article-card,.blog-card,.stat-card,.card,.panel
+){
+  background-color:#FFFFFF!important;
+  border-color:var(--na-border)!important;
+  box-shadow:none;
+}
+html body :is(
+  .section-alt,.section-muted,.section-soft,.soft-section,.light-section,
+  .bg-light,.bg-soft,.background-light,.surface-muted,.surface-soft
+){
+  background-image:none!important;
+}
+html body :is(
+  .section-alt,.section-muted,.section-soft,.soft-section,.light-section,
+  .bg-light,.bg-soft,.background-light,.surface-muted,.surface-soft,
+  .content-panel,.content-card,.service-card,.case-card,.insight-card,
+  .pricing-card,.metric-card,.faq-item,.faq-card,.process-card,
+  .deliverable-card,.feature-card,.tool-card,.contact-card,.info-card,
+  .step-card,.article-card,.blog-card,.stat-card,.card,.panel
+) :is(h1,h2,h3,h4,h5,h6,p,li,span,small,strong,label){
+  color:inherit;
+}
+/* Keep intentional brand surfaces intact. */
+html body :is(
+  .ds8-hero,.hero--dark,.dark-section,.nav-cta,.ds8-nav-cta,
+  .button-primary,.button-secondary,.site-footer,.ds8-footer,footer
+){
+  background-color:initial;
+}
+html body :is(header.site-header,header.ds8-header,.site-header,.ds8-header){
+  background-color:#FFFFFF!important;
+  border-bottom-color:var(--na-border)!important;
+  box-shadow:none!important;
+}
+html body :is(header.site-header,header.ds8-header,.site-header,.ds8-header) :is(a,button){
+  border-color:var(--na-border);
+}
+html body :is(.site-footer,.ds8-footer,footer){
+  border-color:#10233F;
+}
