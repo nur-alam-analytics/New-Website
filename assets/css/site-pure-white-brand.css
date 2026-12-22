@@ -44,3 +44,120 @@ html body :is(
   color:inherit;
 }
 /* Intentional dark hero and footer backgrounds remain defined by their page styles. */
+
+
+/* Final white / navy / orange consistency pass */
+:root{
+  --na-brand-blue:#F16B4B;
+  --na-brand-blue-hover:#D95739;
+  --na-brand-orange:#F16B4B;
+  --na-brand-orange-hover:#D95739;
+  --na-brand-ink:#10233F;
+  --na-brand-muted:#34445B;
+  --na-brand-line:rgba(16,35,63,.22);
+  --na-brand-footer:#10233F;
+  --na-ex-ink:#10233F;
+  --na-ex-muted:#34445B;
+  --na-ex-line:rgba(16,35,63,.22);
+  --na-ex-soft:#FFFFFF;
+  --site-paper:#FFFFFF;
+  --site-surface:#FFFFFF;
+  --site-soft:#FFFFFF;
+  --paper:#FFFFFF;
+  --soft:#FFFFFF;
+  --line:rgba(16,35,63,.22);
+  --navy:#10233F;
+  --navy-2:#10233F;
+  --blue:#F16B4B;
+  --ink:#10233F;
+  --body:#10233F;
+  --muted:#34445B;
+}
+html body{
+  background:#FFFFFF!important;
+  color:#10233F;
+}
+html body :is(main,.page-content,.page-shell,.content-wrap,.content-shell,.ds8-section,.ds8-muted,.section-alt,.section-muted,.section-soft,.soft-section,.light-section,.bg-light,.bg-soft,.background-light,.surface-muted,.surface-soft){
+  background-color:#FFFFFF!important;
+  background-image:none;
+}
+html body :is(.content-panel,.content-card,.service-card,.case-card,.study-card,.insight-card,.pricing-card,.metric-card,.faq-item,.faq-card,.process-card,.deliverable-card,.feature-card,.tool-card,.contact-card,.info-card,.step-card,.article-card,.blog-card,.stat-card,.card,.panel,.offer,.ds8-offer,.blog-feature,.blog-question-card){
+  background:#FFFFFF!important;
+  border-color:rgba(16,35,63,.24)!important;
+  box-shadow:none!important;
+}
+html body :is(header.site-header,header.ds8-header){
+  background:#FFFFFF!important;
+  border-bottom:1px solid rgba(16,35,63,.24)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+html body :is(header.site-header,header.ds8-header) nav a:not(.nav-cta):not(.ds8-nav-cta){
+  color:#10233F!important;
+}
+html body :is(header.site-header,header.ds8-header) nav a:not(.nav-cta):not(.ds8-nav-cta):hover,
+html body :is(header.site-header,header.ds8-header) nav a[aria-current="page"]:not(.nav-cta):not(.ds8-nav-cta){
+  color:#F16B4B!important;
+}
+html body :is(header.site-header,header.ds8-header) nav a.nav-cta,
+html body :is(header.site-header,header.ds8-header) nav a.ds8-nav-cta{
+  background:#F16B4B!important;
+  border-color:#F16B4B!important;
+  color:#FFFFFF!important;
+  box-shadow:none!important;
+}
+html body :is(header.site-header,header.ds8-header) nav a.nav-cta:hover,
+html body :is(header.site-header,header.ds8-header) nav a.ds8-nav-cta:hover{
+  background:#D95739!important;
+  border-color:#D95739!important;
+}
+html body :is(header.site-header,header.ds8-header) :is(a,button):focus-visible,
+html body :is(main,footer) :is(a,button):focus-visible{
+  outline:2px solid #F16B4B!important;
+  outline-offset:3px!important;
+}
+html body :is(main,.page-content,.page-shell) :is(h1,h2,h3,h4,h5,h6){
+  color:#10233F;
+}
+html body :is(main,.page-content,.page-shell) :is(p,li,label,small){
+  color:#34445B;
+}
+html body :is(main,.page-content,.page-shell) :is(.eyebrow,.section-kicker,.card-link,.text-link,.mono){
+  color:#F16B4B;
+}
+html body :is(main,.page-content,.page-shell) :is(.button,.button-primary,.btn-primary){
+  background:#F16B4B;
+  border-color:#F16B4B;
+  color:#FFFFFF;
+}
+html body :is(main,.page-content,.page-shell) :is(.button,.button-primary,.btn-primary):hover{
+  background:#D95739;
+  border-color:#D95739;
+}
+html body footer.na-footer,
+html body footer.ds8-footer,
+html body footer.site-footer{
+  background:#10233F!important;
+  color:#FFFFFF!important;
+  border-top:1px solid rgba(255,255,255,.22)!important;
+}
+html body footer.na-footer :is(h1,h2,h3,h4,p,span,small,a),
+html body footer.ds8-footer :is(h1,h2,h3,h4,p,span,small,a),
+html body footer.site-footer :is(h1,h2,h3,h4,p,span,small,a){
+  color:#FFFFFF!important;
+}
+html body footer :is(a:hover,a:focus-visible){
+  color:#F5A184!important;
+}
+@media(max-width:900px){
+  html body header.ds8-header nav.ds8-nav,
+  html body header.site-header nav#site-navigation{
+    background:#FFFFFF!important;
+    border-color:rgba(16,35,63,.24)!important;
+    box-shadow:0 12px 28px rgba(16,35,63,.10)!important;
+  }
+  html body header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta),
+  html body header.site-header nav#site-navigation>a:not(.nav-cta){
+    border-bottom:1px solid rgba(16,35,63,.18)!important;
+  }
+}
