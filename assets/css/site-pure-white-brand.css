@@ -148,3 +148,72 @@ html body footer :is(a:hover,a:focus-visible){
     border-bottom:1px solid rgba(16,35,63,.18)!important;
   }
 }
+
+
+/* Work With Me page — explicit component-level white treatment */
+html body.work-with-me-page{
+  --paper:#FFFFFF!important;
+  --soft:#FFFFFF!important;
+  --line:rgba(16,35,63,.22)!important;
+  --ink:#10233F!important;
+  --muted:#34445B!important;
+  background:#FFFFFF!important;
+  color:#10233F!important;
+}
+html body.work-with-me-page :is(.topbar,.hero,.diagnostic,.process,.section,.fit,.services){
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+html body.work-with-me-page :is(.topbar,.hero-meta,.portrait,.portrait figcaption,.offer,.deliverables,.deliverable-title,.deliverables li,.service-grid article,.steps article,.fit .privacy-note,.footer-bottom){
+  border-color:rgba(16,35,63,.22)!important;
+}
+html body.work-with-me-page :is(.portrait,.offer,.service-grid article,.steps article){
+  background:#FFFFFF!important;
+  box-shadow:none!important;
+}
+html body.work-with-me-page .scope-note{
+  background:#FFFFFF!important;
+  border:1px solid rgba(16,35,63,.22)!important;
+  border-left:3px solid #F16B4B!important;
+}
+html body.work-with-me-page :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.hero h1 em,.text-link,.service-grid article>a,.example-link a,.pricing-note a,.steps b){
+  color:#A9472F!important;
+  -webkit-text-fill-color:#A9472F!important;
+}
+html body.work-with-me-page :is(.hero-copy>p:not(.eyebrow),.section-head>p,.offer-main>p:not(.mono),.service-grid p,.fit-grid>div:last-child>p,.fit ul,.small-note,.price span,.deliverables li span,.scope-note span,.steps p){
+  color:#34445B!important;
+}
+html body.work-with-me-page :is(.hero-meta span,.portrait figcaption span,.footer-bottom){
+  color:#536274!important;
+}
+html body.work-with-me-page .final-cta{
+  background:#10233F!important;
+  color:#FFFFFF!important;
+}
+html body.work-with-me-page .final-cta :is(h2,p:not(.eyebrow)){
+  color:#FFFFFF!important;
+}
+html body.work-with-me-page .final-cta .eyebrow{
+  color:#F5A184!important;
+}
+html body.work-with-me-page .na-footer{
+  background:#10233F!important;
+}
+html body.work-with-me-page .na-footer :is(p,a,span,small,h1,h2,h3,h4){
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+}
+html body.work-with-me-page .na-footer :is(.na-footer-tagline,.na-footer-column a){
+  color:#DCE5EF!important;
+  -webkit-text-fill-color:#DCE5EF!important;
+}
+html body.work-with-me-page .na-footer a:hover{
+  color:#F5A184!important;
+  -webkit-text-fill-color:#F5A184!important;
+}
+@media(max-width:760px){
+  html body.work-with-me-page header.site-header nav#site-navigation{
+    background:#FFFFFF!important;
+    border:1px solid rgba(16,35,63,.22)!important;
+  }
+}
