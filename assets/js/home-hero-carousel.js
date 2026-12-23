@@ -1,14 +1,22 @@
 (() => {
   const carousel = document.querySelector('[data-na-hero-carousel]');
-  if (!carousel) return;
+  if (!carousel || carousel.dataset.initialized === 'true') return;
   const slides = [...carousel.querySelectorAll('.na-hero-slide')];
   const dots = [...carousel.querySelectorAll('.na-hero-dot')];
+  const toggle = carousel.querySelector('[data-na-hero-toggle]');
+  const count = carousel.querySelector('[data-na-hero-count]');
   if (slides.length !== 3 || dots.length !== 3) return;
+  carousel.dataset.initialized = 'true';
+
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const intervalMs = 6500;
   let active = 0;
   let timer = null;
-  let paused = false;
-  const show = index => {
+  let pausedByUser = false;
+  let pausedByHover = false;
+  let pausedByFocus = false;
+
+  const render = index => {
     active = (index + slides.length) % slides.length;
     slides.forEach((slide, i) => {
       const current = i === active;
@@ -19,23 +27,56 @@
       if (i === active) dot.setAttribute('aria-current', 'true');
       else dot.removeAttribute('aria-current');
     });
-    const count = carousel.querySelector('[data-na-hero-count]');
     if (count) count.textContent = String(active + 1).padStart(2, '0') + ' / 03';
   };
-  const stop = () => { if (timer) window.clearInterval(timer); timer = null; };
+
+  const stop = () => {
+    if (timer !== null) window.clearInterval(timer);
+    timer = null;
+  };
+  const shouldPause = () => pausedByUser || pausedByHover || pausedByFocus || document.hidden;
   const start = () => {
     stop();
-    if (reduceMotion || paused) return;
-    timer = window.setInterval(() => show(active + 1), 6000);
+    if (shouldPause()) return;
+    timer = window.setInterval(() => render(active + 1), intervalMs);
   };
-  dots.forEach((dot, i) => dot.addEventListener('click', () => { show(i); start(); }));
-  carousel.addEventListener('mouseenter', () => { paused = true; stop(); });
-  carousel.addEventListener('mouseleave', () => { paused = false; start(); });
-  carousel.addEventListener('focusin', () => { paused = true; stop(); });
-  carousel.addEventListener('focusout', event => {
-    if (!carousel.contains(event.relatedTarget)) { paused = false; start(); }
+  const updateToggle = () => {
+    if (!toggle) return;
+    const paused = pausedByUser;
+    toggle.setAttribute('aria-label', paused ? 'Resume automatic slide rotation' : 'Pause automatic slide rotation');
+    toggle.setAttribute('title', paused ? 'Resume slide rotation' : 'Pause slide rotation');
+    toggle.innerHTML = paused ? '<span aria-hidden="true">▶</span>' : '<span aria-hidden="true">Ⅱ</span>';
+    toggle.setAttribute('aria-pressed', String(paused));
+  };
+
+  dots.forEach((dot, i) => dot.addEventListener('click', () => {
+    render(i);
+    start();
+  }));
+  if (toggle) toggle.addEventListener('click', () => {
+    pausedByUser = !pausedByUser;
+    updateToggle();
+    start();
   });
-  document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
-  show(0);
+
+  carousel.addEventListener('mouseenter', () => { pausedByHover = true; stop(); });
+  carousel.addEventListener('mouseleave', () => { pausedByHover = false; start(); });
+  carousel.addEventListener('focusin', () => { pausedByFocus = true; stop(); });
+  carousel.addEventListener('focusout', event => {
+    if (!carousel.contains(event.relatedTarget)) {
+      pausedByFocus = false;
+      start();
+    }
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stop();
+    else start();
+  });
+
+  // Reduced-motion preference removes the visual transition in CSS, but does not
+  // silently disable the requested slide rotation. Visitors can pause it explicitly.
+  if (reduceMotion) carousel.classList.add('na-reduced-motion');
+  render(0);
+  updateToggle();
   start();
 })();
