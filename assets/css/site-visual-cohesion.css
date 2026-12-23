@@ -321,3 +321,272 @@ body :is(footer,.na-footer,.ds8-footer,.site-footer) :is(hr,.footer-bottom,.na-f
   html{scroll-behavior:auto}
   body *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* -------------------------------------------------------------------------
+   SECOND-PASS AUDIT FIXES — selectors verified against the 25 page templates.
+   These are intentionally page-scoped: shared foundations, distinct layouts.
+   ------------------------------------------------------------------------- */
+
+/* Neutralise legacy bundle typography and its unrelated colour tokens. */
+:root{
+  --site-primary:var(--na-accent);
+  --site-accent:var(--na-accent);
+  --site-border:var(--na-line);
+  --site-surface:var(--na-paper);
+  --site-ink:var(--na-ink);
+  --site-muted:var(--na-copy);
+  --cs-blue:var(--na-accent);
+  --portfolio-blue:var(--na-accent);
+  --d8-blue:var(--na-accent);
+  --blue:var(--na-accent);
+  --orange:var(--na-accent);
+}
+body main :is(p,li,dd,dt,blockquote){
+  font-size:16px!important;
+  line-height:1.7!important;
+}
+body main :is(.lead,.intro,.section-intro,.hero-lead,.hero-copy .lead){
+  font-size:18px!important;
+  line-height:1.65!important;
+}
+body main :is(.eyebrow,.section-eyebrow,.overline,.kicker,.story-kicker,.privacy-date,.card-index,.panel-label,.metric-label,.chart-label,.tag){
+  font-size:11px!important;
+  letter-spacing:.11em!important;
+  font-weight:700!important;
+}
+body main :is(.eyebrow,.section-eyebrow,.overline,.kicker,.story-kicker,.privacy-date,.card-index,.panel-label,.metric-label,.chart-label,.tag){
+  color:var(--na-accent-dark)!important;
+}
+body main :is(.button,.btn,.button-primary,.btn-primary,.primary-button,.cta-button){
+  min-height:44px;
+  padding:12px 18px;
+}
+body main :is(.button-secondary,.btn-secondary,.text-link,.card-link,.study-methods a){
+  color:var(--na-accent-dark)!important;
+}
+
+/* Case studies index — editorial cream canvas, white evidence cards, dark close. */
+body.case-studies-index{background:var(--na-bg)!important;color:var(--na-copy)!important}
+body.case-studies-index main{background:var(--na-bg)!important}
+body.case-studies-index .hero{
+  background:var(--na-bg)!important;
+  border-bottom:1px solid var(--na-line)!important;
+}
+body.case-studies-index .hero h1,
+body.case-studies-index .section-heading h2,
+body.case-studies-index .study-card h3{color:var(--na-ink)!important}
+body.case-studies-index .hero h1 em{color:var(--na-accent)!important}
+body.case-studies-index .hero .lead,
+body.case-studies-index .disclosure,
+body.case-studies-index .study-card>p:not(.insight){color:var(--na-copy)!important}
+body.case-studies-index .studies-section{background:var(--na-bg)!important}
+body.case-studies-index .study-grid{
+  gap:18px!important;
+}
+body.case-studies-index .study-card{
+  background:var(--na-paper)!important;
+  border:1px solid var(--na-line)!important;
+  border-radius:9px!important;
+  box-shadow:0 8px 24px rgba(25,27,31,.045)!important;
+}
+body.case-studies-index .study-card.featured{
+  background:var(--na-dark)!important;
+  border-color:var(--na-dark)!important;
+}
+body.case-studies-index .study-card.featured :is(h3,p,.study-note,.metrics span){color:#fff!important}
+body.case-studies-index .study-card.featured .card-top{color:#F18B79!important}
+body.case-studies-index .study-card.featured .metrics strong{color:#fff!important}
+body.case-studies-index .study-card:not(.featured) .card-top,
+body.case-studies-index .study-card:not(.featured) .metrics span{color:var(--na-muted)!important}
+body.case-studies-index .study-card:not(.featured) .metrics strong{color:var(--na-ink)!important}
+body.case-studies-index .study-card .insight{color:var(--na-accent-dark)!important}
+body.case-studies-index .cta-section{
+  background:var(--na-dark)!important;
+  color:#fff!important;
+}
+body.case-studies-index .cta-section :is(h2,h3,p){color:#fff!important}
+body.case-studies-index .cta-section .eyebrow{color:#F18B79!important}
+body.case-studies-index .cta-section .button{background:var(--na-accent)!important;border-color:var(--na-accent)!important;color:#fff!important}
+
+/* Services — selectors matched to ds8-services-hero and ds8-offer markup. */
+body.ds8-services-page main .ds8-services-hero{background:var(--na-bg)!important}
+body.ds8-services-page main .ds8-services-hero :is(h1,h2){color:var(--na-ink)!important}
+body.ds8-services-page main .ds8-services-hero h1 em,
+body.ds8-services-page main .ds8-services-hero h1 span{color:var(--na-accent)!important}
+body.ds8-services-page main .ds8-services-hero :is(.lead,p){color:var(--na-copy)!important}
+body.ds8-services-page main .ds8-offers{background:var(--na-paper)!important}
+body.ds8-services-page main .ds8-offer{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:9px!important;box-shadow:0 8px 24px rgba(25,27,31,.045)!important;
+}
+body.ds8-services-page main .ds8-offer :is(h2,h3,strong){color:var(--na-ink)!important}
+body.ds8-services-page main .ds8-offer :is(p,li){color:var(--na-copy)!important}
+body.ds8-services-page main .ds8-offer-meta{color:var(--na-muted)!important}
+body.ds8-services-page main .ds8-offer-meta :is(span,b){color:var(--na-accent-dark)!important}
+body.ds8-services-page main .ds8-offer-bottom{border-top:1px solid var(--na-line)!important}
+body.ds8-services-page main .ds8-offer-bottom a{color:var(--na-accent-dark)!important}
+body.ds8-services-page main .ds8-readiness-section{background:#ECE8DF!important}
+body.ds8-services-page main .ds8-readiness-panel{background:var(--na-paper)!important;border:1px solid var(--na-line)!important;border-radius:9px!important}
+body.ds8-services-page main .ds8-services-faq{background:var(--na-bg)!important}
+body.ds8-services-page main .ds8-faq-list details{border-color:var(--na-line)!important}
+body.ds8-services-page main .ds8-faq-list summary{color:var(--na-ink)!important}
+body.ds8-services-page main .ds8-final{background:var(--na-dark)!important}
+body.ds8-services-page main .ds8-final :is(h2,p:not(.eyebrow)){color:#fff!important}
+body.ds8-services-page main .ds8-final .eyebrow{color:#F18B79!important}
+
+/* Pricing — align the actual package rows, not generic .pricing-card guesses. */
+body.ds8-pricing-page{background:var(--na-bg)!important}
+body.ds8-pricing-page main{background:var(--na-bg)!important}
+body.ds8-pricing-page main .ds8-pricing-hero{background:var(--na-bg)!important}
+body.ds8-pricing-page main .ds8-pricing-hero :is(h1,h2){color:var(--na-ink)!important}
+body.ds8-pricing-page main .ds8-pricing-hero h1 em,
+body.ds8-pricing-page main .ds8-pricing-hero h1 span{color:var(--na-accent)!important}
+body.ds8-pricing-page main .ds8-pricing-steps{background:var(--na-paper)!important;border:1px solid var(--na-line)!important;border-radius:9px!important}
+body.ds8-pricing-page main .ds8-pricing-packages{background:#ECE8DF!important}
+body.ds8-pricing-page main .ds8-price-row{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:9px!important;box-shadow:0 8px 24px rgba(25,27,31,.04)!important;
+}
+body.ds8-pricing-page main .ds8-price-row :is(h2,h3,strong){color:var(--na-ink)!important}
+body.ds8-pricing-page main .ds8-price-row :is(p,li){color:var(--na-copy)!important}
+body.ds8-pricing-page main .ds8-price-meta{color:var(--na-accent-dark)!important}
+body.ds8-pricing-page main .ds8-price-bottom{border-top:1px solid var(--na-line)!important}
+body.ds8-pricing-page main .ds8-price-bottom a{color:var(--na-accent-dark)!important}
+body.ds8-pricing-page main .ds8-price-faq{background:var(--na-bg)!important}
+body.ds8-pricing-page main .ds8-price-faq-list details{border-color:var(--na-line)!important}
+body.ds8-pricing-page main .ds8-final{background:var(--na-dark)!important}
+body.ds8-pricing-page main .ds8-final :is(h2,p:not(.eyebrow)){color:#fff!important}
+body.ds8-pricing-page main .ds8-final .eyebrow{color:#F18B79!important}
+
+/* Insights landing — verified blog hero, featured article and question cards. */
+body.ds8-blog-index{background:var(--na-bg)!important}
+body.ds8-blog-index main .blog-hero{background:var(--na-bg)!important}
+body.ds8-blog-index main .blog-hero-copy :is(h1,h2){color:var(--na-ink)!important}
+body.ds8-blog-index main .blog-hero-copy h1 span{color:var(--na-accent)!important}
+body.ds8-blog-index main .blog-hero-copy .eyebrow{color:var(--na-accent-dark)!important}
+body.ds8-blog-index main .blog-hero-copy .hero-lede{color:var(--na-copy)!important}
+body.ds8-blog-index main .blog-hero-panel{
+  background:var(--na-dark)!important;border:1px solid var(--na-dark)!important;
+  border-radius:9px!important;box-shadow:none!important;
+}
+body.ds8-blog-index main .blog-hero-panel :is(h2,h3,p,span){color:#fff!important}
+body.ds8-blog-index main .blog-topic{border-color:rgba(255,255,255,.18)!important}
+body.ds8-blog-index main .blog-feature,
+body.ds8-blog-index main .blog-question-card,
+body.ds8-blog-index main .blog-principles{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:9px!important;box-shadow:0 8px 24px rgba(25,27,31,.04)!important;
+}
+body.ds8-blog-index main .blog-feature h3 a,
+body.ds8-blog-index main .blog-read-link{color:var(--na-accent-dark)!important}
+body.ds8-blog-index main .blog-question-card h3,
+body.ds8-blog-index main .blog-principles h3{color:var(--na-ink)!important}
+body.ds8-blog-index main .blog-question-card p,
+body.ds8-blog-index main .blog-feature-main p,
+body.ds8-blog-index main .blog-principles p{color:var(--na-copy)!important}
+body.ds8-blog-index main .blog-decision{background:#ECE8DF!important;border-left:3px solid var(--na-accent)!important}
+body.ds8-blog-index main .blog-decision :is(strong,p,li){color:var(--na-ink)!important}
+body.ds8-blog-index main .ds8-final{background:var(--na-dark)!important}
+
+/* Sample analysis and diagnostic report — body-class selectors corrected. */
+body.sample-analysis-page{background:var(--na-bg)!important}
+body.sample-analysis-page main .sample-hero{background:var(--na-bg)!important}
+body.sample-analysis-page main .sample-hero :is(h1,h2){color:var(--na-ink)!important}
+body.sample-analysis-page main .sample-hero h1 em,
+body.sample-analysis-page main .sample-hero h1 span{color:var(--na-accent)!important}
+body.sample-analysis-page main .sample-hero .hero-copy :is(p,.lead){color:var(--na-copy)!important}
+body.sample-analysis-page main .sample-report-card{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:9px!important;box-shadow:0 12px 30px rgba(25,27,31,.06)!important;
+}
+body.sample-analysis-page main .ds8-section{background:var(--na-bg)!important}
+body.sample-analysis-page main .ds8-section.ds8-muted{background:#ECE8DF!important}
+body.sample-analysis-page main .sample-inside-grid :is(article,.sample-fact){
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;border-radius:8px!important;
+}
+body.sample-analysis-page main :is(.sample-fact h3,.sample-inside-grid h3){color:var(--na-ink)!important}
+body.sample-analysis-page main :is(.sample-fact p,.sample-inside-grid p){color:var(--na-copy)!important}
+
+body.sample-diagnostic-page{background:var(--na-bg)!important;color:var(--na-copy)!important}
+body.sample-diagnostic-page main .report-hero{background:var(--na-bg)!important}
+body.sample-diagnostic-page main .report-hero :is(h1,h2){color:var(--na-ink)!important}
+body.sample-diagnostic-page main .report-hero .eyebrow{color:var(--na-accent-dark)!important}
+body.sample-diagnostic-page main .section{background:var(--na-bg)!important}
+body.sample-diagnostic-page main .section.soft{background:#ECE8DF!important}
+body.sample-diagnostic-page main :is(.metric,.panel,.callout,.action){
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:9px!important;box-shadow:0 8px 24px rgba(25,27,31,.04)!important;
+}
+body.sample-diagnostic-page main :is(.metric strong,.panel h2,.panel h3,.callout strong,.action h3){color:var(--na-ink)!important}
+body.sample-diagnostic-page main :is(.metric span,.panel p,.panel li,.callout p,.action p){color:var(--na-copy)!important}
+body.sample-diagnostic-page main .table-wrap{background:var(--na-paper)!important;border-color:var(--na-line)!important;border-radius:8px!important}
+body.sample-diagnostic-page main table{background:var(--na-paper)!important;color:var(--na-copy)!important}
+body.sample-diagnostic-page main th{background:#EEEAE2!important;color:var(--na-ink)!important}
+body.sample-diagnostic-page main td{border-color:var(--na-line)!important;color:var(--na-copy)!important}
+body.sample-diagnostic-page main .fill{background:var(--na-accent)!important}
+
+/* Executive dashboard and interactive tools — actual page-specific class names. */
+body.customer-economics-dashboard{background:var(--na-bg)!important;color:var(--na-copy)!important}
+body.customer-economics-dashboard main .hero{background:var(--na-bg)!important}
+body.customer-economics-dashboard main .hero h1{color:var(--na-ink)!important}
+body.customer-economics-dashboard main .hero .eyebrow{color:var(--na-accent-dark)!important}
+body.customer-economics-dashboard main .dash{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:10px!important;box-shadow:0 12px 32px rgba(25,27,31,.055)!important;
+}
+body.customer-economics-dashboard main .dash-top{border-bottom:1px solid var(--na-line)!important}
+body.customer-economics-dashboard main .dash :is(h2,h3,strong){color:var(--na-ink)!important}
+body.customer-economics-dashboard main .dash :is(p,span,td,th){color:var(--na-copy)}
+body.customer-economics-dashboard main .dash .card{
+  background:#fff!important;border:1px solid var(--na-line)!important;border-radius:8px!important;box-shadow:none!important;
+}
+body.customer-economics-dashboard main .dash .kpi strong,
+body.customer-economics-dashboard main .dash .big-read{color:var(--na-ink)!important}
+body.customer-economics-dashboard main .dash .insight{background:#F1EDE5!important;border-left:3px solid var(--na-accent)!important}
+body.customer-economics-dashboard main .footer-cta{background:var(--na-dark)!important}
+body.customer-economics-dashboard main .footer-cta :is(h2,h3,p){color:#fff!important}
+body.customer-economics-dashboard main .footer-cta .eyebrow{color:#F18B79!important}
+
+body.dr-page{background:var(--na-bg)!important;color:var(--na-copy)!important}
+body.dr-page main .dr-hero{background:var(--na-bg)!important}
+body.dr-page main .dr-hero h1{color:var(--na-ink)!important}
+body.dr-page main .dr-hero .eyebrow{color:var(--na-accent-dark)!important}
+body.dr-page main .dr-shell{background:var(--na-paper)!important;border:1px solid var(--na-line)!important;border-radius:10px!important;box-shadow:0 10px 28px rgba(25,27,31,.045)!important}
+body.dr-page main .dr-group{background:#fff!important;border:1px solid var(--na-line)!important;border-radius:8px!important}
+body.dr-page main .dr-group :is(h2,h3,strong){color:var(--na-ink)!important}
+body.dr-page main .dr-group :is(p,label,li){color:var(--na-copy)!important}
+body.dr-page main .dr-progress :is(span,strong){color:var(--na-accent-dark)!important}
+body.dr-page main .dr-progress :is(progress,.progress-track){accent-color:var(--na-accent)!important}
+body.dr-page main .dr-next{background:var(--na-dark)!important;border-radius:8px!important}
+body.dr-page main .dr-next :is(h2,h3,p){color:#fff!important}
+
+body.explorer-page{background:var(--na-bg)!important;color:var(--na-copy)!important}
+body.explorer-page main .ex-hero{background:var(--na-bg)!important}
+body.explorer-page main .ex-hero h1{color:var(--na-ink)!important}
+body.explorer-page main .ex-hero .eyebrow{color:var(--na-accent-dark)!important}
+body.explorer-page main .ex-dashboard{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:10px!important;box-shadow:0 12px 32px rgba(25,27,31,.055)!important;
+}
+body.explorer-page main .ex-dashboard-head{border-bottom:1px solid var(--na-line)!important}
+body.explorer-page main .ex-dashboard :is(h2,h3,strong){color:var(--na-ink)!important}
+body.explorer-page main .ex-dashboard :is(p,span,label){color:var(--na-copy)}
+body.explorer-page main .ex-kpi,
+body.explorer-page main .ex-panel{
+  background:#fff!important;border:1px solid var(--na-line)!important;border-radius:8px!important;box-shadow:none!important;
+}
+body.explorer-page main .ex-kpi strong{color:var(--na-ink)!important}
+body.explorer-page main .ex-insight{background:#F1EDE5!important;border-left:3px solid var(--na-accent)!important}
+body.explorer-page main .ex-cta{background:var(--na-dark)!important;border-radius:9px!important}
+body.explorer-page main .ex-cta :is(h2,h3,p){color:#fff!important}
+
+/* Footer copy hierarchy: readable body copy without dimming section titles. */
+body :is(footer,.na-footer,.ds8-footer,.site-footer) :is(p,li,small,a){color:#D0D0CC!important}
+body :is(footer,.na-footer,.ds8-footer,.site-footer) :is(.foot-heading,.footer-heading,strong){color:#fff!important}
+@media(max-width:760px){
+  body.case-studies-index .study-grid{grid-template-columns:1fr!important}
+  body.ds8-pricing-page main .ds8-price-row{padding:22px!important}
+  body.customer-economics-dashboard main .dash,
+  body.explorer-page main .ex-dashboard{padding:16px!important}
+  body.sample-diagnostic-page main .grid-two{grid-template-columns:1fr!important}
+}
