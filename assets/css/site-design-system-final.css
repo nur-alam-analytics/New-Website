@@ -3854,3 +3854,91 @@ html body main [hidden],
 html body main [aria-hidden="true"] {
   visibility:hidden !important;
 }
+
+/* NURALAM ANALYTICS — SHARED WARM EDITORIAL DESIGN SYSTEM
+   Global brand layer for interior pages. Homepage and Work With Me retain
+   their own final page-specific compositions loaded after this stylesheet. */
+:root{
+  --na-bg:#F4F1EA;
+  --na-paper:#FFFEFB;
+  --na-ink:#191B1F;
+  --na-muted:#666A70;
+  --na-copy:#575B61;
+  --na-line:#DCD8CF;
+  --na-red:#E44D36;
+  --na-red-dark:#C83B28;
+  --na-night:#191B1F;
+  --na-night2:#25282E;
+  --na-pink:#F1DCD5;
+  --na-brand-blue:var(--na-ink);
+  --na-brand-blue-hover:var(--na-night2);
+  --na-brand-orange:var(--na-red);
+  --na-brand-orange-hover:var(--na-red-dark);
+  --na-brand-ink:var(--na-ink);
+  --na-brand-muted:var(--na-copy);
+  --na-brand-line:var(--na-line);
+  --na-brand-footer:var(--na-night);
+}
+html{scroll-behavior:smooth}
+body{
+  color:var(--na-copy);
+  background:var(--na-bg);
+  font-family:Inter,Manrope,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body main{color:var(--na-copy)}
+body main :is(h1,h2,h3,h4,h5,h6){
+  color:var(--na-ink);
+  font-family:Manrope,Inter,Arial,sans-serif;
+  letter-spacing:-.035em;
+}
+body main :is(p,li,dd,dt,blockquote,figcaption){color:var(--na-copy)}
+body main a:not([class*="button"]):not([class*="btn"]):not([class*="cta"]){
+  text-decoration-color:rgba(228,77,54,.38);
+  text-underline-offset:3px;
+}
+body main a:not([class*="button"]):not([class*="btn"]):not([class*="cta"]):hover{color:var(--na-red-dark)}
+header.site-header,header.ds8-header{
+  background:var(--na-bg)!important;
+  border-bottom:1px solid var(--na-line)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+header.site-header nav#site-navigation>a:not(.nav-cta),
+header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta){
+  color:var(--na-ink)!important;
+}
+header.site-header nav#site-navigation>a:not(.nav-cta):hover,
+header.ds8-header nav.ds8-nav>a:not(.ds8-nav-cta):hover{color:var(--na-red)!important}
+header.site-header .nav-cta,
+header.ds8-header .ds8-nav-cta,
+body main :is(.btn-primary,.button-primary,.primary-button,.cta-button){
+  background:var(--na-red)!important;
+  border-color:var(--na-red)!important;
+  color:#fff!important;
+  box-shadow:none;
+}
+header.site-header .nav-cta:hover,
+header.ds8-header .ds8-nav-cta:hover,
+body main :is(.btn-primary,.button-primary,.primary-button,.cta-button):hover{
+  background:var(--na-red-dark)!important;
+  border-color:var(--na-red-dark)!important;
+  color:#fff!important;
+}
+body :is(footer.site-footer,.site-footer,.ds8-footer,.na-footer){
+  background:var(--na-night)!important;
+  color:#fff!important;
+  border-color:transparent!important;
+}
+body :is(footer.site-footer,.site-footer,.ds8-footer,.na-footer) :is(h1,h2,h3,h4,p,li,small,a){
+  color:#D0D0CC!important;
+}
+body :is(footer.site-footer,.site-footer,.ds8-footer,.na-footer) a:hover{color:#F18B79!important}
+body :is(footer.site-footer,.site-footer,.ds8-footer,.na-footer) :is(.footer-bottom,.na-footer-bottom){
+  border-top-color:rgba(255,255,255,.18)!important;
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body *{scroll-behavior:auto!important}
+}
