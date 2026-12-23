@@ -247,3 +247,122 @@ body.ds8-home :focus-visible,
   .na-editorial-home .na-deliverables-head{font-size:10px}
   .na-editorial-home .na-case-main small{font-size:10px}
 }
+
+
+/* PREMIUM FINISH — restrained depth, editorial rhythm and precise interaction. */
+.na-hero{
+  padding-top:clamp(86px,9vw,132px);
+  padding-bottom:clamp(78px,8vw,108px);
+  background:
+    radial-gradient(ellipse at 83% 18%,rgba(228,77,54,.075),transparent 31%),
+    linear-gradient(180deg,#F7F4EE 0%,#F4F1EA 100%);
+}
+.na-hero:before{
+  right:-330px;top:-360px;width:820px;height:820px;
+  background:radial-gradient(circle at 45% 45%,rgba(241,220,213,.92) 0%,rgba(241,220,213,.52) 42%,rgba(241,220,213,0) 72%);
+  opacity:1;
+}
+.na-hero:after{
+  right:7.5%;top:12%;bottom:12%;width:1px;
+  background:linear-gradient(180deg,transparent,var(--na-line) 18%,var(--na-line) 82%,transparent);
+}
+.na-hero-grid{gap:clamp(48px,7.4vw,112px)}
+.na-hero h1{letter-spacing:-.073em;line-height:1.015}
+.na-hero-lede{max-width:465px;font-size:16px;line-height:1.85}
+.na-hero-note{font-size:11px;letter-spacing:.015em}
+.na-carousel-viewport{
+  border:1px solid rgba(25,27,31,.13);
+  box-shadow:0 26px 70px rgba(25,27,31,.13),9px 9px 0 rgba(228,77,54,.9);
+  transition:box-shadow .35s ease,transform .35s ease;
+}
+.na-hero-visual:hover .na-carousel-viewport{
+  transform:translateY(-3px);
+  box-shadow:0 32px 78px rgba(25,27,31,.16),9px 9px 0 rgba(228,77,54,.9);
+}
+.na-visual-label{font-size:10px;letter-spacing:.16em}
+.na-visual-caption{font-size:11px;letter-spacing:.025em}
+.na-carousel-controls .na-hero-toggle{
+  width:30px;height:30px;border-color:#C9C3B9;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.na-carousel-controls .na-hero-toggle:hover{
+  background:var(--na-ink);border-color:var(--na-ink);color:#fff;
+}
+.na-proof{padding:30px 0;background:linear-gradient(105deg,#191B1F 0%,#22252B 100%)}
+.na-proof-grid>div{padding-top:6px;padding-bottom:6px}
+.na-proof-grid strong{font-size:clamp(31px,3.2vw,44px);letter-spacing:-.065em}
+.na-proof-grid small{max-width:190px;font-size:11px;letter-spacing:.01em}
+.na-decisions,.na-work,.na-process{position:relative}
+.na-section-intro h2,.na-founder-copy h2{letter-spacing:-.065em;line-height:1.08}
+.na-section-intro>p:last-child{font-size:14px;line-height:1.85}
+.na-decision-list{margin-top:54px}
+.na-decision-list article{min-height:105px;padding:27px 0}
+.na-decision-list h3{letter-spacing:-.04em}
+.na-decision-list p{font-size:13px;line-height:1.8}
+.na-decision-tag{font-size:10px;letter-spacing:.14em}
+.na-decision-list article:hover{background:linear-gradient(90deg,rgba(228,77,54,.035),transparent 78%)}
+.na-signature{
+  position:relative;isolation:isolate;
+  background:linear-gradient(112deg,#191B1F 0%,#202329 58%,#292B30 100%);
+}
+.na-signature:before{
+  content:"";position:absolute;z-index:-1;right:-180px;top:-260px;width:620px;height:620px;
+  border:1px solid rgba(255,255,255,.075);border-radius:50%;
+  box-shadow:0 0 0 52px rgba(255,255,255,.025),0 0 0 104px rgba(255,255,255,.018);
+  pointer-events:none;
+}
+.na-signature h2{letter-spacing:-.072em;line-height:1.04}
+.na-signature-lede{line-height:1.9}
+.na-price-line strong{font-size:30px}
+.na-deliverables{border-left-color:rgba(255,255,255,.16)}
+.na-deliverables li{padding:16px 0}
+.na-deliverables li strong{font-size:13px;letter-spacing:.005em}
+.na-deliverables li small{font-size:11px;line-height:1.65}
+.na-case-row{padding-top:30px;padding-bottom:30px;transition:background .25s,padding .25s,transform .25s}
+.na-case-row:hover{transform:translateX(4px);background:rgba(255,255,255,.62)}
+.na-case-main small{font-size:10px;letter-spacing:.13em}
+.na-case-main h3{letter-spacing:-.04em}
+.na-case-main p{font-size:13px;line-height:1.7}
+.na-case-result strong{font-size:clamp(25px,2.8vw,36px)}
+.na-case-result span{font-size:11px;line-height:1.6}
+.na-founder{background:linear-gradient(112deg,#EAE6DD 0%,#F0ECE4 100%)}
+.na-founder-photo{padding:0 13px 13px 0}
+.na-founder-photo:after{width:70%;height:72%;background:#D94B36}
+.na-founder-photo img{box-shadow:0 18px 45px rgba(25,27,31,.12);filter:saturate(.88) contrast(1.02)}
+.na-career{margin-top:32px}
+.na-career>div{padding:15px 0}
+.na-career small{font-size:10px}
+.na-career strong{font-size:13px}
+.na-process-grid{margin-top:50px}
+.na-process-grid article{padding-top:29px;padding-bottom:31px}
+.na-process-grid article>span{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid rgba(228,77,54,.4);border-radius:50%;font-size:10px}
+.na-process-grid h3{margin-top:23px;font-size:19px}
+.na-process-grid p{font-size:13px;line-height:1.8}
+.na-final{background:linear-gradient(112deg,#D94732 0%,#E44D36 52%,#D94732 100%)}
+.na-final h2{letter-spacing:-.07em;line-height:1.04}
+.na-final p:not(.na-overline){max-width:560px;color:rgba(255,255,255,.86);font-size:14px;line-height:1.8}
+.na-button{min-height:54px;letter-spacing:.01em}
+.na-button-white{box-shadow:0 8px 22px rgba(25,27,31,.09)}
+.na-button-white:hover{transform:translateY(-3px);box-shadow:0 13px 28px rgba(25,27,31,.15)}
+.na-text-link{font-size:12px;letter-spacing:.01em}
+.na-editorial-home a:focus-visible,.na-editorial-home button:focus-visible{outline-color:#A52E20!important}
+@media(max-width:980px){
+  .na-hero:after{right:3%;opacity:.6}
+  .na-hero-grid{gap:42px}
+}
+@media(max-width:680px){
+  .na-hero{padding-top:60px;padding-bottom:56px}
+  .na-hero:after{display:none}
+  .na-hero-grid{gap:42px}
+  .na-hero h1{letter-spacing:-.068em}
+  .na-carousel-viewport{box-shadow:0 16px 38px rgba(25,27,31,.12),6px 6px 0 rgba(228,77,54,.9)}
+  .na-hero-visual:hover .na-carousel-viewport{transform:none;box-shadow:0 16px 38px rgba(25,27,31,.12),6px 6px 0 rgba(228,77,54,.9)}
+  .na-proof{padding:24px 0}
+  .na-decision-list article{min-height:0;padding:20px 0}
+  .na-signature:before{right:-420px;top:-260px}
+  .na-case-row:hover{transform:none;padding-left:0;padding-right:0}
+  .na-process-grid article>span{width:28px;height:28px}
+}
+@media(prefers-reduced-motion:reduce){
+  .na-hero-visual:hover .na-carousel-viewport,.na-case-row:hover,.na-button-white:hover{transform:none}
+}
