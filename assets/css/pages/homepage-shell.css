@@ -1,0 +1,41 @@
+/* Nuralam Analytics homepage shell. Keeps only the shared header, mobile navigation and footer needed by the new homepage. */
+body.ds8-home{margin:0;background:#F4F1EA;color:#191B1F;font-family:Inter,Arial,sans-serif}
+body.ds8-home .skip-link{position:absolute;top:-60px;left:16px;z-index:1100;padding:10px 14px;background:#191B1F;color:#fff}
+body.ds8-home .skip-link:focus{top:10px}
+body.ds8-home .ds8-header{position:sticky;top:0;z-index:1000;background:rgba(244,241,234,.96);border-bottom:1px solid #DCD8CF;backdrop-filter:blur(18px)}
+body.ds8-home .ds8-header .header-inner{width:min(1240px,calc(100% - 80px));min-height:82px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+body.ds8-home .ds8-brand{display:flex;align-items:center;justify-content:flex-start;width:auto;height:auto;flex:0 0 auto;overflow:visible}
+body.ds8-home .ds8-brand img{display:block;width:64px;height:64px;max-width:none;max-height:none;object-fit:contain}
+body.ds8-home .ds8-nav{display:flex;align-items:center;gap:clamp(12px,1.55vw,22px)}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){color:#34363B;font-size:13px;font-weight:700;white-space:nowrap;text-decoration:none}
+body.ds8-home .ds8-nav>a:not(.ds8-nav-cta):hover{color:#E44D36}
+body.ds8-home .ds8-nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;background:#E44D36;border:1px solid #E44D36;border-radius:2px;color:#fff;font-size:12px;font-weight:800;white-space:nowrap;text-decoration:none}
+body.ds8-home .ds8-nav-cta:hover{background:#C83B28;border-color:#C83B28}
+body.ds8-home .ds8-menu-toggle{display:none}
+body.ds8-home .na-footer{padding-top:42px;background:#191B1F;border-top:0;color:#fff}
+body.ds8-home .na-footer-inner{width:min(1240px,calc(100% - 80px));margin:0 auto;padding:0 0 30px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px}
+body.ds8-home .na-footer-brand img{width:150px;height:auto;object-fit:contain}
+body.ds8-home .na-footer-tagline{margin:10px 0 0;color:#D0D0CC;font-size:12px;line-height:1.65}
+body.ds8-home .na-footer-column h2{margin:0 0 14px;color:#fff;font-size:13px;font-weight:800}
+body.ds8-home .na-footer-column a{display:block;width:fit-content;margin:9px 0;color:#D0D0CC;font-size:12px;line-height:1.55;text-decoration:none}
+body.ds8-home .na-footer-column a:hover,body.ds8-home .na-footer-bottom a:hover{color:#F18B79}
+body.ds8-home .na-footer-bottom{width:min(1240px,calc(100% - 80px));margin:0 auto;padding:16px 0;display:flex;justify-content:space-between;gap:16px;border-top:1px solid rgba(255,255,255,.18);color:#C5C5C2;font-size:11px}
+body.ds8-home .na-footer-bottom a{color:#EAE7E0;text-decoration:none}
+@media(max-width:980px){
+ body.ds8-home .ds8-header .header-inner,body.ds8-home .na-footer-inner,body.ds8-home .na-footer-bottom{width:calc(100% - 48px)}
+ body.ds8-home .ds8-menu-toggle{display:flex;width:42px;height:42px;flex-direction:column;justify-content:center;align-items:center;gap:5px;border:1px solid #DCD8CF;border-radius:3px;background:#FFFEFB}
+ body.ds8-home .ds8-menu-toggle span{width:18px;height:2px;background:#191B1F}
+ body.ds8-home .ds8-nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 20px;background:#F4F1EA;border-bottom:1px solid #DCD8CF;box-shadow:0 14px 24px rgba(25,27,31,.08)}
+ body.ds8-home .ds8-nav.is-open{display:flex}
+ body.ds8-home .ds8-nav>a:not(.ds8-nav-cta){padding:13px 0;border-bottom:1px solid #DCD8CF;font-size:14px}
+ body.ds8-home .ds8-nav-cta{margin-top:14px}
+}
+@media(max-width:680px){
+ body.ds8-home .ds8-header .header-inner{width:calc(100% - 36px);min-height:68px}
+ body.ds8-home .ds8-brand img{width:52px;height:52px}
+ body.ds8-home .na-footer-inner,body.ds8-home .na-footer-bottom{width:calc(100% - 36px)}
+ body.ds8-home .na-footer-inner{grid-template-columns:1fr 1fr;gap:25px 18px}
+ body.ds8-home .na-footer-brand{grid-column:1/-1}
+ body.ds8-home .na-footer-bottom{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){body.ds8-home .ds8-nav-cta{transition:none}}
