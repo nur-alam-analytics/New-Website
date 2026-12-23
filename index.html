@@ -109,7 +109,7 @@
 <link rel="stylesheet" href="/assets/css/site-experience-refinement.css?v=readability-type-consistency-20261221-1">
   <link rel="stylesheet" href="/assets/css/site-typography-standard.css?v=three-tier-type-20261223-1">
   <link rel="stylesheet" href="/assets/css/pages/homepage-shell.css?v=clean-shell-20261223-1">
-    <link rel="stylesheet" href="/assets/css/pages/home-studio-redesign.css?v=premium-consistency-20261223-1">
+    <link rel="stylesheet" href="/assets/css/pages/home-studio-redesign.css?v=premium-palette-motion-20261223-1">
 </head>
 <body class="ds8-home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -265,6 +265,24 @@
     </div>
   </section>
 </main>
+
+<script>
+(() => {
+  const targets = document.querySelectorAll('.na-editorial-home > section:not(.na-hero)');
+  if (!targets.length || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('na-motion-ready');
+  targets.forEach(section => section.classList.add('na-motion-reveal'));
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  targets.forEach(section => observer.observe(section));
+})();
+</script>
 
 <footer class="na-footer" aria-label="Site footer">
   <div class="na-footer-inner">
