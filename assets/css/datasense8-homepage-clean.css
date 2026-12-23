@@ -1250,3 +1250,278 @@ html body.ds8-home main#main .ds8-final{
   html body.ds8-home main#main .service-card{padding:23px!important;min-height:0!important}
   html body.ds8-home main#main #case-studies .case-card{padding:23px!important}
 }
+
+
+/* =========================================================
+   NURALAM ANALYTICS — HOMEPAGE EDITORIAL DESIGN SYSTEM
+   A deliberate, low-noise visual hierarchy. Content preserved.
+   ========================================================= */
+html{scroll-behavior:smooth}
+body.ds8-home{
+  color:#17283e!important;
+  background:#fff!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.ds8-home .ds8-header{
+  background:rgba(255,255,255,.97)!important;
+  border-bottom:1px solid #edf0f4!important;
+  box-shadow:none!important;
+}
+body.ds8-home .ds8-header .header-inner{
+  min-height:82px!important;
+  max-width:1240px!important;
+}
+body.ds8-home .ds8-brand img{width:46px!important;height:46px!important;object-fit:contain}
+body.ds8-home .ds8-nav{gap:clamp(15px,2vw,27px)!important}
+body.ds8-home .ds8-nav a:not(.ds8-nav-cta){
+  color:#26384e!important;font-size:13px!important;font-weight:600!important;
+  letter-spacing:-.01em!important;text-decoration:none!important;
+}
+body.ds8-home .ds8-nav a:not(.ds8-nav-cta):hover{color:#f16b4b!important}
+body.ds8-home .ds8-nav .ds8-nav-cta,
+body.ds8-home .hero-actions .button-primary,
+body.ds8-home .report-preview-dashboard-link{
+  min-height:48px!important;padding:0 22px!important;border-radius:5px!important;
+  background:#f16b4b!important;color:#fff!important;box-shadow:none!important;
+  font-size:13px!important;font-weight:700!important;letter-spacing:0!important;
+}
+body.ds8-home main#main{overflow:clip}
+body.ds8-home main#main .ds8-container{
+  width:min(100% - 64px,1180px)!important;max-width:1180px!important;
+  margin-inline:auto!important;
+}
+body.ds8-home main#main > section{background:#fff!important}
+body.ds8-home main#main > section.ds8-section{
+  padding:88px 0!important;border-top:1px solid #edf0f3!important;
+}
+body.ds8-home main#main :is(h1,h2,h3,h4){
+  font-family:Manrope,Inter,sans-serif!important;color:#10233f!important;
+  font-weight:700!important;letter-spacing:-.045em!important;
+  text-wrap:balance!important;
+}
+body.ds8-home main#main h1{
+  max-width:650px!important;font-size:clamp(42px,4.3vw,58px)!important;
+  line-height:1.06!important;letter-spacing:-.055em!important;margin:0 0 23px!important;
+}
+body.ds8-home main#main h1 span{color:#f16b4b!important}
+body.ds8-home main#main h2{
+  font-size:clamp(30px,3vw,39px)!important;line-height:1.14!important;
+  max-width:760px!important;margin:0 0 16px!important;
+}
+body.ds8-home main#main h3{font-size:21px!important;line-height:1.28!important}
+body.ds8-home main#main p{color:#536274!important;line-height:1.75!important}
+body.ds8-home main#main .eyebrow,
+body.ds8-home main#main .capability-label,
+body.ds8-home main#main .tools-strip-label{
+  color:#e66b4e!important;font-size:10px!important;font-weight:750!important;
+  letter-spacing:.15em!important;line-height:1.4!important;margin:0 0 17px!important;
+}
+body.ds8-home main#main .ds8-hero{
+  padding:86px 0 74px!important;background:#fff!important;
+}
+body.ds8-home main#main .ds8-hero .hero-data-overlay{display:none!important}
+body.ds8-home main#main .ds8-hero .hero-inner{
+  display:grid!important;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)!important;
+  align-items:center!important;gap:clamp(36px,5vw,70px)!important;
+}
+body.ds8-home main#main .hero-copy{max-width:630px!important}
+body.ds8-home main#main .hero-lede{
+  max-width:570px!important;font-size:17px!important;line-height:1.8!important;
+  color:#526176!important;margin:0 0 20px!important;
+}
+body.ds8-home main#main .hero-note{
+  font-size:12px!important;font-weight:650!important;color:#34465c!important;
+  letter-spacing:.01em!important;margin:0 0 27px!important;
+}
+body.ds8-home main#main .hero-actions{gap:23px!important;align-items:center!important}
+body.ds8-home main#main .hero-actions .text-link{
+  color:#243a54!important;font-size:13px!important;font-weight:700!important;
+  text-decoration:none!important;
+}
+body.ds8-home main#main .hero-call-reassurance{
+  margin:14px 0 0!important;font-size:11px!important;color:#7b8795!important;
+}
+body.ds8-home main#main .na-hero-carousel{
+  width:100%!important;max-width:560px!important;justify-self:end!important;
+  border:1px solid #e5eaf0!important;border-radius:9px!important;
+  background:#fff!important;box-shadow:0 18px 48px rgba(16,35,63,.08)!important;
+  overflow:hidden!important;
+}
+body.ds8-home main#main .na-hero-viewport{border-radius:9px!important}
+body.ds8-home main#main .na-hero-slide img{
+  display:block!important;width:100%!important;height:auto!important;object-fit:contain!important;
+}
+body.ds8-home main#main .na-hero-controls{
+  border-top:1px solid #edf0f3!important;background:#fff!important;
+  padding:13px 17px!important;
+}
+body.ds8-home main#main .na-hero-count{color:#7d8997!important;font-size:10px!important}
+body.ds8-home main#main .ds8-credentials-band{
+  background:#fff!important;border-top:1px solid #edf0f3!important;
+  border-bottom:1px solid #edf0f3!important;padding:27px 0!important;
+}
+body.ds8-home main#main .credentials-inner{
+  display:grid!important;grid-template-columns:.9fr 1.1fr!important;gap:42px!important;
+}
+body.ds8-home main#main .capability-label,
+body.ds8-home main#main .tools-strip-label{font-size:9px!important;margin-bottom:13px!important;color:#8994a1!important}
+body.ds8-home main#main .capability-list{
+  display:flex!important;flex-wrap:wrap!important;gap:9px 20px!important;
+  margin:0!important;padding:0!important;list-style:none!important;
+}
+body.ds8-home main#main .capability-list li{
+  color:#34465c!important;font-size:12px!important;font-weight:600!important;
+}
+body.ds8-home main#main .capability-mark{display:none!important}
+body.ds8-home main#main .tools-strip-list{
+  display:flex!important;align-items:center!important;flex-wrap:wrap!important;
+  gap:13px 18px!important;margin:0!important;padding:0!important;list-style:none!important;
+}
+body.ds8-home main#main .tools-strip-list li{
+  display:flex!important;align-items:center!important;gap:7px!important;
+  color:#42536a!important;font-size:11px!important;font-weight:650!important;
+}
+body.ds8-home main#main .tools-strip-list img{width:20px!important;height:20px!important}
+body.ds8-home main#main .section-heading{
+  max-width:760px!important;margin:0 0 38px!important;
+}
+body.ds8-home main#main .section-heading>p:last-child{
+  max-width:640px!important;font-size:15px!important;line-height:1.75!important;
+}
+body.ds8-home main#main .service-grid{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:18px!important;align-items:stretch!important;
+}
+body.ds8-home main#main .service-card{
+  min-height:0!important;padding:30px!important;background:#fff!important;
+  border:1px solid #e7ebf0!important;border-radius:7px!important;
+  box-shadow:none!important;transform:none!important;
+}
+body.ds8-home main#main .service-card:hover{
+  border-color:#d5dce5!important;box-shadow:0 10px 28px rgba(16,35,63,.055)!important;
+  transform:translateY(-2px)!important;
+}
+body.ds8-home main#main .service-card-kicker,
+body.ds8-home main#main .service-card-offer,
+body.ds8-home main#main .service-feature-label{
+  font-size:9px!important;letter-spacing:.12em!important;color:#8793a1!important;
+}
+body.ds8-home main#main .service-card h3{margin:17px 0 12px!important;font-size:22px!important}
+body.ds8-home main#main .service-card p{font-size:13px!important;line-height:1.75!important}
+body.ds8-home main#main .service-card-detail{font-size:11px!important;color:#718093!important}
+body.ds8-home main#main .service-card-featured{
+  display:grid!important;grid-template-columns:1fr .82fr!important;gap:28px!important;
+  grid-column:1/-1!important;background:#10233f!important;color:#fff!important;
+  border:0!important;border-radius:8px!important;padding:34px!important;
+}
+body.ds8-home main#main .service-card-featured :is(h3,.service-card-price){color:#fff!important}
+body.ds8-home main#main .service-card-featured p,
+body.ds8-home main#main .service-card-featured li{color:#dbe4ef!important}
+body.ds8-home main#main .service-card-featured .service-feature-detail{
+  border-left:1px solid rgba(255,255,255,.17)!important;padding-left:28px!important;
+}
+body.ds8-home main#main .service-card-featured .service-card-offer{color:#ffb29d!important}
+body.ds8-home main#main .card-link,
+body.ds8-home main#main .services-section-footer a{
+  color:#e86d50!important;font-size:12px!important;font-weight:750!important;
+  text-decoration:none!important;
+}
+body.ds8-home main#main .services-section-footer{
+  display:flex!important;justify-content:space-between!important;align-items:center!important;
+  gap:20px!important;margin-top:28px!important;padding-top:18px!important;
+  border-top:1px solid #edf0f3!important;
+}
+body.ds8-home main#main #sample-report-preview .report-preview-inner{
+  display:grid!important;grid-template-columns:.78fr 1.22fr!important;
+  align-items:center!important;gap:64px!important;
+}
+body.ds8-home main#main #sample-report-preview .report-preview-artifact{
+  background:#fff!important;border:1px solid #e5eaf0!important;
+  border-radius:7px!important;box-shadow:none!important;
+}
+body.ds8-home main#main #case-studies .case-grid{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:17px!important;
+}
+body.ds8-home main#main #case-studies .case-card{
+  padding:26px!important;background:#fff!important;border:1px solid #e7ebf0!important;
+  border-radius:7px!important;box-shadow:none!important;
+}
+body.ds8-home main#main #case-studies .case-metric{
+  color:#10233f!important;font-size:38px!important;letter-spacing:-.05em!important;
+}
+body.ds8-home main#main #client-stories .client-story-slide{
+  border:1px solid #e7ebf0!important;border-radius:7px!important;
+  box-shadow:none!important;background:#fff!important;
+}
+body.ds8-home main#main #experience .experience-card,
+body.ds8-home main#main #experience .academic-credential{
+  border:1px solid #e7ebf0!important;border-radius:7px!important;
+  box-shadow:none!important;background:#fff!important;
+}
+body.ds8-home main#main #why-us{
+  background:#10233f!important;color:#fff!important;
+}
+body.ds8-home main#main #why-us :is(h2,h3){color:#fff!important}
+body.ds8-home main#main #why-us p{color:#d2dce8!important}
+body.ds8-home main#main #why-us .eyebrow{color:#ffad96!important}
+body.ds8-home main#main #why-us .principle-grid>article{
+  padding:22px 0!important;border:0!important;border-top:1px solid rgba(255,255,255,.2)!important;
+  border-radius:0!important;box-shadow:none!important;background:transparent!important;
+}
+body.ds8-home main#main #how-i-work .process-grid{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:28px!important;
+}
+body.ds8-home main#main #how-i-work .process-grid>article{
+  padding:22px 0!important;border:0!important;border-top:1px solid #dfe5eb!important;
+  border-radius:0!important;box-shadow:none!important;background:transparent!important;
+}
+body.ds8-home main#main #faq .ds8-home-faq-list details{
+  border-bottom:1px solid #e8edf2!important;padding:20px 0!important;
+}
+body.ds8-home main#main .ds8-final{
+  background:#10233f!important;padding:76px 0!important;
+}
+body.ds8-home main#main .ds8-final :is(h2,h3){color:#fff!important}
+body.ds8-home main#main .ds8-final p{color:#d4deea!important}
+body.ds8-home main#main .ds8-final .eyebrow{color:#ffad96!important}
+body.ds8-home main#main a:focus-visible,
+body.ds8-home main#main button:focus-visible{
+  outline:3px solid rgba(241,107,75,.45)!important;outline-offset:3px!important;
+}
+@media(max-width:900px){
+  body.ds8-home main#main .ds8-container{width:min(100% - 44px,760px)!important}
+  body.ds8-home main#main .ds8-hero{padding:65px 0 55px!important}
+  body.ds8-home main#main .ds8-hero .hero-inner{grid-template-columns:1fr!important;gap:34px!important}
+  body.ds8-home main#main .hero-copy{max-width:720px!important}
+  body.ds8-home main#main .na-hero-carousel{justify-self:start!important;max-width:680px!important}
+  body.ds8-home main#main .credentials-inner{grid-template-columns:1fr!important;gap:22px!important}
+  body.ds8-home main#main #sample-report-preview .report-preview-inner{grid-template-columns:1fr!important;gap:30px!important}
+  body.ds8-home main#main #case-studies .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:640px){
+  body.ds8-home .ds8-header .header-inner{min-height:70px!important}
+  body.ds8-home main#main .ds8-container{width:min(100% - 36px,560px)!important}
+  body.ds8-home main#main .ds8-hero{padding:50px 0 42px!important}
+  body.ds8-home main#main h1{font-size:39px!important;line-height:1.08!important}
+  body.ds8-home main#main h2{font-size:29px!important}
+  body.ds8-home main#main > section.ds8-section{padding:58px 0!important}
+  body.ds8-home main#main .service-grid{grid-template-columns:1fr!important;gap:13px!important}
+  body.ds8-home main#main .service-card-featured{grid-template-columns:1fr!important;gap:18px!important;padding:25px!important}
+  body.ds8-home main#main .service-card-featured .service-feature-detail{
+    border-left:0!important;border-top:1px solid rgba(255,255,255,.17)!important;
+    padding:20px 0 0!important;
+  }
+  body.ds8-home main#main #case-studies .case-grid{grid-template-columns:1fr!important}
+  body.ds8-home main#main #how-i-work .process-grid{grid-template-columns:1fr!important;gap:12px!important}
+  body.ds8-home main#main .services-section-footer{align-items:flex-start!important;flex-direction:column!important}
+  body.ds8-home main#main .hero-actions{align-items:flex-start!important;flex-direction:column!important;gap:15px!important}
+  body.ds8-home main#main .hero-actions .button-primary{width:100%!important;justify-content:center!important}
+  body.ds8-home main#main .capability-list{gap:9px 15px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body.ds8-home *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
