@@ -3,16 +3,16 @@
 <desc id="desc">A clean customer analytics dashboard with customer value metrics, segment distribution and repeat purchase trends.</desc>
 <defs>
   <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F8F7F4"/></linearGradient>
-  <linearGradient id="trend" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D94B36"/><stop offset="1" stop-color="#F29A7E"/></linearGradient>
+  <linearGradient id="trend" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C66A4A"/><stop offset="1" stop-color="#DDA18A"/></linearGradient>
 </defs>
 <rect width="1100" height="700" rx="20" fill="url(#paper)"/>
 <rect x="1" y="1" width="1098" height="698" rx="19" fill="none" stroke="#E5E1D9" stroke-width="2"/>
 <g font-family="Arial,Helvetica,sans-serif">
-  <text x="52" y="62" fill="#D94B36" font-size="16" font-weight="700" letter-spacing="3">CUSTOMER INTELLIGENCE</text>
+  <text x="52" y="62" fill="#C66A4A" font-size="16" font-weight="700" letter-spacing="3">CUSTOMER INTELLIGENCE</text>
   <text x="52" y="116" fill="#191B1F" font-size="38" font-weight="700" letter-spacing="-1.5">Understand the customers behind growth</text>
   <text x="52" y="151" fill="#6A6D72" font-size="18">A clearer view of value, repeat behaviour and retention.</text>
-  <rect x="862" y="42" width="186" height="42" rx="21" fill="#F4F1EA"/>
-  <circle cx="884" cy="63" r="5" fill="#D94B36"/>
+  <rect x="862" y="42" width="186" height="42" rx="21" fill="#E9EDE8"/>
+  <circle cx="884" cy="63" r="5" fill="#C66A4A"/>
   <text x="900" y="69" fill="#555961" font-size="14" font-weight="700">ANALYSIS PREVIEW</text>
 </g>
 <g>
@@ -23,7 +23,7 @@
 <g font-family="Arial,Helvetica,sans-serif">
   <g fill="#777A7F" font-size="15" font-weight="700" letter-spacing="1.4"><text x="78" y="228">CUSTOMERS ANALYSED</text><text x="421" y="228">AVERAGE CUSTOMER VALUE</text><text x="764" y="228">REPEAT CUSTOMER SHARE</text></g>
   <g fill="#191B1F" font-size="42" font-weight="700"><text x="78" y="283">48.3K</text><text x="421" y="283">$142</text><text x="764" y="283">38.6%</text></g>
-  <g fill="#D94B36" font-size="14" font-weight="700"><text x="78" y="304">Customer records</text><text x="421" y="304">Illustrative metric</text><text x="764" y="304">Repeat purchasers</text></g>
+  <g fill="#C66A4A" font-size="14" font-weight="700"><text x="78" y="304">Customer records</text><text x="421" y="304">Illustrative metric</text><text x="764" y="304">Repeat purchasers</text></g>
 </g>
 <rect x="52" y="344" width="476" height="326" rx="12" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
 <rect x="548" y="344" width="500" height="326" rx="12" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
@@ -40,9 +40,9 @@
   <text x="465" y="638" fill="#191B1F" font-size="16" font-weight="700" text-anchor="end">16%</text>
 </g>
 <g>
-  <rect x="80" y="484" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="484" width="86" height="9" rx="4.5" fill="#252B35"/>
-  <rect x="80" y="540" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="540" width="137" height="9" rx="4.5" fill="#D94B36"/>
-  <rect x="80" y="596" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="596" width="79" height="9" rx="4.5" fill="#7C91A8"/>
+  <rect x="80" y="484" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="484" width="86" height="9" rx="4.5" fill="#22364B"/>
+  <rect x="80" y="540" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="540" width="137" height="9" rx="4.5" fill="#C66A4A"/>
+  <rect x="80" y="596" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="596" width="79" height="9" rx="4.5" fill="#82968B"/>
   <rect x="80" y="652" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="652" width="58" height="9" rx="4.5" fill="#C8C4BB"/>
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
@@ -54,7 +54,7 @@
 </g>
 <path d="M590 560 C640 550 660 515 710 524 S785 485 830 493 S900 454 940 466 S985 438 1010 430" fill="none" stroke="url(#trend)" stroke-width="6" stroke-linecap="round"/>
 <path d="M590 594 C645 588 670 574 710 580 S785 553 830 562 S900 534 940 542 S985 520 1010 516" fill="none" stroke="#9BA9B8" stroke-width="4" stroke-linecap="round"/>
-<g fill="#D94B36"><circle cx="710" cy="524" r="5"/><circle cx="830" cy="493" r="5"/><circle cx="940" cy="466" r="5"/></g>
+<g fill="#C66A4A"><circle cx="710" cy="524" r="5"/><circle cx="830" cy="493" r="5"/><circle cx="940" cy="466" r="5"/></g>
 <g font-family="Arial,Helvetica,sans-serif" fill="#777A7F" font-size="14">
   <text x="586" y="625">JAN</text><text x="710" y="625">FEB</text><text x="830" y="625">MAR</text><text x="940" y="625">APR</text>
 </g>
