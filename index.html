@@ -11,9 +11,6 @@
 </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <title>Shopify &amp; E-commerce Analytics Consultant | Nuralam Analytics</title>
   <meta name="description" content="Turn e-commerce customer and order data into clearer decisions about repeat revenue, customer value and retention. Independent analytics consulting using SQL and Python.">
   <meta name="theme-color" content="#F4F1EA">
@@ -58,7 +55,6 @@
   </script>
 <link rel="stylesheet" href="/assets/css/site-design-system-final.css?v=sitewide-visibility-20261221-1">
   <link rel="stylesheet" href="/assets/css/chatbot.css?v=hero-particle-canvas-20261221-15">
-  <link rel="stylesheet" href="/assets/css/portrait-placement-refinement.css?v=homepage-hero-alignment-20261221-2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -108,61 +104,12 @@
   }
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://nuralamanalytics.com/#faq",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How much does an analytics project cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Fees depend on the business question, data readiness and agreed deliverables. The Repeat Revenue Diagnostic is a fixed-scope US$1,000 engagement; other projects are quoted to scope. You receive a written scope, fee and timeline before any work begins."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does a project usually take?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A focused Repeat Revenue Diagnostic typically takes 7–10 business days after the initial data check. Broader customer, marketing or inventory projects often take around 2–3 weeks, depending on scope and data condition. The timeline is agreed in advance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What data and history do I need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It depends on the question. Customer, order and product exports are a useful starting point; around 12 months or more can help reveal repeat-purchase and seasonal patterns. I first review the available fields and history, then confirm what can be analysed reliably."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you work with SQL and Python?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. I use SQL and Python where appropriate to validate, prepare and analyse data, and to build or test models when the question calls for them. You do not need to work with code—the handover focuses on clear findings, assumptions and practical recommendations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you work with Klaviyo data or alongside an agency?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. I can analyse relevant Shopify, order and Klaviyo exports when the required data is available, and I can collaborate directly with your team or work alongside an agency as its analytics specialist. Access, responsibilities and deliverables are agreed before the project starts."
-      }
-    }
-  ]
-}
-</script>
+
 
 
 <link rel="stylesheet" href="/assets/css/site-experience-refinement.css?v=readability-type-consistency-20261221-1">
   <link rel="stylesheet" href="/assets/css/site-typography-standard.css?v=three-tier-type-20261223-1">
-  <link rel="stylesheet" href="/assets/css/pages/home-hero-carousel.css?v=hero-carousel-20261223-3">
-  <link rel="stylesheet" href="/assets/css/pages/home-studio-redesign.css?v=structural-editorial-rebuild-20261223-1">
+    <link rel="stylesheet" href="/assets/css/pages/home-studio-redesign.css?v=homepage-final-clean-20261223-2">
 </head>
 <body class="ds8-home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -382,56 +329,7 @@
   window.addEventListener('resize', () => { if (window.innerWidth > 900) close(); });
 })();
 </script>
-  <script>
-(() => {
-  document.querySelectorAll('[data-client-story-carousel]').forEach(carousel => {
-    const slides = Array.from(carousel.querySelectorAll('[data-client-story-slide]'));
-    const track = carousel.querySelector('[data-client-story-track]');
-    const viewport = carousel.querySelector('[data-client-story-viewport]');
-    const previous = carousel.querySelector('[data-client-story-prev]');
-    const next = carousel.querySelector('[data-client-story-next]');
-    const count = carousel.querySelector('[data-client-story-count]');
-    const progress = carousel.querySelector('[data-client-story-progress]');
-    if (slides.length < 2 || !track || !viewport || !previous || !next || !count) return;
 
-    let active = 0;
-    let touchStartX = 0;
-    let touchStartY = 0;
-    const show = index => {
-      active = Math.max(0, Math.min(slides.length - 1, index));
-      track.style.transform = 'translate3d(-' + (active * 100) + '%, 0, 0)';
-      slides.forEach((slide, i) => {
-        const current = i === active;
-        slide.classList.toggle('is-active', current);
-        slide.setAttribute('aria-hidden', String(!current));
-        slide.inert = !current;
-      });
-      previous.disabled = active === 0;
-      next.disabled = active === slides.length - 1;
-      count.textContent = String(active + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
-      if (progress) progress.style.width = ((active + 1) / slides.length * 100) + '%';
-    };
-
-    previous.addEventListener('click', () => show(active - 1));
-    next.addEventListener('click', () => show(active + 1));
-
-    viewport.addEventListener('touchstart', event => {
-      if (!event.changedTouches.length) return;
-      touchStartX = event.changedTouches[0].clientX;
-      touchStartY = event.changedTouches[0].clientY;
-    }, { passive: true });
-    viewport.addEventListener('touchend', event => {
-      if (!event.changedTouches.length) return;
-      const dx = event.changedTouches[0].clientX - touchStartX;
-      const dy = event.changedTouches[0].clientY - touchStartY;
-      if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.25) return;
-      show(active + (dx < 0 ? 1 : -1));
-    }, { passive: true });
-
-    show(0);
-  });
-})();
-</script>
 
 
   <script src="/assets/js/home-hero-carousel.js?v=hero-carousel-20261223-3" defer></script>
