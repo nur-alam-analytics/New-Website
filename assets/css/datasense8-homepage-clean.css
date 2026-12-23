@@ -1525,3 +1525,58 @@ body.ds8-home main#main button:focus-visible{
   html{scroll-behavior:auto}
   body.ds8-home *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* FINAL CLEANUP — remove repeated visual beats and simplify the page */
+body.ds8-home main#main #client-stories{display:none!important}
+body.ds8-home main#main .ds8-credentials-band{padding:20px 0!important}
+body.ds8-home main#main .ds8-credentials-band .credentials-inner{align-items:center!important}
+body.ds8-home main#main .ds8-credentials-band .capability-list li,
+body.ds8-home main#main .ds8-credentials-band .tools-strip-list li{font-size:10px!important;color:#647286!important}
+body.ds8-home main#main .ds8-credentials-band .tools-strip-list img{width:17px!important;height:17px!important}
+body.ds8-home main#main #case-studies{background:#fff!important}
+body.ds8-home main#main #case-studies .section-heading{margin-bottom:30px!important}
+body.ds8-home main#main #case-studies .case-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;border-top:1px solid #e7ebf0!important;border-bottom:1px solid #e7ebf0!important}
+body.ds8-home main#main #case-studies .case-card{
+  border:0!important;border-right:1px solid #e7ebf0!important;border-radius:0!important;
+  padding:25px 24px!important;background:#fff!important;
+}
+body.ds8-home main#main #case-studies .case-card:last-child{border-right:0!important}
+body.ds8-home main#main #case-studies .case-card:hover{box-shadow:none!important;transform:none!important}
+body.ds8-home main#main #case-studies .case-label,
+body.ds8-home main#main #case-studies .case-context{font-size:9px!important;letter-spacing:.08em!important}
+body.ds8-home main#main #case-studies .case-metric{font-size:34px!important}
+body.ds8-home main#main #case-studies .case-signal-points{display:none!important}
+body.ds8-home main#main #experience .experience-journey{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:0!important;border-top:1px solid #e7ebf0!important;border-bottom:1px solid #e7ebf0!important;
+}
+body.ds8-home main#main #experience .experience-card{
+  border:0!important;border-right:1px solid #e7ebf0!important;border-radius:0!important;
+  padding:25px!important;background:#fff!important;
+}
+body.ds8-home main#main #experience .experience-card:last-child{border-right:0!important}
+body.ds8-home main#main #experience .academic-foundation{margin-top:34px!important}
+body.ds8-home main#main #experience .academic-credentials{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:0!important;border-top:1px solid #e7ebf0!important;
+}
+body.ds8-home main#main #experience .academic-credential{
+  border:0!important;border-bottom:1px solid #e7ebf0!important;border-radius:0!important;
+  padding:20px 15px 20px 0!important;background:#fff!important;
+}
+body.ds8-home main#main #why-us .principle-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:34px!important}
+body.ds8-home main#main #why-us .principle-grid>article{padding:18px 0 0!important}
+body.ds8-home main#main #how-i-work .process-grid>article{padding-top:18px!important}
+body.ds8-home main#main .ds8-home-faq-list{max-width:850px!important}
+body.ds8-home main#main .ds8-home-faq-list summary{font-size:15px!important;font-weight:650!important;color:#1b3049!important}
+body.ds8-home main#main .ds8-home-faq-list details p{max-width:740px!important;font-size:13px!important}
+body.ds8-home main#main .ds8-final .final-inner{align-items:center!important}
+@media(max-width:760px){
+ body.ds8-home main#main #case-studies .case-grid,
+ body.ds8-home main#main #experience .experience-journey{grid-template-columns:1fr!important}
+ body.ds8-home main#main #case-studies .case-card,
+ body.ds8-home main#main #experience .experience-card{border-right:0!important;border-bottom:1px solid #e7ebf0!important}
+ body.ds8-home main#main #experience .academic-credentials{grid-template-columns:1fr!important}
+ body.ds8-home main#main #why-us .principle-grid{grid-template-columns:1fr!important;gap:15px!important}
+}
