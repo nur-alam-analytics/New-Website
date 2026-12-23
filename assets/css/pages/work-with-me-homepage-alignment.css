@@ -37,6 +37,39 @@ body.work-with-me-page header.site-header{
 body.work-with-me-page header.site-header>.nav-shell{
   width:min(1240px,calc(100% - 80px));height:82px;min-height:82px;
 }
+
+/* Match the homepage's compact symbol mark and navigation proportions. */
+body.work-with-me-page header.site-header a.brand,
+body.work-with-me-page header.site-header .brand{
+  display:flex!important;flex:0 0 64px!important;width:64px!important;min-width:64px!important;
+  max-width:64px!important;height:64px!important;min-height:64px!important;
+}
+body.work-with-me-page header.site-header img.brand-logo,
+body.work-with-me-page header.site-header .brand-logo{
+  display:block!important;flex:0 0 64px!important;width:64px!important;height:64px!important;
+  min-width:64px!important;max-width:64px!important;min-height:64px!important;max-height:64px!important;
+  object-fit:contain!important;object-position:center!important;
+}
+body.work-with-me-page header.site-header nav#site-navigation{
+  gap:clamp(12px,1.55vw,22px)!important;
+}
+body.work-with-me-page header.site-header button.menu.menu-toggle{
+  width:44px!important;height:44px!important;min-width:44px!important;
+  border:1px solid var(--wm-line)!important;border-radius:2px!important;
+}
+@media(max-width:760px){
+ body.work-with-me-page header.site-header a.brand,
+ body.work-with-me-page header.site-header .brand{
+  flex-basis:60px!important;width:60px!important;min-width:60px!important;max-width:60px!important;
+  height:60px!important;min-height:60px!important;
+ }
+ body.work-with-me-page header.site-header img.brand-logo,
+ body.work-with-me-page header.site-header .brand-logo{
+  flex-basis:60px!important;width:60px!important;height:60px!important;min-width:60px!important;
+  max-width:60px!important;min-height:60px!important;max-height:60px!important;
+ }
+}
+
 body.work-with-me-page header.site-header nav#site-navigation>a:not(.nav-cta){
   color:#34363B!important;font-family:Inter,Arial,sans-serif!important;
   font-size:13px!important;font-weight:700!important;
