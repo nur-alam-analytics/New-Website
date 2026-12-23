@@ -590,3 +590,51 @@ body :is(footer,.na-footer,.ds8-footer,.site-footer) :is(.foot-heading,.footer-h
   body.explorer-page main .ex-dashboard{padding:16px!important}
   body.sample-diagnostic-page main .grid-two{grid-template-columns:1fr!important}
 }
+
+
+/* Final accent and control audit: remove remaining legacy blue/purple emphasis. */
+body main :is(h1,h2,h3,h4) em{
+  color:var(--na-accent)!important;
+  font-style:normal;
+}
+body main :is(.eyebrow,.section-eyebrow,.overline,.kicker,.story-kicker,.privacy-date,.card-index,.panel-label,.metric-label,.chart-label,.tag,.num,.number,.visual-kicker,.study-kicker,.portfolio-label){
+  font-family:Inter,Arial,sans-serif!important;
+}
+body.case-studies-index main .hero-actions .button,
+body.case-studies-index main .cta-section .button,
+body.contact-page main :is(.contact-hero .button,.contact-bottom .button),
+body.sample-analysis-page main .hero-actions .button,
+body.sample-diagnostic-page main .actions .button,
+body.customer-economics-dashboard main .footer-cta .button,
+body.explorer-page main .ex-cta .button{
+  background:var(--na-accent)!important;
+  border:1px solid var(--na-accent)!important;
+  color:#fff!important;
+  border-radius:5px!important;
+  box-shadow:none!important;
+}
+body.case-studies-index main .hero-actions .button:hover,
+body.case-studies-index main .cta-section .button:hover,
+body.contact-page main :is(.contact-hero .button,.contact-bottom .button):hover,
+body.sample-analysis-page main .hero-actions .button:hover,
+body.sample-diagnostic-page main .actions .button:hover,
+body.customer-economics-dashboard main .footer-cta .button:hover,
+body.explorer-page main .ex-cta .button:hover{
+  background:var(--na-accent-dark)!important;
+  border-color:var(--na-accent-dark)!important;
+}
+body.case-studies-index main .text-link,
+body.case-studies-index main .card-link,
+body.contact-page main .email-link,
+body.privacy-page main a,
+body.sample-analysis-page main a:not(.button):not(.btn),
+body.sample-diagnostic-page main a:not(.button):not(.btn){
+  color:var(--na-accent-dark)!important;
+}
+body.case-studies-index main .study-card:not(.featured) .card-top,
+body.case-studies-index main .study-card:not(.featured) .metrics span{
+  color:var(--na-muted)!important;
+}
+body.sample-diagnostic-page main .metric strong{color:var(--na-ink)!important}
+body.customer-economics-dashboard main .dash .bars .bar:before,
+body.explorer-page main .ex-track:before{background:var(--na-accent)!important}
