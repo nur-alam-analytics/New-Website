@@ -1,1 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-labelledby="t d"><title id="t">Customer Intelligence</title><desc id="d">Illustrative ecommerce analytics dashboard in navy, orange and white.</desc><rect width="1100" height="620" rx="22" fill="#fff"/><g font-family="Arial,Helvetica,sans-serif" fill="#10233f"><text x="42" y="54" font-size="17" font-weight="700" letter-spacing="2">CUSTOMER INTELLIGENCE</text><text x="42" y="112" font-size="38" font-weight="700">Know your customers</text><text x="42" y="145" font-size="17" fill="#5b6879">Turn customer and order data into actionable insight.</text></g><g fill="#fff" stroke="#e1e7ef" stroke-width="2"><rect x="42" y="184" width="318" height="105" rx="12"/><rect x="378" y="184" width="318" height="105" rx="12"/><rect x="714" y="184" width="344" height="105" rx="12"/><rect x="42" y="310" width="490" height="265" rx="12"/><rect x="550" y="310" width="508" height="265" rx="12"/></g><g font-family="Arial,Helvetica,sans-serif" fill="#647187" font-size="15"><text x="64" y="216">CUSTOMERS</text><text x="400" y="216">CUSTOMER VALUE</text><text x="736" y="216">SEGMENTS</text></g><g font-family="Arial,Helvetica,sans-serif" fill="#10233f" font-size="35" font-weight="700"><text x="64" y="262">48.3K</text><text x="400" y="262">$142</text><text x="736" y="262">4 groups</text></g><g font-family="Arial,Helvetica,sans-serif" fill="#10233f"><text x="66" y="347" font-size="20" font-weight="700">Customer segments</text><text x="574" y="347" font-size="20" font-weight="700">Purchase behaviour</text></g><g transform="translate(180 452)"><circle r="76" fill="none" stroke="#e8edf4" stroke-width="28"/><circle r="76" fill="none" stroke="#10233f" stroke-width="28" stroke-dasharray="120 358" transform="rotate(-90)"/><circle r="76" fill="none" stroke="#f16b4b" stroke-width="28" stroke-dasharray="92 386" stroke-dashoffset="-126" transform="rotate(-90)"/><circle r="76" fill="none" stroke="#3d83c9" stroke-width="28" stroke-dasharray="75 403" stroke-dashoffset="-224" transform="rotate(-90)"/></g><g font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#34445b"><circle cx="300" cy="414" r="6" fill="#10233f"/><text x="316" y="419">High value · 24%</text><circle cx="300" cy="451" r="6" fill="#f16b4b"/><text x="316" y="456">Growing · 38%</text><circle cx="300" cy="488" r="6" fill="#3d83c9"/><text x="316" y="493">At risk · 22%</text><circle cx="300" cy="525" r="6" fill="#d8e0ea"/><text x="316" y="530">Other · 16%</text></g><g stroke="#e7edf4" stroke-width="2"><path d="M590 515H1018M590 465H1018M590 415H1018M590 365H1018"/></g><g fill="none" stroke="#10233f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M600 485L680 458L760 470L840 420L920 398L1000 370"/></g><g fill="none" stroke="#f16b4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M600 520L680 500L760 480L840 490L920 462L1000 448"/></g><g fill="#10233f"><circle cx="600" cy="485" r="6"/><circle cx="760" cy="470" r="6"/><circle cx="1000" cy="370" r="6"/></g><g font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#68778a"><text x="590" y="548">JAN</text><text x="730" y="548">MAR</text><text x="870" y="548">MAY</text><text x="990" y="548">JUN</text></g><rect x="42" y="588" width="1016" height="3" rx="2" fill="#f16b4b"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" role="img" aria-labelledby="title desc">
+<title id="title">Customer intelligence analysis preview</title>
+<desc id="desc">A clean customer analytics dashboard with customer value metrics, segment distribution and repeat purchase trends.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F8F7F4"/></linearGradient>
+  <linearGradient id="trend" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D94B36"/><stop offset="1" stop-color="#F29A7E"/></linearGradient>
+</defs>
+<rect width="1100" height="700" rx="20" fill="url(#paper)"/>
+<rect x="1" y="1" width="1098" height="698" rx="19" fill="none" stroke="#E5E1D9" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="52" y="62" fill="#D94B36" font-size="16" font-weight="700" letter-spacing="3">CUSTOMER INTELLIGENCE</text>
+  <text x="52" y="116" fill="#191B1F" font-size="38" font-weight="700" letter-spacing="-1.5">Understand the customers behind growth</text>
+  <text x="52" y="151" fill="#6A6D72" font-size="18">A clearer view of value, repeat behaviour and retention.</text>
+  <rect x="862" y="42" width="186" height="42" rx="21" fill="#F4F1EA"/>
+  <circle cx="884" cy="63" r="5" fill="#D94B36"/>
+  <text x="900" y="69" fill="#555961" font-size="14" font-weight="700">ANALYSIS PREVIEW</text>
+</g>
+<g>
+  <rect x="52" y="190" width="310" height="126" rx="12" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
+  <rect x="395" y="190" width="310" height="126" rx="12" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
+  <rect x="738" y="190" width="310" height="126" rx="12" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <g fill="#777A7F" font-size="15" font-weight="700" letter-spacing="1.4"><text x="78" y="228">CUSTOMERS ANALYSED</text><text x="421" y="228">AVERAGE CUSTOMER VALUE</text><text x="764" y="228">REPEAT CUSTOMER SHARE</text></g>
+  <g fill="#191B1F" font-size="42" font-weight="700"><text x="78" y="283">48.3K</text><text x="421" y="283">$142</text><text x="764" y="283">38.6%</text></g>
+  <g fill="#D94B36" font-size="14" font-weight="700"><text x="78" y="304">Customer records</text><text x="421" y="304">Illustrative metric</text><text x="764" y="304">Repeat purchasers</text></g>
+</g>
+<rect x="52" y="344" width="476" height="304" rx="12" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
+<rect x="548" y="344" width="500" height="304" rx="12" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="80" y="388" fill="#191B1F" font-size="22" font-weight="700">Customer segments</text>
+  <text x="80" y="416" fill="#777A7F" font-size="15">Share of customers by value group</text>
+  <text x="80" y="470" fill="#4C5056" font-size="16">High value</text>
+  <text x="80" y="526" fill="#4C5056" font-size="16">Growing</text>
+  <text x="80" y="582" fill="#4C5056" font-size="16">At risk</text>
+  <text x="80" y="638" fill="#4C5056" font-size="16">Other</text>
+  <text x="465" y="470" fill="#191B1F" font-size="16" font-weight="700" text-anchor="end">24%</text>
+  <text x="465" y="526" fill="#191B1F" font-size="16" font-weight="700" text-anchor="end">38%</text>
+  <text x="465" y="582" fill="#191B1F" font-size="16" font-weight="700" text-anchor="end">22%</text>
+  <text x="465" y="638" fill="#191B1F" font-size="16" font-weight="700" text-anchor="end">16%</text>
+</g>
+<g>
+  <rect x="80" y="484" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="484" width="86" height="9" rx="4.5" fill="#252B35"/>
+  <rect x="80" y="540" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="540" width="137" height="9" rx="4.5" fill="#D94B36"/>
+  <rect x="80" y="596" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="596" width="79" height="9" rx="4.5" fill="#7C91A8"/>
+  <rect x="80" y="652" width="360" height="9" rx="4.5" fill="#F0EEE9"/><rect x="80" y="652" width="58" height="9" rx="4.5" fill="#C8C4BB"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="576" y="388" fill="#191B1F" font-size="22" font-weight="700">Repeat purchase trend</text>
+  <text x="576" y="416" fill="#777A7F" font-size="15">Illustrative monthly customer activity</text>
+</g>
+<g stroke="#ECE9E3" stroke-width="2">
+  <path d="M586 474H1010M586 526H1010M586 578H1010"/>
+</g>
+<path d="M590 560 C640 550 660 515 710 524 S785 485 830 493 S900 454 940 466 S985 438 1010 430" fill="none" stroke="url(#trend)" stroke-width="6" stroke-linecap="round"/>
+<path d="M590 594 C645 588 670 574 710 580 S785 553 830 562 S900 534 940 542 S985 520 1010 516" fill="none" stroke="#9BA9B8" stroke-width="4" stroke-linecap="round"/>
+<g fill="#D94B36"><circle cx="710" cy="524" r="5"/><circle cx="830" cy="493" r="5"/><circle cx="940" cy="466" r="5"/></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#777A7F" font-size="14">
+  <text x="586" y="625">JAN</text><text x="710" y="625">FEB</text><text x="830" y="625">MAR</text><text x="940" y="625">APR</text>
+</g>
+</svg>
