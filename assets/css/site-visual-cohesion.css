@@ -1,0 +1,323 @@
+/* NURALAM ANALYTICS — FINAL SITE VISUAL SYSTEM
+   One editorial palette and layout foundation across every page.
+   Page-specific information architecture is preserved. */
+:root{
+  --na-bg:#F4F1EA;
+  --na-paper:#FFFEFB;
+  --na-ink:#191B1F;
+  --na-copy:#575B61;
+  --na-muted:#74777B;
+  --na-line:#DCD8CF;
+  --na-accent:#E44D36;
+  --na-accent-dark:#C83B28;
+  --na-dark:#191B1F;
+  --na-dark-soft:#25282E;
+  --na-blush:#F1DCD5;
+  --na-content:1180px;
+  --na-gutter:clamp(20px,5vw,72px);
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  margin:0;
+  background:var(--na-bg)!important;
+  color:var(--na-copy)!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:16px;
+  line-height:1.68;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body :is(main,.page-main){color:var(--na-copy)}
+body main :is(h1,h2,h3,h4,h5,h6),
+body :is(.article-hero h1,.privacy-hero h1,.contact-hero h1){
+  color:var(--na-ink)!important;
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+  font-weight:700;
+  letter-spacing:-.04em;
+  text-wrap:balance;
+}
+body main h1{font-size:clamp(2.5rem,5vw,4.55rem);line-height:1.06;letter-spacing:-.055em}
+body main h2{font-size:clamp(1.85rem,3.25vw,2.85rem);line-height:1.12}
+body main h3{font-size:clamp(1.18rem,1.8vw,1.55rem);line-height:1.25}
+body main :is(p,li,dd,dt,figcaption,blockquote){color:var(--na-copy)}
+body main :is(.eyebrow,.section-eyebrow,.overline,.kicker,.story-kicker,.privacy-date){
+  color:var(--na-accent-dark)!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:10px;
+  font-weight:750;
+  letter-spacing:.13em;
+  line-height:1.5;
+  text-transform:uppercase;
+}
+body main a{ text-underline-offset:4px; }
+body main a:not(.button):not(.btn):not(.cta-button):not([class*="primary"]):hover{color:var(--na-accent-dark)}
+body :is(button,.button,.btn,.button-primary,.btn-primary,.primary-button,.cta-button){
+  font-family:Inter,Arial,sans-serif!important;
+  font-weight:700;
+  letter-spacing:-.01em;
+}
+body main :is(.button,.btn,.button-primary,.btn-primary,.primary-button,.cta-button){
+  border-radius:5px!important;
+  box-shadow:none!important;
+}
+body main :is(.button-primary,.btn-primary,.primary-button,.cta-button){
+  background:var(--na-accent)!important;border-color:var(--na-accent)!important;color:#fff!important;
+}
+body main :is(.button-primary,.btn-primary,.primary-button,.cta-button):hover{
+  background:var(--na-accent-dark)!important;border-color:var(--na-accent-dark)!important;color:#fff!important;
+}
+body :is(input,select,textarea){
+  color:var(--na-ink)!important;background:var(--na-paper)!important;
+  border:1px solid var(--na-line)!important;border-radius:6px!important;
+}
+body :is(input,select,textarea):focus{border-color:var(--na-accent)!important;outline:3px solid rgba(228,77,54,.13)!important}
+body :is(table,th,td){border-color:var(--na-line)}
+::selection{background:var(--na-blush);color:var(--na-ink)}
+:focus-visible{outline:3px solid rgba(228,77,54,.55);outline-offset:3px}
+
+/* Shared header, brand and navigation */
+body :is(header.site-header,header.ds8-header,.site-header,.ds8-header){
+  background:rgba(244,241,234,.97)!important;
+  border-bottom:1px solid var(--na-line)!important;
+  box-shadow:none!important;
+  backdrop-filter:blur(14px);
+}
+body :is(header.site-header,header.ds8-header) nav a:not(.nav-cta):not(.ds8-nav-cta){
+  color:var(--na-ink)!important;font-family:Inter,Arial,sans-serif!important;
+  font-size:13px;font-weight:650;letter-spacing:-.01em;
+}
+body :is(header.site-header,header.ds8-header) nav a:not(.nav-cta):not(.ds8-nav-cta):hover{color:var(--na-accent-dark)!important}
+body :is(header.site-header,header.ds8-header) :is(.nav-cta,.ds8-nav-cta){
+  min-height:44px;padding-inline:17px;border:1px solid var(--na-accent)!important;
+  border-radius:5px!important;background:var(--na-accent)!important;
+  color:#fff!important;font-size:12px;font-weight:750;text-decoration:none;
+}
+body :is(header.site-header,header.ds8-header) :is(.nav-cta,.ds8-nav-cta):hover{
+  background:var(--na-accent-dark)!important;border-color:var(--na-accent-dark)!important;
+}
+body :is(header.site-header,header.ds8-header) :is(.menu-toggle,.ds8-menu-toggle){
+  border:1px solid var(--na-line)!important;border-radius:5px!important;
+  background:var(--na-paper)!important;color:var(--na-ink)!important;
+}
+body :is(header.site-header,header.ds8-header) :is(.menu-toggle,.ds8-menu-toggle) span{background:var(--na-ink)!important}
+
+/* Consistent page frame and editorial rhythm */
+body main :is(.wrap,.container,.ds8-container,.na-wrap,.content-wrap){
+  max-width:var(--na-content);
+}
+body main :is(.section,.section-inner,.content-section){
+  scroll-margin-top:90px;
+}
+body main :is(.card,.service-card,.case-study-card,.blog-card,.insight-card,.contact-card,.pricing-card,.tool-card,.sidebar-card,.article-metric-grid>div,.formula-card,.article-callout){
+  border-color:var(--na-line)!important;
+  box-shadow:0 8px 24px rgba(25,27,31,.045)!important;
+}
+body main :is(.service-card,.case-study-card,.blog-card,.insight-card,.contact-card,.pricing-card,.tool-card,.sidebar-card){
+  border-radius:9px!important;background:var(--na-paper)!important;
+}
+
+/* Services: warm editorial canvas, paper offer panels, charcoal close */
+body.ds8-services-page{background:var(--na-bg)!important}
+body.ds8-services-page main .ds8-services-hero{background:var(--na-bg)!important}
+body.ds8-services-page main .ds8-services-hero h1{color:var(--na-ink)!important}
+body.ds8-services-page main .ds8-services-hero h1 span{color:var(--na-accent)!important}
+body.ds8-services-page main .ds8-services-hero .eyebrow{color:var(--na-accent-dark)!important}
+body.ds8-services-page main .ds8-services-intro{color:var(--na-copy)!important}
+body.ds8-services-page main .ds8-offers{background:var(--na-paper)!important}
+body.ds8-services-page main .ds8-offer{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:9px!important;box-shadow:0 8px 24px rgba(25,27,31,.045)!important;
+}
+body.ds8-services-page main .ds8-offer h2,
+body.ds8-services-page main .ds8-offer-bottom strong{color:var(--na-ink)!important}
+body.ds8-services-page main .ds8-offer p,
+body.ds8-services-page main .ds8-offer li{color:var(--na-copy)!important}
+body.ds8-services-page main .ds8-offer-meta,
+body.ds8-services-page main .ds8-offer-meta span{color:var(--na-muted)!important}
+body.ds8-services-page main .ds8-offer-meta span:first-child{color:var(--na-accent-dark)!important}
+body.ds8-services-page main .ds8-offer-bottom{border-top-color:var(--na-line)!important}
+body.ds8-services-page main .ds8-offer-bottom a{color:var(--na-accent-dark)!important}
+body.ds8-services-page main .ds8-services-faq{background:var(--na-bg)!important}
+body.ds8-services-page main .ds8-faq-list details{border-color:var(--na-line)!important}
+body.ds8-services-page main .ds8-faq-list summary{color:var(--na-ink)!important}
+body.ds8-services-page main .ds8-faq-list details p{color:var(--na-copy)!important}
+body.ds8-services-page main .ds8-final{background:var(--na-dark)!important}
+body.ds8-services-page main .ds8-final h2{color:#fff!important}
+body.ds8-services-page main .ds8-final p:not(.eyebrow){color:#D8D8D3!important}
+body.ds8-services-page main .ds8-final .eyebrow{color:#F18B79!important}
+
+/* Work With Me: exact homepage palette, with its existing dark decision panel */
+body.work-with-me-page{background:var(--na-bg)!important}
+body.work-with-me-page main{background:var(--na-bg)!important}
+body.work-with-me-page main .hero{background:var(--na-bg)!important}
+body.work-with-me-page main .hero :is(h1,h2,h3){color:var(--na-ink)!important}
+body.work-with-me-page main .hero .eyebrow{color:var(--na-accent-dark)!important}
+body.work-with-me-page main .hero p{color:var(--na-copy)!important}
+body.work-with-me-page main .work-intro-panel{background:var(--na-dark)!important;border-color:var(--na-dark)!important;box-shadow:none!important}
+body.work-with-me-page main .work-intro-panel :is(h2,h3,strong){color:#fff!important}
+body.work-with-me-page main .work-intro-panel p,
+body.work-with-me-page main .work-intro-panel span{color:#D8D8D3!important}
+body.work-with-me-page main .section.diagnostic{background:#ECE8DF!important}
+body.work-with-me-page main .section.services,
+body.work-with-me-page main .section.fit{background:var(--na-paper)!important}
+body.work-with-me-page main .section.process{background:var(--na-bg)!important}
+body.work-with-me-page main .final-cta{background:var(--na-dark)!important}
+body.work-with-me-page main .final-cta :is(h2,h3){color:#fff!important}
+body.work-with-me-page main .final-cta p{color:#D8D8D3!important}
+body.work-with-me-page main .final-cta .eyebrow{color:#F18B79!important}
+
+/* Insights index and articles: unify former blue-grey/orange system */
+body.ds8-blog-index{background:var(--na-bg)!important}
+body.ds8-blog-index main{background:var(--na-bg)!important}
+body.ds8-blog-index main :is(.blog-feature,.blog-question-card,.blog-principles,.blog-card,.blog-decision){border-color:var(--na-line)!important}
+body.ds8-blog-index main :is(.blog-feature,.blog-question-card,.blog-principles,.blog-card){background:var(--na-paper)!important}
+body.ds8-blog-index main :is(.blog-read-link,.blog-feature h3 a){color:var(--na-accent-dark)!important}
+body.ds8-blog-index main .ds8-final{background:var(--na-dark)!important}
+body.ds8-blog-index main .ds8-final h2{color:#fff!important}
+body.ds8-blog-index main .ds8-final p:not(.eyebrow){color:#D8D8D3!important}
+body.ds8-blog-index main .ds8-final .eyebrow{color:#F18B79!important}
+body.ds8-article-page{background:var(--na-bg)!important;color:var(--na-copy)!important}
+body.ds8-article-page .article-hero{
+  background:var(--na-bg)!important;border-bottom:1px solid var(--na-line)!important;
+}
+body.ds8-article-page .article-hero h1,
+body.ds8-article-page .article-body h2,
+body.ds8-article-page .article-body .article-intro,
+body.ds8-article-page .formula,
+body.ds8-article-page .formula-label,
+body.ds8-article-page .article-callout>strong,
+body.ds8-article-page .sidebar-card h3,
+body.ds8-article-page .cta h2{color:var(--na-ink)!important}
+body.ds8-article-page .article-hero h1 em{color:var(--na-accent)!important}
+body.ds8-article-page :is(.article-lead,.article-body,.article-body p,.article-body li,.sidebar-card p,.cta p,.article-meta){color:var(--na-copy)!important}
+body.ds8-article-page :is(.article-body a,.article-sidebar a){color:var(--na-accent-dark)!important}
+body.ds8-article-page :is(.formula-card,.article-callout,.article-metric-grid div,.sidebar-card){
+  background:var(--na-paper)!important;border-color:var(--na-line)!important;border-radius:9px!important;
+}
+body.ds8-article-page :is(.article-metric-grid strong,.formula,.formula-label){color:var(--na-ink)!important}
+body.ds8-article-page .article-next{background:var(--na-dark)!important;border-color:var(--na-dark)!important}
+body.ds8-article-page .article-next :is(h2,h3){color:#fff!important}
+body.ds8-article-page .article-next p{color:#D8D8D3!important}
+body.ds8-article-page .article-next .eyebrow{color:#F18B79!important}
+body.ds8-article-page .article-next a:not(.btn){color:#F1A08E!important}
+body.ds8-article-page :is(.article-next .btn,.cta .btn){background:var(--na-accent)!important;border-color:var(--na-accent)!important;color:#fff!important}
+body.ds8-article-page .cta{background:var(--na-bg)!important;border-top-color:var(--na-line)!important}
+body.ds8-article-page .article-author{border-top-color:var(--na-line)!important}
+
+/* Case studies: replace the unrelated electric-blue system with terracotta.
+   Keep analytical charts dark for contrast, but make the page canvas editorial. */
+body.story-case-study,body.repeat-revenue-case{
+  --portfolio-blue:var(--na-accent);
+  --rr-accent:var(--na-accent);
+  --blue:var(--na-accent);
+  --green:var(--na-accent);
+  background:var(--na-bg)!important;color:var(--na-copy)!important;
+  font-family:Inter,Arial,sans-serif!important;
+}
+body.story-case-study main,body.repeat-revenue-case main{background:var(--na-bg)!important}
+body.story-case-study :is(.hero,.rr-hero){
+  background:var(--na-bg)!important;border-bottom:1px solid var(--na-line)!important;
+}
+body.story-case-study :is(.hero h1,.hero h2,.head h2,.section h2,.section h3,.story-context h2),
+body.repeat-revenue-case :is(.rr-hero h1,.rr-section h2,.rr-section h3){color:var(--na-ink)!important}
+body.story-case-study :is(.eyebrow,.story-kicker,.step>b,.validation>span,.limit>span){color:var(--na-accent-dark)!important}
+body.story-case-study :is(.lead,.story-lead,.head p,.section p,.story-context p),
+body.repeat-revenue-case .rr-intro{color:var(--na-copy)!important}
+body.story-case-study :is(.section,.story-context,.metrics),
+body.repeat-revenue-case .rr-section{background:transparent!important;border-color:var(--na-line)!important}
+body.story-case-study :is(.mini,.step,.validation,.story-item,.hero-card,.panel,.limit,.metric),
+body.repeat-revenue-case :is(.rr-metrics>div,.rr-callout,.rr-insight,.rr-action-card){
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:9px!important;box-shadow:0 8px 24px rgba(25,27,31,.045)!important;
+  color:var(--na-copy)!important;
+}
+body.story-case-study :is(.mini h3,.step h3,.validation h3,.story-item h3,.hero-card h2,.metric strong),
+body.repeat-revenue-case :is(.rr-metrics strong,.rr-callout b,.rr-insight b){color:var(--na-ink)!important}
+body.story-case-study :is(.mini p,.step p,.validation p,.story-item p,.hero-card p,.metric span),
+body.repeat-revenue-case :is(.rr-metrics span,.rr-small,.rr-callout p,.rr-insight p){color:var(--na-copy)!important}
+body.story-case-study .hero-card{background:var(--na-dark)!important;border-color:var(--na-dark)!important}
+body.story-case-study .hero-card :is(h2,strong,.big){color:#fff!important}
+body.story-case-study .hero-card p{color:#D8D8D3!important}
+body.story-case-study .hero-card .eyebrow{color:#F18B79!important}
+body.story-case-study :is(.table-wrap,.ss-table-wrap,.rr-table-wrap){background:var(--na-paper)!important;border:1px solid var(--na-line)!important;border-radius:9px!important}
+body.story-case-study table,body.repeat-revenue-case table{background:var(--na-paper)!important;color:var(--na-copy)!important}
+body.story-case-study th,body.repeat-revenue-case th{background:#EEEAE2!important;color:var(--na-ink)!important;border-color:var(--na-line)!important}
+body.story-case-study td,body.repeat-revenue-case td{background:var(--na-paper)!important;color:var(--na-copy)!important;border-color:var(--na-line)!important}
+body.story-case-study :is(.chart,.visual-card,.cdnow-figure,.marketing-visual,.rr-chart){
+  background:#22262C!important;border:1px solid #383D45!important;border-radius:9px!important;
+}
+body.story-case-study :is(.chart-title,.chart-title strong){color:#fff!important}
+body.story-case-study :is(.chart-title span,.chart-foot,.metric-notes,.visual-source,.source){color:#C5C5C0!important}
+body.story-case-study .track{background:#E6E1D8!important}
+body.story-case-study .fill{background:var(--na-accent)!important}
+body.story-case-study :is(.cta,.final-cta,.rr-cta){
+  background:var(--na-dark)!important;border:1px solid var(--na-dark)!important;
+  border-left:3px solid var(--na-accent)!important;border-radius:9px!important;box-shadow:none!important;
+}
+body.story-case-study :is(.cta h2,.cta h3,.cta p,.final-cta h2,.final-cta p,.rr-cta h2,.rr-cta p){color:#fff!important}
+body.story-case-study :is(.cta .btn,.final-cta .btn,.rr-cta .rr-button){
+  background:var(--na-accent)!important;border-color:var(--na-accent)!important;color:#fff!important;border-radius:5px!important;
+}
+body.story-case-study .artifact-grid a{background:var(--na-paper)!important;border:1px solid var(--na-line)!important;border-radius:8px!important;color:var(--na-ink)!important}
+body.story-case-study .artifact-grid small{color:var(--na-muted)!important}
+body.story-case-study :is(.site-footer,footer){background:var(--na-dark)!important}
+body.story-case-study :is(.site-footer a,footer a){color:#E4E1DA!important}
+body.story-case-study :is(.site-footer a:hover,footer a:hover){color:#F1A08E!important}
+body.story-case-study .foot-heading{color:#F18B79!important}
+
+/* Contact, privacy, diagnostic, pricing and analytical tools */
+body.contact-page,body.privacy-page,body.sample-diagnostic-page,body.customer-economics-dashboard,body.explorer-page,body.dr-page,body.ds8-pricing-page{
+  background:var(--na-bg)!important;color:var(--na-copy)!important;
+}
+body.contact-page .contact-hero,body.privacy-page .privacy-hero{background:var(--na-bg)!important;border-bottom:1px solid var(--na-line)!important}
+body.contact-page .contact-hero :is(h1,em),body.privacy-page .privacy-hero h1{color:var(--na-ink)!important}
+body.contact-page .contact-hero h1 em{color:var(--na-accent)!important}
+body.contact-page :is(.eyebrow,.card-index),body.privacy-page .privacy-date{color:var(--na-accent-dark)!important}
+body.contact-page :is(.contact-card,.booking-card){background:var(--na-paper)!important;border-color:var(--na-line)!important;border-radius:9px!important;box-shadow:0 8px 24px rgba(25,27,31,.045)!important}
+body.contact-page :is(.contact-card h3,.aside-block h3){color:var(--na-ink)!important}
+body.contact-page :is(.contact-card p,.aside-block p,.aside-block li){color:var(--na-copy)!important}
+body.contact-page :is(.email-link,.aside-block a){color:var(--na-accent-dark)!important}
+body.contact-page .contact-bottom{background:var(--na-dark)!important}
+body.contact-page .contact-bottom :is(h2,h3){color:#fff!important}
+body.contact-page .contact-bottom p{color:#D8D8D3!important}
+body.contact-page .contact-bottom .eyebrow{color:#F18B79!important}
+body.privacy-page .privacy-content{color:var(--na-copy)!important}
+body.privacy-page .privacy-content h2{color:var(--na-ink)!important;border-color:var(--na-line)!important}
+body.privacy-page .privacy-content :is(p,li){color:var(--na-copy)!important}
+body.privacy-page .privacy-content a{color:var(--na-accent-dark)!important}
+body.privacy-page .privacy-content>p:last-child{background:#ECE8DF!important;border-left-color:var(--na-accent)!important}
+body :is(.sample-analysis-page,.sample-diagnostic-page,.customer-economics-dashboard,.explorer-page,.dr-page) main{color:var(--na-copy)}
+body :is(.sample-analysis-page,.sample-diagnostic-page,.customer-economics-dashboard,.explorer-page,.dr-page) main :is(.hero,.page-hero,.tool-hero){background:var(--na-bg)!important}
+body :is(.sample-analysis-page,.sample-diagnostic-page,.customer-economics-dashboard,.explorer-page,.dr-page) main :is(.card,.panel,.tool-card,.dashboard-card,.result-card){
+  background:var(--na-paper)!important;border-color:var(--na-line)!important;border-radius:9px!important;
+}
+body.ds8-pricing-page main :is(.pricing-card,.plan-card,.pricing-tier){background:var(--na-paper)!important;border-color:var(--na-line)!important;border-radius:9px!important}
+body.ds8-pricing-page main :is(.pricing-card h2,.plan-card h2,.pricing-tier h2){color:var(--na-ink)!important}
+
+/* Footer is a stable charcoal anchor on every page */
+body :is(footer,.na-footer,.ds8-footer,.site-footer){
+  background:var(--na-dark)!important;color:#fff!important;border-color:transparent!important;
+}
+body :is(footer,.na-footer,.ds8-footer,.site-footer) :is(h1,h2,h3,h4){color:#fff!important}
+body :is(footer,.na-footer,.ds8-footer,.site-footer) :is(p,li,small,a){color:#D0D0CC!important}
+body :is(footer,.na-footer,.ds8-footer,.site-footer) a:hover{color:#F1A08E!important}
+body :is(footer,.na-footer,.ds8-footer,.site-footer) :is(hr,.footer-bottom,.na-footer-bottom){border-color:rgba(255,255,255,.17)!important}
+
+/* Responsive polish */
+@media(max-width:900px){
+  body main h1{font-size:clamp(2.35rem,7vw,3.7rem)}
+  body.story-case-study :is(.hero,.story-context){padding-top:48px!important}
+}
+@media(max-width:680px){
+  html{scroll-padding-top:72px}
+  body{font-size:15px}
+  body main h1{font-size:clamp(2.15rem,10vw,3.1rem);line-height:1.08}
+  body main h2{font-size:clamp(1.7rem,7.5vw,2.25rem)}
+  body main :is(.wrap,.container,.ds8-container,.na-wrap,.content-wrap){width:calc(100% - 36px)!important}
+  body main :is(.card,.service-card,.case-study-card,.blog-card,.insight-card,.contact-card,.pricing-card,.tool-card){border-radius:8px!important}
+  body.story-case-study :is(.metrics,.rr-metrics){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  body *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
