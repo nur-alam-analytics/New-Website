@@ -1932,3 +1932,9 @@ html body main :is(.eyebrow,.kicker,.section-kicker,.card-index,.case-label,.met
     line-height:1.65 !important;
   }
 }
+
+/* Inline emphasis inherits its parent tier; it must never create a fourth size. */
+html body :is(span,strong,em,b,i) {
+  font-size:inherit !important;
+  line-height:inherit !important;
+}
