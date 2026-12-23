@@ -2,6 +2,14 @@
 <title id="title">Customer intelligence analysis preview</title>
 <desc id="desc">A clean customer analytics dashboard with customer value metrics, segment distribution and repeat purchase trends.</desc>
 <defs>
+  <style>
+    .trend-primary{stroke-dasharray:720;stroke-dashoffset:720;animation:drawTrend 1.7s .55s cubic-bezier(.4,0,.2,1) forwards}
+    .trend-secondary{stroke-dasharray:650;stroke-dashoffset:650;animation:drawTrend 1.5s .82s cubic-bezier(.4,0,.2,1) forwards}
+    .trend-point{opacity:0;transform-box:fill-box;transform-origin:center;animation:pointIn .35s 1.8s ease-out forwards}
+    @keyframes drawTrend{to{stroke-dashoffset:0}}
+    @keyframes pointIn{from{opacity:0;transform:scale(.65)}to{opacity:1;transform:scale(1)}}
+    @media(prefers-reduced-motion:reduce){.trend-primary,.trend-secondary,.trend-point{animation:none;stroke-dashoffset:0;opacity:1}}
+  </style>
   <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F8F7F4"/></linearGradient>
   <linearGradient id="trend" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C66A4A"/><stop offset="1" stop-color="#DDA18A"/></linearGradient>
 </defs>
@@ -52,9 +60,9 @@
 <g stroke="#ECE9E3" stroke-width="2">
   <path d="M586 474H1010M586 526H1010M586 578H1010"/>
 </g>
-<path d="M590 560 C640 550 660 515 710 524 S785 485 830 493 S900 454 940 466 S985 438 1010 430" fill="none" stroke="url(#trend)" stroke-width="6" stroke-linecap="round"/>
-<path d="M590 594 C645 588 670 574 710 580 S785 553 830 562 S900 534 940 542 S985 520 1010 516" fill="none" stroke="#9BA9B8" stroke-width="4" stroke-linecap="round"/>
-<g fill="#C66A4A"><circle cx="710" cy="524" r="5"/><circle cx="830" cy="493" r="5"/><circle cx="940" cy="466" r="5"/></g>
+<path class="trend-primary" d="M590 560 C640 550 660 515 710 524 S785 485 830 493 S900 454 940 466 S985 438 1010 430" fill="none" stroke="url(#trend)" stroke-width="6" stroke-linecap="round"/>
+<path class="trend-secondary" d="M590 594 C645 588 670 574 710 580 S785 553 830 562 S900 534 940 542 S985 520 1010 516" fill="none" stroke="#9BA9B8" stroke-width="4" stroke-linecap="round"/>
+<g class="trend-point" fill="#C66A4A"><circle cx="710" cy="524" r="5"/><circle cx="830" cy="493" r="5"/><circle cx="940" cy="466" r="5"/></g>
 <g font-family="Arial,Helvetica,sans-serif" fill="#777A7F" font-size="14">
   <text x="586" y="625">JAN</text><text x="710" y="625">FEB</text><text x="830" y="625">MAR</text><text x="940" y="625">APR</text>
 </g>
