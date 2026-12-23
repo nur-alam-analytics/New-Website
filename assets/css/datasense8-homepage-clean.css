@@ -2729,3 +2729,46 @@ html body.ds8-home main #case-studies .case-card:nth-child(2){border-top-color:#
   html body.ds8-home main .ds8-credentials-band .credentials-inner{align-items:flex-start!important;flex-direction:column!important;gap:12px!important}
   html body.ds8-home main .ds8-credentials-band .capability-list{gap:9px 16px!important}
 }
+
+
+/* PREMIUM SOLO-CONSULTANCY REFINEMENT — 23 Dec 2026 */
+html body.ds8-home main#main .ds8-hero .hero-copy{max-width:590px!important}
+html body.ds8-home main#main .ds8-hero .hero-copy h1{max-width:590px!important;font-size:clamp(42px,5.1vw,62px)!important;line-height:1.04!important;letter-spacing:-.052em!important}
+html body.ds8-home main#main .ds8-hero .hero-lede{max-width:520px!important;font-size:18px!important;line-height:1.62!important;color:#405066!important}
+html body.ds8-home main#main .ds8-hero .hero-note{font-size:14px!important;color:#405066!important}
+html body.ds8-home main#main .ds8-hero .hero-call-reassurance{max-width:430px!important;font-size:13px!important;line-height:1.55!important;color:#687589!important}
+html body.ds8-home main#main #services .service-card-kicker{display:none!important}
+html body.ds8-home main#main #services .service-card:not(.service-card-featured){padding:30px!important;border:0!important;border-top:1px solid #DCE3EB!important;border-radius:0!important}
+html body.ds8-home main#main #services .service-card-featured{border:1px solid #DCE3EB!important;border-left:3px solid #F16B4B!important;border-radius:10px!important;box-shadow:none!important}
+html body.ds8-home main#main #services .service-card h3{font-size:23px!important;letter-spacing:-.025em!important}
+html body.ds8-home main#main #services .service-card-outcome{color:#405066!important}
+html body.ds8-home main#main #services .service-card-detail{border-top:0!important;padding-top:4px!important;color:#687589!important}
+html body.ds8-home main#main #case-studies .case-label{display:none!important}
+html body.ds8-home main#main #case-studies .case-card{padding:30px!important;border:1px solid #E1E7EE!important;border-top:3px solid #10233F!important;border-radius:10px!important;background:#fff!important}
+html body.ds8-home main#main #case-studies .case-card .case-context{display:inline-block!important;margin-bottom:16px!important;color:#F16B4B!important;font-size:11px!important;font-weight:700!important;letter-spacing:.07em!important}
+html body.ds8-home main#main #case-studies .case-card h3{font-size:22px!important;line-height:1.28!important;letter-spacing:-.025em!important}
+html body.ds8-home main#main #case-studies .case-metric{font-size:38px!important;letter-spacing:-.04em!important}
+html body.ds8-home main#main #experience .consultant-intro{display:grid!important;grid-template-columns:160px minmax(0,1fr)!important;align-items:center!important;gap:32px!important;max-width:850px!important;margin:0 0 48px!important;padding:0 0 38px!important;border-bottom:1px solid #E5EAF0!important}
+html body.ds8-home main#main #experience .consultant-intro>img{display:block!important;width:160px!important;height:180px!important;object-fit:cover!important;object-position:center 24%!important;border-radius:8px!important;background:#fff!important}
+html body.ds8-home main#main #experience .consultant-intro-label{margin:0 0 10px!important;color:#F16B4B!important;font-size:11px!important;font-weight:700!important;letter-spacing:.1em!important}
+html body.ds8-home main#main #experience .consultant-intro-copy h3{max-width:540px!important;margin:0 0 12px!important;color:#10233F!important;font-size:clamp(24px,2.8vw,32px)!important;line-height:1.2!important;letter-spacing:-.035em!important}
+html body.ds8-home main#main #experience .consultant-intro-copy>p:last-child{max-width:600px!important;margin:0!important;color:#536174!important;font-size:16px!important;line-height:1.7!important}
+html body.ds8-home main#main #experience .experience-journey{gap:24px!important}
+html body.ds8-home main#main #experience .experience-card{border:0!important;border-top:1px solid #DCE3EB!important;border-radius:0!important;background:#fff!important;box-shadow:none!important;padding:24px 8px 12px!important}
+html body.ds8-home main#main #how-i-work .principle-grid{gap:36px!important}
+html body.ds8-home main#main #how-i-work .principle-grid article{border-top:2px solid #10233F!important;padding-top:20px!important}
+html body.ds8-home main#main .ds8-home-faq-list details{border-bottom:1px solid #E5EAF0!important}
+html body.ds8-home main#main .ds8-final h2{max-width:650px!important}
+@media(max-width:760px){
+ html body.ds8-home main#main .ds8-hero .hero-copy h1{font-size:clamp(38px,10vw,50px)!important}
+ html body.ds8-home main#main .ds8-hero .hero-lede{font-size:16px!important}
+ html body.ds8-home main#main #experience .consultant-intro{grid-template-columns:104px minmax(0,1fr)!important;gap:20px!important;margin-bottom:34px!important;padding-bottom:28px!important}
+ html body.ds8-home main#main #experience .consultant-intro>img{width:104px!important;height:124px!important}
+ html body.ds8-home main#main #experience .consultant-intro-copy h3{font-size:23px!important}
+ html body.ds8-home main#main #experience .consultant-intro-copy>p:last-child{font-size:14px!important}
+ html body.ds8-home main#main #case-studies .case-card{padding:24px!important}
+}
+@media(max-width:420px){
+ html body.ds8-home main#main #experience .consultant-intro{grid-template-columns:1fr!important}
+ html body.ds8-home main#main #experience .consultant-intro>img{width:112px!important;height:132px!important}
+}
