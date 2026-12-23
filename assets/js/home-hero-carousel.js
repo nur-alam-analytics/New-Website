@@ -9,7 +9,7 @@
   carousel.dataset.initialized = 'true';
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const intervalMs = 6500;
+  const intervalMs = 7200;
   let active = 0;
   let timer = null;
   let pausedByUser = false;
@@ -27,18 +27,27 @@
       if (i === active) dot.setAttribute('aria-current', 'true');
       else dot.removeAttribute('aria-current');
     });
+    carousel.dataset.activeSlide = String(active + 1);
     if (count) count.textContent = String(active + 1).padStart(2, '0') + ' / 03';
+    carousel.classList.remove('na-progress-running');
+    void carousel.offsetWidth;
+    if (!shouldPause() && !reduceMotion) carousel.classList.add('na-progress-running');
   };
 
   const stop = () => {
-    if (timer !== null) window.clearInterval(timer);
+    if (timer !== null) window.clearTimeout(timer);
     timer = null;
+    carousel.classList.remove('na-progress-running');
   };
   const shouldPause = () => pausedByUser || pausedByHover || pausedByFocus || document.hidden;
   const start = () => {
     stop();
-    if (shouldPause()) return;
-    timer = window.setInterval(() => render(active + 1), intervalMs);
+    if (shouldPause() || reduceMotion) return;
+    carousel.classList.add('na-progress-running');
+    timer = window.setTimeout(() => {
+      render(active + 1);
+      start();
+    }, intervalMs);
   };
   const updateToggle = () => {
     if (!toggle) return;
@@ -73,8 +82,6 @@
     else start();
   });
 
-  // Reduced-motion preference removes the visual transition in CSS, but does not
-  // silently disable the requested slide rotation. Visitors can pause it explicitly.
   if (reduceMotion) carousel.classList.add('na-reduced-motion');
   render(0);
   updateToggle();
