@@ -2832,3 +2832,60 @@ html body.ds8-home main#main :is(.client-story-slide,.client-story-card) :is(.ca
     gap:0!important;
   }
 }
+
+
+/* FINAL RHYTHM PASS — fewer competing type sizes and calmer section spacing */
+html body.ds8-home main#main > section:not(:first-child){
+  padding-top:clamp(64px,7vw,92px)!important;
+  padding-bottom:clamp(64px,7vw,92px)!important;
+  background:#fff!important;
+}
+html body.ds8-home main#main > section :is(.section-heading,.section-intro,.section-header){
+  max-width:760px!important;
+}
+html body.ds8-home main#main > section :is(h2,.section-title){
+  font-size:clamp(30px,3.2vw,40px)!important;
+  line-height:1.16!important;
+  letter-spacing:-.035em!important;
+  font-weight:650!important;
+  margin-bottom:16px!important;
+}
+html body.ds8-home main#main > section :is(.section-intro,.section-description,.section-header p){
+  font-size:16px!important;
+  line-height:1.7!important;
+  max-width:680px!important;
+}
+html body.ds8-home main#main > section :is(h3,.case-card h3,.service-card h3){
+  font-size:19px!important;
+  line-height:1.35!important;
+  letter-spacing:-.018em!important;
+}
+html body.ds8-home main#main > section :is(p,li){
+  line-height:1.68!important;
+}
+html body.ds8-home main#main > section :is(.eyebrow,.section-eyebrow,.section-kicker,.case-label,.service-label){
+  font-size:11px!important;
+  letter-spacing:.11em!important;
+  line-height:1.4!important;
+}
+html body.ds8-home main#main #client-stories .client-story-carousel{
+  padding:0!important;
+}
+html body.ds8-home main#main #client-stories :is(blockquote,.client-quote){
+  max-width:760px!important;
+  font-size:clamp(19px,2vw,23px)!important;
+  line-height:1.55!important;
+  letter-spacing:-.015em!important;
+}
+@media(max-width:640px){
+  html body.ds8-home main#main > section:not(:first-child){
+    padding-top:54px!important;
+    padding-bottom:54px!important;
+  }
+  html body.ds8-home main#main > section :is(h2,.section-title){
+    font-size:29px!important;
+  }
+  html body.ds8-home main#main > section :is(.section-intro,.section-description,.section-header p){
+    font-size:15px!important;
+  }
+}
