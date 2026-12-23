@@ -2,13 +2,16 @@
    remain controlled by the existing homepage stylesheets. */
 .na-hero-carousel{position:relative;min-width:0;width:100%;padding:0 0 34px;}
 .na-hero-viewport{position:relative;overflow:hidden;border:1px solid rgba(16,35,63,.12);border-radius:10px;background:transparent;aspect-ratio:1100/620;}
-.na-hero-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity .65s ease,visibility .65s ease;}
-.na-hero-slide.is-active{opacity:1;visibility:visible;}
+.na-hero-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transform:translate3d(24px,0,0) scale(.985);transition:opacity .55s ease,transform .8s cubic-bezier(.22,.75,.25,1),visibility .55s ease;will-change:opacity,transform;}
+.na-hero-slide.is-active{opacity:1;visibility:visible;transform:translate3d(0,0,0) scale(1);}
 .na-hero-slide img{display:block;width:100%;height:100%;object-fit:contain;background:transparent;}
+.na-hero-slide.is-active img{animation:naHeroImageSettle .95s cubic-bezier(.2,.7,.25,1) both;}
+@keyframes naHeroImageSettle{from{transform:scale(1.025);opacity:.88;}to{transform:scale(1);opacity:1;}}
 .na-hero-controls{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:10px;}
-.na-hero-dot{width:9px;height:9px;padding:0;border:0;border-radius:99px;background:#cbd5e1;cursor:pointer;transition:width .2s ease,background .2s ease;}
+.na-hero-dot{width:9px;height:9px;padding:0;border:0;border-radius:99px;background:#cbd5e1;cursor:pointer;transition:width .25s ease,background .25s ease,transform .25s ease;}
+.na-hero-dot:hover{transform:scale(1.15);}
 .na-hero-dot[aria-current=true]{width:27px;background:#f16b4b;}
 .na-hero-dot:focus-visible{outline:3px solid rgba(241,107,75,.35);outline-offset:4px;}
 .na-hero-count{position:absolute;right:0;bottom:0;color:inherit;opacity:.65;font-size:11px;font-weight:700;letter-spacing:.08em;font-variant-numeric:tabular-nums;}
 @media(max-width:640px){.na-hero-carousel{padding-bottom:30px;}.na-hero-viewport{border-radius:8px;}}
-@media(prefers-reduced-motion:reduce){.na-hero-slide,.na-hero-dot{transition:none!important;}}
+@media(prefers-reduced-motion:reduce){.na-hero-slide,.na-hero-slide.is-active img,.na-hero-dot{animation:none!important;transition:none!important;}}
