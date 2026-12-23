@@ -1706,3 +1706,136 @@ html body.ds8-home .na-footer-column a{
   html body.ds8-home main#main h3{font-size:21px!important}
   html body.ds8-home main#main :is(p,li,dd,dt,summary,figcaption){font-size:16px!important}
 }
+
+/* PORTFOLIO CLEANUP — make each study easy to scan */
+html body.ds8-home #case-studies{
+  background:#fff!important;
+}
+html body.ds8-home #case-studies .section-heading{
+  max-width:760px;
+  margin-bottom:34px;
+}
+html body.ds8-home #case-studies .portfolio-intro{
+  max-width:650px;
+  margin-top:14px;
+  color:#536174;
+}
+html body.ds8-home #case-studies .case-grid{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:0!important;
+  border-top:1px solid #e7ebf0;
+}
+html body.ds8-home #case-studies .case-card{
+  display:grid!important;
+  grid-template-columns:minmax(230px,1.15fr) minmax(150px,.65fr) minmax(240px,1.25fr) auto;
+  align-items:center;
+  gap:10px 28px;
+  padding:27px 0!important;
+  border:0!important;
+  border-bottom:1px solid #e7ebf0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+html body.ds8-home #case-studies .case-card .case-label,
+html body.ds8-home #case-studies .case-card .case-context,
+html body.ds8-home #case-studies .case-card .case-subtitle,
+html body.ds8-home #case-studies .case-card .case-signal{
+  display:none!important;
+}
+html body.ds8-home #case-studies .case-card h3{
+  grid-column:1;
+  grid-row:1;
+  margin:0!important;
+}
+html body.ds8-home #case-studies .case-card .case-metric{
+  grid-column:2;
+  grid-row:1;
+  font-size:27px!important;
+  line-height:1.15!important;
+  white-space:nowrap;
+}
+html body.ds8-home #case-studies .case-card .metric-caption{
+  grid-column:2;
+  grid-row:2;
+  margin:0!important;
+  color:#647184;
+}
+html body.ds8-home #case-studies .case-card>p:not(.case-subtitle){
+  grid-column:3;
+  grid-row:1 / span 2;
+  margin:0!important;
+  color:#354256;
+}
+html body.ds8-home #case-studies .case-card .card-link{
+  grid-column:4;
+  grid-row:1 / span 2;
+  white-space:nowrap;
+  font-size:14px!important;
+  font-weight:600;
+}
+html body.ds8-home #case-studies .portfolio-more-note{
+  margin:24px 0 8px!important;
+  color:#536174;
+  font-size:14px!important;
+}
+html body.ds8-home #case-studies .section-more{
+  display:inline-flex;
+  margin-top:12px;
+  font-size:15px!important;
+}
+html body.ds8-home #experience .experience-journey{
+  gap:22px!important;
+}
+html body.ds8-home #experience .experience-card{
+  box-shadow:none!important;
+}
+html body.ds8-home #experience .academic-foundation{
+  margin-top:28px!important;
+}
+html body.ds8-home #why-us,
+html body.ds8-home #how-i-work{
+  background:#fff!important;
+}
+html body.ds8-home #why-us .principle-grid,
+html body.ds8-home #how-i-work .process-grid{
+  gap:24px!important;
+}
+html body.ds8-home #why-us .principle-grid article,
+html body.ds8-home #how-i-work .process-grid article{
+  border:0!important;
+  border-top:1px solid #e7ebf0!important;
+  border-radius:0!important;
+  padding:20px 0 0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+@media(max-width:900px){
+  html body.ds8-home #case-studies .case-card{
+    grid-template-columns:minmax(0,1fr) minmax(130px,.7fr);
+    gap:9px 18px;
+  }
+  html body.ds8-home #case-studies .case-card h3{grid-column:1;grid-row:1}
+  html body.ds8-home #case-studies .case-card .case-metric{grid-column:2;grid-row:1}
+  html body.ds8-home #case-studies .case-card .metric-caption{grid-column:2;grid-row:2}
+  html body.ds8-home #case-studies .case-card>p:not(.case-subtitle){grid-column:1;grid-row:2}
+  html body.ds8-home #case-studies .case-card .card-link{grid-column:1 / -1;grid-row:3}
+}
+@media(max-width:560px){
+  html body.ds8-home #case-studies .case-card{
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:8px!important;
+    padding:22px 0!important;
+  }
+  html body.ds8-home #case-studies .case-card h3,
+  html body.ds8-home #case-studies .case-card .case-metric,
+  html body.ds8-home #case-studies .case-card .metric-caption,
+  html body.ds8-home #case-studies .case-card>p:not(.case-subtitle),
+  html body.ds8-home #case-studies .case-card .card-link{
+    grid-column:1!important;
+    grid-row:auto!important;
+  }
+  html body.ds8-home #case-studies .case-card .case-metric{font-size:25px!important}
+}
