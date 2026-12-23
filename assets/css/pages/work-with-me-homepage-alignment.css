@@ -526,3 +526,178 @@ html body.work-with-me-page main>section.final-cta .eyebrow{
  html body.work-with-me-page main .steps article,
  html body.work-with-me-page main .steps article+article{border-left:0!important}
 }
+
+/* FINAL HOMEPAGE DESIGN-SYSTEM SYNC
+   Use the exact homepage palette, type family, spacing and surface hierarchy.
+   This block intentionally supersedes legacy work-page and site-wide theme rules. */
+html body.work-with-me-page{
+  --na-bg:#F4F1EA;
+  --na-paper:#FFFEFB;
+  --na-ink:#191B1F;
+  --na-muted:#666A70;
+  --na-copy:#575B61;
+  --na-line:#DCD8CF;
+  --na-red:#E44D36;
+  --na-red-dark:#C83B28;
+  --na-night:#191B1F;
+  --na-night2:#25282E;
+  --na-pink:#F1DCD5;
+  --wm-bg:var(--na-bg);
+  --wm-paper:var(--na-paper);
+  --wm-ink:var(--na-ink);
+  --wm-copy:var(--na-copy);
+  --wm-muted:var(--na-muted);
+  --wm-line:var(--na-line);
+  --wm-accent:var(--na-red);
+  --wm-accent-dark:var(--na-red-dark);
+  --wm-night:var(--na-night);
+  --wm-pink:var(--na-pink);
+  background:var(--na-bg)!important;
+  color:var(--na-ink)!important;
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+  -webkit-font-smoothing:antialiased!important;
+}
+html body.work-with-me-page *,
+html body.work-with-me-page *:before,
+html body.work-with-me-page *:after{box-sizing:border-box}
+html body.work-with-me-page main,
+html body.work-with-me-page main :is(h1,h2,h3,h4,h5,h6,p,li,a,span,strong,b,em,small,i,label){
+  font-family:Manrope,Inter,Arial,sans-serif!important;
+}
+html body.work-with-me-page main :is(p,li,.small-note,.section-head>p,.hero-copy>p:not(.eyebrow),.offer-main>p:not(.mono),.service-grid p,.steps p,.fit ul,.fit-grid>div:last-child>p,.deliverables li span,.price span,.scope-note span,.privacy-note,.example-link,.pricing-note){
+  color:var(--na-copy)!important;-webkit-text-fill-color:var(--na-copy)!important;
+}
+html body.work-with-me-page main :is(h1,h2,h3,h4,h5,h6,.deliverables li strong,.price strong,.scope-note strong){
+  color:var(--na-ink)!important;-webkit-text-fill-color:var(--na-ink)!important;
+}
+html body.work-with-me-page main :is(.eyebrow,.mono,.hero-meta span,.deliverable-title,.deliverables li>b,.service-grid article>span,.steps b){
+  color:var(--na-red)!important;-webkit-text-fill-color:var(--na-red)!important;
+}
+html body.work-with-me-page main :is(.text-link,.example-link a,.pricing-note a,.service-grid article>a){
+  color:var(--na-red-dark)!important;-webkit-text-fill-color:var(--na-red-dark)!important;
+}
+html body.work-with-me-page main :is(p,li,a,span,strong,b,em,small,i,h1,h2,h3,h4,h5,h6){
+  opacity:1!important;visibility:visible!important;mix-blend-mode:normal!important;filter:none!important;text-shadow:none!important;
+}
+
+/* Homepage-style warm hero: ivory canvas, charcoal type, terracotta accents. */
+html body.work-with-me-page header.site-header{
+  background:rgba(244,241,234,.96)!important;border-bottom:1px solid var(--na-line)!important;
+}
+html body.work-with-me-page main>section.hero{
+  background:var(--na-bg)!important;color:var(--na-ink)!important;
+}
+html body.work-with-me-page main>section.hero:before{background:var(--na-pink)!important;opacity:.68!important}
+html body.work-with-me-page main>section.hero:after{background:var(--na-line)!important}
+html body.work-with-me-page main>section.hero .hero-copy h1{
+  color:var(--na-ink)!important;-webkit-text-fill-color:var(--na-ink)!important;
+  font-size:clamp(54px,6.1vw,76px)!important;letter-spacing:-.075em!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy h1 em{
+  color:var(--na-red)!important;-webkit-text-fill-color:var(--na-red)!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy>.eyebrow{
+  color:var(--na-red)!important;-webkit-text-fill-color:var(--na-red)!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy>p:not(.eyebrow){
+  color:var(--na-copy)!important;-webkit-text-fill-color:var(--na-copy)!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy>.hero-lead{
+  color:var(--na-ink)!important;-webkit-text-fill-color:var(--na-ink)!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy .small-note{
+  color:var(--na-muted)!important;-webkit-text-fill-color:var(--na-muted)!important;
+}
+html body.work-with-me-page main>section.hero .actions .button,
+html body.work-with-me-page main .button,
+html body.work-with-me-page header.site-header nav#site-navigation>a.nav-cta{
+  background:var(--na-red)!important;border-color:var(--na-red)!important;color:#fff!important;
+  -webkit-text-fill-color:#fff!important;border-radius:2px!important;font-weight:800!important;
+}
+html body.work-with-me-page main .button:hover,
+html body.work-with-me-page header.site-header nav#site-navigation>a.nav-cta:hover{
+  background:var(--na-red-dark)!important;border-color:var(--na-red-dark)!important;
+}
+html body.work-with-me-page main>section.hero .actions .text-link{
+  color:var(--na-ink)!important;-webkit-text-fill-color:var(--na-ink)!important;
+  border-bottom-color:#99958D!important;
+}
+
+/* The dark process panel repeats the homepage's signature-offer treatment. */
+html body.work-with-me-page main .work-intro-panel{
+  background:var(--na-night)!important;border-color:var(--na-night)!important;
+  border-radius:2px!important;box-shadow:none!important;color:var(--na-paper)!important;
+}
+html body.work-with-me-page main .work-intro-panel:after{background:var(--na-red)!important}
+html body.work-with-me-page main .work-intro-panel h2,
+html body.work-with-me-page main .work-intro-panel strong{
+  color:var(--na-paper)!important;-webkit-text-fill-color:var(--na-paper)!important;
+}
+html body.work-with-me-page main .work-intro-panel p:not(.mono),
+html body.work-with-me-page main .work-intro-panel .work-intro-proof span{
+  color:#C5C5C2!important;-webkit-text-fill-color:#C5C5C2!important;
+}
+html body.work-with-me-page main .work-intro-panel .mono,
+html body.work-with-me-page main .work-intro-panel .work-intro-step>span{
+  color:#F18B79!important;-webkit-text-fill-color:#F18B79!important;
+}
+
+/* Repeat homepage surface rhythm: ivory / paper / warm stone / charcoal. */
+html body.work-with-me-page main>.diagnostic{background:#EEEAE2!important}
+html body.work-with-me-page main>.services,
+html body.work-with-me-page main>.fit{background:var(--na-paper)!important}
+html body.work-with-me-page main>.process{background:#EAE6DD!important}
+html body.work-with-me-page main .offer{
+  background:var(--na-paper)!important;border:1px solid var(--na-line)!important;
+  border-radius:2px!important;box-shadow:none!important;
+}
+html body.work-with-me-page main :is(.price,.deliverables){
+  background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+html body.work-with-me-page main .deliverables{border-left:1px solid var(--na-line)!important}
+html body.work-with-me-page main .deliverables li{border-bottom:1px solid var(--na-line)!important}
+html body.work-with-me-page main .scope-note{
+  background:var(--na-bg)!important;border:0!important;border-left:3px solid var(--na-red)!important;
+  border-radius:0!important;color:var(--na-ink)!important;
+}
+html body.work-with-me-page main .service-grid{border-top:1px solid var(--na-line)!important}
+html body.work-with-me-page main .service-grid article{
+  background:transparent!important;border:0!important;border-bottom:1px solid var(--na-line)!important;
+  border-radius:0!important;box-shadow:none!important;transform:none!important;
+}
+html body.work-with-me-page main .service-grid article:nth-child(even){border-left:1px solid var(--na-line)!important}
+html body.work-with-me-page main .steps{
+  border-top:1px solid var(--na-line)!important;border-bottom:1px solid var(--na-line)!important;
+}
+html body.work-with-me-page main .steps article{
+  background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+html body.work-with-me-page main .steps article+article{border-left:1px solid var(--na-line)!important}
+html body.work-with-me-page main>section.final-cta{
+  background:var(--na-night)!important;color:#fff!important;
+}
+html body.work-with-me-page main>section.final-cta h2,
+html body.work-with-me-page main>section.final-cta p:not(.eyebrow){
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+}
+html body.work-with-me-page main>section.final-cta .eyebrow{
+  color:#F18B79!important;-webkit-text-fill-color:#F18B79!important;
+}
+html body.work-with-me-page .na-footer{
+  background:var(--na-night)!important;color:#fff!important;border:0!important;
+}
+html body.work-with-me-page .na-footer :is(a,p,h2){color:#D0D0CC!important}
+html body.work-with-me-page .na-footer a:hover{color:#F18B79!important}
+html body.work-with-me-page .na-footer-bottom{
+  border-top-color:rgba(255,255,255,.18)!important;color:#C5C5C2!important;
+}
+@media(max-width:850px){
+ html body.work-with-me-page main .deliverables{border-left:0!important;border-top:1px solid var(--na-line)!important}
+}
+@media(max-width:760px){
+ html body.work-with-me-page main .service-grid article,
+ html body.work-with-me-page main .service-grid article:nth-child(even),
+ html body.work-with-me-page main .steps article,
+ html body.work-with-me-page main .steps article+article{border-left:0!important}
+ html body.work-with-me-page main>section.hero .hero-copy h1{font-size:clamp(43px,10vw,60px)!important}
+}
