@@ -411,3 +411,118 @@ body.work-with-me-page .service-grid h3{font-size:clamp(21px,2vw,25px)!important
  body.work-with-me-page .deliverables li strong{font-size:13px!important}
  body.work-with-me-page .deliverables li span{font-size:12px!important}
 }
+
+/* HIGH-SPECIFICITY OVERRIDES FOR LEGACY WORK-PAGE RULES
+   The shared typography file contains older navy-hero and white-card treatments.
+   These exact page selectors deliberately restore the current homepage system. */
+html body.work-with-me-page main>section.hero{
+  background:#F4F1EA!important;
+  color:#191B1F!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy h1{
+  color:#191B1F!important;
+  -webkit-text-fill-color:#191B1F!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy h1 em{
+  color:#E44D36!important;
+  -webkit-text-fill-color:#E44D36!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy>.eyebrow{
+  color:#E44D36!important;
+  -webkit-text-fill-color:#E44D36!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy>p:not(.eyebrow),
+html body.work-with-me-page main>section.hero .hero-copy>.small-note{
+  color:#575B61!important;
+  -webkit-text-fill-color:#575B61!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy>.hero-lead{
+  color:#191B1F!important;
+  -webkit-text-fill-color:#191B1F!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy .actions .text-link{
+  color:#191B1F!important;
+  -webkit-text-fill-color:#191B1F!important;
+}
+html body.work-with-me-page main>section.hero .hero-copy .actions .button,
+html body.work-with-me-page main .button{
+  background:#E44D36!important;
+  border-color:#E44D36!important;
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+}
+html body.work-with-me-page main .button:hover{
+  background:#C83B28!important;border-color:#C83B28!important;
+}
+html body.work-with-me-page main .work-intro-panel{
+  background:#191B1F!important;color:#FFFEFB!important;
+}
+html body.work-with-me-page main .work-intro-panel h2,
+html body.work-with-me-page main .work-intro-panel strong{
+  color:#FFFEFB!important;-webkit-text-fill-color:#FFFEFB!important;
+}
+html body.work-with-me-page main .work-intro-panel p:not(.mono),
+html body.work-with-me-page main .work-intro-panel .work-intro-proof span{
+  color:#C7C7C3!important;-webkit-text-fill-color:#C7C7C3!important;
+}
+html body.work-with-me-page main .work-intro-panel .mono,
+html body.work-with-me-page main .work-intro-panel .work-intro-step>span{
+  color:#F18B79!important;-webkit-text-fill-color:#F18B79!important;
+}
+html body.work-with-me-page main>section:not(.hero):not(.final-cta){
+  color:#191B1F!important;
+}
+html body.work-with-me-page main :is(.section-head h2,.fit h2,.offer-main h3,.service-grid h3,.steps h3,.deliverables li strong,.price strong,.scope-note strong){
+  color:#191B1F!important;-webkit-text-fill-color:#191B1F!important;
+}
+html body.work-with-me-page main :is(.section-head>p,.offer-main>p:not(.mono),.deliverables li span,.service-grid p,.steps p,.fit-grid>div:last-child>p,.fit-grid li,.small-note,.price span,.scope-note span,.privacy-note,.example-link,.pricing-note){
+  color:#575B61!important;-webkit-text-fill-color:#575B61!important;opacity:1!important;
+}
+html body.work-with-me-page main :is(.eyebrow,.mono,.deliverables li>b,.service-grid article>span,.steps b,.example-link a,.pricing-note a){
+  color:#C83B28!important;-webkit-text-fill-color:#C83B28!important;
+}
+html body.work-with-me-page main .offer{
+  background:#FFFEFB!important;border:1px solid #DCD8CF!important;
+  border-radius:3px!important;box-shadow:none!important;
+}
+html body.work-with-me-page main .price,
+html body.work-with-me-page main .deliverables{
+  background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+html body.work-with-me-page main .deliverables{border-left:1px solid #DCD8CF!important}
+html body.work-with-me-page main .deliverables li{border-bottom:1px solid #DCD8CF!important}
+html body.work-with-me-page main .scope-note{
+  background:#F4F1EA!important;border:0!important;border-left:3px solid #E44D36!important;
+  border-radius:0!important;color:#191B1F!important;
+}
+html body.work-with-me-page main .service-grid article,
+html body.work-with-me-page main .steps article{
+  background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;transform:none!important;
+}
+html body.work-with-me-page main .service-grid{border-top:1px solid #DCD8CF!important}
+html body.work-with-me-page main .service-grid article{border-bottom:1px solid #DCD8CF!important}
+html body.work-with-me-page main .service-grid article:nth-child(even){border-left:1px solid #DCD8CF!important}
+html body.work-with-me-page main .steps{border-top:1px solid #D1CCC2!important;border-bottom:1px solid #D1CCC2!important}
+html body.work-with-me-page main .steps article+article{border-left:1px solid #D1CCC2!important}
+html body.work-with-me-page main>.diagnostic{background:#EEEAE2!important}
+html body.work-with-me-page main>.services,
+html body.work-with-me-page main>.fit{background:#FFFEFB!important}
+html body.work-with-me-page main>.process{background:#EAE6DD!important}
+html body.work-with-me-page main>section.final-cta{
+  background:#191B1F!important;color:#FFFFFF!important;
+}
+html body.work-with-me-page main>section.final-cta h2,
+html body.work-with-me-page main>section.final-cta p:not(.eyebrow){
+  color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;
+}
+html body.work-with-me-page main>section.final-cta .eyebrow{
+  color:#F18B79!important;-webkit-text-fill-color:#F18B79!important;
+}
+@media(max-width:760px){
+ html body.work-with-me-page main .deliverables{border-left:0!important;border-top:1px solid #DCD8CF!important}
+ html body.work-with-me-page main .service-grid article,
+ html body.work-with-me-page main .service-grid article:nth-child(even),
+ html body.work-with-me-page main .steps article,
+ html body.work-with-me-page main .steps article+article{border-left:0!important}
+}
