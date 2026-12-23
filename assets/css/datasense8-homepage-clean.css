@@ -1839,3 +1839,234 @@ html body.ds8-home #how-i-work .process-grid article{
   }
   html body.ds8-home #case-studies .case-card .case-metric{font-size:25px!important}
 }
+
+/* HERO + SERVICES REFINEMENT — clearer message, fewer competing labels */
+html body.ds8-home main#main .ds8-hero{
+  padding-top:72px!important;
+  padding-bottom:64px!important;
+}
+html body.ds8-home main#main .hero-copy{
+  max-width:620px!important;
+}
+html body.ds8-home main#main .hero-copy .eyebrow{
+  margin-bottom:18px!important;
+  color:#F16B4B!important;
+  font-size:12px!important;
+  letter-spacing:.075em!important;
+}
+html body.ds8-home main#main .hero-copy h1{
+  max-width:600px!important;
+  margin-bottom:20px!important;
+}
+html body.ds8-home main#main .hero-lede{
+  max-width:560px!important;
+  font-size:18px!important;
+  line-height:1.65!important;
+  color:#354256!important;
+}
+html body.ds8-home main#main .hero-note{
+  margin-top:18px!important;
+  font-size:14px!important;
+  color:#536174!important;
+}
+html body.ds8-home main#main .hero-call-reassurance{
+  max-width:440px!important;
+  margin-top:12px!important;
+  font-size:14px!important;
+  color:#647184!important;
+}
+html body.ds8-home main#main .ds8-credentials-band{
+  padding:24px 0!important;
+  background:#fff!important;
+  border-top:1px solid #edf0f4!important;
+  border-bottom:1px solid #edf0f4!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .credentials-inner{
+  display:grid!important;
+  grid-template-columns:1fr 1.2fr!important;
+  gap:34px!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .capability-label,
+html body.ds8-home main#main .ds8-credentials-band .tools-strip-label{
+  margin:0 0 10px!important;
+  color:#647184!important;
+  font-size:11px!important;
+  font-weight:650!important;
+  letter-spacing:.06em!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .capability-list{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:7px 18px!important;
+  margin:0!important;
+  padding:0!important;
+  list-style:none!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .capability-list li{
+  color:#26364b!important;
+  font-size:14px!important;
+  line-height:1.5!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .capability-mark{
+  display:none!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .tools-strip-list{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  gap:10px 16px!important;
+  margin:0!important;
+  padding:0!important;
+  list-style:none!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .tools-strip-list li{
+  display:flex!important;
+  align-items:center!important;
+  gap:6px!important;
+  color:#354256!important;
+  font-size:13px!important;
+}
+html body.ds8-home main#main .ds8-credentials-band .tools-strip-list img{
+  width:19px!important;
+  height:19px!important;
+}
+html body.ds8-home main#main #services{
+  background:#fff!important;
+}
+html body.ds8-home main#main #services .services-heading{
+  max-width:760px!important;
+  margin-bottom:32px!important;
+}
+html body.ds8-home main#main #services .services-heading>p:last-child{
+  max-width:640px!important;
+  color:#536174!important;
+}
+html body.ds8-home main#main #services .service-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:18px!important;
+  align-items:stretch!important;
+}
+html body.ds8-home main#main #services .service-card{
+  padding:28px!important;
+  border:1px solid #e7ebf0!important;
+  border-radius:12px!important;
+  background:#fff!important;
+  box-shadow:none!important;
+}
+html body.ds8-home main#main #services .service-card-featured{
+  grid-column:1 / -1!important;
+  display:grid!important;
+  grid-template-columns:1.05fr .95fr!important;
+  gap:36px!important;
+  padding:34px!important;
+  border:1px solid #dfe5ed!important;
+  border-left:4px solid #F16B4B!important;
+  border-radius:12px!important;
+}
+html body.ds8-home main#main #services .service-card-kicker,
+html body.ds8-home main#main #services .service-feature-label{
+  display:none!important;
+}
+html body.ds8-home main#main #services .service-card-offer{
+  display:inline-block!important;
+  margin-bottom:12px!important;
+  color:#F16B4B!important;
+  font-size:12px!important;
+  font-weight:700!important;
+  letter-spacing:.06em!important;
+}
+html body.ds8-home main#main #services .service-card h3{
+  margin:0 0 12px!important;
+  color:#10233F!important;
+  font-size:23px!important;
+}
+html body.ds8-home main#main #services .service-card-price{
+  margin:0 0 14px!important;
+  color:#10233F!important;
+  font-size:25px!important;
+  font-weight:700!important;
+}
+html body.ds8-home main#main #services .service-card-price span{
+  font-size:14px!important;
+  font-weight:400!important;
+  color:#647184!important;
+}
+html body.ds8-home main#main #services .service-card-outcome{
+  margin:0 0 14px!important;
+  color:#354256!important;
+  font-size:16px!important;
+  line-height:1.65!important;
+}
+html body.ds8-home main#main #services .service-card-data,
+html body.ds8-home main#main #services .service-card-detail{
+  margin:0!important;
+  color:#647184!important;
+  font-size:14px!important;
+  line-height:1.55!important;
+}
+html body.ds8-home main#main #services .service-feature-detail{
+  padding-left:30px!important;
+  border-left:1px solid #e7ebf0!important;
+}
+html body.ds8-home main#main #services .service-feature-list{
+  margin:0 0 15px!important;
+  padding-left:19px!important;
+}
+html body.ds8-home main#main #services .service-feature-list li{
+  margin:5px 0!important;
+  color:#354256!important;
+  font-size:15px!important;
+}
+html body.ds8-home main#main #services .service-feature-timing{
+  margin:0 0 12px!important;
+  color:#10233F!important;
+  font-size:14px!important;
+}
+html body.ds8-home main#main #services .card-link{
+  display:inline-block!important;
+  margin-top:17px!important;
+  color:#10233F!important;
+  font-size:14px!important;
+  font-weight:650!important;
+}
+html body.ds8-home main#main #services .services-section-footer{
+  margin-top:24px!important;
+  padding-top:18px!important;
+  border-top:1px solid #edf0f4!important;
+}
+@media(max-width:900px){
+  html body.ds8-home main#main .ds8-credentials-band .credentials-inner{
+    grid-template-columns:1fr!important;
+    gap:18px!important;
+  }
+  html body.ds8-home main#main #services .service-card-featured{
+    grid-template-columns:1fr!important;
+    gap:20px!important;
+  }
+  html body.ds8-home main#main #services .service-feature-detail{
+    padding:20px 0 0!important;
+    border-left:0!important;
+    border-top:1px solid #e7ebf0!important;
+  }
+}
+@media(max-width:640px){
+  html body.ds8-home main#main .ds8-hero{
+    padding:48px 0 42px!important;
+  }
+  html body.ds8-home main#main .hero-lede{
+    font-size:17px!important;
+  }
+  html body.ds8-home main#main .ds8-credentials-band .credentials-inner{
+    gap:16px!important;
+  }
+  html body.ds8-home main#main #services .service-grid{
+    grid-template-columns:1fr!important;
+    gap:12px!important;
+  }
+  html body.ds8-home main#main #services .service-card,
+  html body.ds8-home main#main #services .service-card-featured{
+    grid-column:auto!important;
+    padding:23px!important;
+  }
+}
