@@ -95,9 +95,52 @@ header.site-header nav#site-navigation>a.nav-cta{
   background:linear-gradient(180deg,#F7F9FB 0%,#fff 100%);
 }
 .hero-grid{
-  display:block;
+  display:grid;
+  grid-template-columns:minmax(0,1.16fr) minmax(310px,.84fr);
+  align-items:center;
+  gap:clamp(38px,6vw,82px);
   max-width:1140px;
 }
+.hero-copy{max-width:760px}
+.work-intro-panel{
+  position:relative;
+  overflow:hidden;
+  padding:clamp(26px,3vw,38px);
+  border:1px solid #E3E9F0;
+  border-radius:8px;
+  background:linear-gradient(145deg,#F7F9FB 0%,#FFFFFF 72%);
+  box-shadow:0 18px 48px rgba(16,35,63,.065);
+}
+.work-intro-panel:after{
+  content:"";
+  position:absolute;
+  width:210px;height:210px;
+  right:-115px;top:-118px;
+  border:1px solid rgba(241,107,75,.24);
+  border-radius:50%;
+  box-shadow:0 0 0 22px rgba(241,107,75,.035),0 0 0 46px rgba(241,107,75,.025);
+  pointer-events:none;
+}
+.work-intro-panel>.mono{margin:0 0 17px;color:#F16B4B;font-size:10px;letter-spacing:.11em}
+.work-intro-panel h2{
+  max-width:360px;margin:0 0 23px;
+  font:700 clamp(23px,2.4vw,30px)/1.18 Manrope,Inter,sans-serif;
+  letter-spacing:-.04em;color:#10233F;
+}
+.work-intro-step{
+  position:relative;display:grid;grid-template-columns:32px 1fr;gap:13px;
+  padding:15px 0;border-top:1px solid #E3E9F0;
+}
+.work-intro-step>span{font:600 11px ui-monospace,monospace;color:#F16B4B;padding-top:3px}
+.work-intro-step strong{display:block;font-size:14px;color:#10233F}
+.work-intro-step p{margin:4px 0 0;color:#68788B;font-size:13px;line-height:1.55}
+.work-intro-proof{
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;
+  margin-top:12px;padding-top:18px;border-top:1px solid #E3E9F0;
+  color:#68788B;font-size:11px;
+}
+.work-intro-proof strong{color:#10233F;font:700 20px Manrope,Inter,sans-serif;letter-spacing:-.04em}
+.work-intro-proof i{width:1px;height:18px;margin:0 8px;background:#D8E0E8;align-self:center}
 .hero-copy{max-width:900px}
 .eyebrow,.mono{
   color:#536274;
@@ -218,4 +261,20 @@ header.site-header nav#site-navigation>a.nav-cta{
   .hero h1{font-size:40px}
   .hero-meta{flex-direction:column;gap:7px}
   .section-head h2,.fit h2,.final-cta h2{font-size:32px}
+}
+
+
+/* Work With Me: image-free, complementary hero composition */
+@media(max-width:900px){
+  body.work-with-me-page .hero-grid{grid-template-columns:minmax(0,1fr) minmax(280px,.86fr);gap:28px}
+}
+@media(max-width:760px){
+  body.work-with-me-page .hero-grid{display:grid;grid-template-columns:1fr;gap:30px}
+  body.work-with-me-page .work-intro-panel{max-width:620px}
+}
+@media(max-width:540px){
+  body.work-with-me-page .hero{padding:48px 0}
+  body.work-with-me-page .work-intro-panel{padding:23px 20px}
+  body.work-with-me-page .work-intro-proof{gap:4px 7px}
+  body.work-with-me-page .work-intro-proof i{margin:0 4px}
 }
