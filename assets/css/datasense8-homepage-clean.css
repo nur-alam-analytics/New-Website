@@ -2468,3 +2468,177 @@ html body.ds8-home main#main .ds8-final .button-primary{
     animation:none!important;
   }
 }
+
+
+/* HOMEPAGE TEXT-BOX SYSTEM — align content, spacing and hierarchy consistently */
+html body.ds8-home main#main {
+  --na-ink:#10233F;
+  --na-copy:#405066;
+  --na-muted:#687589;
+  --na-line:#e7ebf0;
+}
+html body.ds8-home main#main :is(.section-heading,.services-heading,.report-preview-copy,.hero-copy) {
+  text-align:left!important;
+}
+html body.ds8-home main#main :is(.section-heading,.services-heading) {
+  width:100%!important;
+  max-width:760px!important;
+}
+html body.ds8-home main#main :is(.section-heading,.services-heading) :is(h2,p) {
+  text-wrap:pretty;
+}
+html body.ds8-home main#main :is(.section-heading,.services-heading) h2 {
+  max-width:700px!important;
+  margin:0 0 14px!important;
+  line-height:1.18!important;
+  letter-spacing:-.032em!important;
+}
+html body.ds8-home main#main :is(.section-heading,.services-heading) > p:last-child {
+  max-width:620px!important;
+  margin:0!important;
+  line-height:1.65!important;
+}
+html body.ds8-home main#main :is(.service-card,.report-preview-artifact,.principle-grid article,.process-grid article,.experience-card) {
+  min-width:0!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #services .service-card {
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  min-height:100%!important;
+  padding:28px!important;
+  border:1px solid var(--na-line)!important;
+  border-radius:8px!important;
+  background:#fff!important;
+  box-shadow:none!important;
+}
+html body.ds8-home main#main #services .service-card-featured {
+  display:grid!important;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;
+  align-items:start!important;
+  gap:36px!important;
+  padding:32px!important;
+  border-left:3px solid #F16B4B!important;
+}
+html body.ds8-home main#main #services .service-card h3 {
+  max-width:420px!important;
+  margin:0 0 12px!important;
+  font-size:21px!important;
+  line-height:1.3!important;
+}
+html body.ds8-home main#main #services .service-card p {
+  max-width:100%!important;
+  text-align:left!important;
+  line-height:1.62!important;
+}
+html body.ds8-home main#main #services .service-card .card-link {
+  margin-top:auto!important;
+  padding-top:18px!important;
+  line-height:1.45!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #services .service-card-featured .card-link {
+  margin-top:12px!important;
+}
+html body.ds8-home main#main #services .service-feature-detail {
+  align-self:stretch!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-inner {
+  align-items:center!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-cards {
+  align-items:stretch!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact {
+  justify-content:flex-start!important;
+  min-width:0!important;
+  padding:25px!important;
+  border:1px solid var(--na-line)!important;
+  border-radius:8px!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact h3 {
+  max-width:100%!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #sample-report-preview .report-preview-artifact .report-preview-business {
+  max-width:100%!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #why-us .principle-grid,
+html body.ds8-home main#main #how-i-work .process-grid {
+  display:grid!important;
+  align-items:start!important;
+  gap:30px!important;
+}
+html body.ds8-home main#main #why-us .principle-grid article,
+html body.ds8-home main#main #how-i-work .process-grid article {
+  min-width:0!important;
+  padding:22px 0 0!important;
+  border-top:1px solid var(--na-line)!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #why-us .principle-grid article :is(h3,p),
+html body.ds8-home main#main #how-i-work .process-grid article :is(h3,p) {
+  max-width:100%!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #why-us .principle-grid article h3,
+html body.ds8-home main#main #how-i-work .process-grid article h3 {
+  margin:0 0 10px!important;
+  font-size:19px!important;
+  line-height:1.35!important;
+}
+html body.ds8-home main#main #why-us .principle-grid article p,
+html body.ds8-home main#main #how-i-work .process-grid article p {
+  margin:0!important;
+  color:var(--na-copy)!important;
+  font-size:15px!important;
+  line-height:1.65!important;
+}
+html body.ds8-home main#main #experience .experience-card-content {
+  text-align:left!important;
+}
+html body.ds8-home main#main #experience .experience-card-content :is(h3,p) {
+  max-width:100%!important;
+  text-align:left!important;
+}
+html body.ds8-home main#main #case-studies .case-card {
+  align-items:start!important;
+}
+html body.ds8-home main#main #case-studies .case-card :is(h3,p,a) {
+  text-align:left!important;
+  overflow-wrap:anywhere;
+}
+html body.ds8-home main#main .ds8-home-faq-list details {
+  text-align:left!important;
+}
+html body.ds8-home main#main .ds8-home-faq-list details p {
+  max-width:720px!important;
+  margin:0!important;
+  line-height:1.7!important;
+}
+html body.ds8-home main#main :is(.service-card,.report-preview-artifact,.principle-grid article,.process-grid article) * {
+  box-sizing:border-box;
+}
+@media(max-width:900px) {
+  html body.ds8-home main#main #services .service-card-featured {
+    grid-template-columns:1fr!important;
+    gap:22px!important;
+  }
+  html body.ds8-home main#main #services .service-feature-detail {
+    width:100%!important;
+  }
+}
+@media(max-width:640px) {
+  html body.ds8-home main#main #services .service-card,
+  html body.ds8-home main#main #services .service-card-featured,
+  html body.ds8-home main#main #sample-report-preview .report-preview-artifact {
+    padding:22px!important;
+  }
+  html body.ds8-home main#main #why-us .principle-grid,
+  html body.ds8-home main#main #how-i-work .process-grid {
+    gap:22px!important;
+  }
+}
